@@ -1,0 +1,51 @@
+# Study L, tier A (docs/experiments-round3.md, section L): 40 entries with many references (30-75), drawn at random, not selected for full text.
+# Rule: evalset.sample(n=40, seed=31127, min_refs=30, max_refs=75, min_hpo=5, min_paragraphs=1, prefilter=True, fill_short=True) over evalset.candidates() minus the entries already used.
+# Eligibility (the main set's): phenotype entry, causal gene recorded, >= 5 HPO phenotype annotations, >= 1 OMIM paragraph about a cited paper; 30-75 references. Strata by MIM number (creation era); a stratum's unfilled quota is handed to the others one entry at a time (fill_short).
+# Excluded as already used: 266 MIM numbers (150 in data rows of ablation40.tsv, backtest10.tsv, external38.tsv, large12.tsv, largeft8.tsv, omim100.test.tsv, omim100.train.tsv, omim100.tsv, recent.tsv, replicate30.tsv; 116 more in the round-2 shortlist of largeft8.tsv's header; 0 more as folders under runs/). Study L's own files are not scanned.
+# Pool: 6693 candidates (evalset.candidates), 6457 after the exclusion; 4776 walked; 1479.6 s.
+# Per stratum (candidates in pool / excluded / quota / walked / selected): classic (1xxxxx-5xxxxx): 1885 / 141 / 8 / 157 / 18; 600000-609999: 793 / 29 / 8 / 670 / 17; 610000-615999: 1524 / 24 / 8 / 1500 / 4; 616000-619999: 1871 / 20 / 8 / 1851 / 1; 620000 onward: 620 / 22 / 8 / 598 / 0.
+# Quota handed on (evalset.sample's log): evalset: stratum 610000-615999 yielded only 4 of 8; evalset: stratum 616000-619999 yielded only 1 of 8; evalset: stratum 620000 onward yielded only 0 of 8; evalset: 135900 added to classic (1xxxxx-5xxxxx) in place of a short stratum; evalset: 600274 added to 600000-609999 in place of a short stratum; evalset: 300400 added to classic (1xxxxx-5xxxxx) in place of a short stratum; evalset: 602668 added to 600000-609999 in place of a short stratum; evalset: 157300 added to classic (1xxxxx-5xxxxx) in place of a short stratum; evalset: 601539 added to 600000-609999 in place of a short stratum; evalset: 302800 added to classic (1xxxxx-5xxxxx) in place of a short stratum; evalset: 606054 added to 600000-609999 in place of a short stratum; evalset: 201100 added to classic (1xxxxx-5xxxxx) in place of a short stratum; evalset: 607364 added to 600000-609999 in place of a short stratum; evalset: 254780 added to classic (1xxxxx-5xxxxx) in place of a short stratum; evalset: 607616 added to 600000-609999 in place of a short stratum; evalset: 215700 added to classic (1xxxxx-5xxxxx) in place of a short stratum; evalset: 605714 added to 600000-609999 in place of a short stratum; evalset: 253260 added to classic (1xxxxx-5xxxxx) in place of a short stratum; evalset: 605820 added to 600000-609999 in place of a short stratum; evalset: 159900 added to classic (1xxxxx-5xxxxx) in place of a short stratum; evalset: 600376 added to 600000-609999 in place of a short stratum; evalset: 304110 added to classic (1xxxxx-5xxxxx) in place of a short stratum.
+# Walked but not selected, by reason: N references: 3903; N HPO phenotype annotations: 833.
+# Columns n_papers..source_chars: evalset.describe_papers after the draw (what a run is given); they played no part in the selection.
+# Full record: runs/manyrefs/draw/a40.json.
+mim	stratum	n_refs	n_hpo	n_omim_paragraphs	n_papers	n_fulltext	n_abstract	n_title	source_chars	genes	inheritance	title
+101200	classic (1xxxxx-5xxxxx)	48	83	9	48	1	32	15	77936	FGFR2	AD	APERT SYNDROME
+177170	classic (1xxxxx-5xxxxx)	39	43	13	39	3	30	6	200815	COMP	AD	PSEUDOACHONDROPLASIA
+248600	classic (1xxxxx-5xxxxx)	67	22	6	67	0	40	27	55842	BCKDHA	AR	MAPLE SYRUP URINE DISEASE, TYPE IA
+302060	classic (1xxxxx-5xxxxx)	41	37	14	41	2	35	4	101993	TAFAZZIN	XLR	BARTH SYNDROME
+256540	classic (1xxxxx-5xxxxx)	38	14	6	38	0	28	10	33428	CTSA	AR	GALACTOSIALIDOSIS
+176860	classic (1xxxxx-5xxxxx)	32	9	4	32	0	24	8	30102	PROC	AD	THROMBOPHILIA DUE TO PROTEIN C DEFICIENCY, AUTOSOMAL DOMINANT
+203800	classic (1xxxxx-5xxxxx)	31	54	10	31	3	20	8	87562	ALMS1	AR	ALSTROM SYNDROME
+274150	classic (1xxxxx-5xxxxx)	44	20	21	44	3	22	19	147582	ADAMTS13	AR	THROMBOTIC THROMBOCYTOPENIC PURPURA, HEREDITARY
+601675	600000-609999	30	45	6	30	2	24	4	96934	ERCC2	AR	TRICHOTHIODYSTROPHY 1, PHOTOSENSITIVE
+605899	600000-609999	41	18	11	41	1	30	10	82254	GLDC,AMT	AR	GLYCINE ENCEPHALOPATHY 1
+608594	600000-609999	34	36	13	34	2	21	11	90828	AGPAT2	AR	LIPODYSTROPHY, CONGENITAL GENERALIZED, TYPE 1
+607855	600000-609999	32	16	8	32	1	29	2	76684	LAMA2	AR	MUSCULAR DYSTROPHY, CONGENITAL MEROSIN-DEFICIENT, 1A
+607208	600000-609999	36	25	10	36	3	29	4	132852	SCN1A	AD	DRAVET SYNDROME
+601104	600000-609999	30	33	3	30	0	29	1	38452	MAPT	AD	SUPRANUCLEAR PALSY, PROGRESSIVE, 1
+607822	600000-609999	34	19	31	34	2	31	1	86574	APOE,PSEN1	AD	ALZHEIMER DISEASE 3
+603233	600000-609999	30	8	5	30	1	27	2	61249	GNAS-AS1,GNAS,STX16	AD	PSEUDOHYPOPARATHYROIDISM, TYPE IB
+611804	610000-615999	30	5	5	30	0	21	9	28449	EPB41	AD,AR	ELLIPTOCYTOSIS 1
+614723	610000-615999	42	10	13	42	0	28	14	35324	APRT	AR	ADENINE PHOSPHORIBOSYLTRANSFERASE DEFICIENCY
+613225	610000-615999	34	12	12	34	0	20	14	23371	F13A1	AR	FACTOR XIII, A SUBUNIT, DEFICIENCY OF
+613731	610000-615999	39	11	19	39	2	33	4	136113	RHO	AD,AR	RETINITIS PIGMENTOSA 4
+617347	616000-619999	31	6	4	31	0	26	5	41266	APOE	AD,AR	HYPERLIPOPROTEINEMIA, TYPE III
+135900	classic (1xxxxx-5xxxxx)	41	104	16	41	1	26	14	31810	ARID1B	AD	COFFIN-SIRIS SYNDROME 1
+600274	600000-609999	58	17	9	58	4	50	4	153380	MAPT,PSEN1	AD	FRONTOTEMPORAL DEMENTIA 1
+300400	classic (1xxxxx-5xxxxx)	53	20	5	53	1	35	17	76069	IL2RG	XLR	SEVERE COMBINED IMMUNODEFICIENCY, X-LINKED
+602668	600000-609999	33	27	3	33	2	27	4	86584	CNBP	AD	MYOTONIC DYSTROPHY 2
+157300	classic (1xxxxx-5xxxxx)	31	6	3	31	1	24	6	60729	EDNRA,ESR1,TNF	AD	MIGRAINE WITH OR WITHOUT AURA, SUSCEPTIBILITY TO, 1
+601539	600000-609999	34	19	3	34	0	25	9	28597	PEX1	AR	PEROXISOME BIOGENESIS DISORDER 1B
+302800	classic (1xxxxx-5xxxxx)	41	35	9	41	1	33	7	58866	GJB1	XLD	CHARCOT-MARIE-TOOTH DISEASE, X-LINKED DOMINANT, 1
+606054	600000-609999	34	36	1	34	1	17	16	62313	PCCA,PCCB	AR	PROPIONIC ACIDEMIA
+201100	classic (1xxxxx-5xxxxx)	32	24	7	32	0	18	14	16889	SLC39A4	AR	ACRODERMATITIS ENTEROPATHICA, ZINC-DEFICIENCY TYPE
+607364	600000-609999	37	19	7	37	0	26	11	27245	CLCNKB	AR	BARTTER SYNDROME, TYPE 3
+254780	classic (1xxxxx-5xxxxx)	34	16	7	34	1	24	9	70929	EPM2A,NHLRC1	AR	MYOCLONIC EPILEPSY OF LAFORA 1
+607616	600000-609999	32	21	7	32	1	24	7	60408	SMPD1	AR	NIEMANN-PICK DISEASE, TYPE B
+215700	classic (1xxxxx-5xxxxx)	46	22	15	46	1	29	16	55604	ASS1	AR	CITRULLINEMIA, CLASSIC
+605714	600000-609999	36	9	6	36	2	31	3	92789	APP	AD	CEREBRAL AMYLOID ANGIOPATHY, APP-RELATED
+253260	classic (1xxxxx-5xxxxx)	47	26	12	47	0	34	13	38678	BTD	AR	BIOTINIDASE DEFICIENCY
+605820	600000-609999	31	8	18	31	1	27	3	39776	GNE	AD,AR	NONAKA MYOPATHY
+159900	classic (1xxxxx-5xxxxx)	42	19	17	42	0	31	11	33452	SGCE	AD	DYSTONIA 11, MYOCLONIC
+600376	600000-609999	33	38	24	33	1	29	3	79385	ACVRL1	AD	TELANGIECTASIA, HEREDITARY HEMORRHAGIC, TYPE 2
+304110	classic (1xxxxx-5xxxxx)	31	51	10	31	2	21	8	69010	EFNB1	XLD	CRANIOFRONTONASAL SYNDROME
