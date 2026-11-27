@@ -324,11 +324,12 @@ def test_a_stop_is_recorded_and_never_asked_again(tmp_path):
     assert _ingest(llm, rec, refusal) == "stop"
     with pytest.raises(LLMRefusal, match=SAFETY_STOP):
         llm.call("judge", MARK_SYSTEM, "p", XMarks)
-    # The judge procedure re-asks a failed reply with a note appended: after a stop that is not sent.
+    # The judge procedure re-asks a failed reply with a note appended, but never a stopped one (facts.map_covering
+    # since 27 November 2026); the backend's own guard against sending it stays as a second line.
     out = map_covering(llm, MARK_SYSTEM, ["p"], XMarks, [3], lambda r: r.marks)
-    assert out[0][0] == {} and out[0][1] == 2
+    assert out[0][0] == {} and out[0][1] == 1
     assert len(rec.entries) == 1
-    assert llm.backend.stops_not_sent == 1
+    assert llm.backend.stops_not_sent == 0
     assert bk.split_retry_note("p" + RETRY_NOTE.format(n=3)) == "p"
 
 

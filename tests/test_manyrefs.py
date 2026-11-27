@@ -835,4 +835,5 @@ def test_a_stopped_availability_judgement_is_final_and_not_asked_again(study):
     first = next(p for p in gf["paragraphs"] if p["text"] == target)
     assert {r["in_text"] for r in first["availability"]["rows"]} == {"unjudged"}
     usage = json.loads((run_dir / "500001" / "usage.json").read_text())["arms"]["_setup"]["freeze"]
-    assert usage["blocked_retries"] == 1 and usage["safety_stops"] == 1
+    # map_covering no longer attempts the reworded retry after a stop, so the runner's guard has nothing to block
+    assert usage["blocked_retries"] == 0 and usage["safety_stops"] == 1

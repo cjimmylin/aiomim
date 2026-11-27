@@ -1350,7 +1350,8 @@ def _entry_sizes(root: Path) -> dict[str, dict[str, Any]]:
                 if r["mim"] in B_FIRST:
                     out[r["mim"]] = {"tier": "B", "n_papers": r["n_papers"], "chars": r["source_chars"],
                                      "paragraphs": r["n_omim_paragraphs"]}
-    out_missing = max(0, B_N - sum(1 for v in out.values() if v["tier"] == "B"))
+    # Once the draw has written its file, tier B is what it found (it may be short of 12).
+    out_missing = 0 if (root / TIER_FILES["B"]).exists() else max(0, B_N - sum(1 for v in out.values() if v["tier"] == "B"))
     lt = root / "results" / "largeft" / "large_tier.json"
     if lt.exists():
         for e in _load(lt)["entries"]:

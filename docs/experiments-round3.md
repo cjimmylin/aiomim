@@ -371,3 +371,27 @@ For scale: every run so far used 45,291 calls (about $3,587 at list price; log 1
   approved, then withdrawn ("don't register OSF for now", 27 November 2026). The draw follows the tag. An OSF copy made
   after the draw would be a timestamped archive, not a preregistration. The text for the OSF form is kept in
   `studies/confirmatory/OSF_FORM.md`.
+
+## Deviations and findings before the runs (27 November 2026)
+
+- **Exclusion list.** "297 MIM numbers" in sections L and C was miscounted: the count included non-entry lines of
+  `evalsets/largeft8.tsv`'s header. The entries in evalset data rows, run folders and the round-2 shortlist number 266.
+  Study C's protocol computes the list from the files and records its hash.
+- **Tier B has 11 entries, not 12.** The round-2 shortlist gave four. The new seeded sample (seed 31128; 200 eligible
+  of 6,061 walked) gave three more with at least 5 references readable in full and at least 300,000 characters. No
+  further sample was drawn, because tier B is descriptive. Every step is logged in `evalsets/manyrefs_b12.tsv`.
+- **R2 recovers nothing on the four round-2 large entries.** A cache-only replay shows the following. For 155600 and
+  168600, both of direct reading's batches had been stopped. 152700's draft is unchanged. 114500 was a stopped single
+  prompt. The expectation "under R2, batched entries keep a draft" did not hold for them.
+- **The 150,000-character variant** batches any entry over 150,000 characters, not only entries over 600,000. Below
+  600,000 the main arm uses one prompt, so the variant differs from it there too, as intended.
+- **Judge retries after a stop (a rule break found in existing code, fixed for every study).**
+  - What happened: `facts.map_covering` re-asked a judge reply that had failed, with a note appended about covering
+    every fact number. It did this for replies the safety filter had stopped too, which breaks the rule that a stopped
+    reply is never retried with a changed prompt.
+  - How often: 46 of the 12,244 cached judge calls of all earlier experiments had been stopped (0.4%). Each affected
+    at most one paragraph's verdicts.
+  - Since 27 November 2026 a stopped judge reply is not re-asked, and its facts stay unjudged.
+  - Study M had no stopped judge reply before the fix. Study L's runner already blocked the retry.
+  - The earlier experiments' scores are unchanged until they are rescored. Rescoring needs no new model call: the
+    stopped replies are cached.

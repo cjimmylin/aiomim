@@ -307,14 +307,22 @@ def map_covering(llm, system: str, prompts: list[str], output: type[BaseModel], 
     Returns, per prompt, the usable items by number (the retry's, completed by the
     first reply's where the retry left a number out), how many attempts were made,
     and the error if every attempt failed.
+
+    A reply the model's safety filter stopped is not asked again: the retry adds a note
+    to the prompt, and a stopped reply is never retried with a changed prompt. Its
+    facts stay unjudged. (Until 27 November 2026 such a reply was retried with the
+    note; 46 of the 12,244 cached judge calls had been stopped.)
     """
+    from .llm import LLMRefusal
+
     first = llm.map("judge", system, prompts, output) if prompts else []
     results: list[tuple[dict[int, Any], int, str | None]] = []
     retry_idx: list[int] = []
     for i, (reply, size) in enumerate(zip(first, sizes)):
         if isinstance(reply, Exception):
             results.append(({}, 1, str(reply)))
-            retry_idx.append(i)
+            if not isinstance(reply, LLMRefusal):
+                retry_idx.append(i)
             continue
         by_n, complete = _unique(items(reply), size)
         results.append((by_n, 1, None))

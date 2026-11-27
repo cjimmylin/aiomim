@@ -1,8 +1,8 @@
 # Study L: many references, with stop handling fixed in advance
 
-Generated 2026-11-27T16:13:36 by `python -m aiomim.manyrefs report` (design: docs/experiments-round3.md, section L). Numbers only: no curator wording, no fact list.
+Generated 2026-11-27T17:44:39 by `python -m aiomim.manyrefs report` (design: docs/experiments-round3.md, section L). Numbers only: no curator wording, no fact list.
 
-**Run incomplete: 9 of 196 arm-entry cells scored; the figures below cover what finished.**
+**Run incomplete: 9 of 231 arm-entry cells scored; the figures below cover what finished.**
 
 Measure: OMIM facts conveyed, (present + ½ partial) / judged facts, on unrepaired drafts, against fact lists frozen before any draft of the entry. Scoring rule (fixed before any run): an entry counts for a pair if both arms wrote a draft; facts about papers either arm dropped (a stopped per-paper call, R1; a stopped direct-reading batch, R2) are excluded from both arms; the share excluded is reported. Paired differences in points, percentile bootstrap 95% interval over entries (10,000 resamples, seed 7; none below 5 entries), better / worse / tied, exact two-sided sign test.
 
@@ -16,11 +16,11 @@ complete = draft, nothing dropped; incomplete = draft, papers dropped by stops (
 | A | Agentic curator | 1 | 0 | 0 | 0 | 39 | 0 | 0 |
 | A | Evidence graph | 1 | 0 | 0 | 0 | 39 | 0 | 0 |
 | A | Case table first | 1 | 0 | 0 | 0 | 39 | 0 | 0 |
-| B | Direct reading | 1 | 0 | 0 | 0 | 3 | 0 | 0 |
-| B | Agentic curator | 1 | 0 | 0 | 0 | 3 | 0 | 0 |
-| B | Evidence graph | 0 | 1 | 0 | 0 | 3 | 2 | 0 |
-| B | Case table first | 0 | 1 | 0 | 0 | 3 | 2 | 0 |
-| B | Direct reading, 150,000-character batches | 0 | 1 | 0 | 0 | 3 | 5 | 1 |
+| B | Direct reading | 1 | 0 | 0 | 0 | 10 | 0 | 0 |
+| B | Agentic curator | 1 | 0 | 0 | 0 | 10 | 0 | 0 |
+| B | Evidence graph | 0 | 1 | 0 | 0 | 10 | 2 | 0 |
+| B | Case table first | 0 | 1 | 0 | 0 | 10 | 2 | 0 |
+| B | Direct reading, 150,000-character batches | 0 | 1 | 0 | 0 | 10 | 5 | 1 |
 | A1 | Direct reading | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 | A1 | Agentic curator | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 | A1 | Evidence graph | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
@@ -40,9 +40,9 @@ Small entries: Study M's main-setting cells (unrepaired), read from its files; i
 
 | Design | tier A n | tier A mean (pp) | small n | small mean (pp) | interaction (pp) | 95% CI | small-entry source |
 |---|---|---|---|---|---|---|---|
-| Agentic curator | 1 | +0.0 | 31 | -0.3 | +0.3 | – | runs/matched93 (per-entry files; Study M's result file does not exist yet) |
-| Evidence graph | 1 | +10.2 | 30 | -0.7 | +10.8 | – | runs/matched93 (per-entry files; Study M's result file does not exist yet) |
-| Case table first | 1 | +10.2 | 30 | -0.8 | +11.0 | – | runs/matched93 (per-entry files; Study M's result file does not exist yet) |
+| Agentic curator | 1 | +0.0 | 72 | -0.5 | +0.5 | – | runs/matched93 (per-entry files; Study M's result file does not exist yet) |
+| Evidence graph | 1 | +10.2 | 72 | -0.2 | +10.3 | – | runs/matched93 (per-entry files; Study M's result file does not exist yet) |
+| Case table first | 1 | +10.2 | 72 | -1.1 | +11.3 | – | runs/matched93 (per-entry files; Study M's result file does not exist yet) |
 
 ## Tier B (descriptive; no test; intervals indicative only)
 
@@ -58,15 +58,15 @@ Small entries: Study M's main-setting cells (unrepaired), read from its files; i
 
 Per pair and entry (tier B): facts excluded / facts, papers excluded.
 
-| Pair | 603075 | 222100 | 273300 | 312750 |
-|---|---|---|---|---|
-| agent-direct | 0/33, 0p | – | – | – |
-| kg-direct | 0/33, 2p | – | – | – |
-| cohort-direct | 0/33, 2p | – | – | – |
-| direct_b150-direct | 0/33, 5p | – | – | – |
-| agent-direct_b150 | 0/33, 5p | – | – | – |
-| kg-direct_b150 | 0/33, 5p | – | – | – |
-| cohort-direct_b150 | 0/33, 5p | – | – | – |
+| Pair | 603075 | 222100 | 273300 | 312750 | 607485 | 105400 | 256700 | 105830 | 105550 | 266600 | 125310 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| agent-direct | 0/33, 0p | – | – | – | – | – | – | – | – | – | – |
+| kg-direct | 0/33, 2p | – | – | – | – | – | – | – | – | – | – |
+| cohort-direct | 0/33, 2p | – | – | – | – | – | – | – | – | – | – |
+| direct_b150-direct | 0/33, 5p | – | – | – | – | – | – | – | – | – | – |
+| agent-direct_b150 | 0/33, 5p | – | – | – | – | – | – | – | – | – | – |
+| kg-direct_b150 | 0/33, 5p | – | – | – | – | – | – | – | – | – | – |
+| cohort-direct_b150 | 0/33, 5p | – | – | – | – | – | – | – | – | – | – |
 
 ## The round-2 A1 entries under R2 and the scoring rule (separate row, descriptive)
 
