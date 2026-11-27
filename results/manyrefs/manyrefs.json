@@ -1,7 +1,7 @@
 {
   "run": "manyrefs",
   "design": "docs/experiments-round3.md, section L",
-  "generated": "2026-11-27T15:25:17",
+  "generated": "2026-11-27T16:13:36",
   "tiers": {
     "A": [
       "101200",
@@ -45,6 +45,12 @@
       "600376",
       "304110"
     ],
+    "B": [
+      "603075",
+      "222100",
+      "273300",
+      "312750"
+    ],
     "A1": [
       "155600",
       "168600",
@@ -52,7 +58,7 @@
       "114500"
     ]
   },
-  "status_note": "Run incomplete: 4 of 176 arm-entry cells scored; the figures below cover what finished.",
+  "status_note": "Run incomplete: 9 of 196 arm-entry cells scored; the figures below cover what finished.",
   "entries": {
     "101200": {
       "tier": "A",
@@ -220,6 +226,28 @@
       "tier": "A",
       "built": false
     },
+    "603075": {
+      "tier": "B",
+      "built": true,
+      "n_refs": 86,
+      "n_papers": 86,
+      "n_fulltext": 10,
+      "supplied_chars": 427455,
+      "frozen": true,
+      "n_facts_frozen": 33
+    },
+    "222100": {
+      "tier": "B",
+      "built": false
+    },
+    "273300": {
+      "tier": "B",
+      "built": false
+    },
+    "312750": {
+      "tier": "B",
+      "built": false
+    },
     "155600": {
       "tier": "A1",
       "built": false
@@ -295,6 +323,83 @@
           "writer_stopped": [],
           "papers_dropped": {},
           "stopped_batches": {},
+          "failed": {}
+        }
+      },
+      "B": {
+        "direct": {
+          "counts": {
+            "complete": 1,
+            "incomplete": 0,
+            "no_draft": 0,
+            "failed": 0,
+            "not_run": 3
+          },
+          "writer_stopped": [],
+          "papers_dropped": {},
+          "stopped_batches": {},
+          "failed": {}
+        },
+        "agent": {
+          "counts": {
+            "complete": 1,
+            "incomplete": 0,
+            "no_draft": 0,
+            "failed": 0,
+            "not_run": 3
+          },
+          "writer_stopped": [],
+          "papers_dropped": {},
+          "stopped_batches": {},
+          "failed": {}
+        },
+        "kg": {
+          "counts": {
+            "complete": 0,
+            "incomplete": 1,
+            "no_draft": 0,
+            "failed": 0,
+            "not_run": 3
+          },
+          "writer_stopped": [],
+          "papers_dropped": {
+            "603075": 2
+          },
+          "stopped_batches": {},
+          "failed": {}
+        },
+        "cohort": {
+          "counts": {
+            "complete": 0,
+            "incomplete": 1,
+            "no_draft": 0,
+            "failed": 0,
+            "not_run": 3
+          },
+          "writer_stopped": [],
+          "papers_dropped": {
+            "603075": 2
+          },
+          "stopped_batches": {},
+          "failed": {}
+        },
+        "direct_b150": {
+          "counts": {
+            "complete": 0,
+            "incomplete": 1,
+            "no_draft": 0,
+            "failed": 0,
+            "not_run": 3
+          },
+          "writer_stopped": [],
+          "papers_dropped": {
+            "603075": 5
+          },
+          "stopped_batches": {
+            "603075": [
+              3
+            ]
+          },
           "failed": {}
         }
       },
@@ -599,27 +704,9 @@
       "agent": {
         "design": "agent",
         "tier_a_n": 1,
-        "small_n": 13,
+        "small_n": 31,
         "small_source": "runs/matched93 (per-entry files; Study M's result file does not exist yet)",
         "small_left_out": {
-          "251950": "not scored yet",
-          "278750": "not scored yet",
-          "301059": "not scored yet",
-          "302905": "not scored yet",
-          "500001": "not scored yet",
-          "600204": "not scored yet",
-          "600251": "not scored yet",
-          "600501": "not scored yet",
-          "600740": "not scored yet",
-          "603552": "not scored yet",
-          "603689": "not scored yet",
-          "604307": "not scored yet",
-          "604928": "not scored yet",
-          "606763": "not scored yet",
-          "606824": "not scored yet",
-          "607602": "not scored yet",
-          "607641": "not scored yet",
-          "607721": "not scored yet",
           "607734": "not scored yet",
           "607876": "not scored yet",
           "608133": "not scored yet",
@@ -685,39 +772,22 @@
         },
         "small_incomplete_run": null,
         "tier_a_mean": 0.0,
-        "small_mean": 0.0021,
+        "small_mean": -0.003,
         "difference": {
-          "estimate": -0.0021,
+          "estimate": 0.003,
           "n_x": 1,
-          "n_y": 13,
+          "n_y": 31,
           "mean_x": 0.0,
-          "mean_y": 0.0021,
+          "mean_y": -0.003,
           "ci95": null
         }
       },
       "kg": {
         "design": "kg",
         "tier_a_n": 1,
-        "small_n": 13,
+        "small_n": 30,
         "small_source": "runs/matched93 (per-entry files; Study M's result file does not exist yet)",
         "small_left_out": {
-          "251950": "not scored yet",
-          "278750": "not scored yet",
-          "301059": "not scored yet",
-          "302905": "not scored yet",
-          "500001": "not scored yet",
-          "600204": "not scored yet",
-          "600251": "not scored yet",
-          "600501": "not scored yet",
-          "600740": "not scored yet",
-          "603552": "not scored yet",
-          "603689": "not scored yet",
-          "604307": "not scored yet",
-          "604928": "not scored yet",
-          "606763": "not scored yet",
-          "606824": "not scored yet",
-          "607602": "not scored yet",
-          "607641": "not scored yet",
           "607721": "not scored yet",
           "607734": "not scored yet",
           "607876": "not scored yet",
@@ -784,39 +854,22 @@
         },
         "small_incomplete_run": null,
         "tier_a_mean": 0.1016,
-        "small_mean": -0.0009,
+        "small_mean": -0.0066,
         "difference": {
-          "estimate": 0.1024,
+          "estimate": 0.1082,
           "n_x": 1,
-          "n_y": 13,
+          "n_y": 30,
           "mean_x": 0.1016,
-          "mean_y": -0.0009,
+          "mean_y": -0.0066,
           "ci95": null
         }
       },
       "cohort": {
         "design": "cohort",
         "tier_a_n": 1,
-        "small_n": 13,
+        "small_n": 30,
         "small_source": "runs/matched93 (per-entry files; Study M's result file does not exist yet)",
         "small_left_out": {
-          "251950": "not scored yet",
-          "278750": "not scored yet",
-          "301059": "not scored yet",
-          "302905": "not scored yet",
-          "500001": "not scored yet",
-          "600204": "not scored yet",
-          "600251": "not scored yet",
-          "600501": "not scored yet",
-          "600740": "not scored yet",
-          "603552": "not scored yet",
-          "603689": "not scored yet",
-          "604307": "not scored yet",
-          "604928": "not scored yet",
-          "606763": "not scored yet",
-          "606824": "not scored yet",
-          "607602": "not scored yet",
-          "607641": "not scored yet",
           "607721": "not scored yet",
           "607734": "not scored yet",
           "607876": "not scored yet",
@@ -883,13 +936,13 @@
         },
         "small_incomplete_run": null,
         "tier_a_mean": 0.1016,
-        "small_mean": 0.0055,
+        "small_mean": -0.0084,
         "difference": {
-          "estimate": 0.096,
+          "estimate": 0.11,
           "n_x": 1,
-          "n_y": 13,
+          "n_y": 30,
           "mean_x": 0.1016,
-          "mean_y": 0.0055,
+          "mean_y": -0.0084,
           "ci95": null
         }
       }
@@ -897,106 +950,302 @@
     "tier_b": {
       "agent-direct": {
         "rule": "pairwise, paper-level",
-        "entries": [],
-        "n": 0,
-        "per_entry": {},
-        "left_out": {},
-        "facts_total": 0,
+        "entries": [
+          "603075"
+        ],
+        "n": 1,
+        "per_entry": {
+          "603075": {
+            "a": 0.4394,
+            "b": 0.4394,
+            "n_facts_a": 33,
+            "n_facts_b": 33,
+            "facts_total": 33,
+            "facts_excluded": 0,
+            "share_excluded": 0.0,
+            "papers_excluded": 0
+          }
+        },
+        "left_out": {
+          "222100": "no draft: a, b",
+          "273300": "no draft: a, b",
+          "312750": "no draft: a, b"
+        },
+        "facts_total": 33,
         "facts_excluded": 0,
-        "share_excluded": null,
+        "share_excluded": 0.0,
         "entries_with_exclusions": [],
         "papers_excluded": 0,
-        "stats": null,
+        "stats": {
+          "n": 1,
+          "difference": 0.0,
+          "ci95": null,
+          "median_difference": 0.0,
+          "better": 0,
+          "worse": 0,
+          "ties": 1,
+          "ci_unreliable": true,
+          "mean_a": 0.4394,
+          "mean_b": 0.4394
+        },
         "a": "agent",
         "b": "direct"
       },
       "kg-direct": {
         "rule": "pairwise, paper-level",
-        "entries": [],
-        "n": 0,
-        "per_entry": {},
-        "left_out": {},
-        "facts_total": 0,
+        "entries": [
+          "603075"
+        ],
+        "n": 1,
+        "per_entry": {
+          "603075": {
+            "a": 0.4394,
+            "b": 0.4394,
+            "n_facts_a": 33,
+            "n_facts_b": 33,
+            "facts_total": 33,
+            "facts_excluded": 0,
+            "share_excluded": 0.0,
+            "papers_excluded": 2
+          }
+        },
+        "left_out": {
+          "222100": "no draft: a, b",
+          "273300": "no draft: a, b",
+          "312750": "no draft: a, b"
+        },
+        "facts_total": 33,
         "facts_excluded": 0,
-        "share_excluded": null,
+        "share_excluded": 0.0,
         "entries_with_exclusions": [],
-        "papers_excluded": 0,
-        "stats": null,
+        "papers_excluded": 2,
+        "stats": {
+          "n": 1,
+          "difference": 0.0,
+          "ci95": null,
+          "median_difference": 0.0,
+          "better": 0,
+          "worse": 0,
+          "ties": 1,
+          "ci_unreliable": true,
+          "mean_a": 0.4394,
+          "mean_b": 0.4394
+        },
         "a": "kg",
         "b": "direct"
       },
       "cohort-direct": {
         "rule": "pairwise, paper-level",
-        "entries": [],
-        "n": 0,
-        "per_entry": {},
-        "left_out": {},
-        "facts_total": 0,
+        "entries": [
+          "603075"
+        ],
+        "n": 1,
+        "per_entry": {
+          "603075": {
+            "a": 0.4394,
+            "b": 0.4394,
+            "n_facts_a": 33,
+            "n_facts_b": 33,
+            "facts_total": 33,
+            "facts_excluded": 0,
+            "share_excluded": 0.0,
+            "papers_excluded": 2
+          }
+        },
+        "left_out": {
+          "222100": "no draft: a, b",
+          "273300": "no draft: a, b",
+          "312750": "no draft: a, b"
+        },
+        "facts_total": 33,
         "facts_excluded": 0,
-        "share_excluded": null,
+        "share_excluded": 0.0,
         "entries_with_exclusions": [],
-        "papers_excluded": 0,
-        "stats": null,
+        "papers_excluded": 2,
+        "stats": {
+          "n": 1,
+          "difference": 0.0,
+          "ci95": null,
+          "median_difference": 0.0,
+          "better": 0,
+          "worse": 0,
+          "ties": 1,
+          "ci_unreliable": true,
+          "mean_a": 0.4394,
+          "mean_b": 0.4394
+        },
         "a": "cohort",
         "b": "direct"
       },
       "direct_b150-direct": {
         "rule": "pairwise, paper-level",
-        "entries": [],
-        "n": 0,
-        "per_entry": {},
-        "left_out": {},
-        "facts_total": 0,
+        "entries": [
+          "603075"
+        ],
+        "n": 1,
+        "per_entry": {
+          "603075": {
+            "a": 0.4394,
+            "b": 0.4394,
+            "n_facts_a": 33,
+            "n_facts_b": 33,
+            "facts_total": 33,
+            "facts_excluded": 0,
+            "share_excluded": 0.0,
+            "papers_excluded": 5
+          }
+        },
+        "left_out": {
+          "222100": "no draft: a, b",
+          "273300": "no draft: a, b",
+          "312750": "no draft: a, b"
+        },
+        "facts_total": 33,
         "facts_excluded": 0,
-        "share_excluded": null,
+        "share_excluded": 0.0,
         "entries_with_exclusions": [],
-        "papers_excluded": 0,
-        "stats": null,
+        "papers_excluded": 5,
+        "stats": {
+          "n": 1,
+          "difference": 0.0,
+          "ci95": null,
+          "median_difference": 0.0,
+          "better": 0,
+          "worse": 0,
+          "ties": 1,
+          "ci_unreliable": true,
+          "mean_a": 0.4394,
+          "mean_b": 0.4394
+        },
         "a": "direct_b150",
         "b": "direct"
       },
       "agent-direct_b150": {
         "rule": "pairwise, paper-level",
-        "entries": [],
-        "n": 0,
-        "per_entry": {},
-        "left_out": {},
-        "facts_total": 0,
+        "entries": [
+          "603075"
+        ],
+        "n": 1,
+        "per_entry": {
+          "603075": {
+            "a": 0.4394,
+            "b": 0.4394,
+            "n_facts_a": 33,
+            "n_facts_b": 33,
+            "facts_total": 33,
+            "facts_excluded": 0,
+            "share_excluded": 0.0,
+            "papers_excluded": 5
+          }
+        },
+        "left_out": {
+          "222100": "no draft: a, b",
+          "273300": "no draft: a, b",
+          "312750": "no draft: a, b"
+        },
+        "facts_total": 33,
         "facts_excluded": 0,
-        "share_excluded": null,
+        "share_excluded": 0.0,
         "entries_with_exclusions": [],
-        "papers_excluded": 0,
-        "stats": null,
+        "papers_excluded": 5,
+        "stats": {
+          "n": 1,
+          "difference": 0.0,
+          "ci95": null,
+          "median_difference": 0.0,
+          "better": 0,
+          "worse": 0,
+          "ties": 1,
+          "ci_unreliable": true,
+          "mean_a": 0.4394,
+          "mean_b": 0.4394
+        },
         "a": "agent",
         "b": "direct_b150"
       },
       "kg-direct_b150": {
         "rule": "pairwise, paper-level",
-        "entries": [],
-        "n": 0,
-        "per_entry": {},
-        "left_out": {},
-        "facts_total": 0,
+        "entries": [
+          "603075"
+        ],
+        "n": 1,
+        "per_entry": {
+          "603075": {
+            "a": 0.4394,
+            "b": 0.4394,
+            "n_facts_a": 33,
+            "n_facts_b": 33,
+            "facts_total": 33,
+            "facts_excluded": 0,
+            "share_excluded": 0.0,
+            "papers_excluded": 5
+          }
+        },
+        "left_out": {
+          "222100": "no draft: a, b",
+          "273300": "no draft: a, b",
+          "312750": "no draft: a, b"
+        },
+        "facts_total": 33,
         "facts_excluded": 0,
-        "share_excluded": null,
+        "share_excluded": 0.0,
         "entries_with_exclusions": [],
-        "papers_excluded": 0,
-        "stats": null,
+        "papers_excluded": 5,
+        "stats": {
+          "n": 1,
+          "difference": 0.0,
+          "ci95": null,
+          "median_difference": 0.0,
+          "better": 0,
+          "worse": 0,
+          "ties": 1,
+          "ci_unreliable": true,
+          "mean_a": 0.4394,
+          "mean_b": 0.4394
+        },
         "a": "kg",
         "b": "direct_b150"
       },
       "cohort-direct_b150": {
         "rule": "pairwise, paper-level",
-        "entries": [],
-        "n": 0,
-        "per_entry": {},
-        "left_out": {},
-        "facts_total": 0,
+        "entries": [
+          "603075"
+        ],
+        "n": 1,
+        "per_entry": {
+          "603075": {
+            "a": 0.4394,
+            "b": 0.4394,
+            "n_facts_a": 33,
+            "n_facts_b": 33,
+            "facts_total": 33,
+            "facts_excluded": 0,
+            "share_excluded": 0.0,
+            "papers_excluded": 5
+          }
+        },
+        "left_out": {
+          "222100": "no draft: a, b",
+          "273300": "no draft: a, b",
+          "312750": "no draft: a, b"
+        },
+        "facts_total": 33,
         "facts_excluded": 0,
-        "share_excluded": null,
+        "share_excluded": 0.0,
         "entries_with_exclusions": [],
-        "papers_excluded": 0,
-        "stats": null,
+        "papers_excluded": 5,
+        "stats": {
+          "n": 1,
+          "difference": 0.0,
+          "ci95": null,
+          "median_difference": 0.0,
+          "better": 0,
+          "worse": 0,
+          "ties": 1,
+          "ci_unreliable": true,
+          "mean_a": 0.4394,
+          "mean_b": 0.4394
+        },
         "a": "cohort",
         "b": "direct_b150"
       }
@@ -1849,19 +2098,19 @@
   },
   "cost": {
     "ledger": {
-      "calls": 153,
-      "cost_usd": 7.7829,
-      "input_tokens": 1069099,
-      "output_tokens": 199339,
-      "safety_stops": 0,
+      "calls": 362,
+      "cost_usd": 26.1091,
+      "input_tokens": 4716904,
+      "output_tokens": 598447,
+      "safety_stops": 5,
       "refusals": 0,
       "errors": 0,
       "limit_hits": 0,
       "cap": 13000,
       "by_effort": {
-        "medium": 145,
-        "high": 4,
-        "low": 4
+        "medium": 340,
+        "high": 13,
+        "low": 9
       }
     },
     "ledger_by_cell": {
@@ -1914,6 +2163,66 @@
         "refusals": 0,
         "errors": 0,
         "limit_hits": 0
+      },
+      "B/setup": {
+        "calls": 6,
+        "cost_usd": 0.1873,
+        "input_tokens": 18312,
+        "output_tokens": 4132,
+        "safety_stops": 0,
+        "refusals": 0,
+        "errors": 0,
+        "limit_hits": 0
+      },
+      "B/direct": {
+        "calls": 6,
+        "cost_usd": 1.5473,
+        "input_tokens": 152369,
+        "output_tokens": 19221,
+        "safety_stops": 0,
+        "refusals": 0,
+        "errors": 0,
+        "limit_hits": 0
+      },
+      "B/agent": {
+        "calls": 5,
+        "cost_usd": 1.8202,
+        "input_tokens": 1523087,
+        "output_tokens": 44373,
+        "safety_stops": 0,
+        "refusals": 0,
+        "errors": 0,
+        "limit_hits": 0
+      },
+      "B/kg": {
+        "calls": 92,
+        "cost_usd": 6.0124,
+        "input_tokens": 760401,
+        "output_tokens": 146704,
+        "safety_stops": 2,
+        "refusals": 0,
+        "errors": 0,
+        "limit_hits": 0
+      },
+      "B/cohort": {
+        "calls": 91,
+        "cost_usd": 6.1758,
+        "input_tokens": 850133,
+        "output_tokens": 145847,
+        "safety_stops": 2,
+        "refusals": 0,
+        "errors": 0,
+        "limit_hits": 0
+      },
+      "B/direct_b150": {
+        "calls": 9,
+        "cost_usd": 2.5833,
+        "input_tokens": 343503,
+        "output_tokens": 38831,
+        "safety_stops": 1,
+        "refusals": 0,
+        "errors": 0,
+        "limit_hits": 0
       }
     },
     "by_tier_arm": {
@@ -1961,6 +2270,60 @@
         "wall_s": 338.8,
         "new_calls_per_entry": 58.0,
         "usd_new_per_entry": 2.78
+      },
+      "B/_setup": {
+        "entries": 1,
+        "new_calls": 6,
+        "usd_new": 0.1872,
+        "usd_full": 0.1872,
+        "wall_s": 181.3,
+        "new_calls_per_entry": 6.0,
+        "usd_new_per_entry": 0.19
+      },
+      "B/direct": {
+        "entries": 1,
+        "new_calls": 6,
+        "usd_new": 1.5473,
+        "usd_full": 1.5473,
+        "wall_s": 166.7,
+        "new_calls_per_entry": 6.0,
+        "usd_new_per_entry": 1.55
+      },
+      "B/agent": {
+        "entries": 1,
+        "new_calls": 5,
+        "usd_new": 1.8201,
+        "usd_full": 1.8407,
+        "wall_s": 411.4,
+        "new_calls_per_entry": 5.0,
+        "usd_new_per_entry": 1.82
+      },
+      "B/kg": {
+        "entries": 1,
+        "new_calls": 92,
+        "usd_new": 6.0125,
+        "usd_full": 6.0125,
+        "wall_s": 587.2,
+        "new_calls_per_entry": 92.0,
+        "usd_new_per_entry": 6.01
+      },
+      "B/cohort": {
+        "entries": 1,
+        "new_calls": 91,
+        "usd_new": 6.1754,
+        "usd_full": 6.1952,
+        "wall_s": 570.7,
+        "new_calls_per_entry": 91.0,
+        "usd_new_per_entry": 6.18
+      },
+      "B/direct_b150": {
+        "entries": 1,
+        "new_calls": 9,
+        "usd_new": 2.5832,
+        "usd_full": 2.6038,
+        "wall_s": 155.4,
+        "new_calls_per_entry": 9.0,
+        "usd_new_per_entry": 2.58
       }
     },
     "per_entry": [
@@ -2053,6 +2416,115 @@
         "usd_new": 2.7771,
         "usd_full": 2.7771,
         "wall_s": 338.8
+      },
+      {
+        "tier": "B",
+        "mim": "603075",
+        "arm": "_setup",
+        "freeze_new_calls": 6,
+        "freeze_calls": 6,
+        "freeze_usd_new": 0.1872,
+        "freeze_usd_full": 0.1872,
+        "freeze_wall_s": 181.3,
+        "new_calls": 6,
+        "usd_new": 0.1872,
+        "usd_full": 0.1872,
+        "wall_s": 181.3
+      },
+      {
+        "tier": "B",
+        "mim": "603075",
+        "arm": "direct",
+        "generate_new_calls": 2,
+        "generate_calls": 2,
+        "generate_usd_new": 1.4318,
+        "generate_usd_full": 1.4318,
+        "generate_wall_s": 145.5,
+        "score_new_calls": 4,
+        "score_calls": 4,
+        "score_usd_new": 0.1155,
+        "score_usd_full": 0.1155,
+        "score_wall_s": 21.2,
+        "new_calls": 6,
+        "usd_new": 1.5473,
+        "usd_full": 1.5473,
+        "wall_s": 166.7
+      },
+      {
+        "tier": "B",
+        "mim": "603075",
+        "arm": "agent",
+        "generate_new_calls": 2,
+        "generate_calls": 2,
+        "generate_usd_new": 1.7198,
+        "generate_usd_full": 1.7198,
+        "generate_wall_s": 399.9,
+        "score_new_calls": 3,
+        "score_calls": 4,
+        "score_usd_new": 0.1003,
+        "score_usd_full": 0.1209,
+        "score_wall_s": 11.5,
+        "new_calls": 5,
+        "usd_new": 1.8201,
+        "usd_full": 1.8407,
+        "wall_s": 411.4
+      },
+      {
+        "tier": "B",
+        "mim": "603075",
+        "arm": "kg",
+        "generate_new_calls": 88,
+        "generate_calls": 88,
+        "generate_usd_new": 5.8916,
+        "generate_usd_full": 5.8916,
+        "generate_wall_s": 563.7,
+        "score_new_calls": 4,
+        "score_calls": 4,
+        "score_usd_new": 0.1209,
+        "score_usd_full": 0.1209,
+        "score_wall_s": 23.5,
+        "new_calls": 92,
+        "usd_new": 6.0125,
+        "usd_full": 6.0125,
+        "wall_s": 587.2
+      },
+      {
+        "tier": "B",
+        "mim": "603075",
+        "arm": "cohort",
+        "generate_new_calls": 88,
+        "generate_calls": 88,
+        "generate_usd_new": 6.0805,
+        "generate_usd_full": 6.0805,
+        "generate_wall_s": 561.3,
+        "score_new_calls": 3,
+        "score_calls": 4,
+        "score_usd_new": 0.0949,
+        "score_usd_full": 0.1147,
+        "score_wall_s": 9.4,
+        "new_calls": 91,
+        "usd_new": 6.1754,
+        "usd_full": 6.1952,
+        "wall_s": 570.7
+      },
+      {
+        "tier": "B",
+        "mim": "603075",
+        "arm": "direct_b150",
+        "generate_new_calls": 6,
+        "generate_calls": 6,
+        "generate_usd_new": 2.4808,
+        "generate_usd_full": 2.4808,
+        "generate_wall_s": 145.4,
+        "score_new_calls": 3,
+        "score_calls": 4,
+        "score_usd_new": 0.1024,
+        "score_usd_full": 0.123,
+        "score_wall_s": 10.0,
+        "new_calls": 9,
+        "usd_new": 2.5832,
+        "usd_full": 2.6038,
+        "wall_s": 155.4
       }
     ]
   },
@@ -2061,10 +2533,18 @@
       "101200": {
         "status": "complete",
         "n_dropped": 0
+      },
+      "603075": {
+        "status": "complete",
+        "n_dropped": 0
       }
     },
     "agent": {
       "101200": {
+        "status": "complete",
+        "n_dropped": 0
+      },
+      "603075": {
         "status": "complete",
         "n_dropped": 0
       }
@@ -2073,15 +2553,33 @@
       "101200": {
         "status": "complete",
         "n_dropped": 0
+      },
+      "603075": {
+        "status": "incomplete",
+        "n_dropped": 2
       }
     },
     "cohort": {
       "101200": {
         "status": "complete",
         "n_dropped": 0
+      },
+      "603075": {
+        "status": "incomplete",
+        "n_dropped": 2
       }
     },
-    "direct_b150": {}
+    "direct_b150": {
+      "603075": {
+        "status": "incomplete",
+        "batches": 4,
+        "stopped_batches": [
+          3
+        ],
+        "merge_call": true,
+        "n_dropped": 5
+      }
+    }
   },
   "deviations": [
     "Variant arm: direct reading with 150,000-character batches batches any entry whose papers exceed 150,000 characters (threshold = batch size, as direct reading's 600,000 is both); an entry within one unit is read exactly as direct reading reads it. Setting AIOMIM_DIRECT_B150_THRESHOLD=600000 would batch only above 600,000 (the variant would then equal direct reading on most tier-B entries).",

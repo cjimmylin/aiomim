@@ -820,3 +820,19 @@ def test_tier_b_is_provisional_until_its_file_exists(tmp_path):
     (root / "evalsets" / "manyrefs_b12.tsv").write_text("mim\n607485\n" + "\n".join(draw.B_FIRST) + "\n")
     with pytest.raises(RuntimeError, match="does not begin"):
         manyrefs.write_entries(root, run_dir)
+
+
+def test_a_stopped_availability_judgement_is_final_and_not_asked_again(study):
+    from aiomim.gaps import GAPS_SYSTEM
+    run_dir, papers, paragraphs = study
+    target = paragraphs[0].text
+    backend = FakeBackend(stop=lambda system, prompt: system == GAPS_SYSTEM and target in prompt)
+    rec = manyrefs.freeze(run_dir, "500001", "B", inner=backend)
+    assert rec["availability_stopped"] == 1
+    # the split and the availability call of every paragraph, and no reworded retry of the stopped one
+    assert len(backend.requests) == 2 * len(paragraphs)
+    gf = json.loads((run_dir / "500001" / "gold_facts.json").read_text())
+    first = next(p for p in gf["paragraphs"] if p["text"] == target)
+    assert {r["in_text"] for r in first["availability"]["rows"]} == {"unjudged"}
+    usage = json.loads((run_dir / "500001" / "usage.json").read_text())["arms"]["_setup"]["freeze"]
+    assert usage["blocked_retries"] == 1 and usage["safety_stops"] == 1

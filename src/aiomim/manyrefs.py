@@ -1323,8 +1323,13 @@ ROUND2_RATES = {
 
 
 def _entry_sizes(root: Path) -> dict[str, dict[str, Any]]:
-    """Papers, supplied characters and in-scope curator paragraphs of every study entry, from the draws."""
+    """Papers, supplied characters and in-scope curator paragraphs of every study entry, from the draws.
+
+    Before evalsets/manyrefs_b12.tsv exists, tier B holds the four entries the design fixes (their round-2
+    figures, runs/largeft/selection.json), and `tier_b_missing` says how many more the draw will add.
+    """
     from .largetier import _load
+    from .manyrefs_draw import B_FIRST, B_N
     out: dict[str, dict[str, Any]] = {}
     for tier, rel in TIER_FILES.items():
         path = root / rel
@@ -1338,12 +1343,21 @@ def _entry_sizes(root: Path) -> dict[str, dict[str, Any]]:
             row = dict(zip(head, line.split("\t")))
             out[row["mim"]] = {"tier": tier, "n_papers": int(row["n_papers"]), "chars": int(row["source_chars"]),
                                "paragraphs": int(row["n_omim_paragraphs"])}
+    if not (root / TIER_FILES["B"]).exists():
+        sel = root / "runs" / "largeft" / "selection.json"
+        if sel.exists():
+            for r in _load(sel)["selected"]:
+                if r["mim"] in B_FIRST:
+                    out[r["mim"]] = {"tier": "B", "n_papers": r["n_papers"], "chars": r["source_chars"],
+                                     "paragraphs": r["n_omim_paragraphs"]}
+    out_missing = max(0, B_N - sum(1 for v in out.values() if v["tier"] == "B"))
     lt = root / "results" / "largeft" / "large_tier.json"
     if lt.exists():
         for e in _load(lt)["entries"]:
             if e["mim"] in A1_ENTRIES:
                 out[e["mim"]] = {"tier": "A1", "n_papers": e["n_papers"], "chars": e["supplied_chars"],
                                  "paragraphs": e.get("curator_paragraphs") or 0}
+    out["_tier_b_missing"] = {"tier": "-", "n": out_missing}
     return out
 
 
@@ -1351,31 +1365,42 @@ def _batches(chars: int, unit: int) -> int:
     return 1 if chars <= unit else -(-chars // unit)
 
 
-def project(name: str = RUN, root: Path | None = None) -> dict[str, Any]:
+def project(name: str = RUN, root: Path | None = None, extra_b: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     """New calls and list price of the whole study, per tier and arm, against the cap.
 
-    Per entry: setup = one split and one availability call per in-scope curator paragraph; generation
-    calls as each arm's method makes them for the entry's size (direct reading one prompt up to 600,000
-    characters, else batches of 600,000 and a merge; the variant batches of 150,000 and a merge; agent one
-    session; kg and cohort one extraction per paper plus the pilot's overhead), plus the pilot's extra
-    generation calls per arm (HPO normalisation); scoring = the pilot's scoring calls per paragraph per arm.
-    List price per call: the pilot's where it measured the same kind of call, else the round-2 fits
-    (`ROUND2_RATES`). A1: only direct reading's two R2 drafts (155600, 168600) need new scoring calls.
+    Per entry and arm:
+      setup       the pilot's new calls per in-scope curator paragraph (one split and one availability call
+                  each, fewer where a list is already stored), at the pilot's price per call;
+      generation  the calls the arm's method makes for the entry's size (`_method_calls`: direct reading one
+                  prompt up to 600,000 characters, else 600,000-character batches and a merge; the variant
+                  150,000-character batches and a merge; the agent one session; kg and cohort one extraction
+                  per paper and the writer) plus the pilot's further calls (HPO normalisation); list price from
+                  the round-2 fits (`ROUND2_RATES`, `_method_usd`) scaled by the pilot's observed/fitted ratio
+                  for that tier and arm;
+      scoring     the pilot's scoring calls per paragraph and price per call, for that tier and arm.
+    Rates come from the pilot entries of the same tier, else of the other tier, else defaults. No stops are
+    assumed (a stopped writer saves its scoring calls). A1: the cache-only dry run found that R2 recovers no
+    new direct-reading draft (both batches of 155600 and 168600 were stopped in round 2; 152700 and 114500 are
+    unchanged), so its rescoring is read from the cache: 0 new calls expected. Tier-B entries the draw has not
+    named yet are projected like the mean of the named ones (`extra_b` adds named rows).
     """
     root = root or Path.cwd()
     run_dir = run_dir_of(name)
     sizes = _entry_sizes(root)
+    missing_b = sizes.pop("_tier_b_missing")["n"]
+    for row in extra_b or []:
+        sizes[row["mim"]] = {"tier": "B", **{k: row[k] for k in ("n_papers", "chars", "paragraphs")}}
+        missing_b = max(0, missing_b - 1)
     data = collect(run_dir) if (run_dir / "entries.json").exists() else {"usage": {}, "info": {}}
     pilot = {m: u for m, u in data["usage"].items() if sizes.get(m, {}).get("tier") in ("A", "B")}
-    # Pilot rates per arm: extra generation calls beyond the method's prompts, scoring calls and $ per paragraph.
-    rates: dict[str, dict[str, list[float]]] = {}
+    keys = ("gen_extra", "gen_usd_ratio", "score_calls_per_para", "score_usd_per_call", "setup_calls_per_para",
+            "setup_usd_per_call")
+    rates: dict[tuple[str, str], dict[str, list[float]]] = {}
     for m, u in pilot.items():
-        s = sizes[m]
-        para = max(1, s["paragraphs"])
+        sz = sizes[m]
+        para = max(1, sz["paragraphs"])
         for arm, steps in u.items():
-            r = rates.setdefault(arm, {k: [] for k in ("gen_extra", "gen_usd_per_call", "score_calls_per_para",
-                                                       "score_usd_per_call", "setup_calls_per_para",
-                                                       "setup_usd_per_call")})
+            r = rates.setdefault((sz["tier"], arm), {k: [] for k in keys})
             if arm == "_setup":
                 f = steps.get("freeze") or {}
                 if f.get("new_calls"):
@@ -1384,33 +1409,38 @@ def project(name: str = RUN, root: Path | None = None) -> dict[str, Any]:
                 continue
             g, sc = steps.get("generate") or {}, steps.get("score") or {}
             if g.get("new_calls"):
-                r["gen_extra"].append(g["new_calls"] - _method_calls(arm, s))
-                r["gen_usd_per_call"].append(g["list_price_usd"] / g["new_calls"])
+                r["gen_extra"].append(g["new_calls"] - _method_calls(arm, sz))
+                r["gen_usd_ratio"].append(g["list_price_usd"] / _method_usd(arm, sz, ROUND2_RATES))
             if sc.get("new_calls"):
                 r["score_calls_per_para"].append(sc["new_calls"] / para)
                 r["score_usd_per_call"].append(sc["list_price_usd"] / sc["new_calls"])
-    mean = lambda xs, default: (sum(xs) / len(xs)) if xs else default  # noqa: E731
-    R = ROUND2_RATES
+
+    def rate(tier: str, arm: str, key: str, default: float) -> float:
+        for t in (tier, "B" if tier == "A" else "A"):
+            xs = (rates.get((t, arm)) or {}).get(key) or []
+            if xs:
+                return sum(xs) / len(xs)
+        return default
+
     rows = []
-    for m, s in sizes.items():
-        tier = s["tier"]
-        rs = rates.get("_setup", {})
-        if tier != "A1":
-            calls = 2 * s["paragraphs"] * mean(rs.get("setup_calls_per_para", []), 2.0) / 2
-            rows.append({"tier": tier, "mim": m, "arm": "setup", "calls": calls,
-                         "usd": calls * mean(rs.get("setup_usd_per_call", []), 0.027)})
+    b_named = [s for s in sizes.values() if s["tier"] == "B"]
+    if missing_b and b_named:
+        mean_b = {k: round(sum(s[k] for s in b_named) / len(b_named)) for k in ("n_papers", "chars", "paragraphs")}
+        for i in range(missing_b):
+            sizes[f"B-unnamed-{i + 1}"] = {"tier": "B", **mean_b}
+    for m, sz in sizes.items():
+        tier = sz["tier"]
+        if tier == "A1":
+            rows.append({"tier": tier, "mim": m, "arm": "all", "calls": 0.0, "usd": 0.0})
+            continue
+        calls = sz["paragraphs"] * rate(tier, "_setup", "setup_calls_per_para", 2.0)
+        rows.append({"tier": tier, "mim": m, "arm": "setup", "calls": calls,
+                     "usd": calls * rate(tier, "_setup", "setup_usd_per_call", 0.027)})
         for arm in TIER_ARMS[tier]:
-            ra = rates.get(arm, {})
-            if tier == "A1":
-                if arm == "direct" and m in ("155600", "168600"):
-                    calls = (s["paragraphs"] + 1) * mean(ra.get("score_calls_per_para", []), 1.1)
-                    rows.append({"tier": tier, "mim": m, "arm": arm, "calls": calls,
-                                 "usd": calls * mean(ra.get("score_usd_per_call", []), 0.025)})
-                continue
-            gen_calls = _method_calls(arm, s) + max(0.0, mean(ra.get("gen_extra", []), 1.0))
-            gen_usd = _method_usd(arm, s, R)
-            score_calls = s["paragraphs"] * mean(ra.get("score_calls_per_para", []), 1.1) + 1
-            score_usd = score_calls * mean(ra.get("score_usd_per_call", []), 0.025)
+            gen_calls = _method_calls(arm, sz) + max(0.0, rate(tier, arm, "gen_extra", 1.0))
+            gen_usd = _method_usd(arm, sz, ROUND2_RATES) * rate(tier, arm, "gen_usd_ratio", 1.0)
+            score_calls = max(1.0, sz["paragraphs"] * rate(tier, arm, "score_calls_per_para", 1.0))
+            score_usd = score_calls * rate(tier, arm, "score_usd_per_call", 0.027)
             rows.append({"tier": tier, "mim": m, "arm": arm, "calls": gen_calls + score_calls,
                          "gen_calls": gen_calls, "score_calls": score_calls, "usd": gen_usd + score_usd})
     by: dict[str, dict[str, float]] = {}
@@ -1427,10 +1457,11 @@ def project(name: str = RUN, root: Path | None = None) -> dict[str, Any]:
     used = Ledger(run_dir / LEDGER).used() if (run_dir / LEDGER).exists() else 0
     return {"by_tier_arm": by, "tiers": tiers, "total_calls": total,
             "total_usd": round(sum(t["usd"] for t in tiers.values()), 2), "cap": CALL_CAP,
-            "share_of_cap": round(total / CALL_CAP, 3), "ledger_used": used,
-            "pilot_entries": sorted(pilot), "pilot_rates": {a: {k: round(mean(v, float("nan")), 4) for k, v in r.items() if v}
-                                                            for a, r in rates.items()},
-            "round2_rates": R, "entries": len(sizes)}
+            "share_of_cap": round(total / CALL_CAP, 3), "ledger_used": used, "tier_b_unnamed": missing_b,
+            "pilot_entries": sorted(pilot),
+            "pilot_rates": {f"{t}/{a}": {k: round(sum(v) / len(v), 4) for k, v in r.items() if v}
+                            for (t, a), r in rates.items()},
+            "round2_rates": ROUND2_RATES}
 
 
 def _method_calls(arm: str, s: dict[str, Any]) -> int:
