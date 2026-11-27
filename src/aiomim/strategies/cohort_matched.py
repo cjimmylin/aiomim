@@ -16,6 +16,12 @@
 Causal genes are unchanged: the writer confirms them from the table's candidates,
 each with records carrying variants in it.
 
+The changes are the two settings of `strategies.cohort.build` (extraction effort;
+synopsis source, which for the case table covers the inheritance too, as one prompt
+chooses both); `cohort_matched` is its cell (high, writer). The cells that change
+one of them are `cohort_effort` (high, rule) and `cohort_synopsis` (medium, writer).
+This module holds the writer the cells with synopsis source "writer" use.
+
 `cohort_hybrid` (see cohort_hybrid.py) is the same, and the writer also receives
 the papers' text, laid out exactly as direct reading lays it out
 (`synthesize.paper_blocks`). There a paragraph must cite supplied papers; it may
@@ -25,7 +31,6 @@ name records and notes it used, but need not.
 from __future__ import annotations
 
 import logging
-from collections import Counter
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -49,7 +54,6 @@ from ..synthesize import (
     STYLE,
     _attach_text_citations,
     _codes,
-    _gene_reference,
     _header,
     _labels,
     _order_sections,
@@ -66,14 +70,12 @@ from .cohort import (
     CParagraph,
     CSection,
     cohort_context,
-    extract_cases,
-    ground_case_phenotypes,
 )
 from .kg_matched import HSynopsisItem
 
 log = logging.getLogger(__name__)
 
-CASES_STAGE = "cases_matched"
+CASES_STAGE = "cases_matched"   # as `strategies.cohort.CASES_STAGES["high"]`
 
 # --------------------------------------------------------------------------- #
 # Reply schemas
@@ -387,49 +389,12 @@ def render_entry(seed: Seed, table: CaseTable, inheritance: dict[str, Any], gene
 
 
 def build(seed: Seed, papers: list[Paper], llm, out_dir: Path, *, hybrid: bool, strategy: str) -> GeneratedEntry:
-    from ..pipeline import _write
+    """High-effort case extraction and the writer's synopsis and inheritance:
+    `strategies.cohort.build(effort="high", synopsis="writer")`."""
+    from .cohort import build as build_table_entry
 
-    cases = extract_cases(seed, papers, llm, stage=CASES_STAGE)
-    hpo_stats = ground_case_phenotypes(cases, llm)
-    table = CaseTable(seed, {p.pmid: p for p in papers}, cases)
-
-    gene_ref, gene_facts = _gene_reference(sorted(set(table.genes) | set(seed.gene_symbols)))
-    table.x_genes = {g for g, f in gene_facts.items() if (f.get("location") or "").upper().startswith("X")}
-    # Computed only to show the per-record genotype tallies, and to record what the
-    # rule would have called; the entry's mode is the writer's.
-    rule = table.compute_inheritance()
-    entry = render_entry(seed, table, rule, gene_ref, gene_facts, papers, llm, hybrid=hybrid, strategy=strategy)
-    gene_decisions = entry.meta.pop("genes")
-    if gene_decisions["confirmed"]:
-        entry.meta["inheritance_choice"]["rule_would_call_for_confirmed_genes"] = list(
-            table.compute_inheritance(set(gene_decisions["confirmed"]))["chosen"])
-    # Own file name: the per-entry folder is shared with `cohort`.
-    _write(out_dir / f"cohort.{strategy}.json", {**table.to_json(rule), "gene_decisions": gene_decisions,
-                                                  "inheritance_choice": entry.meta["inheritance_choice"]})
-    totals = table.totals()
-    n_rec = sum(len(c.records) for c in cases)
-    n_rec_drop = sum(len(c.dropped_records) for c in cases)
-    n_note = sum(len(c.notes) for c in cases)
-    n_note_drop = sum(len(c.dropped_notes) for c in cases)
-    entry.meta["cohort"] = {
-        "stage": CASES_STAGE, "effort": llm.settings.effort_for(CASES_STAGE),
-        "records_kept": n_rec, "records_dropped_ungrounded": n_rec_drop,
-        "notes_kept": n_note, "notes_dropped_ungrounded": n_note_drop,
-        "quote_grounding_rate": round((n_rec + n_note) / (n_rec + n_rec_drop + n_note + n_note_drop), 3)
-        if n_rec + n_rec_drop + n_note + n_note_drop else None,
-        "individuals_pooled": totals["individuals"], "families_pooled": totals["families"],
-        "records_pooled": totals["records"], "follow_up_records": totals["follow_up_records"],
-        "background_records": totals["background_records"],
-        "papers_by_relevance": dict(Counter(c.relevance for c in cases)),
-        "papers_failed": [c.pmid for c in cases if c.error and not c.records and not c.notes],
-        "hpo_resolution": hpo_stats,
-        "possible_duplicates": table.possible_duplicates(),
-        "genes": {"candidates": gene_decisions["candidates"], "confirmed": gene_decisions["confirmed"],
-                  "not_confirmed": gene_decisions["not_confirmed"], "dropped": gene_decisions["dropped"]},
-    }
-    log.info("[%s] %s: %d individuals, %d families, %d records", seed.mim or seed.title, strategy,
-             totals["individuals"], totals["families"], totals["records"])
-    return entry
+    return build_table_entry(seed, papers, llm, out_dir, effort="high", synopsis="writer", strategy=strategy,
+                             hybrid=hybrid)
 
 
 def run(seed: Seed, papers: list[Paper], llm, out_dir: Path) -> GeneratedEntry:

@@ -17,6 +17,10 @@ scoring and can be compared entry by entry.
     cohort      one structured record is extracted per reported patient or family,
                 the records are pooled into a case table with frequencies, and the
                 entry is rendered from the table.
+    kg_matched, kg_effort, kg_synopsis, cohort_matched, cohort_effort, cohort_synopsis
+                the evidence graph and the case table with their two settings,
+                extraction effort and synopsis source, changed together (matched)
+                or one at a time (`strategies.kg.build`, `strategies.cohort.build`).
     secondhand  direct reading, but a paper that could not be read in full is
                 supplemented with what later open-access papers say it reported.
     reconciled  the case table, after a reconciliation step that merges the same
@@ -95,6 +99,18 @@ STRATEGIES: dict[str, StrategySpec] = {s.name: s for s in (
                  "Case table with extraction at the writer's effort and synopsis terms and inheritance chosen by the writer."),
     StrategySpec("cohort_hybrid", "Case table plus text",
                  "As the matched case table, and the writer also reads the papers' text."),
+    # The two cells between main and matched settings (docs/experiments-round3.md, Study M):
+    # extraction effort and synopsis source changed one at a time.
+    StrategySpec("kg_effort", "Evidence graph, effort only",
+                 "Evidence graph with extraction at the writer's effort; synopsis terms by rule, as in the main one."),
+    StrategySpec("kg_synopsis", "Evidence graph, synopsis only",
+                 "Evidence graph with the main extraction; synopsis terms chosen by the writer, as when matched."),
+    StrategySpec("cohort_effort", "Case table, effort only",
+                 "Case table with extraction at the writer's effort; synopsis and inheritance by rule, as in the "
+                 "main one."),
+    StrategySpec("cohort_synopsis", "Case table, synopsis only",
+                 "Case table with the main extraction; synopsis terms and inheritance chosen by the writer, as when "
+                 "matched."),
     # Improvements on direct reading (docs/direct-improvements.md); evaluated without repair.
     StrategySpec("direct_checklist", "Direct reading, curator checklist",
                  "Direct reading; the house style's per-paper guidance is an explicit list of what a curator records."),

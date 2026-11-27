@@ -1103,27 +1103,81 @@ def render_entry(seed: Seed, table: CaseTable, inheritance: dict[str, Any], gene
 # --------------------------------------------------------------------------- #
 
 
-def run(seed: Seed, papers: list[Paper], llm, out_dir: Path) -> GeneratedEntry:
+#: Extraction effort -> the stage whose model and effort the per-paper case-extraction calls use.
+CASES_STAGES = {"medium": "cases", "high": "cases_matched"}
+SYNOPSIS_SOURCES = ("rule", "writer")
+
+
+def build(seed: Seed, papers: list[Paper], llm, out_dir: Path, *, effort: str = "medium",
+          synopsis: str = "rule", strategy: str = "cohort", hybrid: bool = False) -> GeneratedEntry:
+    """The case table with extraction `effort` ("medium" | "high") and `synopsis` source ("rule" | "writer").
+
+    effort    "medium": per-paper case extraction at stage "cases" (the main strategy);
+              "high": the same prompts at stage "cases_matched", the writer's effort.
+    synopsis  "rule": the writer is `render_entry` (COHORT_SYSTEM), the clinical synopsis
+              is `CaseTable.synopsis` and the mode of inheritance the rule's call;
+              "writer": the writer of `cohort_matched` (`cohort_matched.render_entry`),
+              which chooses the synopsis terms and, in the same reply, the inheritance.
+              The two choices are one prompt there, so they are one setting here.
+
+    The four cells are `cohort` (medium, rule), `cohort_effort` (high, rule),
+    `cohort_synopsis` (medium, writer) and `cohort_matched` (high, writer); no prompt
+    differs from the one its setting names, so `cohort` and `cohort_matched` send
+    exactly the requests they sent before. `cohort_hybrid` is (high, writer) with the
+    papers' text (see cohort_matched.py). The main cell keeps the file name
+    `cohort.json` and its meta; every other cell writes `cohort.<strategy>.json` and
+    records the extraction stage and effort, as `cohort_matched` always did.
+    """
     from ..pipeline import _write
 
-    cases = extract_cases(seed, papers, llm)
+    if effort not in CASES_STAGES or synopsis not in SYNOPSIS_SOURCES:
+        raise ValueError(f"unknown setting: effort={effort!r}, synopsis={synopsis!r}")
+    if hybrid and synopsis != "writer":
+        raise ValueError("the hybrid writer always chooses the synopsis terms")
+    stage = CASES_STAGES[effort]
+    main = effort == "medium" and synopsis == "rule" and not hybrid
+
+    cases = extract_cases(seed, papers, llm, stage=stage)
     hpo_stats = ground_case_phenotypes(cases, llm)
     table = CaseTable(seed, {p.pmid: p for p in papers}, cases)
 
     gene_ref, gene_facts = _gene_reference(sorted(set(table.genes) | set(seed.gene_symbols)))
     table.x_genes = {g for g, f in gene_facts.items() if (f.get("location") or "").upper().startswith("X")}
-    candidate_inheritance = table.compute_inheritance()
-    entry = render_entry(seed, table, candidate_inheritance, gene_ref, gene_facts, llm)
-    gene_decisions = entry.meta.pop("genes")
-    inheritance = entry.meta.pop("final_inheritance")
-    _write(out_dir / "cohort.json", {**table.to_json(inheritance), "gene_decisions": gene_decisions,
-                                     "candidate_inheritance": candidate_inheritance["chosen"]})
+    record_file = out_dir / ("cohort.json" if main else f"cohort.{strategy}.json")
+    inheritance_meta: dict[str, Any] = {}
+    if synopsis == "rule":
+        candidate_inheritance = table.compute_inheritance()
+        entry = render_entry(seed, table, candidate_inheritance, gene_ref, gene_facts, llm)
+        gene_decisions = entry.meta.pop("genes")
+        inheritance = entry.meta.pop("final_inheritance")
+        _write(record_file, {**table.to_json(inheritance), "gene_decisions": gene_decisions,
+                             "candidate_inheritance": candidate_inheritance["chosen"]})
+        inheritance_meta = {"inheritance": {
+            "chosen": inheritance["chosen"], "per_gene": inheritance["per_gene"],
+            "support": {m: {k: v for k, v in s.items() if k != "records"} | {"n_records": len(s["records"])}
+                        for m, s in inheritance["support"].items()},
+            "stated_fallback": inheritance["stated_fallback"]}}
+    else:
+        from .cohort_matched import render_entry as render_matched
+
+        # Computed only to show the per-record genotype tallies, and to record what the
+        # rule would have called; the entry's mode is the writer's.
+        rule = table.compute_inheritance()
+        entry = render_matched(seed, table, rule, gene_ref, gene_facts, papers, llm, hybrid=hybrid,
+                               strategy=strategy)
+        gene_decisions = entry.meta.pop("genes")
+        if gene_decisions["confirmed"]:
+            entry.meta["inheritance_choice"]["rule_would_call_for_confirmed_genes"] = list(
+                table.compute_inheritance(set(gene_decisions["confirmed"]))["chosen"])
+        _write(record_file, {**table.to_json(rule), "gene_decisions": gene_decisions,
+                             "inheritance_choice": entry.meta["inheritance_choice"]})
     totals = table.totals()
     n_rec = sum(len(c.records) for c in cases)
     n_rec_drop = sum(len(c.dropped_records) for c in cases)
     n_note = sum(len(c.notes) for c in cases)
     n_note_drop = sum(len(c.dropped_notes) for c in cases)
     entry.meta["cohort"] = {
+        **({} if main else {"stage": stage, "effort": llm.settings.effort_for(stage)}),
         "records_kept": n_rec, "records_dropped_ungrounded": n_rec_drop,
         "notes_kept": n_note, "notes_dropped_ungrounded": n_note_drop,
         "quote_grounding_rate": round((n_rec + n_note) / (n_rec + n_rec_drop + n_note + n_note_drop), 3)
@@ -1134,14 +1188,19 @@ def run(seed: Seed, papers: list[Paper], llm, out_dir: Path) -> GeneratedEntry:
         "papers_by_relevance": dict(Counter(c.relevance for c in cases)),
         "papers_failed": [c.pmid for c in cases if c.error and not c.records and not c.notes],
         "hpo_resolution": hpo_stats,
-        "inheritance": {"chosen": inheritance["chosen"], "per_gene": inheritance["per_gene"],
-                        "support": {m: {k: v for k, v in s.items() if k != "records"} | {"n_records": len(s["records"])}
-                                    for m, s in inheritance["support"].items()},
-                        "stated_fallback": inheritance["stated_fallback"]},
+        **inheritance_meta,
         "possible_duplicates": table.possible_duplicates(),
         "genes": {"candidates": gene_decisions["candidates"], "confirmed": gene_decisions["confirmed"],
                   "not_confirmed": gene_decisions["not_confirmed"], "dropped": gene_decisions["dropped"]},
     }
-    log.info("[%s] cohort: %d individuals, %d families, %d records", seed.mim or seed.title,
+    log.info("[%s] %s: %d individuals, %d families, %d records", seed.mim or seed.title, strategy,
              totals["individuals"], totals["families"], totals["records"])
+    if (effort == "high") != (synopsis == "writer"):
+        # The two cells that change one setting (cohort_effort, cohort_synopsis) record
+        # their settings; cohort and cohort_matched keep their meta exactly as it was.
+        entry.meta["settings"] = {"extraction_effort": effort, "synopsis": synopsis}
     return entry
+
+
+def run(seed: Seed, papers: list[Paper], llm, out_dir: Path) -> GeneratedEntry:
+    return build(seed, papers, llm, out_dir, effort="medium", synopsis="rule", strategy="cohort")

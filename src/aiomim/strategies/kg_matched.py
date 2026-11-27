@@ -13,6 +13,11 @@
 The writer still sees only the graph, and every paragraph must name the
 quote-verified findings it rests on, as in `kg`.
 
+The two changes are the two settings of `strategies.kg.build` (extraction effort,
+synopsis source); `kg_matched` is its cell (high, writer). The cells that change
+one of them are `kg_effort` (high, rule) and `kg_synopsis` (medium, writer). This
+module holds the writer those cells with synopsis source "writer" use.
+
 `kg_hybrid` (see kg_hybrid.py) is the same, and the writer also receives the
 papers' text, laid out exactly as direct reading lays it out
 (`synthesize.paper_blocks`), with the graph as an aid. There a paragraph must
@@ -27,8 +32,7 @@ from pathlib import Path
 
 from pydantic import BaseModel, Field
 
-from ..extract import extract_papers, ground_phenotypes
-from ..kg import KnowledgeGraph, build_graph
+from ..kg import KnowledgeGraph
 from ..models import (
     AllelicVariantEntry,
     EntryParagraph,
@@ -63,7 +67,7 @@ from ..synthesize import (
 
 log = logging.getLogger(__name__)
 
-EXTRACT_STAGE = "extract_matched"
+EXTRACT_STAGE = "extract_matched"   # as `strategies.kg.EXTRACT_STAGES["high"]`
 
 # --------------------------------------------------------------------------- #
 # Reply schemas
@@ -327,35 +331,12 @@ def write_from_graph(seed: Seed, kg: KnowledgeGraph, papers: list[Paper], llm, *
     return entry
 
 
-def _count(values) -> dict[str, int]:
-    out: dict[str, int] = {}
-    for v in values:
-        out[v] = out.get(v, 0) + 1
-    return out
-
-
 def build(seed: Seed, papers: list[Paper], llm, out_dir: Path, *, hybrid: bool, strategy: str) -> GeneratedEntry:
-    from ..pipeline import _write
+    """High-effort extraction and the writer's synopsis: `strategies.kg.build(effort="high", synopsis="writer")`."""
+    from .kg import build as build_graph_entry
 
-    extractions = extract_papers(seed, papers, llm, stage=EXTRACT_STAGE)
-    hpo_stats = ground_phenotypes(extractions, llm)
-    # Own file names: the per-entry folder is shared with `kg`, whose files must stay as they are.
-    _write(out_dir / f"extractions.{strategy}.json", [e.model_dump() for e in extractions])
-    kg = build_graph(seed, papers, extractions)
-    _write(out_dir / f"kg.{strategy}.json", kg.to_json())
-    log.info("[%s] %s graph: %s", seed.mim or seed.title, strategy, kg.stats()["nodes"])
-    entry = write_from_graph(seed, kg, papers, llm, hybrid=hybrid, strategy=strategy)
-    n_found = sum(len(e.findings) for e in extractions)
-    n_dropped = sum(len(e.dropped_findings) for e in extractions)
-    entry.meta["extraction"] = {
-        "stage": EXTRACT_STAGE, "effort": llm.settings.effort_for(EXTRACT_STAGE),
-        "findings_kept": n_found, "findings_dropped_ungrounded": n_dropped,
-        "quote_grounding_rate": round(n_found / (n_found + n_dropped), 3) if n_found + n_dropped else None,
-        "papers_by_relevance": _count(e.relevance for e in extractions),
-        "papers_failed": [e.pmid for e in extractions if e.error and not e.findings],
-        "hpo_resolution": hpo_stats,
-    }
-    return entry
+    return build_graph_entry(seed, papers, llm, out_dir, effort="high", synopsis="writer", strategy=strategy,
+                             hybrid=hybrid)
 
 
 def run(seed: Seed, papers: list[Paper], llm, out_dir: Path) -> GeneratedEntry:
