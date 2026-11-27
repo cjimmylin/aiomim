@@ -1,7 +1,7 @@
 # Confirmatory study protocol (Study C)
 
 Status: **draft, not yet registered.** This file becomes the registered protocol when the commit holding it is tagged
-`confirmatory-protocol-v1`, pushed, and registered on OSF. Nothing below may change after that; later changes go to
+`confirmatory-protocol-v1` and pushed; the tag's timestamp is the registration. No OSF registration is made. Nothing below may change after that; later changes go to
 `results/confirmatory/deviations.md`. No entry for this study has been drawn, built or run before registration.
 
 Design rationale: `docs/experiments-round3.md`, section C, and its "Decisions" section.
@@ -140,9 +140,7 @@ All differences are arm minus direct reading, in percentage points, paired by en
 ## 10. Order of operations
 
 1. **Register.** Commit this protocol, the analysis code (`src/aiomim/confirm/`) with its tests on synthetic data, and
-   the exclusion list. Tag `confirmatory-protocol-v1` and push. Register on OSF (template "OSF Preregistration", text
-   from `studies/confirmatory/OSF_FORM.md`, with the tagged files attached). Embargo it, so the registration stays
-   private while the paper is under double-blind review, and create an anonymized view-only link for reviewers.
+   the exclusion list. Tag `confirmatory-protocol-v1` and push; the tag is the registration.
 2. **Prepare the entries.** Draw the entries, build their references, freeze the fact lists and "stated" judgements,
    and commit the entry list and `frozen_hashes.tsv`.
 3. **Run.** Generate, audit (no repair) and score.

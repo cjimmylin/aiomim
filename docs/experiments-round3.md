@@ -367,5 +367,7 @@ For scale: every run so far used 45,291 calls (about $3,587 at list price; log 1
 - The equivalence margin is fixed at Δ = 2 points of OMIM facts conveyed, with Δ = 1.5 and 3 reported as estimates
   only.
 - Study C runs the evidence graph and the case table at matched settings, as designed.
-- Study C's protocol is registered on OSF as well as by the pushed git tag, before its entries are drawn. If the OSF
-  registration cannot be made before the draw, the draw waits.
+- Study C's protocol is registered by the pushed git tag `confirmatory-protocol-v1` only. OSF registration was first
+  approved, then withdrawn ("don't register OSF for now", 27 November 2026). The draw follows the tag. An OSF copy made
+  after the draw would be a timestamped archive, not a preregistration. The text for the OSF form is kept in
+  `studies/confirmatory/OSF_FORM.md`.
