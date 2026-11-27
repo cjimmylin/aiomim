@@ -38,6 +38,8 @@ scoring and can be compared entry by entry.
                 direct_complete (its revision prompt with the checklist house style).
     recommended  the adopted default: direct_checklist_complete where a paper is readable
                 in full (a stopped revision keeps the checklist draft), else direct reading.
+    direct_b150  direct reading with the papers read in batches of at most 150,000 characters
+                (Study L's tier-B variant; the method's batches hold 600,000).
 
 A strategy module exposes `run(seed, papers, llm, out_dir) -> GeneratedEntry`. It
 may write its own working files into `out_dir`. Two optional hooks:
@@ -120,6 +122,10 @@ STRATEGIES: dict[str, StrategySpec] = {s.name: s for s in (
                  "Direct reading's draft and two fresh samples, merged keeping every distinct statement."),
     StrategySpec("direct_checklist_complete", "Direct reading, checklist plus completeness pass",
                  "The curator-checklist draft; a per-paper omission check, then one revision adding the listed omissions."),
+    # Study L's tier-B variant (docs/experiments-round3.md, R3): direct reading read in smaller units.
+    StrategySpec("direct_b150", "Direct reading, 150,000-character batches",
+                 "Direct reading with the papers read in batches of at most 150,000 characters (the method's are "
+                 "600,000), merged as usual; a variant of direct reading, not a design."),
     # The adopted way of writing an entry (docs/direct-improvements.md): the default of `aiomim run`.
     StrategySpec("recommended", "Recommended",
                  "Checklist draft plus completeness pass where a paper is readable in full, else direct reading; "
