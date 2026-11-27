@@ -359,3 +359,13 @@ For scale: every run so far used 45,291 calls (about $3,587 at list price; log 1
 - The margin Δ = 2 points (recommended above), or another value. It must be fixed before Study C's draw.
 - Rule R2 for direct reading's batches, and the tier-B variant with 150,000-character batches.
 - Whether to register Study C's protocol outside the repository (OSF), in addition to the pushed tag.
+
+## Decisions (27 November 2026, before any run)
+
+- All three studies at the standard size, with the caps above (M 6,000 calls; L 13,000; C 12,000).
+- Rule R2 adopted, and tier B includes the direct-reading variant with 150,000-character batches.
+- The equivalence margin is fixed at Δ = 2 points of OMIM facts conveyed, with Δ = 1.5 and 3 reported as estimates
+  only.
+- Study C runs the evidence graph and the case table at matched settings, as designed.
+- Study C's protocol is registered on OSF as well as by the pushed git tag, before its entries are drawn. If the OSF
+  registration cannot be made before the draw, the draw waits.
