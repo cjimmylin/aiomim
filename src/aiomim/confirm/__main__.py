@@ -23,11 +23,16 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--entries", default="")
     p.add_argument("--jobs", type=int, default=1)
     p.add_argument("--limit", type=int, default=None)
+    p.add_argument("--deviation", default=None, metavar="REASON",
+                   help="start although src/aiomim/ or studies/confirmatory/ differs from the tag; the reason and "
+                        "the difference are appended to results/confirmatory/deviations.md")
     sub.add_parser("status", help="completion counts and the ledger")
     p = sub.add_parser("analyse", help="sections 6-8 -> results/confirmatory/confirmatory.{md,json}")
     p.add_argument("--out", default=None)
     p.add_argument("--allow-unfinished", action="store_true",
                    help="analyse a run that is unfinished below the cap (a deviation, recorded in the output)")
+    sub.add_parser("fill-protocol", help="before the tag only: regenerate the exclusion list and the prompt hashes "
+                                         "and write their values into PROTOCOL.md section 11")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)-7s %(name)s %(message)s",
                         datefmt="%H:%M:%S")
@@ -59,9 +64,25 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps({k: v for k, v in r.items() if k != "done"}, indent=1))
         print(f"frozen: {len(r['done'])}; failed: {len(r['failed'])}; not frozen: {len(r['not_frozen'])}")
     elif args.cmd == "run":
+        from .guard import Refused
         from .runner import run
-        r = run(root, mims, jobs=args.jobs, limit=args.limit)
+        try:
+            r = run(root, mims, jobs=args.jobs, limit=args.limit, deviation=args.deviation,
+                    command="python -m aiomim.confirm " + " ".join(argv if argv is not None else sys.argv[1:]))
+        except Refused as exc:
+            print(f"run refused: {exc}", file=sys.stderr)
+            return 2
         print(json.dumps({k: v for k, v in r.items() if k != "results"}, indent=1))
+    elif args.cmd == "fill-protocol":
+        from .guard import Refused
+        from .register import fill
+        try:
+            r = fill(root)
+        except Refused as exc:
+            print(f"fill-protocol refused: {exc}", file=sys.stderr)
+            return 2
+        for key, value in r["values"].items():
+            print(f"{key}: {value}")
     elif args.cmd == "status":
         from .runner import status
         print(json.dumps(status(root), indent=1))

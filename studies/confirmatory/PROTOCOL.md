@@ -114,21 +114,26 @@ All differences are arm minus direct reading, in percentage points, paired by en
 
 ## 7. Completion and missing data
 
-- An entry enters a comparison if both arms wrote a draft (pairwise completion).
+- **Which entries a hypothesis uses.** Each hypothesis uses the entries of its set on which both of its arms have a
+  final result: a draft, or a recorded stop. This holds for every analysis, whether the run finished or stopped at the
+  cap.
+  - The comparison itself uses the entries where both arms wrote a draft (pairwise completion).
+  - The robustness condition adds the entries where one arm's writer was stopped.
 - A stopped per-paper extraction call drops that paper. The draft is kept and marked incomplete; it enters the
   comparison as scored.
 - A stopped writer leaves no draft.
 - The `recommended` arm keeps the checklist draft when its revision is stopped (its specified behaviour). A stopped
   completeness check on one paper leaves that paper unrevised. The draft is marked incomplete, and under the
   paper-level rule that paper counts as dropped.
-- A step that fails with an error (not a stop) is rerun. If it still fails, that is a deviation, and the arm counts as
-  not run for that entry.
+- A step that fails with an error (not a stop) is rerun at the next `run` invocation. If it fails again there, that is
+  a deviation, and the arm counts as not run for that entry. An arm that counts as not run removes the entry only from
+  the comparisons that use that arm.
 - **Sensitivity analyses, reported for every hypothesis:**
   - a missing draft counted as zero;
   - only entries complete for every arm of section 4 that runs on them;
   - the paper-level rule: facts about papers either arm dropped are excluded from both.
-- A drawn entry whose reference or fact lists cannot be built after the draw is a deviation; the entry is missing and
-  is not replaced.
+- A drawn entry whose reference or fact lists cannot be built before the run starts is a deviation. The entry is
+  missing and is not replaced. `freeze` may be rerun until the first `run`, and not after.
 
 ## 8. Secondary measures (estimates only, no claims)
 
@@ -157,8 +162,7 @@ All differences are arm minus direct reading, in percentage points, paired by en
 - **Call cap.** 12,000 new model calls, counted by one ledger from the first fact-list split on: freezing,
   generation, audit and scoring.
   - At the cap the run stops.
-  - Each hypothesis is then tested on the entries for which every arm of section 4 that runs on them has a final
-    result (a draft or a recorded stop).
+  - Each hypothesis is then tested by the rule of section 7.
   - Entries not reached are reported as not reached. Because entries run in a random order, the reached entries are a
     random subset of the draw.
   - The cap is not raised after the first draft.
@@ -172,9 +176,18 @@ All differences are arm minus direct reading, in percentage points, paired by en
 2. **Prepare the entries.** Draw the entries, build their references, freeze the fact lists and "stated" judgements,
    and commit the entry list and `frozen_hashes.tsv`.
 3. **Run.** Generate, audit (no repair) and score.
-4. **Analyse.** Run `python -m aiomim.confirm analyse` unchanged. The draw and the run refuse to start if any file under
-   `src/aiomim/` or `studies/confirmatory/` differs from the tag. A change needed during the run, such as a transport
-   fix, is made only as a recorded deviation (`--deviation "<reason>"`), with its `git diff --stat` logged. Write `results/confirmatory/confirmatory.md`, `.json`
+4. **Analyse.** Run `python -m aiomim.confirm analyse` unchanged.
+
+**The code guard.**
+- The draw, the freeze and the run refuse to start if any file under `src/aiomim/` or `studies/confirmatory/`
+  differs from the tag. The one exception is `studies/confirmatory/frozen_hashes.tsv`, which freeze writes after the
+  tag.
+- The run also refuses unless `frozen_hashes.tsv` is committed and matches the frozen records.
+- A change needed during the run, such as a transport fix, is made only as a recorded deviation (`--deviation
+  "<reason>"`), with its `git diff --stat` logged.
+- `--deviation` never excuses a changed prompt or schema. Those are checked against `prompt_hashes.tsv`.
+- A Claude Code CLI version other than the registered one, and an analysis of an unfinished run, are logged as
+  deviations automatically. Write `results/confirmatory/confirmatory.md`, `.json`
    and `deviations.md`.
 
 ## 11. Fixed artefacts (filled in at registration)
@@ -182,9 +195,9 @@ All differences are arm minus direct reading, in percentage points, paired by en
 | Artefact | Value |
 |---|---|
 | Registered commit | (tag `confirmatory-protocol-v1`) |
-| SHA-256 of `excluded_mims.txt` | (to fill) |
-| SHA-256 of every system prompt and JSON schema the arms use | `studies/confirmatory/prompt_hashes.tsv` |
-| Claude Code CLI version | (to fill) |
+| SHA-256 of `excluded_mims.txt` | `e826e79f63a2f8deb3f332f0bf733864f07535b768153c9a8f4ccf25ea36ba04` (309 MIM numbers) |
+| SHA-256 of every system prompt and JSON schema the arms use | `studies/confirmatory/prompt_hashes.tsv` (27 rows) |
+| Claude Code CLI version | `2.1.332 (Claude Code)` |
 | Analysis code | `src/aiomim/confirm/analysis.py` at the registered commit |
 
 ## 12. Data handling

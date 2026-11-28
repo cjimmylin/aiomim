@@ -89,7 +89,7 @@ def log_deviation(root: Path, kind: str, body: str) -> int:
         text = path.read_text(encoding="utf-8") if path.exists() else (
             "# Study C: deviations from the registered protocol\n\n"
             "Each section is one deviation (studies/confirmatory/PROTOCOL.md, tag confirmatory-protocol-v1). "
-            "Sections headed `## Deviation n` are written by `python -m aiomim.confirm`; others by hand.\n")
+            "Sections headed \"Deviation n\" are written by `python -m aiomim.confirm`; others by hand.\n")
         n = len(re.findall(r"^## Deviation \d+", text, re.M)) + 1
         text = text.rstrip("\n") + f"\n\n## Deviation {n}: {kind} ({time.strftime('%Y-%m-%dT%H:%M:%S')})\n\n" \
             + body.rstrip() + "\n"

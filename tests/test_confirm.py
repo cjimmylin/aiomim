@@ -171,14 +171,42 @@ def test_a_lost_entry_changes_the_robustness_label():
     assert hyp(analysis.analyse(synthetic()), "H3")["robustness"]["label"] == "confirmed"
 
 
-def test_an_unfinished_entry_leaves_its_hypothesis_and_the_later_ones_untested():
+def test_at_the_cap_each_hypothesis_is_tested_on_the_reached_entries():
     data = synthetic()
+    # 600005 (hidden-text): the agent was not reached (cap); 600035 (not full text): the graph failed in two runs
     data["records"]["agent"]["600005"] = {"status": "not_run", "facts": [], "dropped": []}
+    data["records"]["kg_matched"]["600035"] = {"status": "not_run_final", "facts": [], "dropped": []}
     r = analysis.analyse(data)
-    assert hyp(r, "H2")["result"] == "rejected"
-    h3 = hyp(r, "H3")
-    assert not h3["tested"] and h3["data_incomplete"] == ["600005"] and "data incomplete" in h3["why"]
-    assert not hyp(r, "H4")["tested"] and not hyp(r, "H5")["tested"]
+    h1, h2, h3 = hyp(r, "H1"), hyp(r, "H2"), hyp(r, "H3")
+    # every arm that runs on an entry must have a final result: 600005 leaves every set, 600035 the all-entry sets
+    assert (h1["n_entry_set"], h1["n_drawn_in_set"], h1["main"]["n"]) == (29, 30, 29)
+    assert h1["left_out"] == {"not_reached": ["600005"], "arm_not_run_after_two_failures": []}
+    assert h2["main"]["n"] == 29 and h2["result"] == "rejected"
+    assert h3["tested"] and h3["n_entry_set"] == 38 and h3["result"] == "rejected"
+    assert h3["left_out"] == {"not_reached": ["600005"], "arm_not_run_after_two_failures": ["600035"]}
+    assert hyp(r, "H4")["tested"] and hyp(r, "H4")["result"] == "not rejected"   # the sequence goes on to H4
+    assert r["reached"] == {"all": 38, "full_text": 29, "hidden_text": 29}
+    assert r["completion"]["kg_matched"]["not_run_after_two_failures"] == ["600035"]
+    assert r["secondary"]["fidelity"]["agent"]["n"] == 38                         # secondary: the same entries
+    assert "Not reached: 1; with an arm not run after failing in two runs: 1" in analysis.markdown(analysis._rounded(r))
+
+
+def test_fewer_than_five_pairs_give_no_interval_and_no_rejection():
+    r = analysis.analyse(synthetic(n=4, n_text=4))
+    h1 = hyp(r, "H1")
+    assert h1["main"]["n"] == 4 and h1["main"]["stats"]["ci90"] is None and h1["main"]["stats"]["difference"] > 0.2
+    assert h1["result"] == "not rejected" and not hyp(r, "H2")["tested"]
+
+
+def test_the_recommended_arms_stopped_check_drops_its_paper_under_the_paper_level_rule():
+    data = synthetic()
+    # as runner.arm_record reads a recommended draft whose check of paper 1 was stopped (meta.recommended.papers_failed)
+    data["records"]["recommended"]["600000"] = rec(46, 25, status="incomplete", dropped=["1"])
+    h2 = hyp(analysis.analyse(data), "H2")
+    pl = h2["sensitivity"]["paper_level"]
+    assert pl["exclusions"]["facts_excluded"] == 50 and pl["exclusions"]["entries_with_exclusions"] == ["600000"]
+    assert pl["exclusions"]["papers_excluded"] == 1
+    assert h2["main"]["incomplete_included"]["recommended"] == ["600000"]
 
 
 def test_paper_level_and_secondary_measures():
@@ -224,6 +252,8 @@ def repo(tmp_path, monkeypatch):
     (root / "src" / "aiomim" / "confirm").mkdir(parents=True)
     (root / "evalsets").mkdir()
     (root / "src" / "aiomim" / "confirm" / "analysis.py").write_text("# analysis\n")
+    (root / "src" / "aiomim" / "evalset.py").write_text("# the sampler\n")
+    (root / ".gitignore").write_text("__pycache__/\n*.py[cod]\nscratch_*.py\n")
     (root / "studies" / "confirmatory" / "excluded_mims.txt").write_text("100100\n600001\n")
     sha = hashlib.sha256(b"100100\n600001\n").hexdigest()
     (root / "studies" / "confirmatory" / "PROTOCOL.md").write_text(
@@ -281,6 +311,40 @@ def test_the_draw_is_refused_when_the_guarded_paths_differ_from_the_tag(repo):
     assert f"tag {confirm.TAG} at commit" in tsv and "Excluded: 2 MIM numbers" in tsv
     with pytest.raises(draw.DrawRefused, match="made once"):
         draw.draw(repo, sampler=fake_sampler)
+
+
+def test_the_guard_covers_all_of_src_aiomim_and_allows_only_the_files_written_after_the_tag(repo):
+    from aiomim.confirm import guard
+
+    _git(repo, "tag", confirm.TAG)
+    code = repo / "src" / "aiomim"
+    (code / "evalset.py").write_text("# the sampler, changed\n")                     # outside confirm/: refused
+    with pytest.raises(guard.Refused, match="evalset.py"):
+        draw.check_registered(repo)
+    _git(repo, "checkout", "--", "src/aiomim/evalset.py")
+    (code / "new_module.py").write_text("x = 1\n")                                   # untracked .py: refused
+    with pytest.raises(guard.Refused, match="new_module.py"):
+        guard.check(repo)
+    (code / "new_module.py").unlink()
+    (code / "scratch_ignored.py").write_text("x = 1\n")                              # ignored, but a .py: refused
+    with pytest.raises(guard.Refused, match="scratch_ignored.py"):
+        guard.check(repo)
+    (code / "scratch_ignored.py").unlink()
+    (code / "__pycache__").mkdir()
+    (code / "__pycache__" / "evalset.cpython-313.pyc").write_bytes(b"\0")             # bytecode: never counts
+    (code / "confirm" / "__pycache__").mkdir()
+    (code / "confirm" / "__pycache__" / "x.py").write_text("")                      # even a .py inside it
+    # written after the tag: the entry list and frozen_hashes.tsv, untracked and then committed
+    (repo / confirm.FROZEN_HASHES_FILE).write_text("# hashes\n")
+    (repo / confirm.EVALSET_FILE).write_text("mim\n")
+    d = guard.check(repo)
+    assert d["differ"] == [] and d["allowed"] == [confirm.FROZEN_HASHES_FILE]
+    _git(repo, "add", confirm.FROZEN_HASHES_FILE, confirm.EVALSET_FILE)
+    _git(repo, "commit", "-q", "-m", "entry list and frozen hashes")
+    assert guard.check(repo)["allowed"] == [confirm.FROZEN_HASHES_FILE]
+    (repo / "studies" / "confirmatory" / "PROTOCOL.md").unlink()                     # a deletion: refused
+    with pytest.raises(guard.Refused, match="PROTOCOL.md"):
+        guard.check(repo)
 
 
 def test_the_draw_needs_the_exclusion_hash_recorded_in_the_protocol(repo):
@@ -547,6 +611,13 @@ def study(tmp_path, monkeypatch):
     for name in ("eval_genes", "eval_inheritance", "eval_references"):
         monkeypatch.setattr(f"aiomim.evaluate.{name}", lambda *a, **k: {})
     monkeypatch.setattr("aiomim.evaluate.eval_synopsis", lambda entry, gold: {"exact": {"f1": 0.5}})
+    # registered: the repository's study files committed and tagged (the code lives elsewhere in this test)
+    (root / "studies" / "confirmatory" / "PROTOCOL.md").write_text("# Protocol\n")
+    (root / ".gitignore").write_text("__pycache__/\n")
+    _git(root, "init", "-q")
+    _git(root, "add", ".")
+    _git(root, "commit", "-q", "-m", "protocol")
+    _git(root, "tag", confirm.TAG)
     yield root, d
     get_settings.cache_clear()
 
@@ -608,6 +679,10 @@ def test_one_fake_entry_freeze_run_analyse(study):
     assert all(not hyp(result, f"H{k}")["tested"] for k in range(2, 6))
     assert result["completion"]["recommended"]["counts"]["complete"] == 1
     assert result["cli"] == {"registered": "2.1.332 (Claude Code)", "seen": ["2.1.332 (Claude Code)"], "same": True}
+    assert result["deviations"] == [] and result["missing_entries"] == [] and result["reached"]["all"] == 1
+    assert not (root / confirm.DEVIATIONS_FILE).exists()
+    with pytest.raises(RuntimeError, match="generation has started"):
+        runner.freeze(root, inner=backend)
 
 
 def test_a_stopped_writer_leaves_no_draft_and_is_never_asked_again(study):
@@ -655,14 +730,173 @@ def test_the_cap_stops_the_run_cleanly_and_a_rerun_continues(study, monkeypatch)
 
 
 def test_the_run_refuses_changed_prompts_and_unfrozen_entries(study, monkeypatch):
+    from aiomim.confirm import guard
+
     root, d = study
-    with pytest.raises(RuntimeError, match="run freeze first|entries.json|No such file"):
+    with pytest.raises(RuntimeError, match="run freeze first"):
         runner.run(root, inner=FakeBackend())
     runner.freeze(root, inner=FakeBackend())
     rows = (root / confirm.PROMPT_HASHES_FILE).read_text().replace("\tsynthesize.DIRECT_SYSTEM\t", "\tX\t", 1)
     (root / confirm.PROMPT_HASHES_FILE).write_text(rows)
-    with pytest.raises(RuntimeError, match="prompts or schemas differ"):
+    with pytest.raises(guard.Refused, match="prompt_hashes.tsv"):           # the file differs from the tag
         runner.run(root, inner=FakeBackend())
+    with pytest.raises(RuntimeError, match="prompts or schemas differ"):    # a deviation does not excuse the prompts
+        runner.run(root, inner=FakeBackend(), deviation="testing")
+    # frozen_hashes.tsv is written after the tag: allowed, but it must match the frozen records
+    _git(root, "checkout", "--", confirm.PROMPT_HASHES_FILE)
+    (root / confirm.FROZEN_HASHES_FILE).write_text((root / confirm.FROZEN_HASHES_FILE).read_text() + "#\n")
+    with pytest.raises(RuntimeError, match="does not match"):
+        runner.run(root, inner=FakeBackend())
+
+
+def test_the_run_is_refused_without_the_tag_or_with_a_changed_tree_unless_a_deviation_is_logged(study):
+    from aiomim.confirm import guard
+
+    root, d = study
+    backend = FakeBackend()
+    runner.freeze(root, inner=backend)
+    (root / "src" / "aiomim").mkdir(parents=True)
+    (root / "src" / "aiomim" / "transport_fix.py").write_text("RETRY = 3\n")       # an untracked .py under src/aiomim
+    with pytest.raises(guard.Refused, match="transport_fix.py"):
+        runner.run(root, inner=backend)
+    assert not (d / "entry.direct.json").exists() and not (root / confirm.DEVIATIONS_FILE).exists()
+    out = runner.run(root, inner=backend, deviation="a transport fix", command="python -m aiomim.confirm run")
+    assert out["stopped"] is None and (d / "eval.closedbook.json").exists()
+    log = (root / confirm.DEVIATIONS_FILE).read_text()
+    assert "## Deviation 1: run started with --deviation (" in log and "Reason: a transport fix" in log
+    assert "git diff --stat confirmatory-protocol-v1 -- src/aiomim studies/confirmatory" in log
+    assert "src/aiomim/transport_fix.py" in log
+    result = analysis.report(root)
+    assert [x["heading"].split(" (")[0] for x in result["deviations"]] == ["Deviation 1: run started with --deviation"]
+    md = (root / confirm.RESULTS_DIR / "confirmatory.md").read_text()
+    assert "## Deviations" in md and "Deviation 1: run started with --deviation" in md
+    _git(root, "tag", "-d", confirm.TAG)
+    with pytest.raises(guard.Refused, match="tag confirmatory-protocol-v1 is missing"):
+        runner.run(root, inner=backend, deviation="no tag")
+
+
+def test_a_step_that_fails_in_two_runs_counts_as_not_run(study, monkeypatch):
+    root, d = study
+    backend = FakeBackend()
+    runner.freeze(root, inner=backend)
+    real, tries = runner.score, []
+
+    def flaky(e, arm, inner=None):
+        if arm == "agent":
+            tries.append(arm)
+            raise ValueError("a transient scoring error")
+        return real(e, arm, inner)
+
+    monkeypatch.setattr(runner, "score", flaky)
+    runner.run(root, inner=backend)
+    failed = json.loads((d / "failed.agent.json").read_text())
+    assert failed["attempts"] == {"score": 1} and not failed["final"] and len(tries) == 1
+    assert runner.status(root)["arms"]["agent"] == {"failed once": 1}
+    assert runner.arm_record(d, "agent")["status"] == "failed"
+    with pytest.raises(RuntimeError, match="no interim analysis"):           # not final yet: the run is unfinished
+        analysis.report(root)
+    out = runner.run(root, inner=backend)                                     # the rerun fails again: final
+    assert out["results"]["600000"]["agent"] == "not run (failed in two runs)"
+    failed = json.loads((d / "failed.agent.json").read_text())
+    assert failed["attempts"] == {"score": 2} and failed["final"] and len(tries) == 2
+    assert "## Deviation 1: a step failed in two runs" in (root / confirm.DEVIATIONS_FILE).read_text()
+    runner.run(root, inner=backend)                                           # a final failure is not tried again
+    assert len(tries) == 2
+    assert runner.arm_record(d, "agent")["status"] == "not_run_final"
+    result = analysis.report(root)                                            # finished: every step is final
+    assert result["completion"]["agent"]["not_run_after_two_failures"] == ["600000"]
+    assert hyp(result, "H1")["left_out"]["arm_not_run_after_two_failures"] == ["600000"]
+    assert hyp(result, "H1")["n_entry_set"] == 0 and len(result["deviations"]) == 1
+
+
+def test_a_freeze_failure_leaves_the_entry_missing_and_freezing_ends_when_the_run_starts(study):
+    from aiomim.facts import SPLIT_SYSTEM
+
+    class Broken(FakeBackend):
+        def complete(self, **kw):
+            if kw["system"] == SPLIT_SYSTEM:
+                raise ValueError("the split service failed")
+            return super().complete(**kw)
+
+    root, d = study
+    out = runner.freeze(root, inner=Broken())
+    assert out["not_frozen"] == ["600000"] and "could not be split" in out["failed"]["600000"]
+    assert json.loads((d / "failed.freeze.json").read_text())["attempts"] == 1
+    assert "Not frozen (missing, not replaced; section 7): 600000." in (root / confirm.FROZEN_HASHES_FILE).read_text()
+    # an error may be rerun before the run starts: a second freeze succeeds and rewrites frozen_hashes.tsv
+    out = runner.freeze(root, inner=FakeBackend())
+    assert out["not_frozen"] == [] and not (d / "failed.freeze.json").exists()
+    assert "Not frozen (missing, not replaced; section 7): none." in (root / confirm.FROZEN_HASHES_FILE).read_text()
+
+
+def test_an_entry_still_not_frozen_when_the_run_starts_is_missing(study):
+    from aiomim.facts import SPLIT_SYSTEM
+
+    class Broken(FakeBackend):
+        def complete(self, **kw):
+            if kw["system"] == SPLIT_SYSTEM:
+                raise ValueError("the split service failed")
+            return super().complete(**kw)
+
+    root, d = study
+    runner.freeze(root, inner=Broken())
+    out = runner.run(root, inner=FakeBackend())
+    assert out["missing"] == ["600000"] and out["entries"] == [] and not (d / "entry.direct.json").exists()
+    log = (root / confirm.DEVIATIONS_FILE).read_text()
+    assert "## Deviation 1: drawn entries missing" in log and "- 600000: RuntimeError" in log
+    runner.run(root, inner=FakeBackend())
+    assert (root / confirm.DEVIATIONS_FILE).read_text().count("## Deviation") == 1    # logged once
+    with pytest.raises(RuntimeError, match="generation has started"):          # not replaced, not refrozen
+        runner.freeze(root, inner=FakeBackend())
+    result = analysis.report(root)
+    assert result["missing_entries"] == ["600000"] and result["subsets"]["all"] == 0
+
+
+def test_the_recommended_arms_stopped_check_is_recorded_as_a_dropped_paper(study):
+    from aiomim.auditstress import COMPLETE_SYSTEM
+
+    root, d = study
+    backend = FakeBackend(stop=lambda system, prompt: system == COMPLETE_SYSTEM and "PMID 222" in prompt)
+    runner.freeze(root, inner=backend)
+    runner.run(root, inner=backend)
+    meta = json.loads((d / "entry.recommended.json").read_text())["meta"]
+    assert meta["recommended"]["papers_failed"] == ["222"] and "stopped" in meta["recommended"]["failures"]["222"]
+    rec_ = runner.arm_record(d, "recommended")
+    assert rec_["status"] == "incomplete" and rec_["dropped"] == ["222"]
+    result = analysis.report(root)
+    pl = hyp(result, "H2")["sensitivity"]["paper_level"]
+    assert pl["exclusions"]["papers_excluded"] == 1 and pl["exclusions"]["facts_excluded"] == 3   # paragraph about 222
+    assert result["completion"]["recommended"]["incomplete"] == {"600000": ["222"]}
+
+
+def test_fill_protocol_writes_section_11_and_is_refused_after_the_tag(tmp_path):
+    from aiomim.confirm import guard, register
+
+    root = tmp_path / "repo"
+    (root / "evalsets").mkdir(parents=True)
+    (root / "evalsets" / "a.tsv").write_text("mim\tstratum\n612345\tx\n")
+    (root / "evalsets" / "largeft8.tsv").write_text("#   155600 119 54 33 998176 yes yes\nmim\n155600\n")
+    (root / "studies" / "confirmatory").mkdir(parents=True)
+    protocol = Path(__file__).resolve().parents[1] / confirm.PROTOCOL_FILE
+    (root / confirm.PROTOCOL_FILE).write_text(protocol.read_text())
+    _git(root, "init", "-q")
+    _git(root, "add", ".")
+    _git(root, "commit", "-q", "-m", "draft")
+    r = register.fill(root, version="9.9.9 (Claude Code)")
+    text = (root / confirm.PROTOCOL_FILE).read_text()
+    sha = hashlib.sha256((root / confirm.EXCLUDED_FILE).read_bytes()).hexdigest()
+    assert f"| SHA-256 of `excluded_mims.txt` | `{sha}` (2 MIM numbers) |" in text
+    assert "| Claude Code CLI version | `9.9.9 (Claude Code)` |" in text
+    assert (f"| SHA-256 of every system prompt and JSON schema the arms use | `{confirm.PROMPT_HASHES_FILE}` "
+            f"({r['prompt_hashes']['rows']} rows) |") in text
+    assert draw.registered_exclusion_hash(text) == sha
+    assert register.fill(root, version="9.9.9 (Claude Code)")["values"] == r["values"]   # idempotent
+    assert (root / confirm.PROTOCOL_FILE).read_text() == text
+    _git(root, "add", ".")
+    _git(root, "commit", "-q", "-m", "filled")
+    _git(root, "tag", confirm.TAG)
+    with pytest.raises(guard.Refused, match="exists"):
+        register.fill(root, version="9.9.9 (Claude Code)")
 
 
 def test_run_order_is_the_seeded_shuffle_of_the_sorted_entries():

@@ -586,9 +586,14 @@ def frozen_hashes_text(run_dir: Path, mims: list[str], evalset_sha: str) -> str:
     return "\n".join(lines) + "\n"
 
 
+RUN_STARTED = "run_started.json"
+
+
 def generation_started(run_dir: Path, mims: Iterable[str]) -> list[str]:
-    """Entries with a draft (or the record of a stopped writer) of any arm."""
-    return [m for m in mims if any((run_dir / m).glob("entry.*.json"))]
+    """Entries with a draft (or the record of a stopped writer) of any arm; ["(run started)"] once `run` has passed
+    its checks, even before a draft exists."""
+    drafted = [m for m in mims if any((run_dir / m).glob("entry.*.json"))]
+    return drafted or (["(run started)"] if (run_dir / RUN_STARTED).exists() else [])
 
 
 def freeze(root: Path, mims: list[str] | None = None, jobs: int = 1, inner=None) -> dict[str, Any]:
@@ -605,8 +610,8 @@ def freeze(root: Path, mims: list[str] | None = None, jobs: int = 1, inner=None)
     every = record["entries"]
     started_on = generation_started(run_dir, every)
     if started_on:
-        raise RuntimeError(f"generation has started ({len(started_on)} entries have drafts): the reference is fixed "
-                           "and no entry is frozen after the first draft")
+        raise RuntimeError(f"generation has started ({', '.join(started_on[:5])}): the reference is fixed and no "
+                           "entry is frozen once the run has started")
     _note_settings(root, run_dir, "freeze")
     todo = [m for m in every if not mims or m in mims]
     out: dict[str, Any] = {"done": {}, "failed": {}, "stopped": None}
@@ -924,6 +929,8 @@ def run(root: Path, mims: list[str] | None = None, jobs: int = 1, limit: int | N
     unknown = sorted(set(mims or []) - set(every))
     if unknown:
         raise ValueError(f"not among the study's entries: {unknown}")
+    if not (run_dir / RUN_STARTED).exists():
+        _write(run_dir / RUN_STARTED, {"time": time.strftime("%Y-%m-%dT%H:%M:%S"), "deviation": deviation})
     missing = _log_missing(root, run_dir, every)
     order = [m for m in run_order(every) if m not in set(missing)]
     todo = [m for m in order if not mims or m in mims]
