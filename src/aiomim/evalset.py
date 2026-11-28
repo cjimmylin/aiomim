@@ -97,18 +97,25 @@ def candidates() -> list[str]:
 def sample(
     n: int = 100, seed: int = 13, min_refs: int = 2, max_refs: int = 12, min_hpo: int = 5,
     min_paragraphs: int = 1, include: tuple[str, ...] = (), prefilter: bool = False,
-    fill_short: bool = False,
+    fill_short: bool = False, exclude: tuple[str, ...] | frozenset[str] | set[str] = (),
 ) -> Iterator[dict[str, Any]]:
     """Yield `n` qualifying entries, spread evenly over the strata, as coverage rows.
 
     With `fill_short`, quota a stratum could not fill is handed, one entry at a
     time and in stratum order, to the strata that still have qualifying entries.
+
+    `exclude` removes MIM numbers from the candidate pool before the strata are
+    shuffled: the draw is over `candidates()` minus `exclude`. Empty (the default),
+    the pool, the shuffle and so every earlier draw are unchanged.
     """
     from .gold import build_gold
 
     rng = random.Random(seed)
+    excluded = {str(m) for m in exclude}
     pool: dict[str, list[str]] = {label: [] for label, _ in STRATA}
     for mim in candidates():
+        if mim in excluded:
+            continue
         if stratum_of(mim) in pool:
             pool[stratum_of(mim)].append(mim)
     for mims in pool.values():

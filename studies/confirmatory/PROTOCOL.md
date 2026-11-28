@@ -16,19 +16,30 @@ On entries never used to develop or evaluate anything in this project, do these 
 ## 2. Entries
 
 - **Pool.** OMIM phenotype entries returned by `aiomim.evalset.candidates()` (an entry with a gene link and HPO
-  annotations). Excluded: every MIM number in any file under `evalsets/` or with a folder under `runs/` at the
-  registered commit. The exclusion list is written to `studies/confirmatory/excluded_mims.txt` (sorted, one per line)
-  and its SHA-256 recorded in section 11 before registration.
+  annotations).
+- **Excluded**, when the list is written (`python -m aiomim.confirm exclusions`) just before registration:
+  - every MIM number in a data row of a file under `evalsets/` (header and comment lines skipped);
+  - the round-2 shortlist in the header of `evalsets/largeft8.tsv`;
+  - every folder named by a MIM number at any depth under `runs/`.
+
+  This study's own files (`evalsets/confirmatory*`, `runs/confirmatory*`) are not scanned. The list is
+  `studies/confirmatory/excluded_mims.txt` (sorted, one per line), and its SHA-256 is recorded in section 11.
 - **Eligibility** (as for the main set, `aiomim.evalset.qualifies`):
   - phenotype entry;
   - causal gene recorded;
   - 2–12 cited references;
   - at least 5 HPO phenotype annotations;
   - at least one curator paragraph about a cited paper.
-- **Draw.** `aiomim.evalset.sample(n=100, seed=20261127, min_refs=2, max_refs=12, min_hpo=5, min_paragraphs=1)` over
-  the pool minus the exclusion list. It gives 20 entries per creation-era band, each band's candidates walked in a
-  seeded random order. Entries that fail to build are skipped by the sampler and logged. No other selection.
-- **Subsets** (defined by the entry's papers as resolved by the project's open-access rules, before any draft):
+- **Draw.** `aiomim.evalset.sample(n=100, seed=20261127, min_refs=2, max_refs=12, min_hpo=5, min_paragraphs=1,
+  exclude=<the list>)`:
+  - the excluded numbers are removed from the candidates before each band is shuffled;
+  - it takes 20 entries per creation-era band, walking each band's candidates in a seeded random order;
+  - entries whose OMIM record cannot be built during the draw are skipped by the sampler and logged.
+
+  There is no other selection, and after the draw no entry is replaced.
+- **Subsets.** Defined by the entry's papers as resolved by the project's open-access rules, before any draft. A
+  curator paragraph about several papers is classed by its least readable paper wherever paragraphs are split by
+  access (section 8).
   - *Full-text entries*: at least one cited paper readable in full.
   - *Hidden-text entries*: at least one paper readable in full that an in-scope curator paragraph is about.
 
@@ -50,11 +61,17 @@ On entries never used to develop or evaluate anything in this project, do these 
 | `cohort_matched` | Case table first, matched: as above, and the writer also chooses the inheritance | all entries |
 | `closedbook` | Memory only (control) | all entries |
 | `recommended` | Checklist draft with completeness pass; a stopped revision keeps the checklist draft | full-text entries |
-| `hidden` | Direct reading with every full-text paper given as its abstract only (as `aiomim.secondhand`'s abstract arm) | hidden-text entries |
+| `hidden` | Direct reading with every full-text paper given as its abstract only (as `aiomim.secondhand`'s abstract arm); audited against the text it was given | hidden-text entries |
 
 No arm has a repair round. Every draft gets the claim-level audit, without repair, for the secondary fidelity
 measure. Arms run in this order within an entry: direct, hidden, recommended, agent, kg_matched, cohort_matched,
-closedbook. Entries are run in a random order (seed 20261127), so a stop at the call cap does not fall on one band.
+closedbook. Entries are run in one random order for the whole run, `random.Random(20261127).shuffle(sorted(entries,
+key=int))`, so a stop at the call cap does not fall on one band. With `--jobs N`, N entries run at a time in that
+order.
+
+Scoring also makes the calls the main pipeline makes and the analysis does not use: up to one allelic-variant judge
+call per draft, and the writers' synopsis-normalisation calls. They are listed in `prompt_hashes.tsv` and count
+towards the cap.
 
 ## 5. Reference and scoring, fixed before any draft
 
@@ -74,8 +91,9 @@ The SHA-256 of each entry's stored fact lists and judgements (not their wording)
 ## 6. Hypotheses and tests (fixed-sequence)
 
 All differences are arm minus direct reading, in percentage points, paired by entry.
-- Intervals are 95% (or 90% for equivalence) percentile bootstrap intervals over entries: 10,000 resamples,
-  `random.Random(7)`, as in `aiomim.compare`.
+- **Intervals.** Each comparison reports 90% and 95% percentile bootstrap intervals over entries, from one set of
+  10,000 resamples (a fresh `random.Random(7)` per comparison). Every decision uses the two-sided 90% interval. With
+  fewer than 5 pairs no interval is computed and the null is not rejected.
 - The hypotheses are tested in this order at α = 0.05 each. A hypothesis is tested only if every earlier one was
   rejected; the first failure ends confirmatory testing, and the rest are reported as estimates.
 
@@ -88,9 +106,10 @@ All differences are arm minus direct reading, in percentage points, paired by en
 | H5 | `cohort_matched` minus direct within (−2, +2) | as H3 | as H3 |
 
 - **The margin Δ = 2 points is fixed.** Δ = 1.5 and Δ = 3 are reported as estimates only.
-- **Robustness condition.** Each rejected null is recomputed with a missing draft scored 0, over every entry of the
-  hypothesis's set. If the decision holds, the result is reported as "confirmed". If not, it is "confirmed on
-  completed entries only".
+- **Robustness condition.** Each rejected null is recomputed over every entry of the hypothesis's set. Where one arm
+  wrote a draft and the other's writer was stopped, the missing draft scores 0. An entry neither arm drafted is left
+  out. If the decision holds, the result is reported as "confirmed"; if not, as "confirmed on completed entries
+  only".
 - **Reported beside every test:** the t-based interval, better / worse / tied, and the exact sign test.
 
 ## 7. Completion and missing data
@@ -99,22 +118,28 @@ All differences are arm minus direct reading, in percentage points, paired by en
 - A stopped per-paper extraction call drops that paper. The draft is kept and marked incomplete; it enters the
   comparison as scored.
 - A stopped writer leaves no draft.
-- The `recommended` arm keeps the checklist draft when its revision is stopped (its specified behaviour).
+- The `recommended` arm keeps the checklist draft when its revision is stopped (its specified behaviour). A stopped
+  completeness check on one paper leaves that paper unrevised. The draft is marked incomplete, and under the
+  paper-level rule that paper counts as dropped.
+- A step that fails with an error (not a stop) is rerun. If it still fails, that is a deviation, and the arm counts as
+  not run for that entry.
 - **Sensitivity analyses, reported for every hypothesis:**
   - a missing draft counted as zero;
   - only entries complete for every arm of section 4 that runs on them;
   - the paper-level rule: facts about papers either arm dropped are excluded from both.
-- An entry whose reference cannot be built is replaced by the sampler before any draft (logged). After the first draft
-  no entry is replaced.
+- A drawn entry whose reference or fact lists cannot be built after the draw is a deviation; the entry is missing and
+  is not replaced.
 
 ## 8. Secondary measures (estimates only, no claims)
 
-- **Fidelity.** Share of checkable claims judged supported by the cited paper (mean over entries), each arm minus
-  direct reading, against a non-inferiority margin of −1 point (lower bound of the 90% interval > −1). Reported, not
-  tested in the sequence.
+- **Fidelity.** Supported / (supported + partly supported + unsupported + contradicted) claims per entry. Claims the
+  audit could not check are excluded, and entries with no checkable claim are left out. It is the mean over entries,
+  each arm minus direct reading, against a non-inferiority margin of −1 point (lower bound of the 90% interval > −1).
+  Reported, not tested in the sequence.
 - **Draft length** (characters and audited claims) beside every coverage difference.
 - **Coverage restricted:**
-  - on facts the supplied text states and does not state;
+  - on facts the supplied text states and does not state (for the hidden arm, the judgements on the normally supplied
+    text);
   - on full-text and abstract-only papers.
 - **Memory-only control** by creation-era band.
 - **Completion and stops** per arm, with the entries and papers affected.
@@ -129,10 +154,13 @@ All differences are arm minus direct reading, in percentage points, paired by en
   - TOST at α = 0.05: 80% power if the true difference is within about ±0.7 points; about 60% at ±1 point.
   - H2: power about 85% for a true +1.5 points.
   - H1: power near 1 for any effect above 30 points.
-- **Call cap.** 12,000 new model calls for generation, audit and scoring, counted by a ledger.
+- **Call cap.** 12,000 new model calls, counted by one ledger from the first fact-list split on: freezing,
+  generation, audit and scoring.
   - At the cap the run stops.
-  - Hypotheses whose data are complete are tested.
-  - The others are reported as not tested.
+  - Each hypothesis is then tested on the entries for which every arm of section 4 that runs on them has a final
+    result (a draft or a recorded stop).
+  - Entries not reached are reported as not reached. Because entries run in a random order, the reached entries are a
+    random subset of the draw.
   - The cap is not raised after the first draft.
 - **No interim analysis.** Between the first draft and the end of the run, only completion counts and the ledger are
   read.
@@ -144,7 +172,9 @@ All differences are arm minus direct reading, in percentage points, paired by en
 2. **Prepare the entries.** Draw the entries, build their references, freeze the fact lists and "stated" judgements,
    and commit the entry list and `frozen_hashes.tsv`.
 3. **Run.** Generate, audit (no repair) and score.
-4. **Analyse.** Run `python -m aiomim.confirm analyse` unchanged. Write `results/confirmatory/confirmatory.md`, `.json`
+4. **Analyse.** Run `python -m aiomim.confirm analyse` unchanged. The draw and the run refuse to start if any file under
+   `src/aiomim/` or `studies/confirmatory/` differs from the tag. A change needed during the run, such as a transport
+   fix, is made only as a recorded deviation (`--deviation "<reason>"`), with its `git diff --stat` logged. Write `results/confirmatory/confirmatory.md`, `.json`
    and `deviations.md`.
 
 ## 11. Fixed artefacts (filled in at registration)
