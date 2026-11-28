@@ -8,9 +8,9 @@
 * an untracked file that git does not ignore (`git ls-files --others --exclude-standard`), and any untracked `.py`
   file under `src/aiomim/` even where an ignore rule covers it; `__pycache__` never counts.
 
-The files the draw and freeze write after the tag (`evalsets/confirmatory100.tsv`,
-`studies/confirmatory/frozen_hashes.tsv`) are allowed to differ; the run checks the latter against the frozen
-records. `check` refuses on any other difference, or when the tag is missing.
+The one file under them written after the tag, `studies/confirmatory/frozen_hashes.tsv` (by freeze), is allowed to
+differ; the run requires it committed (`check_committed`) and checks it against the frozen records. `check` refuses on
+any other difference, or when the tag is missing. The draw, the freeze and the run use it.
 
 Deviations (`results/confirmatory/deviations.md`) are appended as `## Deviation <n>: <kind> (<time>)` sections; the
 analysis lists every level-2 section of the file, these and any written by hand.
@@ -74,6 +74,20 @@ def check(root: Path, tag: str = TAG) -> dict[str, Any]:
         raise Refused(f"the working tree differs from {tag} under {', '.join(GUARDED)}: {', '.join(d['differ'][:20])}"
                       + (f" and {len(d['differ']) - 20} more" if len(d["differ"]) > 20 else ""))
     return d
+
+
+def check_committed(root: Path, path: str) -> str:
+    """`path` committed: present at HEAD, the working copy equal to it, nothing staged. Returns HEAD's commit."""
+    root = Path(root)
+    head = _git(root, "rev-parse", "-q", "--verify", "HEAD^{commit}").stdout.strip()
+    if not head:
+        raise Refused(f"no commit at HEAD: {path} must be committed")
+    if _git(root, "cat-file", "-e", f"HEAD:{path}").returncode != 0:
+        raise Refused(f"{path} is not committed: commit it before the run (section 10)")
+    if _git(root, "diff", "--quiet", "HEAD", "--", path).returncode != 0 \
+            or _git(root, "diff", "--quiet", "--cached", "--", path).returncode != 0:
+        raise Refused(f"{path} has uncommitted changes: it must equal the version at HEAD")
+    return head
 
 
 def diff_stat(root: Path, tag: str = TAG) -> str:

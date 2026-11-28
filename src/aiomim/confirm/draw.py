@@ -10,8 +10,8 @@ The guard (`guard.check`, also used by `runner.run`) refuses the draw when
 
 * the tag `confirmatory-protocol-v1` is missing;
 * any file under `src/aiomim/` or `studies/confirmatory/` differs from the tag's tree (a tracked file changed, added
-  or deleted; an untracked file; `__pycache__` aside), other than the files written after the tag
-  (`evalsets/confirmatory100.tsv`, `studies/confirmatory/frozen_hashes.tsv`);
+  or deleted; an untracked file; `__pycache__` aside), other than `studies/confirmatory/frozen_hashes.tsv`, which
+  freeze writes after the tag;
 * `PROTOCOL.md` does not record the SHA-256 of `excluded_mims.txt` in section 11, or records another one.
 
 The sampler is called unchanged; `evalset.qualifies` is wrapped for the call only to log the walk.

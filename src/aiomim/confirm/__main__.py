@@ -59,8 +59,13 @@ def main(argv: list[str] | None = None) -> int:
             return 2
         print(f"{len(r['selected'])} entries drawn; {r['walked_full_check']} checked; {r['seconds']} s")
     elif args.cmd == "freeze":
+        from .guard import Refused
         from .runner import freeze
-        r = freeze(root, mims, jobs=args.jobs)
+        try:
+            r = freeze(root, mims, jobs=args.jobs)
+        except Refused as exc:
+            print(f"freeze refused: {exc}", file=sys.stderr)
+            return 2
         print(json.dumps({k: v for k, v in r.items() if k != "done"}, indent=1))
         print(f"frozen: {len(r['done'])}; failed: {len(r['failed'])}; not frozen: {len(r['not_frozen'])}")
     elif args.cmd == "run":

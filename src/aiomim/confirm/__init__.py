@@ -4,10 +4,12 @@
     python -m aiomim.confirm hashes       studies/confirmatory/prompt_hashes.tsv: every system prompt and schema
     python -m aiomim.confirm draw         evalsets/confirmatory100.tsv (refused unless the registered tag matches)
     python -m aiomim.confirm freeze       references, frozen fact lists, "stated" judgements, subsets;
-                                          studies/confirmatory/frozen_hashes.tsv
+                                          studies/confirmatory/frozen_hashes.tsv (refused unless the tag matches;
+                                          only until the first run)
     python -m aiomim.confirm run          the seven arms of PROTOCOL section 4, audited without repair, scored
                                           (refused if src/aiomim/ or studies/confirmatory/ differs from the tag,
-                                          unless started with --deviation "<reason>", which is logged)
+                                          unless started with --deviation "<reason>", which is logged; refused
+                                          unless frozen_hashes.tsv is committed and matches the frozen records)
     python -m aiomim.confirm status       completion counts and the ledger (all that is read during the run)
     python -m aiomim.confirm analyse      PROTOCOL sections 6-8: results/confirmatory/confirmatory.{md,json}
     python -m aiomim.confirm fill-protocol  before the tag only: regenerate the exclusion list and the prompt hashes
@@ -54,10 +56,11 @@ EVALSET_FILE = "evalsets/confirmatory100.tsv"
 ROUND2_FILE = "evalsets/largeft8.tsv"       # its header holds the round-2 shortlist
 RESULTS_DIR = "results/confirmatory"
 DEVIATIONS_FILE = f"{RESULTS_DIR}/deviations.md"
-# The draw and the run refuse to start unless every file under these equals the tag (section 10) ...
+# The draw, the freeze and the run refuse to start unless every file under these equals the tag (section 10) ...
 GUARDED = (CODE_DIR, STUDY_DIR)
-# ... except the files the draw and freeze write after the tag.
-WRITTEN_AFTER_TAG = (EVALSET_FILE, FROZEN_HASHES_FILE)
+# ... except the one file under them that freeze writes after the tag. (The entry list the draw writes,
+# evalsets/confirmatory100.tsv, lies outside the guarded paths.)
+WRITTEN_AFTER_TAG = (FROZEN_HASHES_FILE,)
 RUN = "confirmatory"
 OWN_PREFIX = "confirmatory"                  # this study's own files are not scanned for exclusions
 

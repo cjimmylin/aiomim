@@ -19,9 +19,10 @@ run     The arms of section 4, in its order within an entry (direct, hidden, rec
           score     the frozen lists (a list missing from the store, or changed since `frozen.json`, is an error)
                     marked against the draft text citing each paper (`facts.eval_gold_text_frozen`), and the rest
                     of `directplus.score` (references, genes, inheritance, synopsis, variants, faithfulness).
-The guard (section 10). The run refuses to start when the tag is missing or a file under src/aiomim/ or
-studies/confirmatory/ differs from it (frozen_hashes.tsv aside), unless started with `--deviation "<reason>"`, which
-appends the reason, the time and the `git diff --stat` to results/confirmatory/deviations.md.
+The guard (section 10). The draw, the freeze and the run refuse to start when the tag is missing or a file under
+src/aiomim/ or studies/confirmatory/ differs from it (frozen_hashes.tsv aside). Only the run may start anyway, with
+`--deviation "<reason>"`, which appends the reason, the time and the `git diff --stat` to
+results/confirmatory/deviations.md. The run also requires frozen_hashes.tsv committed.
 Errors (section 7). A step that fails with an error (not a stop) is tried again by the next run; failed in two runs it
 is final, the arm counts as not run for the entry, and it is logged as a deviation.
 Stops (sections 3 and 7). A reply stopped by the safety filter is recorded and never retried, reworded or obtained
@@ -599,11 +600,15 @@ def generation_started(run_dir: Path, mims: Iterable[str]) -> list[str]:
 def freeze(root: Path, mims: list[str] | None = None, jobs: int = 1, inner=None) -> dict[str, Any]:
     """Build and freeze every drawn entry (or `mims`), then write frozen_hashes.tsv.
 
-    Only before the first draft: once any draft exists the reference is fixed and freeze refuses. An entry that
+    Refused (`guard.Refused`) when the tag is missing or a file under src/aiomim/ or studies/confirmatory/ other than
+    frozen_hashes.tsv differs from it. Only before the first run: once any draft exists the reference is fixed and freeze refuses. An entry that
     fails (an error; a stop is final and recorded in its lists) keeps `failed.freeze.json` and may be frozen by a
     later freeze; an entry still not frozen when generation starts is missing (a deviation, not replaced).
     """
+    from .guard import check as check_tree
+
     root = Path(root)
+    check_tree(root)              # the same guard as the draw and the run (section 10); no deviation is possible
     run_dir = run_dir_of()
     run_dir.mkdir(parents=True, exist_ok=True)
     record = write_entries(root, run_dir)
@@ -870,10 +875,14 @@ def run_entry(run_dir: Path, mim: str, inner=None, arms: Iterable[str] | None = 
 
 
 def check_frozen(root: Path, run_dir: Path, mims: list[str]) -> None:
-    """frozen_hashes.tsv (as written by freeze and committed) equal to what the entries' frozen records give."""
+    """frozen_hashes.tsv committed (equal to HEAD's, nothing staged or changed) and equal to what the entries' frozen
+    records give (section 10)."""
+    from .guard import check_committed
+
     path = Path(root) / FROZEN_HASHES_FILE
     if not path.exists():
         raise RuntimeError(f"{FROZEN_HASHES_FILE} is missing: run freeze first")
+    check_committed(root, FROZEN_HASHES_FILE)
     sha = _read(run_dir / "entries.json")["sha256"]
     if path.read_text(encoding="utf-8") != frozen_hashes_text(run_dir, mims, sha):
         raise RuntimeError(f"{FROZEN_HASHES_FILE} does not match the entries' frozen.json records")
@@ -904,8 +913,9 @@ def run(root: Path, mims: list[str] | None = None, jobs: int = 1, limit: int | N
 
     Refused (`guard.Refused`) when the tag is missing, or when a file under src/aiomim/ or studies/confirmatory/
     differs from it (other than frozen_hashes.tsv), unless `deviation` gives the reason: it is then logged with the
-    difference (`guard.run_deviation`) and the run starts. The prompt hashes, the settings and frozen_hashes.tsv are
-    checked in any case.
+    difference (`guard.run_deviation`) and the run starts. Checked in any case, whatever the deviation: the prompts
+    and schemas against prompt_hashes.tsv, the settings, and frozen_hashes.tsv (committed, and equal to the frozen
+    records).
     """
     from . import guard
     from .hashes import check as check_hashes
@@ -916,9 +926,7 @@ def run(root: Path, mims: list[str] | None = None, jobs: int = 1, limit: int | N
     if d["differ"] and not (deviation and deviation.strip()):
         raise guard.Refused(f"the working tree differs from {d['tag']} under {', '.join(d['guarded'])}: "
                             f"{', '.join(d['differ'][:20])}; start with --deviation \"<reason>\" to run anyway")
-    if deviation and deviation.strip():
-        guard.run_deviation(root, deviation, command or "python -m aiomim.confirm run --deviation ...")
-    _note_settings(root, run_dir, "run")
+    check_settings()
     differ = check_hashes(root)
     if differ:
         raise RuntimeError(f"the prompts or schemas differ from {PROMPT_HASHES_FILE}: {differ[:5]}")
@@ -929,6 +937,10 @@ def run(root: Path, mims: list[str] | None = None, jobs: int = 1, limit: int | N
     unknown = sorted(set(mims or []) - set(every))
     if unknown:
         raise ValueError(f"not among the study's entries: {unknown}")
+    _note_settings(root, run_dir, "run")
+    # every check passed: a declared deviation is logged now, as the run starts
+    if deviation and deviation.strip():
+        guard.run_deviation(root, deviation, command or "python -m aiomim.confirm run --deviation ...")
     if not (run_dir / RUN_STARTED).exists():
         _write(run_dir / RUN_STARTED, {"time": time.strftime("%Y-%m-%dT%H:%M:%S"), "deviation": deviation})
     missing = _log_missing(root, run_dir, every)

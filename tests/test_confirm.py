@@ -171,24 +171,35 @@ def test_a_lost_entry_changes_the_robustness_label():
     assert hyp(analysis.analyse(synthetic()), "H3")["robustness"]["label"] == "confirmed"
 
 
-def test_at_the_cap_each_hypothesis_is_tested_on_the_reached_entries():
+def test_each_comparison_uses_the_entries_where_both_of_its_arms_are_final():
     data = synthetic()
     # 600005 (hidden-text): the agent was not reached (cap); 600035 (not full text): the graph failed in two runs
     data["records"]["agent"]["600005"] = {"status": "not_run", "facts": [], "dropped": []}
     data["records"]["kg_matched"]["600035"] = {"status": "not_run_final", "facts": [], "dropped": []}
+    data["records"]["closedbook"]["600000"] = {"status": "failed", "facts": [], "dropped": []}   # failed once
     r = analysis.analyse(data)
-    h1, h2, h3 = hyp(r, "H1"), hyp(r, "H2"), hyp(r, "H3")
-    # every arm that runs on an entry must have a final result: 600005 leaves every set, 600035 the all-entry sets
-    assert (h1["n_entry_set"], h1["n_drawn_in_set"], h1["main"]["n"]) == (29, 30, 29)
-    assert h1["left_out"] == {"not_reached": ["600005"], "arm_not_run_after_two_failures": []}
-    assert h2["main"]["n"] == 29 and h2["result"] == "rejected"
-    assert h3["tested"] and h3["n_entry_set"] == 38 and h3["result"] == "rejected"
-    assert h3["left_out"] == {"not_reached": ["600005"], "arm_not_run_after_two_failures": ["600035"]}
-    assert hyp(r, "H4")["tested"] and hyp(r, "H4")["result"] == "not rejected"   # the sequence goes on to H4
-    assert r["reached"] == {"all": 38, "full_text": 29, "hidden_text": 29}
+    h1, h2, h3, h4, h5 = (hyp(r, f"H{k}") for k in range(1, 6))
+    # the agent's and the graph's gaps leave only the comparisons that use those arms
+    assert (h1["n_entry_set"], h1["n_drawn_in_set"], h1["main"]["n"]) == (30, 30, 30)
+    assert h1["left_out"] == {"not_reached": [], "arm_not_run_after_two_failures": []}
+    assert h2["main"]["n"] == 30 and h2["result"] == "rejected"
+    assert h3["tested"] and (h3["n_entry_set"], h3["main"]["n"]) == (39, 39) and h3["result"] == "rejected"
+    assert h3["left_out"] == {"not_reached": ["600005"], "arm_not_run_after_two_failures": []}
+    assert h4["tested"] and h4["n_entry_set"] == 39 and h4["result"] == "not rejected"   # the sequence reaches H4
+    assert h4["left_out"] == {"not_reached": [], "arm_not_run_after_two_failures": ["600035"]}
+    assert h5["n_entry_set"] == 40
+    # the secondary measures follow the same pairwise rule
+    sec = r["secondary"]
+    assert sec["fidelity"]["agent"]["n"] == 39 and sec["fidelity"]["recommended"]["n"] == 30
+    assert sec["fidelity"]["closedbook"]["n"] == 39 and sec["fidelity"]["closedbook"]["left_out"]["not_reached"] == [
+        "600000"]
+    assert sec["restricted"]["kg_matched-direct"]["stated"]["n"] == 39
+    assert sec["restricted"]["direct-hidden"]["fulltext"]["n"] == 30
+    assert sec["memory_by_era"]["classic (1xxxxx-5xxxxx)"]["closedbook_minus_direct"]["n"] == 19
+    assert r["every_arm_final"] == {"all": 37, "full_text": 28, "hidden_text": 28}
     assert r["completion"]["kg_matched"]["not_run_after_two_failures"] == ["600035"]
-    assert r["secondary"]["fidelity"]["agent"]["n"] == 38                         # secondary: the same entries
-    assert "Not reached: 1; with an arm not run after failing in two runs: 1" in analysis.markdown(analysis._rounded(r))
+    md = analysis.markdown(analysis._rounded(r))
+    assert "| H3 | 1 | 0 |" in md and "| H4 | 0 | 1 |" in md
 
 
 def test_fewer_than_five_pairs_give_no_interval_and_no_rejection():
@@ -622,10 +633,18 @@ def study(tmp_path, monkeypatch):
     get_settings.cache_clear()
 
 
+def freeze_and_commit(root: Path, inner=None) -> dict:
+    """freeze, then commit frozen_hashes.tsv, as section 10 requires before the run."""
+    out = runner.freeze(root, inner=inner)
+    _git(root, "add", confirm.FROZEN_HASHES_FILE)
+    _git(root, "commit", "-q", "--allow-empty", "-m", "frozen hashes")
+    return out
+
+
 def test_one_fake_entry_freeze_run_analyse(study):
     root, d = study
     backend = FakeBackend()
-    fr = runner.freeze(root, inner=backend)
+    fr = freeze_and_commit(root, inner=backend)
     assert fr["not_frozen"] == [] and not fr["failed"]
     frozen = json.loads((d / "frozen.json").read_text())
     assert frozen["subsets"]["full_text"] and frozen["subsets"]["hidden_text"]
@@ -679,7 +698,7 @@ def test_one_fake_entry_freeze_run_analyse(study):
     assert all(not hyp(result, f"H{k}")["tested"] for k in range(2, 6))
     assert result["completion"]["recommended"]["counts"]["complete"] == 1
     assert result["cli"] == {"registered": "2.1.332 (Claude Code)", "seen": ["2.1.332 (Claude Code)"], "same": True}
-    assert result["deviations"] == [] and result["missing_entries"] == [] and result["reached"]["all"] == 1
+    assert result["deviations"] == [] and result["missing_entries"] == [] and result["every_arm_final"]["all"] == 1
     assert not (root / confirm.DEVIATIONS_FILE).exists()
     with pytest.raises(RuntimeError, match="generation has started"):
         runner.freeze(root, inner=backend)
@@ -690,7 +709,7 @@ def test_a_stopped_writer_leaves_no_draft_and_is_never_asked_again(study):
 
     root, d = study
     backend = FakeBackend(stop=lambda system, prompt: system == CLOSEDBOOK_SYSTEM)
-    runner.freeze(root, inner=backend)
+    freeze_and_commit(root, inner=backend)
     runner.run(root, inner=backend)
     entry = json.loads((d / "entry.closedbook.json").read_text())
     assert "safety filter" in entry["meta"]["stopped"] and entry["meta"]["audit"] == "not run (no draft)"
@@ -707,7 +726,7 @@ def test_a_stopped_writer_leaves_no_draft_and_is_never_asked_again(study):
 def test_the_cap_stops_the_run_cleanly_and_a_rerun_continues(study, monkeypatch):
     root, d = study
     backend = FakeBackend()
-    runner.freeze(root, inner=backend)
+    freeze_and_commit(root, inner=backend)
     used = runner.Ledger(d.parent / runner.LEDGER).used()
     # direct reading: writer, synopsis normalisation, claim decomposition, one paper's audit; its scoring is cut
     monkeypatch.setattr(runner, "CALL_CAP", used + 4)
@@ -735,18 +754,48 @@ def test_the_run_refuses_changed_prompts_and_unfrozen_entries(study, monkeypatch
     root, d = study
     with pytest.raises(RuntimeError, match="run freeze first"):
         runner.run(root, inner=FakeBackend())
-    runner.freeze(root, inner=FakeBackend())
+    freeze_and_commit(root, inner=FakeBackend())
     rows = (root / confirm.PROMPT_HASHES_FILE).read_text().replace("\tsynthesize.DIRECT_SYSTEM\t", "\tX\t", 1)
     (root / confirm.PROMPT_HASHES_FILE).write_text(rows)
     with pytest.raises(guard.Refused, match="prompt_hashes.tsv"):           # the file differs from the tag
         runner.run(root, inner=FakeBackend())
     with pytest.raises(RuntimeError, match="prompts or schemas differ"):    # a deviation does not excuse the prompts
         runner.run(root, inner=FakeBackend(), deviation="testing")
-    # frozen_hashes.tsv is written after the tag: allowed, but it must match the frozen records
+    # frozen_hashes.tsv is written after the tag: allowed, but it must be committed and match the frozen records
     _git(root, "checkout", "--", confirm.PROMPT_HASHES_FILE)
-    (root / confirm.FROZEN_HASHES_FILE).write_text((root / confirm.FROZEN_HASHES_FILE).read_text() + "#\n")
-    with pytest.raises(RuntimeError, match="does not match"):
+    hashes_file = root / confirm.FROZEN_HASHES_FILE
+    good = hashes_file.read_text()
+    hashes_file.write_text(good + "#\n")
+    with pytest.raises(guard.Refused, match="uncommitted changes"):           # changed in the working tree
         runner.run(root, inner=FakeBackend())
+    _git(root, "add", confirm.FROZEN_HASHES_FILE)
+    with pytest.raises(guard.Refused, match="uncommitted changes"):           # staged, not committed
+        runner.run(root, inner=FakeBackend(), deviation="a deviation does not excuse it either")
+    _git(root, "commit", "-q", "-m", "tampered")
+    with pytest.raises(RuntimeError, match="does not match"):                  # committed, but not the records
+        runner.run(root, inner=FakeBackend())
+    assert not (root / confirm.DEVIATIONS_FILE).exists()                      # a refused run logs no deviation
+    hashes_file.write_text(good)
+    _git(root, "commit", "-q", "-am", "restored")
+    out = runner.run(root, inner=FakeBackend())
+    assert out["stopped"] is None and (d / "eval.closedbook.json").exists()
+
+
+def test_the_run_needs_frozen_hashes_committed_and_freeze_is_guarded(study):
+    from aiomim.confirm import guard
+
+    root, d = study
+    protocol = root / "studies" / "confirmatory" / "PROTOCOL.md"
+    protocol.write_text("# Protocol, edited after the tag\n")
+    with pytest.raises(guard.Refused, match="PROTOCOL.md"):                    # freeze: the same guard
+        runner.freeze(root, inner=FakeBackend())
+    assert not (d / "frozen.json").exists()
+    _git(root, "checkout", "--", "studies/confirmatory/PROTOCOL.md")
+    runner.freeze(root, inner=FakeBackend())                                   # frozen_hashes.tsv written, untracked
+    runner.freeze(root, inner=FakeBackend())                                   # its own file does not stop a refreeze
+    with pytest.raises(guard.Refused, match="is not committed"):
+        runner.run(root, inner=FakeBackend())
+    assert not (d / "entry.direct.json").exists()
 
 
 def test_the_run_is_refused_without_the_tag_or_with_a_changed_tree_unless_a_deviation_is_logged(study):
@@ -754,7 +803,7 @@ def test_the_run_is_refused_without_the_tag_or_with_a_changed_tree_unless_a_devi
 
     root, d = study
     backend = FakeBackend()
-    runner.freeze(root, inner=backend)
+    freeze_and_commit(root, inner=backend)
     (root / "src" / "aiomim").mkdir(parents=True)
     (root / "src" / "aiomim" / "transport_fix.py").write_text("RETRY = 3\n")       # an untracked .py under src/aiomim
     with pytest.raises(guard.Refused, match="transport_fix.py"):
@@ -778,7 +827,7 @@ def test_the_run_is_refused_without_the_tag_or_with_a_changed_tree_unless_a_devi
 def test_a_step_that_fails_in_two_runs_counts_as_not_run(study, monkeypatch):
     root, d = study
     backend = FakeBackend()
-    runner.freeze(root, inner=backend)
+    freeze_and_commit(root, inner=backend)
     real, tries = runner.score, []
 
     def flaky(e, arm, inner=None):
@@ -805,8 +854,11 @@ def test_a_step_that_fails_in_two_runs_counts_as_not_run(study, monkeypatch):
     assert runner.arm_record(d, "agent")["status"] == "not_run_final"
     result = analysis.report(root)                                            # finished: every step is final
     assert result["completion"]["agent"]["not_run_after_two_failures"] == ["600000"]
-    assert hyp(result, "H1")["left_out"]["arm_not_run_after_two_failures"] == ["600000"]
-    assert hyp(result, "H1")["n_entry_set"] == 0 and len(result["deviations"]) == 1
+    # the agent counts as not run: the entry leaves H3 (agent - direct) only
+    assert hyp(result, "H3")["left_out"]["arm_not_run_after_two_failures"] == ["600000"]
+    assert hyp(result, "H3")["n_entry_set"] == 0 and len(result["deviations"]) == 1
+    for k in (1, 2, 4, 5):
+        assert hyp(result, f"H{k}")["n_entry_set"] == 1 and hyp(result, f"H{k}")["main"]["n"] == 1
 
 
 def test_a_freeze_failure_leaves_the_entry_missing_and_freezing_ends_when_the_run_starts(study):
@@ -839,7 +891,7 @@ def test_an_entry_still_not_frozen_when_the_run_starts_is_missing(study):
             return super().complete(**kw)
 
     root, d = study
-    runner.freeze(root, inner=Broken())
+    freeze_and_commit(root, inner=Broken())
     out = runner.run(root, inner=FakeBackend())
     assert out["missing"] == ["600000"] and out["entries"] == [] and not (d / "entry.direct.json").exists()
     log = (root / confirm.DEVIATIONS_FILE).read_text()
@@ -857,7 +909,7 @@ def test_the_recommended_arms_stopped_check_is_recorded_as_a_dropped_paper(study
 
     root, d = study
     backend = FakeBackend(stop=lambda system, prompt: system == COMPLETE_SYSTEM and "PMID 222" in prompt)
-    runner.freeze(root, inner=backend)
+    freeze_and_commit(root, inner=backend)
     runner.run(root, inner=backend)
     meta = json.loads((d / "entry.recommended.json").read_text())["meta"]
     assert meta["recommended"]["papers_failed"] == ["222"] and "stopped" in meta["recommended"]["failures"]["222"]

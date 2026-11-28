@@ -1,7 +1,7 @@
 # Confirmatory study protocol (Study C)
 
-Status: **draft, not yet registered.** This file becomes the registered protocol when the commit holding it is tagged
-`confirmatory-protocol-v1` and pushed; the tag's timestamp is the registration. No OSF registration is made. Nothing below may change after that; later changes go to
+Status: **registered** by the git tag `confirmatory-protocol-v1` on the commit holding this file, pushed on
+28 November 2026; the tag's timestamp is the registration. No OSF registration is made. Nothing below may change after that; later changes go to
 `results/confirmatory/deviations.md`. No entry for this study has been drawn, built or run before registration.
 
 Design rationale: `docs/experiments-round3.md`, section C, and its "Decisions" section.
@@ -47,7 +47,7 @@ On entries never used to develop or evaluate anything in this project, do these 
 
 - Claude Opus 5.5 (`claude-opus-5-5`) through the Claude Code command line, every reply cached.
 - Effort per stage as in `aiomim.config.DEFAULT_EFFORT` at the registered commit (writers high; extraction medium,
-  except the matched arms below, which use the stage `extract_matched` at high).
+  except the matched arms below, which use the stages `extract_matched` / `cases_matched` at high).
 - No temperature or seed control is available.
 - A reply stopped by the model's safety filter is recorded and never retried, reworded or obtained another way.
 
@@ -90,7 +90,7 @@ The SHA-256 of each entry's stored fact lists and judgements (not their wording)
 
 ## 6. Hypotheses and tests (fixed-sequence)
 
-All differences are arm minus direct reading, in percentage points, paired by entry.
+All differences are in percentage points, paired by entry: arm minus direct reading, except H1 (direct reading minus hidden).
 - **Intervals.** Each comparison reports 90% and 95% percentile bootstrap intervals over entries, from one set of
   10,000 resamples (a fresh `random.Random(7)` per comparison). Every decision uses the two-sided 90% interval. With
   fewer than 5 pairs no interval is computed and the null is not rejected.
@@ -186,8 +186,8 @@ All differences are arm minus direct reading, in percentage points, paired by en
 - A change needed during the run, such as a transport fix, is made only as a recorded deviation (`--deviation
   "<reason>"`), with its `git diff --stat` logged.
 - `--deviation` never excuses a changed prompt or schema. Those are checked against `prompt_hashes.tsv`.
-- A Claude Code CLI version other than the registered one, and an analysis of an unfinished run, are logged as
-  deviations automatically. Write `results/confirmatory/confirmatory.md`, `.json`
+- A Claude Code CLI version other than the registered one (detected at freeze or run), and an analysis of an
+  unfinished run, are logged as deviations automatically. Write `results/confirmatory/confirmatory.md`, `.json`
    and `deviations.md`.
 
 ## 11. Fixed artefacts (filled in at registration)
@@ -203,5 +203,5 @@ All differences are arm minus direct reading, in percentage points, paired by en
 ## 12. Data handling
 
 - Curator-written wording and the fact lists are used for scoring and are not redistributed or committed.
-- Result files carry fact identifiers, statuses and counts.
+- Result files carry per-entry values, counts and entry numbers.
 - Generated drafts are machine-written, for expert review, and not clinical guidance.
