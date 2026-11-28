@@ -6,11 +6,16 @@
     python -m aiomim.confirm freeze       references, frozen fact lists, "stated" judgements, subsets;
                                           studies/confirmatory/frozen_hashes.tsv
     python -m aiomim.confirm run          the seven arms of PROTOCOL section 4, audited without repair, scored
+                                          (refused if src/aiomim/ or studies/confirmatory/ differs from the tag,
+                                          unless started with --deviation "<reason>", which is logged)
     python -m aiomim.confirm status       completion counts and the ledger (all that is read during the run)
     python -m aiomim.confirm analyse      PROTOCOL sections 6-8: results/confirmatory/confirmatory.{md,json}
+    python -m aiomim.confirm fill-protocol  before the tag only: regenerate the exclusion list and the prompt hashes
+                                          and write their values into PROTOCOL.md section 11
 
-Modules: `exclusions`, `hashes`, `draw` (with the registration guard), `runner` (freeze, run, status, collect) and
-`analysis` (the registered analysis: pure functions of the collected data, and the report).
+Modules: `exclusions`, `hashes`, `guard` (the working tree against the tag; the deviations log), `register`
+(fill-protocol), `draw`, `runner` (freeze, run, status, collect) and `analysis` (the registered analysis: pure
+functions of the collected data, and the report).
 
 Layout (runs/ is not tracked; OMIM-derived files stay there; results/ holds numbers only):
 
@@ -24,7 +29,10 @@ Layout (runs/ is not tracked; OMIM-derived files stay there; results/ holds numb
     runs/confirmatory/<mim>/frozen.json              their keys and hashes, and the entry's subsets
     runs/confirmatory/<mim>/entry.<arm>.json|.md     the audited draft (no repair), or the record of a stop
     runs/confirmatory/<mim>/eval.<arm>.json          its scores (fact ids and statuses, no wording)
-    runs/confirmatory/<mim>/failed.<arm>.json        why a step could not run (an error, not a stop)
+    runs/confirmatory/<mim>/failed.<arm>.json        why a step could not run (an error, not a stop), and in how
+                                                     many run invocations; final ("not run") after 2
+    runs/confirmatory/<mim>/failed.freeze.json       why the entry's reference or fact lists could not be built
+    results/confirmatory/deviations.md               every deviation, one "## Deviation n" section each
     runs/confirmatory/<mim>/usage.json               calls, cache hits, price and time per arm and step
 """
 
@@ -37,7 +45,7 @@ from __future__ import annotations
 TAG = "confirmatory-protocol-v1"
 STUDY_DIR = "studies/confirmatory"
 PACKAGE_DIR = "src/aiomim/confirm"
-GUARDED = (STUDY_DIR, PACKAGE_DIR)          # the draw refuses unless these equal the tag
+CODE_DIR = "src/aiomim"
 PROTOCOL_FILE = f"{STUDY_DIR}/PROTOCOL.md"
 EXCLUDED_FILE = f"{STUDY_DIR}/excluded_mims.txt"
 PROMPT_HASHES_FILE = f"{STUDY_DIR}/prompt_hashes.tsv"
@@ -45,6 +53,11 @@ FROZEN_HASHES_FILE = f"{STUDY_DIR}/frozen_hashes.tsv"
 EVALSET_FILE = "evalsets/confirmatory100.tsv"
 ROUND2_FILE = "evalsets/largeft8.tsv"       # its header holds the round-2 shortlist
 RESULTS_DIR = "results/confirmatory"
+DEVIATIONS_FILE = f"{RESULTS_DIR}/deviations.md"
+# The draw and the run refuse to start unless every file under these equals the tag (section 10) ...
+GUARDED = (CODE_DIR, STUDY_DIR)
+# ... except the files the draw and freeze write after the tag.
+WRITTEN_AFTER_TAG = (EVALSET_FILE, FROZEN_HASHES_FILE)
 RUN = "confirmatory"
 OWN_PREFIX = "confirmatory"                  # this study's own files are not scanned for exclusions
 

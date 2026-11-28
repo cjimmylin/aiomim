@@ -6,11 +6,12 @@
 over `evalset.candidates()`, written to `evalsets/confirmatory100.tsv` with the selection log in its header and the
 full record (the walk, every decision, the sampler's log) in `runs/confirmatory/draw.json`.
 
-The guard (`check_registered`) refuses the draw when
+The guard (`guard.check`, also used by `runner.run`) refuses the draw when
 
 * the tag `confirmatory-protocol-v1` is missing;
-* the working tree differs from the tag in `studies/confirmatory/` or `src/aiomim/confirm/` (a tracked file
-  changed, added or deleted, or an untracked file present);
+* any file under `src/aiomim/` or `studies/confirmatory/` differs from the tag's tree (a tracked file changed, added
+  or deleted; an untracked file; `__pycache__` aside), other than the files written after the tag
+  (`evalsets/confirmatory100.tsv`, `studies/confirmatory/frozen_hashes.tsv`);
 * `PROTOCOL.md` does not record the SHA-256 of `excluded_mims.txt` in section 11, or records another one.
 
 The sampler is called unchanged; `evalset.qualifies` is wrapped for the call only to log the walk.
@@ -22,13 +23,13 @@ import contextlib
 import json
 import logging
 import re
-import subprocess
 import time
 from pathlib import Path
 from typing import Any
 
-from . import (DRAW_N, DRAW_SEED, EVALSET_FILE, EXCLUDED_FILE, GUARDED, MAX_REFS, MIN_HPO, MIN_PARAGRAPHS,
-               MIN_REFS, PROTOCOL_FILE, RUN, TAG)
+from . import (DRAW_N, DRAW_SEED, EVALSET_FILE, EXCLUDED_FILE, MAX_REFS, MIN_HPO, MIN_PARAGRAPHS, MIN_REFS,
+               PROTOCOL_FILE, RUN, TAG)
+from .guard import Refused, check as check_tree
 
 log = logging.getLogger("aiomim.confirm.draw")
 
@@ -37,32 +38,12 @@ RULE = (f"evalset.sample(n={DRAW_N}, seed={DRAW_SEED}, min_refs={MIN_REFS}, max_
         f"min_paragraphs={MIN_PARAGRAPHS}, exclude=<{EXCLUDED_FILE}>)")
 
 
-class DrawRefused(RuntimeError):
-    """The registered protocol is not in place: no draw."""
+DrawRefused = Refused   # the draw's name for the guard's refusal
 
 
-def _git(root: Path, *args: str) -> subprocess.CompletedProcess:
-    return subprocess.run(["git", *args], cwd=root, capture_output=True, text=True, timeout=120)
-
-
-def check_registered(root: Path, tag: str = TAG, guarded: tuple[str, ...] = GUARDED) -> dict[str, Any]:
-    """The tag's commit, if the guarded paths of the working tree equal the tag; `DrawRefused` otherwise."""
-    root = Path(root)
-    try:
-        found = _git(root, "rev-parse", "-q", "--verify", f"refs/tags/{tag}^{{commit}}")
-    except (OSError, subprocess.SubprocessError) as exc:
-        raise DrawRefused(f"git is not usable here ({exc}); the tag {tag} cannot be checked") from exc
-    commit = found.stdout.strip()
-    if found.returncode != 0 or not commit:
-        raise DrawRefused(f"the tag {tag} is missing: register the protocol (commit and tag) before the draw")
-    changed = _git(root, "diff", "--name-only", commit, "--", *guarded)
-    if changed.returncode != 0:
-        raise DrawRefused(f"git diff against {tag} failed: {changed.stderr.strip()[:300]}")
-    untracked = _git(root, "ls-files", "--others", "--exclude-standard", "--", *guarded)
-    differ = sorted(set(changed.stdout.split()) | set(untracked.stdout.split()))
-    if differ:
-        raise DrawRefused(f"the working tree differs from {tag} in {', '.join(guarded)}: {', '.join(differ)}")
-    return {"tag": tag, "commit": commit, "guarded": list(guarded)}
+def check_registered(root: Path, tag: str = TAG) -> dict[str, Any]:
+    """The tag's commit, if no file under the guarded paths differs from the tag; `DrawRefused` otherwise."""
+    return check_tree(root, tag)
 
 
 def registered_exclusion_hash(protocol_text: str) -> str | None:

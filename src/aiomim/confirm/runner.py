@@ -8,7 +8,8 @@ freeze  For every drawn entry, before any draft (PROTOCOL.md, section 5): the re
         Study L's setup do); and the entry's subsets (section 2): full-text entry (a cited paper readable in full),
         hidden-text entry (a paper readable in full that an in-scope paragraph is about). `frozen.json` records the
         keys, counts and hashes and is never rewritten; `studies/confirmatory/frozen_hashes.tsv` carries the
-        per-entry SHA-256s (never the wording) once every entry is frozen.
+        per-entry SHA-256s (never the wording). Freeze runs only before the first draft; an entry it could not
+        freeze by then is missing, not replaced, and logged as a deviation when the run starts (section 7).
 run     The arms of section 4, in its order within an entry (direct, hidden, recommended, agent, kg_matched,
         cohort_matched, closedbook; `recommended` on full-text entries, `hidden` on hidden-text entries), the
         entries in the order `random.Random(20261127).shuffle(sorted by MIM number)`. Per arm:
@@ -18,6 +19,11 @@ run     The arms of section 4, in its order within an entry (direct, hidden, rec
           score     the frozen lists (a list missing from the store, or changed since `frozen.json`, is an error)
                     marked against the draft text citing each paper (`facts.eval_gold_text_frozen`), and the rest
                     of `directplus.score` (references, genes, inheritance, synopsis, variants, faithfulness).
+The guard (section 10). The run refuses to start when the tag is missing or a file under src/aiomim/ or
+studies/confirmatory/ differs from it (frozen_hashes.tsv aside), unless started with `--deviation "<reason>"`, which
+appends the reason, the time and the `git diff --stat` to results/confirmatory/deviations.md.
+Errors (section 7). A step that fails with an error (not a stop) is tried again by the next run; failed in two runs it
+is final, the arm counts as not run for the entry, and it is logged as a deviation.
 Stops (sections 3 and 7). A reply stopped by the safety filter is recorded and never retried, reworded or obtained
 another way (`llm.LLM` caches the stop; `StudyLLM` blocks the scorer's reworded retry). A stopped per-paper call drops
 its paper (the draft is incomplete); a stopped writer leaves no draft; `recommended` keeps its checklist draft when
@@ -51,7 +57,9 @@ log = logging.getLogger("aiomim.confirm")
 LEDGER = "ledger.json"
 STEPS = ("generate", "score")          # generate includes the audit (no repair)
 SETUP = "setup"
-FINAL = ("complete", "incomplete", "no_draft")
+FINAL = ("complete", "incomplete", "no_draft")      # a final result: a draft, or a recorded stop
+NOT_RUN_FINAL = "not_run_final"                     # a step that failed in MAX_ATTEMPTS runs: counts as not run
+MAX_ATTEMPTS = 2
 
 _lock = threading.Lock()
 
@@ -147,10 +155,16 @@ def _note_settings(root: Path, run_dir: Path, step: str) -> dict[str, Any]:
                 registered = read_hashes(root)[0].get("claude_cli_version")
             data = {"checked": checked, "call_cap": CALL_CAP, "registered_cli_version": registered,
                     "created": time.strftime("%Y-%m-%dT%H:%M:%S"), "cli_versions": []}
-        if not any(v["version"] == version for v in data["cli_versions"]):
+        new = not any(v["version"] == version for v in data["cli_versions"])
+        if new:
             data["cli_versions"].append({"version": version, "first_seen": time.strftime("%Y-%m-%dT%H:%M:%S"),
                                          "step": step})
         _write(path, data)
+    if new and data.get("registered_cli_version") and version != data["registered_cli_version"]:
+        from .guard import log_deviation
+        log_deviation(root, "Claude Code CLI version differs from the registered one",
+                      f"Registered (section 11, prompt_hashes.tsv): {data['registered_cli_version']}. "
+                      f"First seen at `{step}`: {version}.")
     return data
 
 
@@ -549,11 +563,15 @@ def frozen_rows(run_dir: Path, mims: list[str]) -> list[dict[str, Any]]:
 
 
 def frozen_hashes_text(run_dir: Path, mims: list[str], evalset_sha: str) -> str:
-    rows = frozen_rows(run_dir, mims)
+    """frozen_hashes.tsv: a row per frozen entry (in file order); the drawn entries not frozen named in the header."""
+    frozen = [m for m in mims if (run_dir / m / "frozen.json").exists()]
+    missing = [m for m in mims if m not in set(frozen)]
+    rows = frozen_rows(run_dir, frozen)
     header = [
         "Study C (studies/confirmatory/PROTOCOL.md, section 5): per-entry SHA-256 of the reference fixed before any "
         "draft. Written by `python -m aiomim.confirm freeze`; the wording stays in runs/ and data/ (not tracked).",
-        f"Entries: {len(rows)}, {EVALSET_FILE} (SHA-256 {evalset_sha}), in file order.",
+        f"Entries: {len(rows)} frozen of {len(mims)} drawn, {EVALSET_FILE} (SHA-256 {evalset_sha}), in file order.",
+        "Not frozen (missing, not replaced; section 7): " + (" ".join(missing) if missing else "none") + ".",
         "papers_sha256: [pmid, content level, characters] of each resolved paper; fact_lists_sha256: the stored fact "
         "list of each in-scope paragraph, in order (null where the split was stopped); availability_sha256: [paragraph "
         "key, source key, verdict rows] of each 'stated' judgement. Each is sha256(json.dumps(x, sort_keys=True, "
@@ -568,18 +586,28 @@ def frozen_hashes_text(run_dir: Path, mims: list[str], evalset_sha: str) -> str:
     return "\n".join(lines) + "\n"
 
 
+def generation_started(run_dir: Path, mims: Iterable[str]) -> list[str]:
+    """Entries with a draft (or the record of a stopped writer) of any arm."""
+    return [m for m in mims if any((run_dir / m).glob("entry.*.json"))]
+
+
 def freeze(root: Path, mims: list[str] | None = None, jobs: int = 1, inner=None) -> dict[str, Any]:
-    """Build and freeze every drawn entry (or `mims`); write frozen_hashes.tsv once every entry is frozen."""
+    """Build and freeze every drawn entry (or `mims`), then write frozen_hashes.tsv.
+
+    Only before the first draft: once any draft exists the reference is fixed and freeze refuses. An entry that
+    fails (an error; a stop is final and recorded in its lists) keeps `failed.freeze.json` and may be frozen by a
+    later freeze; an entry still not frozen when generation starts is missing (a deviation, not replaced).
+    """
     root = Path(root)
     run_dir = run_dir_of()
     run_dir.mkdir(parents=True, exist_ok=True)
     record = write_entries(root, run_dir)
-    _note_settings(root, run_dir, "freeze")
     every = record["entries"]
-    unfrozen_drafts = [m for m in every if any((run_dir / m).glob("entry.*.json"))
-                       and not (run_dir / m / "frozen.json").exists()]
-    if unfrozen_drafts:
-        raise RuntimeError(f"drafts exist for entries whose reference is not frozen: {unfrozen_drafts}")
+    started_on = generation_started(run_dir, every)
+    if started_on:
+        raise RuntimeError(f"generation has started ({len(started_on)} entries have drafts): the reference is fixed "
+                           "and no entry is frozen after the first draft")
+    _note_settings(root, run_dir, "freeze")
     todo = [m for m in every if not mims or m in mims]
     out: dict[str, Any] = {"done": {}, "failed": {}, "stopped": None}
 
@@ -595,8 +623,11 @@ def freeze(root: Path, mims: list[str] | None = None, jobs: int = 1, inner=None)
         futures = {pool.submit(one, m): m for m in todo}
         for f in as_completed(futures):
             mim = futures[f]
+            failed = run_dir / mim / "failed.freeze.json"
             try:
                 out["done"][mim] = f.result()
+                if failed.exists():
+                    failed.unlink()
                 _progress(run_dir, mim=mim, step="freeze", result=out["done"][mim])
             except LLMLimitReached as exc:
                 limit_hit = limit_hit or exc
@@ -607,17 +638,17 @@ def freeze(root: Path, mims: list[str] | None = None, jobs: int = 1, inner=None)
             except Exception as exc:  # noqa: BLE001 - one entry must not stop the others
                 log.exception("[%s] freeze failed", mim)
                 out["failed"][mim] = f"{type(exc).__name__}: {exc}"
+                prev = _read(failed) if failed.exists() else {}
+                _write(failed, {"step": "freeze", "error": out["failed"][mim][:1000],
+                                "attempts": int(prev.get("attempts", 0)) + 1,
+                                "traceback": traceback.format_exc()[-4000:], "time": time.strftime("%Y-%m-%dT%H:%M:%S")})
                 _progress(run_dir, mim=mim, step="freeze", error=out["failed"][mim][:400])
-    not_frozen = [m for m in every if not (run_dir / m / "frozen.json").exists()]
-    out["not_frozen"] = not_frozen
-    if not not_frozen:
-        text = frozen_hashes_text(run_dir, every, record["sha256"])
-        path = root / FROZEN_HASHES_FILE
-        if path.exists() and path.read_text(encoding="utf-8") != text:
-            raise RuntimeError(f"{FROZEN_HASHES_FILE} exists with other content; the frozen reference changed")
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text, encoding="utf-8")
-        out["frozen_hashes"] = {"path": FROZEN_HASHES_FILE, "sha256": hashlib.sha256(text.encode()).hexdigest()}
+    out["not_frozen"] = [m for m in every if not (run_dir / m / "frozen.json").exists()]
+    text = frozen_hashes_text(run_dir, every, record["sha256"])
+    path = root / FROZEN_HASHES_FILE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+    out["frozen_hashes"] = {"path": FROZEN_HASHES_FILE, "sha256": hashlib.sha256(text.encode()).hexdigest()}
     out["ledger"] = {k: v for k, v in Ledger(run_dir / LEDGER).read().items() if k != "by_cell"}
     if limit_hit is not None and not isinstance(limit_hit, CapReached):
         raise limit_hit
@@ -766,17 +797,34 @@ def score(e: Entry, arm: str, inner=None) -> None:
     e.save_usage(arm, "score", _usage(llm, started))
 
 
-def run_entry(run_dir: Path, mim: str, inner=None, arms: Iterable[str] | None = None) -> dict[str, str]:
-    """Every step of every arm of the entry not yet done, in the protocol's arm order. A failed step (an error, not a
-    stop) is recorded and the next arm runs; the cap and the usage limit stop the entry at once."""
+def run_entry(run_dir: Path, mim: str, inner=None, arms: Iterable[str] | None = None,
+              root: Path | None = None) -> dict[str, str]:
+    """Every step of every arm of the entry not yet done, in the protocol's arm order.
+
+    A step that fails with an error (not a stop) is recorded in `failed.<arm>.json` with the number of run
+    invocations it failed in, and the entry's next arm runs. It is tried again by the next run; after
+    `MAX_ATTEMPTS` (2) failed invocations it is final: the arm counts as not run for the entry (section 7), it is
+    logged as a deviation, and later runs skip it. The cap and the usage limit stop the entry at once.
+    """
+    from .guard import log_deviation
+
+    root = Path(root) if root is not None else Path.cwd()
     e = Entry(run_dir, mim)
     info = e.frozen()["subsets"]
     wanted = [a for a in arms_for(info) if arms is None or a in arms]
     done: dict[str, str] = {}
-    if any(not (e.dir / f"eval.{a}.json").exists() for a in wanted):
+
+    def final_failure(arm: str) -> bool:
+        path = e.dir / f"failed.{arm}.json"
+        return path.exists() and bool(_read(path).get("final"))
+
+    if any(not (e.dir / f"eval.{a}.json").exists() and not final_failure(a) for a in wanted):
         _ = e.papers   # read before any arm, so no arm's wall time includes it
     for arm in wanted:
         failed = e.dir / f"failed.{arm}.json"
+        if final_failure(arm):
+            done[arm] = "not run (failed in two runs)"
+            continue
         for step in STEPS:
             target = e.dir / (f"entry.{arm}.json" if step == "generate" else f"eval.{arm}.json")
             if target.exists():
@@ -791,11 +839,22 @@ def run_entry(run_dir: Path, mim: str, inner=None, arms: Iterable[str] | None = 
                 raise
             except Exception as exc:  # noqa: BLE001 - recorded per arm; the entry's other arms still run
                 log.exception("[%s] %s %s failed", mim, arm, step)
-                _write(failed, {"arm": arm, "step": step, "error": f"{type(exc).__name__}: {exc}",
+                prev = _read(failed) if failed.exists() else {}
+                attempts = dict(prev.get("attempts") or {})
+                attempts[step] = int(attempts.get(step, 0)) + 1
+                final = attempts[step] >= MAX_ATTEMPTS
+                error = f"{type(exc).__name__}: {exc}"
+                _write(failed, {"arm": arm, "step": step, "error": error, "attempts": attempts, "final": final,
                                 "traceback": traceback.format_exc()[-4000:],
                                 "time": time.strftime("%Y-%m-%dT%H:%M:%S")})
-                _progress(run_dir, mim=mim, arm=arm, step=step, error=f"{type(exc).__name__}: {exc}"[:400])
-                done[arm] = "failed"
+                _progress(run_dir, mim=mim, arm=arm, step=step, error=error[:400], attempt=attempts[step],
+                          final=final)
+                if final:
+                    log_deviation(root, "a step failed in two runs",
+                                  f"Entry {mim}, arm `{arm}`, step `{step}` failed with an error in {attempts[step]} "
+                                  f"run invocations; the arm counts as not run for this entry (section 7).\n\n"
+                                  f"Last error: {error[:500]}")
+                done[arm] = "not run (failed in two runs)" if final else "failed"
                 break
             if failed.exists():
                 failed.unlink()
@@ -806,25 +865,54 @@ def run_entry(run_dir: Path, mim: str, inner=None, arms: Iterable[str] | None = 
 
 
 def check_frozen(root: Path, run_dir: Path, mims: list[str]) -> None:
-    """Every entry frozen, and frozen_hashes.tsv (as committed) equal to what the frozen records give."""
-    not_frozen = [m for m in mims if not (run_dir / m / "frozen.json").exists()]
-    if not_frozen:
-        raise RuntimeError(f"run freeze first; not frozen: {not_frozen}")
+    """frozen_hashes.tsv (as written by freeze and committed) equal to what the entries' frozen records give."""
     path = Path(root) / FROZEN_HASHES_FILE
     if not path.exists():
-        raise RuntimeError(f"{FROZEN_HASHES_FILE} is missing: freeze writes it once every entry is frozen")
+        raise RuntimeError(f"{FROZEN_HASHES_FILE} is missing: run freeze first")
     sha = _read(run_dir / "entries.json")["sha256"]
     if path.read_text(encoding="utf-8") != frozen_hashes_text(run_dir, mims, sha):
         raise RuntimeError(f"{FROZEN_HASHES_FILE} does not match the entries' frozen.json records")
 
 
+def _log_missing(root: Path, run_dir: Path, every: list[str]) -> list[str]:
+    """Entries drawn but not frozen when generation starts: missing, not replaced; logged once as a deviation."""
+    from .guard import log_deviation
+
+    missing = [m for m in every if not (run_dir / m / "frozen.json").exists()]
+    marker = run_dir / "missing.json"
+    if missing and not marker.exists():
+        lines = []
+        for m in missing:
+            f = run_dir / m / "failed.freeze.json"
+            why = _read(f).get("error", "") if f.exists() else "freeze was not run for it"
+            lines.append(f"- {m}: {why[:300]}")
+        log_deviation(root, "drawn entries missing (reference or fact lists not built)",
+                      f"{len(missing)} of {len(every)} drawn entries were not frozen when generation started; they "
+                      "are missing and not replaced (section 7).\n\n" + "\n".join(lines))
+        _write(marker, {"missing": missing, "logged": time.strftime("%Y-%m-%dT%H:%M:%S")})
+    return missing
+
+
 def run(root: Path, mims: list[str] | None = None, jobs: int = 1, limit: int | None = None,
-        inner=None) -> dict[str, Any]:
-    """Run (or continue) the study, entries in the protocol's random order."""
+        inner=None, deviation: str | None = None, command: str | None = None) -> dict[str, Any]:
+    """Run (or continue) the study, entries in the protocol's random order.
+
+    Refused (`guard.Refused`) when the tag is missing, or when a file under src/aiomim/ or studies/confirmatory/
+    differs from it (other than frozen_hashes.tsv), unless `deviation` gives the reason: it is then logged with the
+    difference (`guard.run_deviation`) and the run starts. The prompt hashes, the settings and frozen_hashes.tsv are
+    checked in any case.
+    """
+    from . import guard
     from .hashes import check as check_hashes
 
     root = Path(root)
     run_dir = run_dir_of()
+    d = guard.differences(root)
+    if d["differ"] and not (deviation and deviation.strip()):
+        raise guard.Refused(f"the working tree differs from {d['tag']} under {', '.join(d['guarded'])}: "
+                            f"{', '.join(d['differ'][:20])}; start with --deviation \"<reason>\" to run anyway")
+    if deviation and deviation.strip():
+        guard.run_deviation(root, deviation, command or "python -m aiomim.confirm run --deviation ...")
     _note_settings(root, run_dir, "run")
     differ = check_hashes(root)
     if differ:
@@ -833,15 +921,16 @@ def run(root: Path, mims: list[str] | None = None, jobs: int = 1, limit: int | N
         raise RuntimeError("run freeze first: runs/confirmatory/entries.json is missing")
     every = entries_of(run_dir)
     check_frozen(root, run_dir, every)
-    order = run_order(every)
     unknown = sorted(set(mims or []) - set(every))
     if unknown:
         raise ValueError(f"not among the study's entries: {unknown}")
+    missing = _log_missing(root, run_dir, every)
+    order = [m for m in run_order(every) if m not in set(missing)]
     todo = [m for m in order if not mims or m in mims]
     if limit:
         todo = todo[:limit]
     ledger = Ledger(run_dir / LEDGER)
-    out: dict[str, Any] = {"entries": todo, "results": {}, "failures": {}, "stopped": None}
+    out: dict[str, Any] = {"entries": todo, "missing": missing, "results": {}, "failures": {}, "stopped": None}
     if ledger.used() >= ledger.cap:
         out["stopped"] = f"the cap of {ledger.cap} new calls was already reached"
         out["ledger"] = {k: v for k, v in ledger.read().items() if k != "by_cell"}
@@ -850,7 +939,7 @@ def run(root: Path, mims: list[str] | None = None, jobs: int = 1, limit: int | N
     get_hpo()
     limit_hit: LLMLimitReached | None = None
     with ThreadPoolExecutor(max_workers=max(1, jobs)) as pool:
-        futures = {pool.submit(run_entry, run_dir, m, inner): m for m in todo}
+        futures = {pool.submit(run_entry, run_dir, m, inner, None, root): m for m in todo}
         for future in as_completed(futures):
             m = futures[future]
             try:
@@ -923,8 +1012,9 @@ def arm_record(d: Path, arm: str) -> dict[str, Any]:
             rec["route"] = route
         return rec
     if failed.exists():
-        return {"status": "failed", "reason": str(_read(failed).get("error"))[:300], "facts": [], "dropped": [],
-                "stops": stops}
+        f = _read(failed)
+        return {"status": NOT_RUN_FINAL if f.get("final") else "failed", "step": f.get("step"),
+                "attempts": f.get("attempts"), "facts": [], "dropped": [], "stops": stops}
     return {"status": "not_run", "facts": [], "dropped": [], "stops": stops}
 
 
@@ -965,14 +1055,17 @@ def collect(root: Path, run_dir: Path | None = None) -> dict[str, Any]:
         data["registered_cli_version"] = read_hashes(root)[0].get("claude_cli_version")
     except FileNotFoundError:
         data["registered_cli_version"] = None
+    from .guard import read_deviations
+    data["deviations"] = read_deviations(root)
     return data
 
 
 def unfinished(data: dict[str, Any]) -> dict[str, list[str]]:
-    """arm -> entries whose arm is not in a final state (not run, or failed)."""
+    """arm -> entries where the arm has neither a final result nor a final failure (not reached yet, or failed in
+    only one run)."""
     out: dict[str, list[str]] = {}
     for arm, recs in data["records"].items():
-        bad = [m for m, r in recs.items() if r.get("status") not in FINAL]
+        bad = [m for m, r in recs.items() if r.get("status") not in (*FINAL, NOT_RUN_FINAL)]
         if bad:
             out[arm] = bad
     return out
@@ -995,7 +1088,7 @@ def status(root: Path) -> dict[str, Any]:
                 meta = _read(en).get("meta") or {}
                 key = "no_draft" if meta.get("stopped") else ("incomplete" if dropped_papers(meta) else "complete")
             elif failed.exists():
-                key = "failed"
+                key = "not run (failed in two runs)" if _read(failed).get("final") else "failed once"
             elif en.exists():
                 key = "drafted, not scored"
             else:
@@ -1003,4 +1096,5 @@ def status(root: Path) -> dict[str, Any]:
             counts[arm][key] = counts[arm].get(key, 0) + 1
     ledger = Ledger(run_dir / LEDGER).read()
     return {"entries": len(mims), "frozen": sum((run_dir / m / "frozen.json").exists() for m in mims),
+            "not_frozen": [m for m in mims if not (run_dir / m / "frozen.json").exists()],
             "arms": counts, "ledger": {k: v for k, v in ledger.items() if k != "by_cell"}}

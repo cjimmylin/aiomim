@@ -10,11 +10,16 @@ given to the hidden arm as its abstract only).
 
 Tests (section 6). Differences are arm a minus arm b in points, paired by entry, pairwise completion (an entry enters
 when both arms wrote a draft; an incomplete draft as scored). Percentile bootstrap over entries, 10,000 resamples from
-a fresh `random.Random(7)` per comparison, as `compare._bootstrap_ci` (no interval below 5 entries); the 90% and 95%
-intervals are read from the same resamples. Fixed sequence H1 -> H5 at alpha = 0.05 each: a hypothesis is tested only
-if every earlier one was rejected, and only when its data are complete (every entry of its set has a final result for
-both arms: a draft, complete or incomplete, or a recorded stop); the first that is not rejected, or not tested, ends
-confirmatory testing and the rest are estimates.
+a fresh `random.Random(7)` per comparison, as `compare._bootstrap_ci`; the 90% and 95% intervals are read from the
+same resamples, and every decision uses the 90% one. With fewer than 5 pairs there is no interval and the null is not
+rejected. Fixed sequence H1 -> H5 at alpha = 0.05 each: a hypothesis is tested only if every earlier one was
+rejected; the first that is not rejected ends confirmatory testing and the rest are estimates.
+
+Entries (section 9). Each hypothesis's set is its entries (hidden-text, full-text or all) for which every arm of
+section 4 that runs on them has a final result: a draft (complete or incomplete) or a recorded stop. The others are
+reported: not reached (the cap, or an arm not yet run), or with an arm that counts as not run (a step that failed in
+two runs, section 7). Drawn entries whose reference was not frozen are missing. The secondary measures use the same
+entries.
 
     H1  direct - hidden        hidden-text entries, H1 facts   rejected when the 90% interval's lower bound > 20
     H2  recommended - direct   full-text entries                rejected when the 90% interval's lower bound > 0
@@ -57,7 +62,8 @@ MARGIN = 0.02                # Δ = 2 points
 ESTIMATE_MARGINS = (0.015, 0.03)
 FIDELITY_MARGIN = -0.01      # non-inferiority bound for fidelity, -1 point
 DRAFTED = ("complete", "incomplete")
-FINAL = ("complete", "incomplete", "no_draft")
+FINAL = ("complete", "incomplete", "no_draft")      # a final result: a draft or a recorded stop
+NOT_RUN_FINAL = "not_run_final"                     # failed in two runs: counts as not run (section 7)
 
 HYPOTHESES: tuple[dict[str, Any], ...] = (
     {"id": "H1", "a": "direct", "b": "hidden", "entries": "hidden_text", "facts": "hidden", "test": "superiority",
@@ -243,6 +249,26 @@ def entry_set(data: dict[str, Any], kind: str) -> list[str]:
             and (kind == "all" or (data["info"][m] or {}).get(kind))]
 
 
+def reached(data: dict[str, Any], mim: str) -> bool:
+    """Every arm of section 4 that runs on the entry has a final result (a draft or a recorded stop)."""
+    return all(_rec(data, a, mim).get("status") in FINAL for a in arms_for(data["info"][mim]))
+
+
+def reached_set(data: dict[str, Any], kind: str) -> list[str]:
+    return [m for m in entry_set(data, kind) if reached(data, m)]
+
+
+def not_reached(data: dict[str, Any], kind: str) -> dict[str, list[str]]:
+    """The entries of a set left out by section 9's rule, by why."""
+    out: dict[str, list[str]] = {"not_reached": [], "arm_not_run_after_two_failures": []}
+    for m in entry_set(data, kind):
+        if reached(data, m):
+            continue
+        statuses = {_rec(data, a, m).get("status") for a in arms_for(data["info"][m])}
+        out["arm_not_run_after_two_failures" if NOT_RUN_FINAL in statuses else "not_reached"].append(m)
+    return out
+
+
 def all_arms_complete(data: dict[str, Any], mim: str) -> bool:
     """Every arm of section 4 that runs on the entry wrote a complete draft (no paper dropped)."""
     return all((data["records"][a].get(mim) or {}).get("status") == "complete" for a in arms_for(data["info"][mim]))
@@ -314,11 +340,6 @@ def comparison(data: dict[str, Any], a: str, b: str, entries: list[str], facts: 
     return out
 
 
-def missing_data(data: dict[str, Any], a: str, b: str, entries: list[str]) -> list[str]:
-    """Entries of the set where an arm has no final result (not run before the cap, or failed)."""
-    return [m for m in entries if any(_rec(data, x, m).get("status") not in FINAL for x in (a, b))]
-
-
 def length(data: dict[str, Any], a: str, b: str, entries: list[str]) -> dict[str, Any]:
     """Draft length beside a coverage difference: mean characters and audited claims of each arm on `entries`."""
     out: dict[str, Any] = {"n": len(entries)}
@@ -339,18 +360,14 @@ def hypotheses(data: dict[str, Any]) -> list[dict[str, Any]]:
     out = []
     testing = True
     for h in HYPOTHESES:
-        entries = entry_set(data, h["entries"])
+        entries = reached_set(data, h["entries"])
+        left = not_reached(data, h["entries"])
         main = comparison(data, h["a"], h["b"], entries, h["facts"])
-        missing = missing_data(data, h["a"], h["b"], entries)
         met = rule_met(h, main["stats"])
-        row: dict[str, Any] = {**h, "n_entry_set": len(entries), "main": main, "decision_rule_met": met,
-                               "data_incomplete": missing}
+        row: dict[str, Any] = {**h, "n_drawn_in_set": len(entry_set(data, h["entries"])), "n_entry_set": len(entries),
+                               "main": main, "decision_rule_met": met, "left_out": left}
         if not testing:
             row.update(tested=False, result="not tested", why="an earlier hypothesis was not rejected; estimate only")
-        elif missing:
-            row.update(tested=False, result="not tested",
-                       why=f"data incomplete: {len(missing)} entries of the set without a final result for both arms")
-            testing = False
         else:
             row.update(tested=True, result="rejected" if met else "not rejected")
             if met:
@@ -387,7 +404,7 @@ def fidelity(data: dict[str, Any]) -> dict[str, Any]:
     for arm in ARMS:
         if arm == BASELINE:
             continue
-        entries = entry_set(data, RUN_ON[arm])
+        entries = reached_set(data, RUN_ON[arm])
         pairs, used = [], []
         for m in entries:
             ra, rb = _rec(data, arm, m), _rec(data, BASELINE, m)
@@ -404,7 +421,7 @@ def fidelity(data: dict[str, Any]) -> dict[str, Any]:
 def restricted(data: dict[str, Any]) -> dict[str, Any]:
     out = {}
     for a, b, kind, facts in SECONDARY:
-        entries = entry_set(data, kind)
+        entries = reached_set(data, kind)
         cells = {}
         for r in RESTRICTIONS:
             c = comparison(data, a, b, entries, facts, r)
@@ -419,7 +436,7 @@ def memory_by_era(data: dict[str, Any]) -> dict[str, Any]:
 
     out = {}
     for label, _ in STRATA:
-        entries = [m for m in entry_set(data, "all") if data["info"][m]["stratum"] == label]
+        entries = [m for m in reached_set(data, "all") if data["info"][m]["stratum"] == label]
         vals = {arm: [v for v in (coverage(_rec(data, arm, m)["facts"], lambda f: True) for m in entries
                                   if drafted(_rec(data, arm, m))) if v is not None]
                 for arm in ("closedbook", BASELINE)}
@@ -439,7 +456,7 @@ def completion(data: dict[str, Any]) -> dict[str, Any]:
         entries = entry_set(data, RUN_ON[arm])
         recs = {m: _rec(data, arm, m) for m in entries}
         counts = {k: sum(1 for r in recs.values() if r.get("status") == k)
-                  for k in ("complete", "incomplete", "no_draft", "failed", "not_run")}
+                  for k in ("complete", "incomplete", "no_draft", "failed", NOT_RUN_FINAL, "not_run")}
         stops: dict[str, int] = {}
         for r in recs.values():
             for step, n in (r.get("stops") or {}).items():
@@ -449,6 +466,7 @@ def completion(data: dict[str, Any]) -> dict[str, Any]:
                "papers_dropped": sum(len(r["dropped"]) for r in recs.values() if r.get("status") == "incomplete"),
                "no_draft": sorted(m for m, r in recs.items() if r.get("status") == "no_draft"),
                "failed": sorted(m for m, r in recs.items() if r.get("status") == "failed"),
+               "not_run_after_two_failures": sorted(m for m, r in recs.items() if r.get("status") == NOT_RUN_FINAL),
                "not_run": sorted(m for m, r in recs.items() if r.get("status") == "not_run"),
                "safety_stops_by_step": stops,
                "facts_unjudged": sum(int(r.get("n_unjudged") or 0) for r in recs.values())}
@@ -483,6 +501,10 @@ def analyse(data: dict[str, Any]) -> dict[str, Any]:
         "protocol": f"studies/confirmatory/PROTOCOL.md at tag {TAG}",
         "n_entries": len(data["entries"]),
         "subsets": {k: len(entry_set(data, k)) for k in ("all", "full_text", "hidden_text")},
+        "missing_entries": [m for m in data["entries"] if not (data["info"].get(m) or {}).get("frozen")],
+        "reached": {k: len(reached_set(data, k)) for k in ("all", "full_text", "hidden_text")},
+        "not_reached": not_reached(data, "all"),
+        "deviations": list(data.get("deviations") or []),
         "bootstrap": {"seed": BOOTSTRAP_SEED, "resamples": RESAMPLES, "min_entries": MIN_BOOTSTRAP,
                       "interval": "percentile 90% and 95% over entries, one set of resamples per comparison"},
         "hypotheses": hypotheses(data),
@@ -553,8 +575,17 @@ def markdown(r: dict[str, Any]) -> str:
     rs = r.get("run_state") or {}
     if rs.get("unfinished"):
         L += [f"**The run did not finish** ({rs.get('why')}); untested hypotheses make no claim.", ""]
+    nr = r.get("not_reached") or {}
+    L += [f"Entries: {r['n_entries']} drawn; missing (reference or fact lists not frozen; not replaced): "
+          f"{len(r.get('missing_entries') or [])}"
+          + (f" ({', '.join(r['missing_entries'])})" if r.get("missing_entries") else "")
+          + f". Reached (every arm that runs on the entry has a draft or a recorded stop): {r['reached']['all']} of "
+          f"{r['subsets']['all']}, {r['reached']['full_text']} full-text, {r['reached']['hidden_text']} hidden-text. "
+          f"Not reached: {len(nr.get('not_reached', []))}; with an arm not run after failing in two runs: "
+          f"{len(nr.get('arm_not_run_after_two_failures', []))}. Deviations: {len(r.get('deviations') or [])} "
+          "(listed at the end).", ""]
     L += ["## Hypotheses, fixed sequence H1 → H5 (α = 0.05 each)", "",
-          "| # | Comparison | Entries in set | Mean a | Mean b | Difference | 90% CI | 95% CI | t 90% / 95% | "
+          "| # | Comparison | Entries reached / in set | Mean a | Mean b | Difference | 90% CI | 95% CI | t 90% / 95% | "
           "Better/worse/tied | Sign p | Pairs | Decision rule | Result |",
           "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for h in r["hypotheses"]:
@@ -563,8 +594,8 @@ def markdown(r: dict[str, Any]) -> str:
             res += f"; {h['robustness']['label']}"
         if not h["tested"]:
             res += f": {h['why']}; decision rule {'met' if h['decision_rule_met'] else 'not met'} as an estimate"
-        L.append(f"| {h['id']} | {h['a']} − {h['b']} | {h['n_entry_set']} | {_stat_cells(h['main']['stats'], h['main']['n'])}"
-                 f" | {_rule_text(h)} | {res} |")
+        L.append(f"| {h['id']} | {h['a']} − {h['b']} | {h['n_entry_set']} / {h['n_drawn_in_set']} | "
+                 f"{_stat_cells(h['main']['stats'], h['main']['n'])} | {_rule_text(h)} | {res} |")
     L += ["", "### Robustness and sensitivity", "",
           "| # | Rule | Pairs | Difference | 90% CI | 95% CI | Decision rule met |", "|---|---|---|---|---|---|---|"]
     names = {"as_zero": "missing draft scored 0", "all_arms": "entries complete for every arm",
@@ -620,20 +651,26 @@ def markdown(r: dict[str, Any]) -> str:
                  f"{_pp(st.get('difference'))} | {_ci(st.get('ci95'))} | {c['closedbook_minus_direct']['n']} | "
                  f"{fmt(ln['chars']['mean_a'])} / {fmt(ln['chars']['mean_b'])} |")
     L += ["", "## Completion and stops", "",
-          "| Arm | Entries | Complete | Incomplete (papers dropped) | No draft | Failed | Not run | Safety stops "
-          "(generate / audit / score) | Facts unjudged | Mean facts conveyed | Mean characters | Mean claims |",
-          "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+          "| Arm | Entries | Complete | Incomplete (papers dropped) | No draft | Failed once | Not run after two failures "
+          "| Not run | Safety stops (generate / audit / score) | Facts unjudged | Mean facts conveyed | Mean characters "
+          "| Mean claims |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for arm, c in r["completion"].items():
         k, s, mn = c["counts"], c["safety_stops_by_step"], r["means"][arm]
         chars = "–" if mn["chars"] is None else f"{mn['chars']:,.0f}"
         claims = "–" if mn["claims"] is None else f"{mn['claims']:.0f}"
         L.append(f"| {LABELS[arm]} | {c['entries']} | {k['complete']} | {k['incomplete']} ({c['papers_dropped']}) | "
-                 f"{k['no_draft']} | {k['failed']} | {k['not_run']} | {s.get('generate', 0)} / {s.get('audit', 0)} / "
+                 f"{k['no_draft']} | {k['failed']} | {k[NOT_RUN_FINAL]} | {k['not_run']} | "
+                 f"{s.get('generate', 0)} / {s.get('audit', 0)} / "
                  f"{s.get('score', 0)} | {c['facts_unjudged']} | {_pc(mn['facts_conveyed'])} | {chars} | {claims} |")
     lg = r["ledger"]
     L += ["", f"Ledger: {lg.get('calls')} new calls of the {lg.get('cap') or CALL_CAP:,} cap; "
               f"${(lg.get('cost_usd') or 0):,.2f} at list price; {lg.get('safety_stops')} safety stops. "
               f"Claude Code CLI: registered {r['cli']['registered']}; seen {', '.join(r['cli']['seen']) or '–'}.", ""]
+    L += ["## Deviations", "", "From results/confirmatory/deviations.md (every section of the file):", ""]
+    L += [f"- {d['heading']}" + (f": {d['first_line']}" if d.get("first_line") else "")
+          for d in r.get("deviations") or []] or ["- none"]
+    L.append("")
     return "\n".join(L)
 
 
@@ -652,6 +689,12 @@ def report(root: Path, out_dir: Path | None = None, allow_unfinished: bool = Fal
     if left and not at_cap and not allow_unfinished:
         raise RuntimeError(f"the run is not finished ({sum(len(v) for v in left.values())} arm results missing) and "
                            "the cap is not reached: no interim analysis")
+    if left and not at_cap:
+        from .guard import log_deviation, read_deviations
+        log_deviation(root, "analysed before the run finished (--allow-unfinished)",
+                      f"{sum(len(v) for v in left.values())} arm results had no final state and the cap was not "
+                      "reached: " + "; ".join(f"{a}: {len(v)}" for a, v in left.items()) + ".")
+        data["deviations"] = read_deviations(root)
     result = analyse(data)
     result["run_state"] = {"unfinished": bool(left), "at_cap": at_cap, "allow_unfinished": allow_unfinished,
                            "missing": {a: len(v) for a, v in left.items()},
