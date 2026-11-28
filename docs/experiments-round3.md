@@ -395,3 +395,32 @@ For scale: every run so far used 45,291 calls (about $3,587 at list price; log 1
   - Study M had no stopped judge reply before the fix. Study L's runner already blocked the retry.
   - The earlier experiments' scores are unchanged until they are rescored. Rescoring needs no new model call: the
     stopped replies are cached.
+
+## Results: Study M — `results/matched93/matched93.md`
+
+Run 27–28 November 2026. All 93 entries × 10 cells. 3,669 new calls (about $232 at list price), 2 stopped extraction
+calls, no errors, no draft lost. Unrepaired drafts, OMIM facts conveyed, mean over entries.
+
+- **Primary.** Neither matched design differs from direct reading (Holm-adjusted sign tests 1.000 and 0.771):
+
+  | Matched design minus direct reading (93 entries) | Points | 95% interval |
+  |---|---|---|
+  | Evidence graph | −0.1 | −1.1 to +0.8 |
+  | Case table | −0.9 | −2.2 to +0.3 |
+
+  Both intervals lie inside ±2 points, but Study M did not register an equivalence test.
+- **Effort, not synopsis.**
+  - Raising extraction effort adds +0.6 points to the evidence graph (−0.3 to +1.5) and +1.1 to the case table (+0.3
+    to +1.8).
+  - Letting the writer choose synopsis terms changes facts conveyed by −0.2 and −0.1 points.
+  - Higher effort lowers synopsis HPO F1 exact by about 1 point for both strategies.
+- **The earlier matched result was an entry-set effect.**
+  - Evidence graph, matched minus direct reading: +1.7 on the ablation's 38 entries (as before) but −1.3 (−2.6 to
+    −0.3) on the other 55.
+  - Case table, matched minus main: +2.3 on the 38 entries and +0.1 on the other 55. So the case table's settings
+    step, too, is concentrated in the entries with more full text.
+- **By access group (observational).** The matched case table falls behind direct reading as full text grows: +0.9
+  with abstracts only, −2.5 under half full text, −4.4 (−7.8 to −1.4) at half or more. The matched evidence graph does
+  not: +0.1, −0.5, −1.1.
+- **Sensitivity.** The all-arms rule (90 entries), a missing draft counted as zero (none was missing) and the
+  paper-level rule (0.4% and 0.9% of facts excluded) leave the primary results inside their intervals.
