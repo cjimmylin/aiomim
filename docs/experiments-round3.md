@@ -464,3 +464,48 @@ Unrepaired drafts, main settings, OMIM facts conveyed, pairwise with the paper-l
     batch dropped 93 papers.
   - Under R2 one tier-B direct-reading draft was kept with 16 papers dropped. Without R2 it would have had no draft.
 - **The round-2 large entries.** Only one entry is comparable; R2 recovered no draft there (see the deviations above).
+
+## Results: Study C (confirmatory) — `results/confirmatory/confirmatory.md`
+
+The protocol was registered by commit `9c3ce2e` on the pushed branch (the tag was not pushed: see
+`results/confirmatory/deviations.md`, the only deviation). The run took 28–29 November 2026. 100 fresh entries were
+drawn, all frozen, and every arm reached a final result on every entry. 9,409 new calls (about $746 at list price) of
+the 12,000 cap; 28 stopped calls, none retried. The analysis is the registered code, run unchanged on a finished run.
+
+| # | Hypothesis | Difference | 90% interval | Result |
+|---|---|---|---|---|
+| H1 | Full text minus abstract only > 20 points (43 entries) | +51.9 | +47.3 to +56.4 | **Rejected; confirmed** (also with missing drafts as zero) |
+| H2 | Checklist with completeness pass minus direct reading > 0 (51 entries) | +3.7 | +2.4 to +5.0 | **Rejected; confirmed on completed entries only** |
+| H3 | Agentic curator within ±2 of direct reading (100 entries) | −0.6 | −1.5 to +0.3 | **Rejected (equivalent); confirmed on completed entries only** |
+| H4 | Evidence graph, matched, within ±2 (100 entries) | −2.7 | −5.1 to −0.6 | **Not rejected**: equivalence not shown |
+| H5 | Case table, matched, within ±2 (100 entries) | −4.5 | −7.0 to −2.4 | Not tested (fixed sequence); as an estimate, also outside the margin |
+
+**Missing drafts scored as zero.** H1 stays confirmed. H2's lower bound falls below zero (+1.8, −1.9 to +4.5): one
+checklist writer was stopped, leaving no draft. H3's interval leaves the margin (−2.3, −4.6 to −0.4): two agentic
+curator writers were stopped.
+
+**Why H4 failed.** The protocol counts a draft that lost papers to stopped extraction calls as scored (section 7). The
+matched evidence graph lost one paper on each of 5 entries, which cost every fact about those papers. On the 94
+entries complete for every arm, the graph is at −0.0 (−0.9 to +0.8), and under the paper-level rule at −0.4 (−1.5 to
++0.6). Both are inside the margin, but neither is the registered test. The registered answer is that equivalence of
+the matched evidence graph with direct reading was not shown. The shortfall comes from facts lost to stopped
+extraction calls, not from a worse reading of the papers it read.
+
+**The case table, matched** (H5, an estimate) is behind direct reading even on the complete entries: −2.0 (−3.3 to
+−0.8). The gap is largest on papers readable in full: −10.3 (−17.0 to −4.3). This is the same pattern as in Study M.
+
+**Secondary estimates (no claims).**
+
+| Arm minus direct reading | Claims judged supported (points) | 90% interval |
+|---|---|---|
+| Checklist with completeness pass | +0.4 | −0.3 to +1.1 |
+| Agentic curator | +0.8 | +0.3 to +1.3 |
+| Evidence graph, matched | +0.2 | −0.3 to +0.7 |
+| Case table, matched | −1.9 | −2.7 to −1.1 |
+| Abstract only (hidden full text) | −2.2 | −3.5 to −0.8 |
+
+The first three meet the −1-point non-inferiority bound.
+
+- **Draft length.** The checklist with completeness pass writes 41% more characters (12,337 against 8,732).
+- **Memory-only control by creation band.** It conveys 19–24% of facts in the four older bands and 2.4% in the
+  newest (620000 onward), while direct reading conveys 44–58% in every band.
