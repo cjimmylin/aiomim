@@ -424,3 +424,43 @@ calls, no errors, no draft lost. Unrepaired drafts, OMIM facts conveyed, mean ov
   not: +0.1, −0.5, −1.1.
 - **Sensitivity.** The all-arms rule (90 entries), a missing draft counted as zero (none was missing) and the
   paper-level rule (0.4% and 0.9% of facts excluded) leave the primary results inside their intervals.
+
+## Results: Study L — `results/manyrefs/manyrefs.md`
+
+Run 27–29 November 2026, over four windows. Tier A: 40 entries × 4 arms. Tier B: 11 entries × 5 arms. The four round-2
+entries were re-scored under R2. 8,973 new calls (about $569 at list price), 84 stopped calls (none retried), 1 error.
+Unrepaired drafts, main settings, OMIM facts conveyed, pairwise with the paper-level rule.
+
+- **Tier A (30–75 references, all read in one prompt).** The extract-then-write designs pull ahead:
+
+  | Design minus direct reading (39 entries) | Points | 95% interval | Better/worse | Sign p |
+  |---|---|---|---|---|
+  | Evidence graph | +1.9 | +1.1 to +2.8 | 27/5 | <0.001 |
+  | Case table | +1.9 | +0.9 to +2.9 | 27/7 | 0.001 |
+  | Agentic curator | −0.7 | −1.8 to +0.2 | 12/18 | 0.362 |
+
+  - On the facts the supplied text states, the evidence graph's lead is +4.2 (+2.2 to +6.3).
+  - The lead is the same in both halves of tier A split at median supplied characters (61,781): +1.8 and +2.0 for
+    the graph. So it follows the number of papers, not the amount of text.
+  - Sensitivity: the entry-level rule (35 entries) gives the same figures. With a missing draft counted as zero
+    (direct reading lost one entry) the leads are +3.2.
+- **Interaction with entry size.** Tier A's difference minus the same difference on Study M's 93 small entries:
+  - evidence graph +2.5 (+1.2 to +3.8);
+  - case table +3.8 (+2.2 to +5.3);
+  - agentic curator 0.0 (−1.3 to +1.1).
+
+  The order of the designs changes with the number of references. Study L was designed for estimation, not
+  confirmation.
+- **Tier B (much text, 11 entries, descriptive).** The intervals are indicative only:
+
+  | Arm minus direct reading | Points | 95% interval |
+  |---|---|---|
+  | Evidence graph | +3.5 | −0.7 to +8.0 |
+  | Case table | +2.9 | −0.4 to +7.1 |
+  | Agentic curator | −0.2 | −2.8 to +2.0 |
+  | Direct reading with 150,000-character batches | +4.7 | +0.1 to +10.1 |
+
+  - The 150,000-character variant's figure excludes 12.8% of facts, almost all from one entry. On 105400, a stopped
+    batch dropped 93 papers.
+  - Under R2 one tier-B direct-reading draft was kept with 16 papers dropped. Without R2 it would have had no draft.
+- **The round-2 large entries.** Only one entry is comparable; R2 recovered no draft there (see the deviations above).
