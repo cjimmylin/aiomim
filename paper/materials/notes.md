@@ -340,3 +340,63 @@ planted items per class show directions and large effects only. Say so once wher
 - **Memorisation.** Abstract-only coverage by creation band moves with the memory-only control's coverage by band
   (log 2.10, 2.11): report the two side by side as an observation; it is consistent with recall contributing to
   abstract-only coverage and does not separate recall from reading.
+
+## Added for the third version (round 3: Studies M, L and C; log sections 16–18)
+
+These supersede earlier notes where they conflict.
+
+- **Study C is the paper's strongest evidence, and its outcomes must be reported exactly as registered (log 18).**
+  - The protocol was fixed and timestamped in a public repository commit before the 100 fresh entries were drawn:
+    seed, margin, fixed testing order, analysis code. Say "registered protocol (link withheld for review)". Do not name
+    the repository or any registry.
+  - The one deviation: the registration tag could not be pushed, so the evidence is the pushed commit. Give it one
+    sentence in the appendix.
+  - **H1** (full text minus abstract only > 20 points): **confirmed**, +51.9 (90% interval +47.3 to +56.4), 43
+    entries, 43 better and 0 worse.
+  - **H2** (checklist with completeness pass > direct reading): **confirmed on completed entries only**, +3.7 (+2.4 to
+    +5.0). With the one stopped checklist writer scored as zero, +1.8 (−1.9 to +4.5).
+  - **H3** (agentic curator within ±2): **confirmed on completed entries only**, −0.6 (−1.5 to +0.3). With two
+    stopped writers scored as zero, −2.3 (−4.6 to −0.4).
+  - **H4** (evidence graph, matched, within ±2): **not shown**, −2.7 (−5.1 to −0.6). The shortfall comes from five
+    drafts that each lost a paper to a stopped extraction call; the protocol scores such drafts as they are. On the 94
+    entries complete for every arm the difference is −0.0 (−0.9 to +0.8). Report that only as a sensitivity analysis,
+    never as equivalence shown.
+  - **H5** (case table, matched): **not tested**, because the sequence stopped at H4. As an estimate it is −4.5, and
+    −2.0 (−3.3 to −0.8) even on complete entries.
+  - Use the registered vocabulary: "confirmed", "confirmed on completed entries only", "not shown", "not tested". Do
+    not upgrade any of them.
+- **Study M replaces the 38-entry ablation as the matched-settings evidence (log 16).**
+  - On the main comparison's 93 entries, neither design differs from direct reading at matched settings (unrepaired
+    drafts): evidence graph −0.1 (−1.1 to +0.8), case table −0.9 (−2.2 to +0.3).
+  - The earlier +1.8 was an entry-set effect: +1.7 on the ablation's 38 entries, −1.3 on the other 55.
+  - Higher extraction effort adds +0.6 (graph) and +1.1 (table) points; letting the writer choose synopsis terms adds
+    nothing.
+  - Remove every claim built on the 38-entry ablation, or keep it only as history in the appendix.
+- **Study L is estimation, not confirmation (log 17).**
+  - Entries with 30–75 references, read in one prompt: the evidence graph and the case table each convey +1.9 points
+    more than direct reading (+1.1 to +2.8; +0.9 to +2.9). The agentic curator is at −0.7.
+  - Against the small entries, the interaction is +2.5 (+1.2 to +3.8) and +3.8 (+2.2 to +5.3).
+  - The lead is the same with less and with more text, so it follows the number of papers.
+  - Say that this was estimated, not tested under a registered protocol, and that the confirmatory study used small
+    entries only.
+  - The tier with much readable text (11 entries) is descriptive.
+  - The stop rule for batches: fixed in advance, recovers papers rather than whole drafts.
+- **The headline story** (only what the log supports):
+  - Access dominates: confirmed on fresh entries.
+  - On entries with a few references, direct reading is as good as any design compared. The agentic curator is
+    equivalent within 2 points on completed entries. The extract-then-write designs at matched settings are not
+    shown equivalent, because stopped extraction calls cost them facts.
+  - With many references, extract-then-write designs pulled ahead by about 2 points (estimated).
+  - A completeness pass adds about 3–4 points (confirmed on completed entries), with longer drafts.
+  - Every difference between designs is small against the effect of access.
+- **Safety-filter stops are now a result, not only a nuisance.** They decide completion in every study, and they
+  decided H4. Report completion beside every comparison.
+- **Re-scoring (log, rescoring subsection; `docs/rescoring-2026-11.md`).** The fact judge used to re-ask a reply the
+  safety filter had stopped, with a note added; this was fixed and every earlier score was re-scored without new model
+  calls. Say this in the appendix with the size of the changes. Use only the re-scored numbers.
+- **Limitations, updated.**
+  - Still first: one model family, and no person validated any judgement.
+  - The many-reference regime is now partly covered: estimated, not confirmed; the much-text tier is descriptive.
+  - Study C used small entries only.
+- **Space.** The main text stays at 10 pages. The confirmatory table belongs in the main text. Move descriptive round-2
+  material (padding, released systems, the audit stress test) to the appendix with one sentence each.

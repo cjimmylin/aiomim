@@ -55,6 +55,17 @@ A controlled benchmark in which the generation strategy is the only thing that v
   a completeness pass (a per-paper omission check, then a revision adding only quoted findings), a merge of three
   drafts, and the checklist with the completeness pass.
 
+- **A registered confirmatory rerun.** The main claims were tested again on 100 entries never used before, under a
+  protocol fixed and timestamped before the draw:
+  - a fixed testing order;
+  - an equivalence margin of 2 points of facts conveyed;
+  - a rule for drafts lost to stopped replies.
+- **Matched settings on every compared entry.** The extract-then-write strategies were rerun with extraction at the
+  writers' effort and the writer choosing synopsis terms, on all of the main comparison's entries. A 2 × 2 design
+  separates the two settings.
+- **Many references, with stop handling fixed in advance.** A random sample of entries with 30–75 references, scored
+  only on facts about papers every compared arm actually read.
+
 ## Formal setup
 
 - An entry is `e = (h, R)` with header `h` and references `R = {d_1, …, d_n}`. Each paper has an access level
@@ -97,6 +108,16 @@ A controlled benchmark in which the generation strategy is the only thing that v
 7. Within what access allows, a measured gain from reading better: a completeness pass recovers part of what direct
    reading misses in the text it was given, with no loss of fidelity, while merging samples gains partly from outside
    the papers; and evidence that input size alone, up to several prompts, does not lower coverage.
+
+8. A registered confirmatory test on fresh entries.
+   - Access dominates.
+   - A completeness pass beats direct reading.
+   - An agentic curator is equivalent to direct reading within 2 points.
+   - Equivalence is not shown for an evidence graph, because stopped extraction calls cost it facts.
+   - Each result is stated with how drafts lost to the safety filter change it.
+9. Evidence that the order of designs depends on the number of references. At matched settings on entries with a few
+   references, no design differs from direct reading. With 30–75 references, the extract-then-write designs convey
+   about 2 points more (estimated, not confirmed).
 
 ## Design rationale
 
