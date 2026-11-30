@@ -167,5 +167,93 @@
         "Per-entry property analysis of the agentic curator's 53 losses (Q4) and sign-test p for the 2026 entries: not in the log; only logged estimates are reported."
       ]
     }
+  },
+  "v3": {
+    "round": 3,
+    "scores_before": {
+      "Originality": 3.0,
+      "Quality": 3.0,
+      "Clarity": 2.0,
+      "Significance": 2.0,
+      "Soundness": 3.0,
+      "Presentation": 2.0,
+      "Contribution": 2.0,
+      "Overall": 5.0,
+      "Confidence": 4.0
+    },
+    "scores_after": {
+      "Originality": 2.0,
+      "Quality": 3.0,
+      "Clarity": 2.0,
+      "Significance": 2.0,
+      "Soundness": 3.0,
+      "Presentation": 2.0,
+      "Contribution": 2.0,
+      "Overall": 5.0,
+      "Confidence": 4.0
+    },
+    "deltas": {
+      "Originality": -1.0,
+      "Quality": 0.0,
+      "Clarity": 0.0,
+      "Significance": 0.0,
+      "Soundness": 0.0,
+      "Presentation": 0.0,
+      "Contribution": 0.0
+    },
+    "total_gain": 0,
+    "total_drop": 1.0,
+    "outcome": "REJECTED_DEGRADATION",
+    "accept": false,
+    "continue": false,
+    "agent_plan": {
+      "addressed_weaknesses": [
+        "W1 (no human validation): unfixable with existing data; kept first in the abstract and as limitation (i), stating what an expert-labelled stratified sample with chance-corrected agreement would establish.",
+        "W2 (one model family, one implementation per design): Findings now end by saying each difference concerns one long-context model and one implementation per design; limitation (ii) unchanged in substance.",
+        "W3 (H1 threshold set post hoc): H1 is presented as a registered replication of an effect size whose 20-point threshold was fixed after the main set's +43.7 (abstract, Findings (1), Section 3.4 margin paragraph, Section 4.1, conclusion).",
+        "W4 (length confound; H2 gain on unstated facts): draft length stays beside every gain; Section 4.5 now says the +2.0 on unstated facts was not analysed further and that the checklist writer is not restricted to quote-verified content; limitation (iii) kept.",
+        "W5 (scope narrower than framing): abstract and introduction now ask how much the strategy changes recall of curators' per-paper variant facts, state that the clinical narrative and narrative sections are not scored, and that the questions concern agreement with one curator view per paper, not whole-entry quality.",
+        "W6 (missingness; H4 priority): Section 3.4, Table 1, Appendix H and Table 30 now state the registered robustness condition (missing draft scored 0) that sets 'confirmed' vs 'confirmed on completed entries only'; H4's registered -2.7 (90% -5.1 to -0.6) is stated first in the abstract, Findings, Sections 4.1, 4.3, 5 and the Figure 3 caption, with -0.0 on 94 complete entries only as a sensitivity analysis; Section 4.1 says losses to stopped per-paper calls belong to the design's performance under this filter.",
+        "W7 (small, analysis-dependent differences): kept unadjusted-comparison, sign-flip and suggestive-only wording; no new claims.",
+        "W8 (Study L text-cap confound): Section 4.4 and Appendix G now state that every tier-A entry was read in one prompt, so direct reading cut each paper to 20,000 characters (n >= 30) against 180,000 for per-paper extraction, that the number of papers cut was not counted, and that the lead may partly reflect the cap; limitation (iv) adds the cap difference.",
+        "W9 (development leakage, memorisation): limitation (ix) and memory paragraph kept (abstract-only era trend condensed).",
+        "W10 (margin not curator-grounded; 53 losing entries uncharacterised): margin paragraph keeps 'not a curator's threshold'; limitation (v) now also states the agent's tool calls were not logged.",
+        "W11 (generality; STORM): STORM is described consistently as attempted on 10 entries with no article produced (limitation (xii), Appendix L text and deviations, Appendix Table 4).",
+        "W12 (presentation): Study M/L, tier A/B and symmetric/pairwise/paper-level labels removed from the main text (defined in Appendix Table 3 caption instead); Section 4.6 stop sentence rewritten with each arm named; Figure 3 redrawn (panel (c) wider at equal scale, separated primary/sensitivity rows, in-figure key); Figure 1 entry-set chips relabelled to match."
+      ],
+      "integrated_answers": [
+        "Q3 (is 'confirmed on completed entries only' registered; decision under the registered rule alone): Section 3.4 and Appendix H state that the protocol's section-6 robustness condition sets the label; Appendix H states that the decision rules alone reject H1-H3 and not H4, and that under the robustness condition H1 is confirmed and H2, H3 confirmed on completed entries only; the other two rules decide nothing.",
+        "Q4 (weighing H4's -2.7 against -0.0): registered -2.7 has priority; -0.0 is a sensitivity analysis that does not show equivalence; losses to stopped per-paper calls are part of the design's performance under this filter (Sections 4.1, 4.3, 5).",
+        "Q5 (H2 gain on unstated facts): Section 4.5 says the source was not analysed and that the checklist writer is not quote-restricted.",
+        "Q6 (Study L per-paper cut): Section 4.4 and Appendix G give the cut for tier A (20,000 characters, single prompt) vs extraction (180,000) and state the papers cut were not counted.",
+        "Q7 (agent tool calls): limitation (v) states tool calls were not logged (Appendix B already said self-reported only).",
+        "Q8 (H1 as replication): adopted throughout."
+      ],
+      "actions_taken": [
+        "Fix 1: Section 3.4 registered-protocol paragraph rewritten from protocol sections 6-7 (decision on pairwise-complete entries; robustness condition with missing draft scored 0 sets confirmed / confirmed on completed entries only; not shown; not tested; two further analyses decide nothing). Section 3.3 now says missing-as-zero is part of the registered decision in Study C. Table 1 caption last column, Appendix H protocol text and Table 30 caption made consistent (missing-as-zero rows = registered robustness condition; complete-for-every-arm and paper-level rows = sensitivity, not registered decisions).",
+        "Fix 2: STORM 'not at all' in limitation (xii) replaced by 'attempted on 10 entries, produced no article'; Appendix L 'What the comparison shows', deviation (5) and STORM paragraph, and Appendix Table 4 row aligned.",
+        "Fix 3: Section 4.6 fresh-entry stop sentence rewritten naming each arm (direct reading none; agentic curator writer stopped on 2, checklist with completeness pass on 1; incomplete drafts with one paper dropped: checklist with completeness pass 3, matched evidence graph 5, matched case table 6). The other 'the latter' in Section 4.2 also removed.",
+        "Fix 4: identical cap sentence from log 14.1 in Appendix B and Appendix M; Appendix B adds the 2-12 vs 30-75-reference consequence; Section 4.4 and Appendix G explain the arm difference in Study L tier A (single prompt).",
+        "Fix 5: H4 registered result first in abstract, Findings (2), Sections 4.1, 4.3, 5 and conclusion; -0.0 only as sensitivity.",
+        "Fix 6: H1 framed as a registered replication of an effect size in abstract, Findings (1), Section 3.4, Section 4.1, conclusion.",
+        "Fix 7: abstract first two sentences and introduction question rewritten to the scored quantity (recall of curators' per-paper variant facts; clinical narrative not scored).",
+        "Fix 8: labels reduced in main text; Figure 3 redrawn as figures/fig_designs_by_regime_v3.png from plots/fig_designs_by_regime/plot_v3.py (same logged values); Figure 1 redrawn as figures/fig_overview_v3.png from plots/fig_overview/plot_v3.py (entry-set chip labels only).",
+        "Space: trimmed Related Work (confirmatory and prompt-optimisation sentences; dropped one background citation sentence), Figure 1-3 and Table 2 captions, Section 3.1 denominators sentence, Section 3.4 margin and status wording, Sections 4.1-4.6 and 5, and shortened the conclusion to two sentences; main text ends on page 10.",
+        "Abstract 206 words; title unchanged.",
+        "Compiled with po.py compile: ok, 61 pages, no errors, no undefined citations or references, no overfull boxes. po.py check: no unknown cite keys, no missing figures, no unbalanced environments (unused: the v2 figure files)."
+      ],
+      "ignored_requests": [
+        "Human expert validation of judgements with kappa (Q1): not run; limitation (i) states what it would establish.",
+        "Second-family judge rescoring and a second, shorter-context writer (Q2): not run; limitation (ii).",
+        "Symmetric retry policy across arms and analysis of which content triggers stops (Q4): not run; the interface gives no reasons.",
+        "Length-matched baseline for the reading-better arms (Q5): not run; limitation (iii).",
+        "Count of papers truncated by direct reading in Study L, facts beyond the cut, equal-text rerun, and reference subsampling (Q6): not in the log; stated as not counted.",
+        "Characterisation of the 53 losing entries and logging of agent tool calls (Q7): not in the log; limitation (v).",
+        "Number of development iterations per strategy (Q9): not in the log.",
+        "Pairwise sensitivity to the half-credit rule beyond the uniform 6.4-6.7-point drop (Q10): not in the log.",
+        "Memorisation decomposition of abstract-only coverage by overlap with the memory-only control (Q11): not in the log.",
+        "Curator-grounded margin and reproduction of Study C without curator text (Q12): no evidence in the materials; margin stated as not a curator's threshold; release scope unchanged."
+      ]
+    }
   }
 }
