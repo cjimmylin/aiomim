@@ -1,0 +1,9 @@
+{"figure_and_tables": {
+"Figure 1": {"detected_issue": "Rendered at 0.72 linewidth; internal text small at print size", "suggested_fix": "Widen to 0.8 linewidth (applied; 0.84 and above push the Conclusion onto page 11)"},
+"Figure 2": {"detected_issue": "None beyond small internal text; page 10 has no slack to widen it", "suggested_fix": "None"},
+"Figure 3": {"detected_issue": "None", "suggested_fix": "None"},
+"Table 1": {"detected_issue": "None", "suggested_fix": "None"},
+"Table 2": {"detected_issue": "None", "suggested_fix": "None"},
+"Appendix figures and tables (sampled pp. 20, 35, 50)": {"detected_issue": "None; inside margins", "suggested_fix": "None"}},
+"other_issues": [],
+"main_text_pages": 10, "page_limit": 10}
