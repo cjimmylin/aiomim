@@ -1,0 +1,51 @@
+{
+ "addressed_weaknesses": [
+  "W1 (no human validation): cannot be fixed with existing data; kept as limitation (i), first, stating what a stratified expert-labelled sample with chance-corrected agreement would establish; abstract and conclusion say no person validated any judgement.",
+  "W2 (one writer/judge family, one implementation, vendor-specific stops): limitation (ii) now says what a second-family judge (self-preference, possible interaction with intermediate representations) and a second writer with shorter context would establish, and that stop-driven completion is partly a property of one vendor's filter at one time; title and abstract name one model family.",
+  "W3 (access result expected by construction; H1 threshold post hoc): access reframed throughout as an expected bound whose size is measured (abstract, Findings (1), Section 4.2 renamed 'The size of the access bound', conclusion); Sections 1, 3.4 and 4.1 state H1's 20-point threshold was fixed after the main set showed +43.7; gene withholding noted as adding little difficulty (gene F1 97.5%).",
+  "W4 (design differences small/estimated; Study L interaction on another entry set): Study L kept labelled estimate; added that the interaction compares different entry sets differing in more than reference count, that direct reading and per-paper extraction cap paper text differently, and that no mechanism was tested; removed 'follows the number of papers'; entry-set sign flip kept; limitation (iv) rewritten.",
+  "W5 (narrow reference, recall-only endpoint, title overstates): title, abstract and conclusion now say recall of facts from variant-centred curator paragraphs about the cited papers, one model family; intro states content beyond the facts is not penalised; 327/515 coverage and 24% counterpart figure kept in method/limitations.",
+  "W6 (length confound; asserted mechanism): deleted 'by writing longer drafts'; draft length now reported beside every reading-better gain (checklist and merge lengths added), with explicit statement that the endpoint cannot separate conveying more from writing more and no length-matched baseline was run (limitation iii).",
+  "W7 (strategy-dependent stops): new 'Stopped replies' paragraph (Section 4.6) gives logged counts by arm and study, states the same three main-set entries (118210, 617232, 621030) were lost by the evidence graph and both completeness-pass arms, makes no causal claim; Reproducibility statement now says the harness default rests on the post hoc fallback, a recall endpoint and needs expert review.",
+  "W8 (statistical tension; margin unjustified): H3 per-entry asymmetry (31 better / 53 worse, p = 0.021) reported in abstract, intro and a dedicated paragraph stating mean equivalence is not per-entry equivalence, with the same direction in main comparison, 2026 entries and Study L; margin rationale from the protocol (above run-to-run and re-judging noise, below the 3.5-5-point reading-better headroom) added to Section 3.4, not resting on a citation; unadjusted primary endpoint stated.",
+  "W9 (development on evaluation entries, memorisation): held-out status stated in limitation (ix); memory paragraph now reports direct reading's coverage on the newest bands where the memory-only control is near zero (53.5%, 52.2%, 58.0%) beside the control, as observation only.",
+  "W10 (limited reusability): kept the reuse statement in Section 3.1 and limitation (vi); unmeasured effect of a fresh split stated.",
+  "W11 (weak external baselines): main-text space reduced to one pointer in Related Work and one in Section 4.6; limitation (xii) says what running them as intended would establish.",
+  "W12 (clarity): fewer coined terms in abstract and Section 1 (no study codes or 'stopped replies' in abstract; direct reading, OMIM facts conveyed, Studies M/L/C, 'confirmed on completed entries only' and 'stopped reply' defined at first use); Table 1 rebuilt with hypothesis/outcome label rows and five numeric columns, 95%/t-based/complete-for-every-arm columns moved to Appendix Table; denominators 6,652 / 6,239 / 6,498 explained in Section 3.1 and where each appears; rounding notes added to Tables 1 and 2; reading-better figure moved to the appendix; Hamosh bib recompiled cleanly."
+ ],
+ "integrated_answers": [
+  "Q3 (what H1 adds; reframing access): Sections 1, 3.4, 4.1 and 4.2 state the threshold was set after +43.7 and that H1 shows the bound recurring at a similar size on fresh entries, not an advance prediction.",
+  "Q5 (margin rationale; H3 asymmetry): Section 3.4 gives the protocol rationale (replicate half-width 1.0 point, re-judging spread +0.5 to +1.3, headroom about 3.5-5 points) and says it is not a curator-derived threshold; Section 4.1 reports 31/53/14, p = 0.021 and that losing entries were not characterised.",
+  "Q6 (what triggers stops): Section 4.6 reports logged counts by arm and entry, the recurring three entries, and states no cause is visible or claimed.",
+  "Q7 (Study L truncation): Section 4.4 notes that direct reading and per-paper extraction cap paper text differently (Appendix B); how often the cap applied in tier A is not in the log, so no figure is given.",
+  "Q8 (post-cutoff entries): Section 4.6 reports direct reading's coverage on the 620000+ main band, the 2026 entries and Study C's newest band beside the memory-only control.",
+  "Q9 (fact splitting and partial credit): Section 3.1 states facts are stated with their subject so generic statements earn no credit; Section 4.3 reports that without partial credit levels fall 6.4-6.7 points with the order unchanged; reuse requires re-splitting and a fresh split's effect is unmeasured."
+ ],
+ "actions_taken": [
+  "Retitled to 'Writing Knowledge-Base Entries: Recall of Curators' Variant Facts by One Model Family' (two lines).",
+  "Rewrote abstract (199 words) with scope, the expected-bound framing, post hoc H1 threshold, H3 entry-level asymmetry and registered outcome wording.",
+  "Rewrote Introduction findings and contributions; trimmed paragraph 1 and Related Work (merged memory and prompt-optimisation paragraphs; removed the margin precedent sentence).",
+  "Added 'Margin and threshold' paragraph to Section 3.4; added stopped-reply definition and difference-before-rounding definition to Section 3.3.",
+  "Rebuilt Table 1 (tabular* with label rows), added rounding note (H2 64.6 - 61.0 = 3.6 vs +3.7) and Table 2 rounding note (48.4 - 49.1 = -0.7 vs -0.6).",
+  "Added 'Equivalence on the mean is not equivalence per entry' paragraph to Section 4.1.",
+  "Renamed Section 4.2 to 'The size of the access bound'; condensed second-hand passages to a pointer to Appendix I.",
+  "Condensed Study M history to one entry-set sentence; folded the fresh-entries H4 note into it.",
+  "Removed mechanism wording from Sections 4.4, 4.5 and Discussion; added lengths beside reading-better gains.",
+  "Merged results subsections into 'Stopped replies, memory, add-ons and the audit' with a logged stop-count paragraph.",
+  "Rewrote Discussion (shorter), limitations (i)-(xiii) with what each missing check would establish, and the Conclusion with scope.",
+  "Moved the reading-better figure (fig_reading_better) to Appendix K; all figure files kept; Figures 1-3 slightly narrowed.",
+  "Extended Reproducibility statement with the caveats on the adopted default.",
+  "Compiled: no errors, no undefined citations or references, no overfull boxes; main text ends on page 10; po.py check: no unknown cite keys, no unbalanced environments."
+ ],
+ "ignored_requests": [
+  "Expert validation of the judge (Q1): no human labels exist; not promised or simulated; limitation (i) says what it would establish.",
+  "Second writer model and second-family judge (Q2): not run; limitation (ii) says what each would establish.",
+  "Length-matched baseline and precision-side measure for reading-better arms (Q4): not run; limitation (iii).",
+  "Retrying stopped steps with identical prompts and characterising stop triggers (Q6): not in the log; no cause claimed.",
+  "Common-entry-set or era-adjusted Study L interaction and per-entry truncation counts (Q7): not in the log; limitation (iv).",
+  "Restricting the main comparison, Study M and Study C to post-cutoff entries (Q8): not computed in the log beyond the reported band means.",
+  "Worked example with curator paragraph, fact list and draft excerpt (Q9, W12): excluded because the fact lists hold curator wording and no invented example is allowed; measured split-to-split variation not available.",
+  "Scoring clinical-synopsis or free-text clinical sections and HPO-versus-primary alignment analysis (Q10): narrative sections are not publicly available; no new analysis.",
+  "Larger entries run to completion and released systems run as intended (W4, W11): not available; stated in limitations (iv) and (xii)."
+ ]
+}
