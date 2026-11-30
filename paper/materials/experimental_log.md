@@ -3011,6 +3011,24 @@ From results/confirmatory/deviations.md (every section of the file):
 
 - The registration tag could not be pushed (28 November 2026, before the draw): The protocol (section 10) says the commit holding it is tagged `confirmatory-protocol-v1` and pushed. The commit,
 
+### Study L: direct reading's per-paper text cap (post hoc, stored scores only)
+
+In one prompt direct reading cuts each paper to max(20,000, 600,000 / papers) characters, i.e. 20,000 for 30 or more papers; per-paper extraction reads up to 180,000. Counted from the stored drafts and scores (no model call):
+
+- Tier A: direct reading cut 31 of 1509 papers (to its per-paper share in one prompt, or a paper longer than a whole batch), in 22 of 40 entries; 8 of the cut papers have an in-scope curator paragraph, holding 169 of the 4,175 facts scored on direct reading's drafts.
+- Tier B: direct reading cut 65 of 1007 papers (to its per-paper share in one prompt, or a paper longer than a whole batch), in 9 of 11 entries; 8 of the cut papers have an in-scope curator paragraph, holding 131 of the 1,605 facts scored on direct reading's drafts.
+
+Tier A, each design minus direct reading, OMIM facts conveyed, mean over entries, 95% bootstrap interval (10,000 resamples, seed 7):
+
+| Design | Facts | Entries | Difference | 95% CI | Better/worse/tied |
+|---|---|---|---|---|---|
+| Evidence graph | as reported (facts about papers either arm dropped excluded) | 39 | +1.9 | +1.1 to +2.8 | 27/5/7 |
+| Evidence graph | facts about papers direct reading cut also excluded | 39 | +1.8 | +1.1 to +2.6 | 27/4/8 |
+| Case table first | as reported (facts about papers either arm dropped excluded) | 39 | +1.9 | +0.9 to +2.9 | 27/7/5 |
+| Case table first | facts about papers direct reading cut also excluded | 39 | +1.6 | +0.7 to +2.5 | 27/7/5 |
+| Agentic curator | as reported (facts about papers either arm dropped excluded) | 39 | -0.7 | -1.8 to +0.2 | 12/18/9 |
+| Agentic curator | facts about papers direct reading cut also excluded | 39 | -0.6 | -1.7 to +0.3 | 12/17/10 |
+
 ### Study C: deviations from the registered protocol (complete)
 
 From `results/confirmatory/deviations.md`.

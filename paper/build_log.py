@@ -136,6 +136,77 @@ ROUND3 = (("16. Matched settings on all 93 entries (Study M)", "results/matched9
           ("18. Confirmatory rerun on fresh entries, registered protocol (Study C)", "results/confirmatory/confirmatory.md"))
 
 
+def manyrefs_cut_check() -> str:
+    """Post hoc, stored scores only: direct reading's per-paper text cap in Study L, and the tier-A comparison with
+    facts about the papers it cut excluded from both arms (as well as papers the other arm dropped)."""
+    import csv
+    import random
+    from aiomim.compare import _pair_stats
+
+    def ids(f):
+        return [r["mim"] for r in csv.DictReader((ln for ln in open(ROOT / f) if not ln.startswith("#")),
+                                                 delimiter="\t")]
+
+    def cov(ev, excl):
+        num = den = 0.0
+        for p in (ev.get("gold_text_frozen") or {}).get("paragraphs", []):
+            if set(p["pmids"]) & excl:
+                continue
+            num += p["present"] + 0.5 * p["partial"]
+            den += p.get("n_judged", p["n_facts"])
+        return num / den if den else None
+
+    lines = []
+    for tier, f in (("A", "evalsets/manyrefs_a40.tsv"), ("B", "evalsets/manyrefs_b12.tsv")):
+        n = ent = cut_n = papers = scored = facts_cut = facts = 0
+        for m in ids(f):
+            d = RUNS / "manyrefs" / m
+            if not (d / "entry.direct.json").exists():
+                continue
+            cut = set(json.loads((d / "entry.direct.json").read_text()).get("meta", {}).get("truncated_papers") or [])
+            n += 1; ent += bool(cut); cut_n += len(cut)
+            papers += len(json.loads((d / "papers.json").read_text()))
+            gold = json.loads((d / "gold.json").read_text())
+            about = {x for av in gold.get("allelic_variants", []) for p in av.get("paragraphs", []) for x in p.get("pmids", [])}
+            scored += len(cut & about)
+            for p in (json.loads((d / "eval.direct.json").read_text()).get("gold_text_frozen") or {}).get("paragraphs", []):
+                facts += p["n_facts"]
+                facts_cut += p["n_facts"] if set(p["pmids"]) & cut else 0
+        lines.append(f"- Tier {tier}: direct reading cut {cut_n} of {papers} papers (to its per-paper share in one prompt, or a paper longer than a whole batch), in "
+                     f"{ent} of {n} entries; {scored} of the cut papers have an in-scope curator paragraph, holding "
+                     f"{facts_cut} of the {facts:,} facts scored on direct reading's drafts.")
+    rows = []
+    for arm, label in (("kg", "Evidence graph"), ("cohort", "Case table first"), ("agent", "Agentic curator")):
+        both, excl = [], []
+        for m in ids("evalsets/manyrefs_a40.tsv"):
+            d = RUNS / "manyrefs" / m
+            try:
+                ed = json.loads((d / "eval.direct.json").read_text()); ea = json.loads((d / f"eval.{arm}.json").read_text())
+            except FileNotFoundError:
+                continue
+            if ed.get("stopped") or ea.get("stopped"):
+                continue
+            cut = set(json.loads((d / "entry.direct.json").read_text()).get("meta", {}).get("truncated_papers") or [])
+            en = d / f"entry.{arm}.json"
+            dropped = set(((json.loads(en.read_text()).get("meta") or {}).get("papers_failed") or {})) if en.exists() else set()
+            for target, ex in ((both, dropped), (excl, dropped | cut)):
+                a, b = cov(ea, ex), cov(ed, ex)
+                if a is not None and b is not None:
+                    target.append((a, b))
+        for lab, pr in (("as reported (facts about papers either arm dropped excluded)", both),
+                        ("facts about papers direct reading cut also excluded", excl)):
+            st = _pair_stats(pr, True, random.Random(7))
+            rows.append(f"| {label} | {lab} | {len(pr)} | {100 * st['difference']:+.1f} | "
+                        f"{100 * st['ci95'][0]:+.1f} to {100 * st['ci95'][1]:+.1f} | {st['better']}/{st['worse']}/{st['ties']} |")
+    return ("### Study L: direct reading's per-paper text cap (post hoc, stored scores only)\n\n"
+            "In one prompt direct reading cuts each paper to max(20,000, 600,000 / papers) characters, i.e. 20,000 for "
+            "30 or more papers; per-paper extraction reads up to 180,000. Counted from the stored drafts and scores "
+            "(no model call):\n\n" + "\n".join(lines) + "\n\nTier A, each design minus direct reading, OMIM facts "
+            "conveyed, mean over entries, 95% bootstrap interval (10,000 resamples, seed 7):\n\n"
+            "| Design | Facts | Entries | Difference | 95% CI | Better/worse/tied |\n|---|---|---|---|---|---|\n"
+            + "\n".join(rows) + "\n")
+
+
 def third_round() -> str:
     """Sections 16-18: the third round of experiments, taken verbatim from their result files."""
     out = ["""## Third round of experiments (27-29 November 2026)
@@ -174,6 +245,7 @@ Design facts (from `docs/experiments-round3.md` and the protocol):
             continue
         body = ["##" + ln if ln.startswith("#") else ln for ln in read(path).splitlines()[1:]]
         out.append(f"## {title}\n\nFrom `{rel}`.\n\n" + "\n".join(body).strip() + "\n")
+    out.append(manyrefs_cut_check())
     dev = ROOT / "results/confirmatory/deviations.md"
     if dev.exists():
         body = ["###" + ln if ln.startswith("#") else ln for ln in read(dev).splitlines()[1:]]
