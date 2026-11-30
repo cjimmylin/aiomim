@@ -29,7 +29,7 @@ In the title of their linkage report on an Irish pedigree, Farrar et al. (1991) 
 
 Farrar et al. (1991) studied an Irish pedigree with late-onset autosomal dominant retinitis pigmentosa.
 
-Weleber et al. (1993) reported 3 separate phenotypes within a single family carrying a 3-bp deletion in the peripherin/RDS gene. The mother presented at age 63 years with a profoundly abnormal electroretinogram (ERG) and adult-onset retinitis pigmentosa that progressed dramatically over 12 years, with marked loss of peripheral visual field. One daughter developed pattern macular dystrophy at age 31 years; at age 44 years her ERG was moderately abnormal but her clinical disease was limited to the macula. Another daughter presented at age 42 years with macular degeneration and over 10 years developed the clinical picture of fundus flavimaculatus, with preserved peripheral visual field and a moderately abnormal ERG. The son had onset of macular degeneration at age 44 years, with pericentral scotomas, a markedly abnormal ERG, and punctate pigment epithelial transmission defects on fluorescein angiography.
+Weleber et al. (1993) reported 3 separate phenotypes within a single family carrying a 3-bp deletion in the peripherin/RDS gene. The mother presented at age 63 years with a profoundly abnormal electroretinogram (ERG) and adult-onset retinitis pigmentosa [passage identical to curator text removed] macular dystrophy at age 31 years; at age 44 years her ERG was moderately abnormal [passage identical to curator text removed] and over 10 years developed the clinical picture of fundus flavimaculatus, with preserved peripheral visual field and a moderately abnormal ERG. The son had onset of macular degeneration at age 44 years, with pericentral scotomas, a markedly abnormal ERG, and punctate pigment epithelial transmission defects on fluorescein angiography.
 
 Kikawa et al. (1994) reported autosomal dominant retinitis pigmentosa associated with bull's-eye maculopathy in association with a mutation in the peripherin/RDS gene.
 
@@ -51,17 +51,17 @@ In the same late-onset Irish family, Jordan et al. (1992) found that an intragen
 
 Kajiwara et al. (1991) reported 3 mutations in the human homolog of the mouse rds gene (RDS) that cosegregated with autosomal dominant RP in separate families.
 
-In the large Irish pedigree with 6p-linked adRP, Farrar et al. (1991) identified a 3-bp deletion in the peripherin-RDS gene resulting in loss of one of a pair of highly conserved cysteine residues in the predicted third transmembrane domain of peripherin. The deletion segregated with the disease and was not present in unaffected controls.
+In the large Irish pedigree with 6p-linked adRP, Farrar et al. (1991) identified a 3-bp deletion in the peripherin-RDS gene [passage identical to curator text removed]. The deletion segregated with the disease and was not present in unaffected controls.
 
 Wells et al. (1993) found a cysteine deletion at codon 118/119 of the RDS gene associated with RP in 1 family with autosomal dominant retinal dystrophy. Other RDS mutations in their study were associated with macular dystrophy (see Genotype/Phenotype Correlations).
 
 In a family with RP, pattern dystrophy, and fundus flavimaculatus, Weleber et al. (1993) identified a novel 3-bp deletion of codon 153 or 154 of the peripherin/RDS gene.
 
-Kikawa et al. (1994) identified an asn244-to-lys (N244K) mutation in the peripherin/RDS gene, detected by nonradioisotopic SSCP, in autosomal dominant RP associated with bull's-eye maculopathy.
+Kikawa et al. (1994) [passage identical to curator text removed] peripherin/RDS gene, detected by nonradioisotopic SSCP, in autosomal dominant RP associated with bull's-eye maculopathy.
 
 Kajiwara et al. (1994) identified 3 families with mutations in the unlinked photoreceptor-specific genes ROM1 and peripherin/RDS in which only double heterozygotes developed RP, indicating digenic inheritance.
 
-By targeted next-generation sequencing of 163 retinal disease genes in 179 unrelated, prescreened patients with LCA or juvenile RP, Wang et al. (2013) identified homozygous PRPH2 missense mutations in 2 patients with LCA: C213R and L185P. Sequencing of PRPH2 in another 135 unsolved LCA or juvenile RP patients identified homozygosity for L185P in a third patient, who had juvenile RP. The mutations were confirmed by Sanger sequencing and segregation was examined; in 1 family the parents and son of the proband were heterozygous for C213R and an unaffected brother was homozygous wildtype, and in another family both parents of the proband were heterozygous for L185P. The authors noted that the L185P mutation, together with a null mutation in ROM1, had been reported to cause digenic RP.
+By targeted next-generation sequencing of 163 retinal disease genes in 179 unrelated, prescreened patients with LCA or juvenile RP, Wang et al. (2013) identified homozygous PRPH2 missense mutations in 2 patients with LCA: C213R and L185P. Sequencing of PRPH2 in another 135 unsolved LCA or juvenile RP patients identified homozygosity for L185P in a third patient, who had juvenile RP[passage identical to curator text removed]ion was examined; in 1 family the parents and son of the proband were heterozygous for C213R and an unaffected brother was homozygous wildtype, and in another family both parents of the proband were heterozygous for L185P. The authors noted that the L185P mutation, together with a null mutation in ROM1, had been reported to cause digenic RP.
 
 Manes et al. (2015) screened PRPH2 by Sanger sequencing in 310 French families with adRP and identified 15 mutations, 6 novel and 9 previously reported, in 32 families. A new recurrent mutation, leu254-to-gln (L254Q), led to protein aggregation when peripherin-2 was produced in yeast, suggesting abnormal folding.
 
@@ -117,7 +117,7 @@ In a family in which a mother had adult-onset RP, 1 daughter had pattern macular
 **.0003 RETINITIS PIGMENTOSA 7**  
 PRPH2, ASN244LYS [p.Asn244Lys]
 
-Kikawa et al. (1994) identified an asn244-to-lys (N244K) mutation in the peripherin/RDS gene in autosomal dominant RP associated with bull's-eye maculopathy.
+Kikawa et al. (1994) [passage identical to curator text removed] peripherin/RDS gene in autosomal dominant RP associated with bull's-eye maculopathy.
 
 **.0004 RETINITIS PIGMENTOSA 7 (EARLY-ONSET, LCA PHENOTYPE; HOMOZYGOUS)**  
 PRPH2, CYS213ARG [c.637T>C; p.C213R]

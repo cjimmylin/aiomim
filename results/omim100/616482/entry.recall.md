@@ -18,13 +18,13 @@ SADDAN is a severe skeletal dysplasia that approaches the severity of thanatopho
 
 ### Clinical Features
 
-Tavormina et al. (1999) reported 4 unrelated individuals with a skeletal dysplasia that they named SADDAN. The skeletal dysplasia approached the severity of thanatophoric dysplasia type I. However, some patients survived past infancy without prolonged life-support measures. Three of the 4 individuals had severe neurological impairment and developmental delay. Three of the 4 developed extensive areas of acanthosis nigricans beginning in early childhood. ⚠︎
+Tavormina et al. (1999) reported 4 unrelated individuals with a skeletal dysplasia that they named SADDAN. The skeletal dysplasia approached the severity of thanatophoric dysplasia type I. However, some patients survived past infancy without prolonged life-support measures. Three of the 4 individuals had severe neurological impairment and developmental delay. Three of the 4 developed [passage identical to curator text removed]. ⚠︎
 
 Bellus et al. (1999) noted that SADDAN involves severe disturbances in endochondral bone growth that approach and overlap those of thanatophoric dysplasia type I. Some patients have femoral bowing with reverse (posterior apex) tibial and fibular bowing.
 
 ### Molecular Genetics
 
-In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified an A1949T mutation in the FGFR3 gene. The mutation results in a lys650-to-met (K650M) substitution at a highly conserved codon in the activation loop of the kinase domain. In transient transfection studies, the K650M mutation caused a dramatic increase in constitutive receptor kinase activity.
+In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified an A1949T mutation in the FGFR3 gene. The mutation results in a lys650-to-met (K650M) substitution at a highly conserved codon in the activation loop of the kinase domain. In transient transfection studies, the K650M [passage identical to curator text removed].
 
 Iwata et al. (2001) stated that, in vitro, FGFR3 carrying the SADDAN mutation is more activated than FGFR3 carrying the thanatophoric dysplasia type II mutation.
 

@@ -26,7 +26,7 @@ The Epi4K Consortium et al. (2013) studied 264 probands with 1 of 2 classic epil
 
 Lien et al. (2016) described a second patient with epileptic encephalopathy and a de novo GABRB1 mutation. The child was diagnosed at 3 months of age with refractory epilepsy and severe developmental delay. †
 
-Burgess et al. (2019) reported a patient (patient 63) with epilepsy of infancy with migrating focal seizures (EIMFS) and a de novo GABRB1 mutation. EIMFS was defined as focal seizures with clinical and/or electrical migration between the hemispheres and seizure onset before 6 months of age. The patient was studied at 2 years of age. Seizures began at 4 months and were focal at onset. The patient had profound to severe developmental impairment and hypotonia, but did not have microcephaly. Unlike most of the cohort, this patient was listed as seizure-free. ⚠︎
+Burgess et al. (2019) reported a patient (patient 63) [passage identical to curator text removed] and a de novo GABRB1 mutation. EIMFS was defined as focal seizures with clinical and/or electrical migration between the hemispheres and seizure onset before 6 months of age. The patient was studied at 2 years of age. Seizures began at 4 months and were focal at onset. The patient had profound to severe developmental impairment and hypotonia, but did not have microcephaly. Unlike most of the cohort, this patient was listed as seizure-free. ⚠︎
 
 ### Inheritance
 
@@ -38,7 +38,7 @@ The Epi4K Consortium et al. (2013) performed exome sequencing of 264 probands wi
 
 Janve et al. (2016) studied the F246S mutation functionally by coexpressing it with GABA(A) receptor alpha-1 and gamma-2L subunits in HEK293T cells. F246 is an invariant residue across GABA(A) receptor subunits and lies in transmembrane domain 1. In the homozygous expression condition, the mutation caused a minor (25%) reduction in peak GABA-evoked current density. In the heterozygous condition, it had no effect on current density. The mutation slowed current deactivation. At the single-channel level, it increased mean open time about 3.75-fold and burst duration about 3.2-fold, decreased opening frequency, and reduced single-channel conductance to about 21 pS, while channel open probability was unchanged. The mutation also increased holding currents and caused spontaneous channel openings, with a 4-fold increase in spontaneous open probability. Surface levels of the mutant subunit were slightly but significantly reduced, without a reduction in total levels. Janve et al. (2016) concluded that the mutation impaired GABA(A) receptor function and suggested GABRB1 as a candidate human epilepsy gene.
 
-In a patient with epileptic encephalopathy, Lien et al. (2016) identified a de novo c.860C-T transition in the GABRB1 gene, resulting in a thr287-to-ile (T287I) substitution in the second transmembrane helix of the beta-1 subunit. Functional data on this variant were not reported. †
+In a patient with epileptic encephalopathy, Lien et al. (2016) identified a de novo c.860C-T transition [passage identical to curator text removed] in the second transmembrane helix of the beta-1 subunit. Functional data on this variant were not reported. †
 
 In a patient with EIMFS (patient 63), Burgess et al. (2019) identified a heterozygous de novo ile247-to-thr (I247T) mutation in the GABRB1 gene by whole-exome sequencing. They found the mutation in a study of 135 patients from 128 unrelated families with EIMFS. The variant was absent from the ExAC and gnomAD databases and was classified as likely pathogenic.
 
@@ -71,7 +71,7 @@ The Epi4K Consortium et al. (2013) found a de novo GABRB1 mutation in a proband 
 **.0002 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, THR287ILE [c.860C>T; p.Thr287Ile]
 
-In a child with epileptic encephalopathy, Lien et al. (2016) identified a de novo c.860C-T transition in the GABRB1 gene, resulting in a thr287-to-ile (T287I) substitution in the second transmembrane helix of the beta-1 subunit. The child was diagnosed at 3 months of age with refractory epilepsy and severe developmental delay. Functional data were not reported. †
+In a child with epileptic encephalopathy, Lien et al. (2016) identified a de novo c.860C-T transition [passage identical to curator text removed] in the second transmembrane helix of the beta-1 subunit. The child was diagnosed at 3 months of age with refractory epilepsy and severe developmental delay. Functional data were not reported. †
 
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, ILE247THR [p.I247T; Chr4:47405633T>C]

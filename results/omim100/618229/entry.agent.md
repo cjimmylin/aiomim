@@ -30,7 +30,7 @@ The transmission pattern of MC1DN7 in the families reported by Benit et al. (200
 
 In 3 sibs from a consanguineous family with complex I deficiency, early-onset hypertrophic cardiomyopathy, and trunk hypotonia, Benit et al. (2003) identified a homozygous 4-bp deletion in intron 2 of the NDUFV2 gene (IVS2+5_+8delGTAA). The mutation was found by a combination of denaturing high performance liquid chromatography and sequence analysis. The mutation altered the consensus splice donor site of exon 2 and resulted in a 70% decrease in NDUFV2 protein and complex I deficiency.
 
-In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) identified compound heterozygous mutations in the NDUFV2 gene: the previously reported intronic mutation (c.IVS2+1delGTAA) and a novel 1-bp insertion (c.669_670insG) predicted to cause a frameshift (Ser224ValfsTer3). The mutations were found by whole-exome sequencing of fibroblast DNA from 1 sib. Subsequent investigation of 10 probands with complex I deficiency from different families revealed homozygosity for the c.IVS2+1delGTAA mutation in a second, consanguineous family in which 3 of 5 sibs were affected with Leigh syndrome without cardiac involvement.
+In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) [passage identical to curator text removed] NDUFV2 gene: the previously reported intronic mutation (c.IVS2+1delGTAA) and a novel 1-bp insertion (c.669_670insG) predicted to cause a frameshift (Ser224ValfsTer3). The mutations were found by whole-exome sequencing of fibroblast DNA from 1 sib. Subsequent investigation of 10 probands with complex I deficiency from different families revealed homozygosity for the c.IVS2+1delGTAA mutation in a second, consanguineous family in which 3 of 5 sibs were affected with Leigh syndrome without cardiac involvement.
 
 ### Genotype/Phenotype Correlations
 
@@ -62,12 +62,12 @@ NDUFV2, 4-BP DEL, IVS2DS, GTAA, +5 [IVS2+5_+8delGTAA; c.IVS2+1delGTAA]
 
 In 3 sibs from a consanguineous family with complex I deficiency, early-onset hypertrophic cardiomyopathy, and trunk hypotonia, Benit et al. (2003) identified a homozygous 4-bp deletion in intron 2 of the NDUFV2 gene (IVS2+5_+8delGTAA) that altered the consensus splice donor site of exon 2. The mutation resulted in a 70% decrease in NDUFV2 protein and complex I deficiency.
 
-In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) identified compound heterozygosity for this intronic mutation (described as c.IVS2+1delGTAA) and a 1-bp insertion (c.669_670insG). In 3 of 5 sibs from a second, consanguineous family who had Leigh syndrome without cardiac involvement, Cameron et al. (2015) found homozygosity for the c.IVS2+1delGTAA mutation.
+In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) [passage identical to curator text removed]is intronic mutation (described as c.IVS2+1delGTAA) and a 1-bp insertion (c.669_670insG). In 3 of 5 sibs from a second, consanguineous family who had Leigh syndrome without cardiac involvement, Cameron et al. (2015) found homozygosity for the c.IVS2+1delGTAA mutation.
 
 **.0002 MITOCHONDRIAL COMPLEX I DEFICIENCY, NUCLEAR TYPE 7**  
 NDUFV2, 1-BP INS, 669G [c.669_670insG; p.Ser224Valfs*3]
 
-In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) identified compound heterozygous mutations in the NDUFV2 gene: a 1-bp insertion (c.669_670insG) predicted to cause a pathogenic frameshift (Ser224ValfsTer3), and a previously reported intronic mutation (c.IVS2+1delGTAA). The mutations were identified by whole-exome sequencing of fibroblast DNA from 1 sib.
+In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) [passage identical to curator text removed] NDUFV2 gene: a 1-bp insertion (c.669_670insG) predicted to cause a pathogenic frameshift (Ser224ValfsTer3), and a previously reported intronic mutation (c.IVS2+1delGTAA). The mutations were identified by whole-exome sequencing of fibroblast DNA from 1 sib.
 
 ### REFERENCES
 

@@ -56,7 +56,7 @@ In 2 sibs from a consanguineous Palestinian-Jordanian family with SPG51, Moreno-
 
 In 1 of 3 consanguineous families with severe intellectual disability and progressive spastic paraplegia, Abou Jamra et al. (2011) identified a splice mutation in the AP4E1 gene (c.542+1_542+4delGTAA). The mutation resulted in r.421_542del and a frameshift (Glu181GlyfsTer20). It was found by autozygosity mapping combined with either Sanger sequencing of candidate genes or next-generation exome sequencing.
 
-In Moroccan twins with SPG51 born to first-cousin parents, Kong et al. (2013) identified a homozygous nonsense mutation in the AP4E1 gene (R1105X) by whole-exome sequencing and confirmed it by Sanger sequencing. The mutation segregated with the disorder in the family. It was not found in 1,050 controls from 51 ethnic groups in the CEPH panel or in 69 additional Moroccan controls. In patient cells, the mutation did not affect AP4E1 mRNA levels or splicing, but it caused loss of AP-4-epsilon protein and of the assembled AP-4 complex (see Pathogenesis).
+In Moroccan twins with SPG51 born to first-cousin parents, Kong et al. (2013) identified a homozygous nonsense mutation in the AP4E1 gene (R1105X) by whole-exome sequencing and confirmed it by Sanger sequencing. The mutation [passage identical to curator text removed] 1,050 controls from 51 ethnic groups in the CEPH panel or in 69 additional Moroccan controls. In patient cells, the mutation did not affect AP4E1 mRNA levels or splicing, but it caused loss of AP-4-epsilon protein and of the assembled AP-4 complex (see Pathogenesis).
 
 ### Pathogenesis
 
@@ -130,7 +130,7 @@ In EBV-transformed B cells from a patient homozygous for the AP4E1 R1105X mutati
 **.0001 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, 192-KB DEL [192 kb deletion, chr15:48835480-49028171 (hg18)]
 
-In 2 sibs from a consanguineous Palestinian-Jordanian family with SPG51, Moreno-De-Luca et al. (2011) identified a homozygous 192-kb deletion on chromosome 15q21.2 (chr15:48835480-49028171, hg18) that included the 5-prime ends of the AP4E1 and SPPL2A genes. The deletion was detected by chromosomal microarray analysis, refined with a high-resolution array, and confirmed by FISH. The mother and an unaffected sister were heterozygous carriers, and the father was inferred to be a carrier.
+In 2 sibs from a consanguineous Palestinian-Jordanian family with SPG51, Moreno-De-Luca et al. (2011) [passage identical to curator text removed]48835480-49028171, hg18) that included the 5-prime ends of the AP4E1 and SPPL2A genes. The deletion was detected by chromosomal microarray analysis, refined with a high-resolution array, and confirmed by FISH. The mother and an unaffected sister were heterozygous carriers, and the father was inferred to be a carrier.
 
 **.0002 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, 4-BP DEL, 542+1GTAA [c.542+1_542+4delgtaa; p.E181Gfs; p.E181fs; NM_007347.3:c.542+1_542+4delGTAA; r.421_542del; p.Glu181Glyfs*20]
@@ -140,7 +140,7 @@ In a consanguineous family with severe intellectual disability and progressive s
 **.0003 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, ARG1105TER [p.R1105*; p.R1105X]
 
-In identical twin girls with SPG51, born to first-cousin Moroccan parents, Kong et al. (2013) identified a homozygous nonsense mutation in the AP4E1 gene, resulting in an arg1105-to-ter (R1105X) substitution. The mutation was found by whole-exome sequencing and confirmed by Sanger sequencing. Both parents were heterozygous, and a healthy sib was wildtype. The variant was absent from 1,050 CEPH controls and 69 Moroccan controls. Patient cells had normal AP4E1 mRNA levels, but AP-4-epsilon protein was barely detectable, other AP-4 subunits were reduced, and assembled AP-4 was more than 95% lower than in controls. The twins also had BCG lymphadenitis, which Kong et al. (2013) proposed was most likely caused by the AP4E1 mutation.
+In identical twin girls with SPG51, born to first-cousin Moroccan parents, Kong et al. (2013) identified a homozygous nonsense muta[passage identical to curator text removed] Both parents were heterozygous, and a healthy sib was wildtype. The variant was absent from 1,050 CEPH controls and 69 Moroccan controls. Patient cells had normal AP4E1 mRNA levels, but AP-4-epsilon protein was barely detectable, other AP-4 subunits were reduced, and assembled AP-4 was more than 95% lower than in controls. The twins also had BCG lymphadenitis, which Kong et al. (2013) proposed was most likely caused by the AP4E1 mutation.
 
 Kong et al. (2018) studied Moroccan monozygotic twin sisters with hereditary spastic paraplegia due to homozygous R1105X mutation in AP4E1. In these twins they identified a homozygous SPPL2A splice site mutation (c.733+1G-A), and they concluded that the twins' BCG disease was caused by autosomal recessive SPPL2a deficiency.
 

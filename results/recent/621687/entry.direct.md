@@ -30,7 +30,7 @@ Yao et al. (2010) identified 20 independent families with germline TMEM127 mutat
 
 Takeichi et al. (2012) reported 2 unrelated Japanese patients with bilateral adrenal pheochromocytoma who carried TMEM127 mutations.
 
-Toledo et al. (2015) studied a 6-generation family with a germline TMEM127 mutation. Of 151 individuals offered screening, 47 carried the mutation. Clinical data were available for 34 carriers, who were followed for 8.7 +/- 8.1 years (range, 1-20 years). Eleven carriers (32%) were diagnosed with pheochromocytoma at a median age of 43 years. Nine of these patients had symptoms beginning at a median of 29 years (range, 10-55 years), and 2 were asymptomatic. Tumors were multicentric in 5 patients (45%) and bilateral in 5 (45%). Six patients (54%) had at least 1 adrenomedullary nodule less than 10 mm across. No paragangliomas, distant metastases, or other manifestations were found. The youngest patient was diagnosed at 22 years of age, and the earliest symptoms were reported at age 10. The authors considered tumor multicentricity, nodular adrenomedullary hyperplasia, and symptom onset more than a decade before diagnosis to be new findings in TMEM127-related pheochromocytoma. ⚠︎
+Toledo et al. (2015) studied a 6-generation family with a germline TMEM127 mutation. Of 151 individuals offered screening, 47 carried the mutation. Clinical data were available for 34 carriers, who were followed for 8.7 +/- 8.1 years (range, 1-20 years). Eleven carriers (32%) were diagnosed with pheochromocytoma at a median age of 43 years. Nine of these patients had symptoms beginning at a median of 29 years (range, 10-55 years), and 2 were asymptomatic. Tumors were multicentric in 5 patients (45%) and bilateral in 5 (45%). Six patients (54%) had at least 1 adrenomedullary nodule less than 10 mm across[passage identical to curator text removed] found. The youngest patient was diagnosed at 22 years of age, and the earliest symptoms were reported at age 10. The authors considered tumor multicentricity, nodular adrenomedullary hyperplasia, and symptom onset more than a decade before diagnosis to be new findings in TMEM127-related pheochromocytoma. ⚠︎
 
 Bausch et al. (2017) studied the European-American-Asian Pheochromocytoma-Paraganglioma Registry. Among 972 unrelated registrants without mutations in the classic pheochromocytoma/paraganglioma genes, 20 carried TMEM127 mutations. The authors reported that 7 of 63 (11%) pheochromocytomas and paragangliomas in patients with SDHA or TMEM127 disease were malignant.
 
@@ -114,19 +114,19 @@ Qin et al. (2010) found truncating germline TMEM127 mutations in approximately 3
 **.0001 PHEOCHROMOCYTOMA/PARAGANGLIOMA SYNDROME 8**  
 TMEM127, IVS3AS, A-C, -2 [IVS3-2A>C; p.Leu138fs; c.410-2A>C]
 
-Qin et al. (2010) identified a heterozygous splice site mutation (IVS3-2A-C) in the TMEM127 gene in the original family with familial pheochromocytoma (family 1). The mutation is predicted to cause a frameshift (Leu138fs) and a 148-amino acid protein. It was present in tumor and germline DNA from the index patient and in 6 other affected sibs, but not in 2 unaffected sibs. Four mutation carriers in the family remained unaffected at 43 to 58 years of age. The same mutation was found in a second family (family 5), and haplotype analysis excluded a common ancestor. The mutation was absent from 1,064 control alleles. Tumors from mutation carriers showed loss of the wild-type allele.
+Qin et al. (2010) [passage identical to curator text removed] (IVS3-2A-C) in the TMEM127 gene in the original family with familial pheochromocytoma (family 1). The mutation is predicted to cause a frameshift (Leu138fs) and a 148-amino acid protein. It was present in tumor and germline DNA from the index patient and in 6 other affected sibs, but not in 2 unaffected sibs. Four mutation carriers in the family remained unaffected at 43 to 58 years of age. The same mutation was found in a second family (family 5), and haplotype analysis excluded a common ancestor. The mutation was absent from 1,064 control alleles. Tumors from mutation carriers showed loss of the wild-type allele.
 
 Toledo et al. (2015) identified a c.410-2A-C TMEM127 mutation in 47 members of a 6-generation family with pheochromocytoma. Cumulative penetrance reached 32% at 51 to 65 years of age.
 
 **.0002 PHEOCHROMOCYTOMA/PARAGANGLIOMA SYNDROME 8**  
 TMEM127, 1-BP INS, 150A [c.150insA; p.Pro51fs]
 
-Qin et al. (2010) identified a heterozygous germline 1-bp insertion (c.150insA) in the TMEM127 gene in an adopted patient (patient 2) whose family history was unknown. The patient developed an adrenal pheochromocytoma at age 25 years. The insertion is predicted to cause a frameshift (Pro51fs) and a 106-amino acid protein. It was absent from 1,064 control alleles.
+Qin et al. (2010) [passage identical to curator text removed] in an adopted patient (patient 2) whose family history was unknown. The patient developed an adrenal pheochromocytoma at age 25 years. The insertion is predicted to cause a frameshift (Pro51fs) and a 106-amino acid protein. It was absent from 1,064 control alleles.
 
 **.0003 PHEOCHROMOCYTOMA/PARAGANGLIOMA SYNDROME 8**  
 TMEM127, GLN159TER [c.475C>T; p.Gln159X]
 
-Qin et al. (2010) identified a heterozygous germline c.475C-T transition in the TMEM127 gene, resulting in a gln159-to-ter (Q159X) substitution, in a family (family 3) with 2 affected members. Both had bilateral adrenal pheochromocytomas, with onset at 48 to 72 years of age. The mutation was absent from 1,064 control alleles. A construct carrying this mutation produced no detectable protein in HEK293 cells.
+Qin et al. (2010) identified a heterozygous germline c.475C-T [passage identical to curator text removed], in a family (family 3) with 2 affected members. Both had bilateral adrenal pheochromocytomas, with onset at 48 to 72 years of age. The mutation was absent from 1,064 control alleles. A construct carrying this mutation produced no detectable protein in HEK293 cells.
 
 **.0004 PHEOCHROMOCYTOMA/PARAGANGLIOMA SYNDROME 8**  
 TMEM127, 4-BP DEL, 264CAGA [c.264-267delCAGA; p.Thr89fs]

@@ -48,7 +48,7 @@ Mollet et al. (2007) sequenced PDSS1 in a family with CoQ10 deficiency (family 1
 
 Vasta et al. (2012) used targeted next-generation sequencing of the exons of 908 known and candidate nuclear genes in 26 patients with known or suspected mitochondrial disorders. Among the variants they found in known pathogenic genes were variants in PDSS1.
 
-Nardecchia et al. (2021) studied 2 Egyptian sisters, born to consanguineous parents, who had sensorineural deafness followed by optic atrophy. Whole-exome sequencing identified a homozygous c.735G-T transversion in the PDSS1 gene, resulting in a gln245-to-his (Q245H) substitution at a highly conserved residue. The mutation lay within a 12-Mb region of homozygosity and was absent from gnomAD. It segregated with the disorder: both parents and an unaffected brother were heterozygous, and an unaffected sister was homozygous wildtype. Sanger sequencing of OPA1, OPA3, and WFS1 found no mutations. ⚠︎
+Nardecchia et al. (2021) studied 2 Egyptian sisters, born to consanguineous parents, who had sensorineural deafness followed by optic atrophy. Whole-exome sequencing identified a homozygous c.735G-T transversion [passage identical to curator text removed] highly conserved residue. The mutation lay within a 12-Mb region of homozygosity and was absent from gnomAD. It segregated with the disorder: both parents and an unaffected brother were heterozygous, and an unaffected sister was homozygous wildtype. Sanger sequencing of OPA1, OPA3, and WFS1 found no mutations. ⚠︎
 
 In a boy with primary CoQ10 deficiency, Bellusci et al. (2021) identified biallelic mutations in the PDSS1 gene (NM_014317.3): a c.716T-G transversion resulting in a val239-to-gly (V239G) substitution, and a c.1183C-T transition resulting in an arg395-to-ter (R395X) substitution.
 
@@ -136,17 +136,17 @@ In a family with CoQ10 deficiency, identified by a genome-wide search for homozy
 **.0002 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, GLN245HIS [c.735G>T; p.Q245H]
 
-In 2 Egyptian sisters, born to consanguineous parents, with sensorineural deafness followed by optic atrophy, Nardecchia et al. (2021) identified a homozygous c.735G-T transversion in the PDSS1 gene, resulting in a gln245-to-his (Q245H) substitution at a highly conserved residue. The mutation was found by whole-exome sequencing. It lay within a 12-Mb region of homozygosity and was absent from gnomAD. Both parents and an unaffected brother were heterozygous, and an unaffected sister was homozygous wildtype. ⚠︎
+In 2 Egyptian sisters, born to consanguineous parents, with sensorineural deafness followed by optic atrophy, Nardecchia et al. (2021) identified a homozygous c.735G-T transversion [passage identical to curator text removed]. It lay within a 12-Mb region of homozygosity and was absent from gnomAD. Both parents and an unaffected brother were heterozygous, and an unaffected sister was homozygous wildtype. ⚠︎
 
 **.0003 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, VAL239GLY [c.716T>G; p.V239G]
 
-In a boy with severe multisystem primary CoQ10 deficiency who died at 3 years of age, Bellusci et al. (2021) identified biallelic mutations in the PDSS1 gene (NM_014317.3): a c.716T-G transversion, resulting in a val239-to-gly (V239G) substitution, and a c.1183C-T transition, resulting in an arg395-to-ter substitution (R395X). The boy had reduced CoQ10 levels in lymphocytes.
+In a boy with severe multisystem primary CoQ10 deficiency who died at 3 years of age, Bellusci et al. (2021) identified biallelic mutations in the PDSS1 gene (NM_014317.3): a c.716T-G transversion, resulting in a val239-to-gly (V239G) [passage identical to curator text removed] substitution (R395X). The boy had reduced CoQ10 levels in lymphocytes.
 
 **.0004 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, ARG395TER [c.1183C>T; p.R395*]
 
-For discussion of the c.1183C-T transition in the PDSS1 gene, resulting in an arg395-to-ter (R395X) substitution, see the V239G mutation. Bellusci et al. (2021) found R395X together with V239G as biallelic mutations in a boy with primary CoQ10 deficiency.
+For discussion of the c.1183C-T transition [passage identical to curator text removed] see the V239G mutation. Bellusci et al. (2021) found R395X together with V239G as biallelic mutations in a boy with primary CoQ10 deficiency.
 
 ### REFERENCES
 

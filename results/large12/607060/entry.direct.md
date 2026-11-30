@@ -80,7 +80,7 @@ Zimprich et al. (2004) used high-resolution recombination mapping and candidate 
 
 Nichols et al. (2005) screened for the LRRK2 G2019S mutation in 358 multiplex families with Parkinson disease, which included 767 affected individuals, as well as in controls. Thirty-five (5%) carried the mutation, 34 heterozygous and 1 homozygous, and all had typical clinical findings of idiopathic Parkinson disease.
 
-Di Fonzo et al. (2005) sequenced the coding region of LRRK2 and found the heterozygous G2019S mutation in 4 of 61 (6.6%) unrelated families with autosomal dominant Parkinson disease. The families came from Italy, Portugal, and Brazil, and the associated phenotype was broad, including both early and late onset.
+Di Fonzo et al. (2005) sequenced the coding region of LRRK2 and found the heterozygous G2019S mutation in [passage identical to curator text removed]. The families came from Italy, Portugal, and Brazil, and the associated phenotype was broad, including both early and late onset.
 
 Gilks et al. (2005) sequenced LRRK2 exon 41 in 482 patients with idiopathic Parkinson disease, 263 of whom had pathologically confirmed disease. They found the heterozygous G2019S mutation in 8 (1.6%) patients and concluded that a common single mendelian mutation is implicated in sporadic Parkinson disease.
 
@@ -170,7 +170,7 @@ LRRK2, GLY2019SER [c.6055G>A; p.Gly2019Ser]
 
 Nichols et al. (2005) found the gly2019-to-ser (G2019S) mutation in 35 (5%) of 767 affected individuals from 358 multiplex families with Parkinson disease. Thirty-four were heterozygous and 1 was homozygous, and all had typical clinical findings of idiopathic Parkinson disease.
 
-Di Fonzo et al. (2005) found the heterozygous G2019S mutation in 4 of 61 (6.6%) unrelated families with autosomal dominant Parkinson disease from Italy, Portugal, and Brazil. ⚠︎
+Di Fonzo et al. (2005) found the heterozygous G2019S mutation in [passage identical to curator text removed] from Italy, Portugal, and Brazil. ⚠︎
 
 Gilks et al. (2005) found the heterozygous G2019S mutation, caused by a 2877510G-A change, in 8 (1.6%) of 482 patients with idiopathic Parkinson disease.
 

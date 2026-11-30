@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that ectodermal dysplasia-17 with or without limb malformations (ECTD17) is caused by heterozygous or homozygous mutation in the LEF1 gene (153245) on chromosome 4q25. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous or homozygous mutation in the LEF1 gene (153245) on chromosome 4q25. ⚠︎
 
 ### Description
 
-Ectodermal dysplasia-17 with or without limb malformations (ECTD17) is a disorder of ectodermal development. Its features include severe oligodontia, hypotrichosis, and hypohidrosis (Levy et al., 2020). Some patients also have limb malformations such as radial ray defects, polydactyly, or split hand/foot (Dufour et al., 2022). Severity ranges from mild to moderate with monoallelic LEF1 variants to severe with biallelic variants (Dufour et al., 2022).
+[passage identical to curator text removed] a disorder of ectodermal development. Its features include severe oligodontia, hypotrichosis, and hypohidrosis (Levy et al., 2020). Some patients also have limb malformations such as radial ray defects, polydactyly, or split hand/foot (Dufour et al., 2022). Severity ranges from mild to moderate with monoallelic LEF1 variants to severe with biallelic variants (Dufour et al., 2022).
 
 ### Clinical Features
 

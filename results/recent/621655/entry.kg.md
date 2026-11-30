@@ -184,13 +184,13 @@ Dentici et al. (2020) stated that early molecular diagnosis of the TUBB3 E410K s
 **.0001 CONGENITAL FIBROSIS OF EXTRAOCULAR MUSCLES 3A, SYNDROMIC 1, WITH ANOSMIA AND DEVELOPMENTAL DELAY**  
 TUBB3, GLU410LYS [c.1228C>T; c.1228G>A; p.E410K]
 
-Tischfield et al. (2010) identified a heterozygous 1228G-A transition in the TUBB3 gene, resulting in a glu410-to-lys (E410K) substitution, in 6 pedigrees with CFEOM3 and additional neurologic features. In each case the mutation arose de novo, presenting as sporadic disease or through presumed germline mosaicism. All patients had severe CFEOM3, congenital facial weakness, and dysgenesis of the corpus callosum, with mild to moderate intellectual, social, and behavioral impairment. In reticulocyte lysate, the E410K mutant formed heterodimers that cycled like wildtype. In yeast, the substitution altered microtubule dynamics and reduced accumulation of the kinesins Kip3p and Kip2p at microtubule plus ends.
+Tischfield et al. (2010) identified a heterozygous 1228G-A transition in [passage identical to curator text removed], in 6 pedigrees with CFEOM3 and additional neurologic features. In each case the mutation arose de novo, presenting as sporadic disease or through presumed germline mosaicism. All patients had severe CFEOM3, congenital facial weakness, and dysgenesis of the corpus callosum, with mild to moderate intellectual, social, and behavioral impairment. In reticulocyte lysate, the E410K mutant formed heterodimers that cycled like wildtype. In yeast, the substitution altered microtubule dynamics and reduced accumulation of the kinesins Kip3p and Kip2p at microtubule plus ends.
 
 Chew et al. (2013) found the de novo heterozygous E410K mutation in 8 unrelated individuals with the TUBB3 E410K syndrome. The substitution directly alters a binding site for kinesin motor proteins. The mutation was absent from about 600 individuals with Kallmann syndrome or ocular and/or facial dysmotility disorders who lacked the combined features of the syndrome. ⚠︎
 
-Balasubramanian et al. (2015) found a de novo heterozygous E410K mutation in a woman with the syndrome. She transmitted it to all 3 of her affected sons, which was the first report of autosomal dominant inheritance of this mutation.
+Balasubramanian et al. (2015) found a de novo heterozygous E410K mutation in a woman with the syndrome. She transmitted it to all 3 of her affected sons, which [passage identical to curator text removed]is mutation.
 
-Nakamura et al. (2018) identified a heterozygous E410K mutation in a 31-year-old Japanese woman previously diagnosed with atypical Moebius syndrome. She had osteoporosis caused by hypogonadotropic hypogonadism.
+Nakamura et al. (2018) [passage identical to curator text removed] a 31-year-old Japanese woman previously diagnosed with atypical Moebius syndrome. She had osteoporosis caused by hypogonadotropic hypogonadism.
 
 Grant et al. (2019) studied 7 unrelated individuals with the TUBB3 E410K syndrome. All carried a de novo heterozygous E410K mutation.
 

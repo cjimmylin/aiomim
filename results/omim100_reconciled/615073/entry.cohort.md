@@ -92,12 +92,12 @@ Fuchs et al. (2013) identified a heterozygous c.463G-A transition in the GNAL ge
 **.0004 DYSTONIA 25**  
 GNAL, 1-BP INS, 283T [c.283-284inst; p.S95fs]
 
-Fuchs et al. (2013) identified a heterozygous 1-bp insertion (c.283_284insT) in the GNAL gene in 4 affected women from family D2, a mixed European Caucasian family with primary torsion dystonia. The insertion results in a frameshift and premature termination (S95fsX110). The proband had segmental dystonia with jaw onset at 39 years. Two relatives had segmental dystonia with neck onset at 33 and 18 years, and another relative had focal tongue dystonia beginning at 11 years. Transmission of the mutation with the disease was confirmed. ⚠︎
+Fuchs et al. (2013) [passage identical to curator text removed]c.283_284insT) in the GNAL gene in 4 affected women from family D2, a mixed European Caucasian family with primary torsion dystonia. The insertion results in a frameshift and premature termination (S95fsX110). The proband had segmental dystonia with jaw onset at 39 years. Two relatives had segmental dystonia with neck onset at 33 and 18 years, and another relative had focal tongue dystonia beginning at 11 years. Transmission of the mutation with the disease was confirmed. ⚠︎
 
 **.0005 DYSTONIA 25**  
 GNAL, 1-BP INS, 591A [c.591-592insa; p.R198fs]
 
-Fuchs et al. (2013) identified a heterozygous 1-bp insertion (c.591_592insA) in the GNAL gene in 3 affected members of family H, a mixed European Caucasian family with primary torsion dystonia. The insertion results in a frameshift and premature termination (R198fsX210). All 3 had focal dystonia with neck onset at ages 47, 38, and 31 years. Transmission of the mutation with the disease was confirmed. ⚠︎
+Fuchs et al. (2013) [passage identical to curator text removed]c.591_592insA) in the GNAL gene in 3 affected members of family H, a mixed European Caucasian family with primary torsion dystonia. The insertion results in a frameshift and premature termination (R198fsX210). All 3 had focal dystonia with neck onset at ages 47, 38, and 31 years. Transmission of the mutation with the disease was confirmed. ⚠︎
 
 **.0006 DYSTONIA 25**  
 GNAL, 274-5T-C [c.274-5T>C]

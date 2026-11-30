@@ -14,11 +14,11 @@ MENTAL RETARDATION, AUTOSOMAL RECESSIVE 37
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive intellectual developmental disorder-37 (MRT37) is caused by homozygous mutation in the ANK3 gene.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous mutation in the ANK3 gene.
 
 ### Description
 
-Autosomal recessive intellectual developmental disorder-37 (MRT37) is a neurodevelopmental disorder marked by moderate intellectual disability, an attention deficit-hyperactivity disorder (ADHD)-like phenotype, and behavioral problems. It was described in a consanguineous family carrying a homozygous truncating mutation that affects the longest isoform of ANK3 (Iqbal et al., 2013).
+[passage identical to curator text removed]) is a neurodevelopmental disorder marked by moderate intellectual disability, an attention deficit-hyperactivity disorder (ADHD)-like phenotype, and behavioral problems. It was described in a consanguineous family carrying a homozygous truncating mutation that affects the longest isoform of ANK3 (Iqbal et al., 2013).
 
 ### Clinical Features
 

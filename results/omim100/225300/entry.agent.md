@@ -52,7 +52,7 @@ By homozygosity mapping in a large consanguineous kindred with autosomal recessi
 
 In a large consanguineous kindred with autosomal recessive SHFM, Ugur and Tolun (2008) used a candidate gene approach after homozygosity mapping and identified a homozygous missense mutation in WNT10B (R332W) in all affected individuals except the one with atypical SHFM, as well as in an asymptomatic female. The authors proposed that a second locus contributes to manifestation of the phenotype or that a suppressor locus prevented manifestation in the nonpenetrant female.
 
-In a patient with sporadic SHFM, Blattner et al. (2010) identified a homozygous 4-bp duplication in the WNT10B gene resulting in a premature termination codon. Nine heterozygous relatives showed no sign of SHFM.
+In a patient with sporadic SHFM, Blattner et al. (2010) [passage identical to curator text removed] in the WNT10B gene resulting in a premature termination codon. Nine heterozygous relatives showed no sign of SHFM.
 
 In an Indian girl with SHFM6, Kantaputra et al. (2018) identified a homozygous 3-bp deletion (c.695_697delACA) in the WNT10B gene, predicted to cause an in-frame deletion of asn232 (Asn232del). Based on protein modeling, the deletion was predicted to severely affect protein structure and function.
 
@@ -82,7 +82,7 @@ In affected members of a large consanguineous kindred with autosomal recessive S
 **.0002 SPLIT-HAND/FOOT MALFORMATION 6**  
 WNT10B, 4-BP DUP
 
-In a patient with sporadic SHFM6, Blattner et al. (2010) identified a homozygous 4-bp duplication in the WNT10B gene resulting in a premature termination codon. Nine heterozygous relatives showed no sign of SHFM.
+In a patient with sporadic SHFM6, Blattner et al. (2010) [passage identical to curator text removed] in the WNT10B gene resulting in a premature termination codon. Nine heterozygous relatives showed no sign of SHFM.
 
 **.0003 SPLIT-HAND/FOOT MALFORMATION 6**  
 WNT10B, 3-BP DEL, 695ACA [c.695_697delACA; p.Asn232del]

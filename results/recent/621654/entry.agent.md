@@ -88,31 +88,31 @@ van de Kamp et al. (2023) noted that the SLC13A1 loss-of-function variants R12X 
 **.0001 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, ARG12TER [NM_022444.3:c.34C>T; p.(Arg12Ter); p.(Arg12*)]
 
-In a Dutch boy with HSSD born to nonconsanguineous parents, van de Kamp et al. (2023) identified a homozygous c.34C-T transition in exon 1 of the SLC13A1 gene, resulting in an arg12-to-ter (R12X) substitution. The mutation was found by exome sequencing. Both parents were heterozygous, and the variant lay within a 20-Mb region of homozygosity. The variant had previously been shown to cause total loss of function in Xenopus laevis oocytes. The patient had severely reduced plasma sulfate and a fractional sulfate excretion close to 100%.
+In a Dutch boy with HSSD born to nonconsanguineous parents, van de Kamp et al. (2023) identified a homozygous c.34C-T transition [passage identical to curator text removed] The mutation was found by exome sequencing. Both parents were heterozygous, and the variant lay within a 20-Mb region of homozygosity. The variant had previously been shown to cause total loss of function in Xenopus laevis oocytes. The patient had severely reduced plasma sulfate and a fractional sulfate excretion close to 100%.
 
-In a 3-year-old boy of European ancestry with HSSD (proband 1), Tise et al. (2025) identified compound heterozygous mutations in the SLC13A1 gene by trio exome sequencing: R12X, inherited from his father, and G448D, inherited from his mother. His urinary sulfate/creatinine ratio was elevated at 10.96.
+In a 3-year-old boy of European ancestry with HSSD (proband 1), Tise et al. (2025) [passage identical to curator text removed] SLC13A1 gene by trio exome sequencing: R12X, inherited from his father, and G448D, inherited from his mother. His urinary sulfate/creatinine ratio was elevated at 10.96.
 
 **.0002 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, GLY448ASP [NM_022444.4:c.1343G>A; p.(Gly448Asp)]
 
-In a 3-year-old boy with HSSD (proband 1), Tise et al. (2025) identified compound heterozygous mutations in the SLC13A1 gene by trio exome sequencing: a maternally inherited c.1343G-A transition, resulting in a gly448-to-asp (G448D) substitution, and the R12X mutation. In MDCK cells, the G448D variant caused complete loss of [35S]-sulfate transport activity. G448D was not observed in the homozygous state in gnomAD v4.1.0 (heterozygous allele count, 221).
+In a 3-year-old boy with HSSD (proband 1), Tise et al. (2025) [passage identical to curator text removed] SLC13A1 gene by trio exome sequencing: a maternally inherited [passage identical to curator text removed], and the R12X mutation. In MDCK cells, the G448D variant caused complete loss of [35S]-sulfate transport activity. G448D was not observed in the homozygous state in gnomAD v4.1.0 (heterozygous allele count, 221).
 
 **.0003 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, TYR582HIS [NM_022444.4:c.1744T>C; p.(Tyr582His)]
 
-In a girl of Asian ancestry with HSSD (proband 2), born to nonconsanguineous parents, Tise et al. (2025) identified a homozygous c.1744T-C transition in the SLC13A1 gene, resulting in a tyr582-to-his (Y582H) substitution. The variant was found by a targeted search after trio genome sequencing, and biparental inheritance was confirmed. Her plasma sulfate was reduced to 0.107 mM. In MDCK cells, the Y582H variant caused complete loss of [35S]-sulfate transport activity.
+In a girl of Asian ancestry with HSSD (proband 2), born to nonconsanguineous parents, Tise et al. (2025) identified a homozygous c.1744T-C transition [passage identical to curator text removed]. The variant was found by a targeted search after trio genome sequencing, and biparental inheritance was confirmed. Her plasma sulfate was reduced to 0.107 mM. In MDCK cells, the Y582H variant caused complete loss of [35S]-sulfate transport activity.
 
 **.0004 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, TRP48TER [NM_022444.4:c.144G>A; p.(Trp48*)]
 
-In fraternal twins with HSSD (probands 3 and 4), Tise et al. (2025) identified compound heterozygous mutations in the SLC13A1 gene by quad exome sequencing: a c.144G-A transition, resulting in a trp48-to-ter (W48X) substitution, and the L516P mutation. The text gives W48X as maternally inherited, whereas Table 1 lists it as paternal.
+In fraternal twins with HSSD (probands 3 and 4), Tise et al. (2025) [passage identical to curator text removed] SLC13A1 gene by quad exome sequencing: a c.144G-A transition, resulting in a trp48-to-ter (W48X) substitution, and the L516P mutation. The text gives W48X as maternally inherited, whereas Table 1 lists it as paternal.
 
 In a 17-year-old boy with HSSD (proband 5), whose parents were nonconsanguineous, Tise et al. (2025) identified homozygosity for the W48X mutation by trio genome sequencing. Biparental inheritance was confirmed. He had proportionate short stature, scoliosis and a neurodevelopmental phenotype.
 
 **.0005 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, LEU516PRO [NM_022444.4:c.1547T>C; p.(Leu516Pro)]
 
-In fraternal twins with HSSD (probands 3 and 4), Tise et al. (2025) identified compound heterozygous mutations in the SLC13A1 gene: a c.1547T-C transition, resulting in a leu516-to-pro (L516P) substitution, and the W48X mutation. The text gives L516P as paternally inherited, whereas Table 1 lists it as maternal. In MDCK cells, the L516P variant caused complete loss of [35S]-sulfate transport activity.
+In fraternal twins with HSSD (probands 3 and 4), Tise et al. (2025) [passage identical to curator text removed] SLC13A1 gene: [passage identical to curator text removed], and the W48X mutation. The text gives L516P as paternally inherited, whereas Table 1 lists it as maternal. In MDCK cells, the L516P variant caused complete loss of [35S]-sulfate transport activity.
 
 ### REFERENCES
 

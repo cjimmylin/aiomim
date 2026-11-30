@@ -34,7 +34,7 @@ Bertoli-Avella et al. (2015) studied a large Dutch family (family 1) with autoso
 
 Bertoli-Avella et al. (2015) summarized 43 patients from 11 families with TGFB3 mutations. Vascular involvement ranged from no cardiovascular abnormalities at age 64 to type A aortic dissection (median age 51 years, range 40 to 80) or type B aortic dissection (median age 44.5 years, range 30 to 57), abdominal aortic dissection, and death from cerebral aneurysm dissection at age 55. No early arterial dissection, dissection at small aortic dimension, or striking arterial tortuosity was observed. Other cardiovascular findings included mitral valve disease, persistent foramen ovale, and atrial or ventricular septal defects. Common LDS features were hypertelorism (14 patients), bifid uvula (11), cleft palate (5), cervical spine instability, and clubfoot. Other recurrent features were dolichocephaly, high-arched palate, retrognathia, tall stature (12), joint hypermobility (9), arachnodactyly (16), pectus deformity (8), kyphoscoliosis (11), and inguinal hernia. Early-onset osteoarthritis was reported in 2 individuals. One patient with the D263H mutation had short stature. The authors noted striking intrafamilial and interfamilial clinical variability.
 
-Kuechler et al. (2015) reported a family with features overlapping Marfan syndrome and LDS. Two affected children and their affected father had tall stature, arachnodactyly, hyperextensible joints, hypertelorism, and bifid uvula. None had cardiac involvement, aortic dilation, or eye involvement.
+Kuechler et al. (2015) reported a family with features overlapping Marfan syndrome and LDS. Two affected children and their affected father had [passage identical to curator text removed]. None had cardiac involvement, aortic dilation, or eye involvement.
 
 ### Inheritance
 
@@ -168,7 +168,7 @@ In the proband of a family with LDS5 (family 6), Bertoli-Avella et al. (2015) id
 **.0007 LOEYS-DIETZ SYNDROME 5**  
 TGFB3, ARG300GLY [c.898C>G; p.Arg300Gly]
 
-In a father and his 2 children with LDS5, Kuechler et al. (2015) identified a heterozygous c.898C-G transversion in the TGFB3 gene, resulting in an arg300-to-gly (R300G) substitution. All 3 had tall stature, arachnodactyly, hyperextensible joints, hypertelorism, and bifid uvula, but no cardiac, aortic, or eye involvement. The mutation was found by whole-exome sequencing, and Sanger sequencing confirmed it and its segregation with the phenotype.
+In a father and his 2 children with LDS5, Kuechler et al. (2015) identified a heterozygous c.898C-G transversion in [passage identical to curator text removed]. All 3 had [passage identical to curator text removed] no cardiac, aortic, or eye involvement. The mutation was found by whole-exome sequencing, and Sanger sequencing confirmed it and its segregation with the phenotype.
 
 ### REFERENCES
 

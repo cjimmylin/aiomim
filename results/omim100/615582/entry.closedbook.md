@@ -26,7 +26,7 @@ The alternative name Rienhoff syndrome comes from Rienhoff et al. (2013), who fi
 
 ### Clinical Features
 
-Rienhoff et al. (2013) described a girl whose syndrome combined low muscle mass, growth retardation, and distal arthrogryposis with clinical features overlapping those of Marfan syndrome and Loeys-Dietz syndrome. These features included hypertelorism, a cleft or bifid uvula/palatal abnormality, and skeletal findings.
+Rienhoff et al. (2013) described a girl whose syndrome combined [passage identical to curator text removed] with clinical features overlapping those of Marfan syndrome and Loeys-Dietz syndrome. These features included hypertelorism, a cleft or bifid uvula/palatal abnormality, and skeletal findings.
 
 Bertoli-Avella et al. (2015) reported a series of patients from several families with heterozygous TGFB3 mutations. The patients had syndromic thoracic aortic aneurysm and dissection, and in some cases abdominal aortic or other arterial aneurysms. Other features included skeletal overgrowth, joint hypermobility or contractures, hypertelorism, bifid uvula or cleft palate, and other features of Loeys-Dietz syndrome. Vascular involvement varied within and between families. ⚠︎
 
@@ -38,7 +38,7 @@ Transmission in the families reported by Bertoli-Avella et al. (2015) was consis
 
 Rienhoff et al. (2013) found a de novo heterozygous missense mutation in the TGFB3 gene in a girl with the syndrome.
 
-Bertoli-Avella et al. (2015) found heterozygous mutations in the TGFB3 gene in patients from multiple families with syndromic aortic aneurysm and dissection. The mutations segregated with the disorder in the families. As in other forms of Loeys-Dietz syndrome, aortic tissue from patients showed evidence of paradoxically increased TGF-beta signaling, even though the mutations were predicted to cause loss of function. ⚠︎
+Bertoli-Avella et al. (2015) found heterozygous mutations in the TGFB3 gene in patients from multiple families with syndromic aortic aneurysm and dissection[passage identical to curator text removed] As in other forms of Loeys-Dietz syndrome, aortic tissue from patients showed evidence of paradoxically increased TGF-beta signaling, even though the mutations were predicted to cause loss of function. ⚠︎
 
 ### Clinical Synopsis
 

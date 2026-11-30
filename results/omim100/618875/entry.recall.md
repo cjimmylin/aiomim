@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is caused by homozygous mutation in the NRROS gene (615322) on chromosome 3q29.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the NRROS gene (615322) on chromosome 3q29.
 
 ### Description
 

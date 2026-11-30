@@ -15,15 +15,15 @@ CEREBELLAR ATAXIA, MENTAL RETARDATION, AND DYSEQUILIBRIUM SYNDROME 4
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that cerebellar ataxia, impaired intellectual development, and dysequilibrium syndrome-4 (CAMRQ4) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene (605870) on chromosome 13q12.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene (605870) on chromosome 13q12.
 
 ### Description
 
-CAMRQ4 is an autosomal recessive neurodevelopmental disorder. Its main features are congenital cerebellar ataxia, impaired intellectual development, and dysarthria. Some affected individuals walk on all four limbs (quadrupedal locomotion). Severe hypotonia, abnormal involuntary movements such as chorea, and optic atrophy have also been reported in patients with ATP8A2 mutations. ⚠︎
+CAMRQ4 is an autosomal recessive neurodevelopmental disorder. Its main features are congenital [passage identical to curator text removed]arthria. Some affected individuals walk on all four limbs (quadrupedal locomotion). Severe hypotonia, abnormal involuntary movements such as chorea, and optic atrophy have also been reported in patients with ATP8A2 mutations. ⚠︎
 
 ### Clinical Features
 
-Onat et al. (2013) described a consanguineous Turkish family in which several sibs had cerebellar ataxia, impaired intellectual development, and dysarthria. Affected members walked quadrupedally. Brain imaging showed cerebellar atrophy. ⚠︎
+Onat et al. (2013) described a consanguineous Turkish family in which several sibs had [passage identical to curator text removed]arthria. Affected members walked quadrupedally. Brain imaging showed cerebellar atrophy. ⚠︎
 
 Martin-Hernandez et al. (2016) reported patients with ATP8A2 mutations who had a severe encephalopathy with impaired intellectual development, marked hypotonia, chorea, and optic atrophy. This broadened the phenotype linked to the gene. ✗
 

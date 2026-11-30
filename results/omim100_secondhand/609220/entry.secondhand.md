@@ -113,7 +113,7 @@ In 2 probands with Bruck syndrome-2 from consanguineous families, Puig-Hervás e
 **.0004 BRUCK SYNDROME 2**  
 PLOD2, GLY622CYS [c.1864G>T; p.Gly622Cys]
 
-In 2 Spanish brothers, Puig-Hervás et al. (2012) identified compound heterozygous mutations in the PLOD2 gene, one of which was a c.1864G-T change resulting in a gly622-to-cys (G622C) substitution. One brother had mild Bruck syndrome-2 and the other had mild autosomal recessive osteogenesis imperfecta. † ⚠︎
+In 2 Spanish brothers, Puig-Hervás et al. (2012) [passage identical to curator text removed]LOD2 gene, one of which was a c.1864G-T change resulting in a gly622-to-cys (G622C) substitution. One brother had mild Bruck syndrome-2 and the other had mild autosomal recessive osteogenesis imperfecta. † ⚠︎
 
 ### REFERENCES
 

@@ -40,7 +40,7 @@ Suzuki et al. (1998) studied families with the disorder (then called ED4) from M
 
 By positional cloning, Suzuki et al. (2000) identified PVRL1 as the gene responsible for autosomal recessive CLPED1. PVRL1 encodes nectin-1, an immunoglobulin-related transmembrane cell-cell adhesion molecule. Nectin-1 is also the principal cell surface receptor for alpha-herpesviruses.
 
-Sözen et al. (2001) studied individuals with sporadic, nonsyndromic cleft lip with or without cleft palate in northern Venezuela. They found a highly significant association between heterozygosity for the PVRL1 nonsense mutation W185X and nonsyndromic CL/P, which suggests that heterozygous carriers have an increased risk of nonsyndromic orofacial clefting (OFC7).
+Sözen et al. (2001) studied individuals with sporadic, nonsyndromic cleft lip with or without cleft palate in northern Venezuela. They foun[passage identical to curator text removed] PVRL1 nonsense mutation W185X and nonsyndromic CL/P, which suggests that heterozygous carriers have an increased risk of nonsyndromic orofacial clefting (OFC7).
 
 ### Population Genetics
 
@@ -75,7 +75,7 @@ Suzuki et al. (2000) noted the high frequency of CLPED1 on Margarita Island in t
 **.0001 OROFACIAL CLEFT 7, SUSCEPTIBILITY TO**  
 NECTIN1, TRP185TER [p.Trp185Ter]
 
-Sözen et al. (2001) found a highly significant association between heterozygosity for a trp185-to-ter (W185X) nonsense mutation in the PVRL1 gene and sporadic, nonsyndromic cleft lip/palate in northern Venezuela.
+Sözen et al. (2001) foun[passage identical to curator text removed] a trp185-to-ter (W185X) nonsense mutation in the PVRL1 gene and sporadic, nonsyndromic cleft lip/palate in northern Venezuela.
 
 ### REFERENCES
 

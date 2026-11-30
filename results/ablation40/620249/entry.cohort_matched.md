@@ -42,13 +42,13 @@ Boyden et al. (2012) performed genomewide linkage analysis in family 1030 under 
 
 ### Molecular Genetics
 
-In 3 affected sibs from a nonconsanguineous family (family 1030), Boyden et al. (2012) identified compound heterozygous missense mutations in the MEGF10 gene: C326R and C774R. The mutations were found by whole-genome sequencing of 1 affected member, filtered using the linkage data. Sanger sequencing confirmed that the mutations were in trans in affected individuals and segregated with the myopathy in all 6 family members. Both mutations substituted conserved cysteines in atypical EGF-like domains that were predicted to form disulfide bonds. Neither was present in dbSNP, 1000 Genomes, or the NHLBI Exome Sequencing Project, nor in 715 and 645 genotyped unaffected controls, respectively. Boyden et al. (2012) then screened the MEGF10 open reading frame in 190 additional patients with unexplained myopathies. They found only 1 patient (subject 105-1) with a single heterozygous mutation (R71W). This patient's unaffected parent was also heterozygous for R71W, so it was not a de novo dominant mutation. The authors suggested that the patient may carry a second MEGF10 mutation that they could not detect.
+In 3 affected sibs from a nonconsanguineous family (family 1030), Boyden et al. (2012) [passage identical to curator text removed]EGF10 gene: C326R and C774R. The mutations were found by whole-genome sequencing of 1 affected member, filtered using the linkage data. Sanger sequencing confirmed that the mutations were in trans in affected individuals and segregated with the myopathy in all 6 family members. Both mutations substituted conserved cysteines in atypical EGF-like domains that were predicted to form disulfide bonds. Neither was present in dbSNP, 1000 Genomes, or the NHLBI Exome Sequencing Project, nor in 715 and 645 genotyped unaffected controls, respectively. Boyden et al. (2012) then screened the MEGF10 open reading frame in 190 additional patients with unexplained myopathies. They found only 1 patient (subject 105-1) with a single heterozygous mutation (R71W). This patient's unaffected parent was also heterozygous for R71W, so it was not a de novo dominant mutation. The authors suggested that the patient may carry a second MEGF10 mutation that they could not detect.
 
-In a Japanese patient with a milder MEGF10 myopathy phenotype, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene: a splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
+In a Japanese patient with a milder MEGF10 myopathy phenotype, Takayama et al. (2016) [passage identical to curator text removed] splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
 
 In a 66-year-old man with adult-onset myopathy and prominent respiratory failure, Harris et al. (2018) used exome sequencing to identify 2 novel mutations in the MEGF10 gene: an essential splice site mutation (c.1426+1G-T) and a missense mutation (c.352T-C, C118R).
 
-In a 22-year-old Italian man born to consanguineous parents who had a progressive congenital myopathy, Croci et al. (2022) used exome sequencing to identify a homozygous c.2096G-C transversion (NM_001256545.2) in the MEGF10 gene, resulting in a cys699-to-ser (C699S) substitution. Sanger sequencing confirmed homozygosity in the patient and showed that both parents were carriers. The variant was not present in ClinVar or gnomAD. It affected a conserved cysteine in an EGF-like domain, and the authors classified it as likely pathogenic by ACMG criteria.
+In a 22-year-old Italian man born to consanguineous parents who had a progressive congenital myopathy, Croci et al. (2022) used exome sequencing to identify a homozygous c.2096G-C transversion ([passage identical to curator text removed]. Sanger sequencing confirmed homozygosity in the patient and showed that both parents were carriers. The variant was not present in ClinVar or gnomAD. It affected a conserved cysteine in an EGF-like domain, and the authors classified it as likely pathogenic by ACMG criteria.
 
 ### Genotype/Phenotype Correlations
 
@@ -143,22 +143,22 @@ Boyden et al. (2012) knocked down megf10 in zebrafish using 4 different splice-b
 **.0001 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS326ARG [c.976T>C; p.C326R]
 
-In 3 sibs from a nonconsanguineous Caucasian family of mixed European ancestry (family 1030) with an autosomal recessive myopathy with minicores, Boyden et al. (2012) identified compound heterozygous mutations in the MEGF10 gene: a c.976T-C transition, resulting in a cys326-to-arg (C326R) substitution, and a c.2320T-C transition, resulting in a cys774-to-arg (C774R) substitution. The mutations were identified by whole-genome sequencing combined with linkage analysis. Sanger sequencing confirmed that they were in trans and segregated with the disorder in all 6 family members. Both substituted conserved cysteines in atypical EGF-like domains. C326R was absent from dbSNP, 1000 Genomes, the NHLBI Exome Sequencing Project, and 715 genotyped unaffected controls.
+In 3 sibs from a nonconsanguineous Caucasian family of mixed European ancestry (family 1030) with an autosomal recessive myopathy with minicores, Boyden et al. (2012) [passage identical to curator text removed]976T-C transition, resulting in a cys326-to-arg (C326R) substitution, and a c.2320T-C transition, resulting in a cys774-to-arg (C774R) substitu[passage identical to curator text removed] combined with linkage analysis. Sanger sequencing confirmed that they were in trans and segregated with the disorder in all 6 family members. Both substituted conserved cysteines in atypical EGF-like domains. C326R was absent from dbSNP, 1000 Genomes, the NHLBI Exome Sequencing Project, and 715 genotyped unaffected controls.
 
 **.0002 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS774ARG [c.2320T>C; p.C774R]
 
-For discussion of the c.2320T-C transition in the MEGF10 gene, resulting in a cys774-to-arg (C774R) substitution, that was found in compound heterozygous state in 3 sibs with CMYO10B by Boyden et al. (2012), see C326R. The C774R mutation substituted a conserved cysteine in an atypical EGF-like domain. It was absent from dbSNP, 1000 Genomes, the NHLBI Exome Sequencing Project, and 645 genotyped unaffected controls.
+For discussion of the c.2320T-C transition in the MEGF10 gene, resulting in a cys774-to-arg (C774[passage identical to curator text removed] CMYO10B by Boyden et al. (2012), see C326R. The C774R mutation substituted a conserved cysteine in an atypical EGF-like domain. It was absent from dbSNP, 1000 Genomes, the NHLBI Exome Sequencing Project, and 645 genotyped unaffected controls.
 
 **.0003 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, 2981-2A-G [c.2981-2A>G]
 
-In a Japanese patient with a milder MEGF10 myopathy phenotype, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene: a splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
+In a Japanese patient with a milder MEGF10 myopathy phenotype, Takayama et al. (2016) [passage identical to curator text removed] splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
 
 **.0004 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS810TYR [p.C810Y]
 
-For discussion of the cys810-to-tyr (C810Y) mutation in the MEGF10 gene, which Takayama et al. (2016) found in compound heterozygous state in a Japanese patient with a milder phenotype of MEGF10 myopathy, see c.2981-2A-G.
+For discussion of the cys810-to-tyr (C810Y) mutation in the MEGF10 gene, which Takayama et al. (2016) [passage identical to curator text removed] a milder phenotype of MEGF10 myopathy, see c.2981-2A-G.
 
 **.0005 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, 1426+1G-T [c.1426+1G>T]
@@ -173,7 +173,7 @@ For discussion of the c.352T-C transition in the MEGF10 gene, resulting in a cys
 **.0007 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS699SER [c.2096G>C; p.C699S]
 
-In a 22-year-old Italian man born to consanguineous parents who had a progressive congenital myopathy with minicores, Croci et al. (2022) identified a homozygous c.2096G-C transversion (NM_001256545.2) in the MEGF10 gene, resulting in a cys699-to-ser (C699S) substitution. The mutation was found by exome sequencing and confirmed by Sanger sequencing. Both healthy parents were heterozygous carriers. The variant was not present in ClinVar or gnomAD and affected a conserved cysteine in an EGF-like domain. The authors classified it as likely pathogenic by ACMG criteria.
+In a 22-year-old Italian man born to consanguineous parents who had a progressive congenital myopathy with minicores, Croci et al. (2022) [passage identical to curator text removed] Both healthy parents were heterozygous carriers. The variant was not present in ClinVar or gnomAD and affected a conserved cysteine in an EGF-like domain. The authors classified it as likely pathogenic by ACMG criteria.
 
 ### REFERENCES
 

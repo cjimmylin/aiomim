@@ -34,9 +34,9 @@ Plancke et al. (2009) established autosomal recessive inheritance in a girl from
 
 Plancke et al. (2009) sequenced the entire COL3A1 cDNA of a girl with recessive EDS from a consanguineous family. They identified a homozygous 1-bp duplication (c.479dupT) that resulted in a premature termination codon (Lys161GlnfsTer45). Genomic DNA studies showed that each parent had passed on the mutation. Expression studies, including RT-PCR, quantitative PCR, immunohistochemistry, and Western blot, showed strong mRNA decay and no type III collagen in the proband. The parents were expected to be haploinsufficient for COL3A1 but did not have manifestations of vascular EDS.
 
-Jorgensen et al. (2015) sequenced COL3A1 in 2 sibs with vascular EDS, one of whom had bilateral frontal and parietal polymicrogyria. Both sibs were compound heterozygous for 2 mutations: a c.1786C-T transition in exon 26 resulting in an arg596-to-ter (R596X) substitution, and a c.3851G-A transition in exon 50 resulting in a gly1284-to-glu (G1284E) substitution in the carboxyl-terminal propeptide. The father was heterozygous for the nonsense mutation and the mother for the missense mutation, which confirmed that the mutations were in trans. No variants were found in FBN1, TGFBR1, or TGFBR2 in the proband. Dermal fibroblasts from the compound heterozygous sister produced a reduced amount of type III procollagen, and all of its chains had abnormal electrophoretic mobility consistent with overmodification. Paternal relatives heterozygous for the nonsense mutation had no complications or clinical features consistent with vascular EDS.
+Jorgensen et al. (2015) sequenced COL3A1 in 2 sibs with vascular EDS, one of whom had bilateral frontal and parietal polymicrogyria. Both sibs were compound heterozygous for 2 mutations: a c.1786C-T transition in exon 26 [passage identical to curator text removed] resulting in a gly1284-to-glu (G1284E) substitution in the carboxyl-terminal propeptide. The father was heterozygous for the nonsense mutation and the mother for the missense mutation, which confirmed that the mutations were in trans. No variants were found in FBN1, TGFBR1, or TGFBR2 in the proband. Dermal fibroblasts from the compound heterozygous sister produced a reduced amount of type III procollagen, and all of its chains had abnormal electrophoretic mobility consistent with overmodification. Paternal relatives heterozygous for the nonsense mutation had no complications or clinical features consistent with vascular EDS.
 
-Vandervore et al. (2017) performed exome analysis in a family with 2 affected and 2 unaffected sibs. They identified a homozygous c.145C-G transversion in exon 2 of the COL3A1 gene, resulting in a pro49-to-ala (P49A) substitution. Functional assays were performed on dermal fibroblasts.
+Vandervore et al. (2017) performed exome analysis in a family with 2 affected and 2 unaffected sibs. They identified a homozygous c.145C-G transversion [passage identical to curator text removed]. Functional assays were performed on dermal fibroblasts.
 
 Horn et al. (2017) identified biallelic COL3A1 variants in 2 unrelated families. The 3-year-old girl in the first family was compound heterozygous for 2 novel variants: a nonsense variant (c.1282C-T, R428X) and a 1-bp deletion (c.2057delC) causing a frameshift (Pro686LeufsTer105). The 2 affected sibs in the second family were homozygous for the P49A missense variant (c.145C-G).
 
@@ -109,7 +109,7 @@ Jeong et al. (2012) found a cobblestone-like cortical malformation in Col3a1-nul
 **.0001 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, 1-BP DUP, 479T [c.479dupT; p.Lys161GlnfsX45]
 
-In a girl with recessive Ehlers-Danlos syndrome from a consanguineous family, Plancke et al. (2009) identified a homozygous 1-bp duplication (c.479dupT) in the COL3A1 gene. The duplication resulted in a premature termination codon (Lys161GlnfsTer45). Each of her healthy parents carried the mutation. Expression studies showed strong mRNA decay and no type III collagen in the proband. Jorgensen et al. (2015) reported that she died at 11 years of age after intestinal perforation and that brain MRI had shown diffuse, mainly frontal cortical dysplasia. Vandervore et al. (2017) reviewed her brain imaging and found cobblestone-like cortical malformation. ⚠︎
+In a girl with recessive Ehlers-Danlos syndrome from a consanguineous family, Plancke et al. (2009) [passage identical to curator text removed] the COL3A1 gene. The duplication resulted in a premature termination codon (Lys161GlnfsTer45). Each of her healthy parents carried the mutation. Expression studies showed strong mRNA decay and no type III collagen in the proband. Jorgensen et al. (2015) reported that she died at 11 years of age after intestinal perforation and that brain MRI had shown diffuse, mainly frontal cortical dysplasia. Vandervore et al. (2017) reviewed her brain imaging and found cobblestone-like cortical malformation. ⚠︎
 
 **.0002 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, ARG596TER [c.1786C>T; p.Arg596*]
@@ -119,19 +119,19 @@ Jorgensen et al. (2015) studied 2 sibs with vascular Ehlers-Danlos syndrome, one
 **.0003 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, GLY1284GLU [c.3851G>A; p.Gly1284Glu]
 
-In 2 sibs with vascular Ehlers-Danlos syndrome, one of whom had polymicrogyria, Jorgensen et al. (2015) found a c.3851G-A transition in exon 50 of the COL3A1 gene, resulting in a gly1284-to-glu (G1284E) substitution in the carboxyl-terminal propeptide. The sibs carried this mutation in compound heterozygosity with R596X. Fibroblasts from the affected sister produced a reduced amount of type III procollagen, and all of its chains had abnormal electrophoretic mobility. Their mother was heterozygous for G1284E. Her fibroblasts produced mostly normal type III procollagen with a small amount of subtly overmodified chains.
+In 2 sibs with vascular Ehlers-Danlos syndrome, one of whom had polymicrogyria, Jorgensen et al. (2015) found a [passage identical to curator text removed] in the carboxyl-terminal propeptide. The sibs carried this mutation in compound heterozygosity with R596X. Fibroblasts from the affected sister produced a reduced amount of type III procollagen, and all of its chains had abnormal electrophoretic mobility. Their mother was heterozygous for G1284E. Her fibroblasts produced mostly normal type III procollagen with a small amount of subtly overmodified chains.
 
 **.0004 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, PRO49ALA [c.145C>G; p.Pro49Ala]
 
-In 2 affected sibs with cobblestone-like cortical malformation, white matter changes, and cerebellar cysts, Vandervore et al. (2017) used exome analysis to identify a homozygous c.145C-G transversion in exon 2 of the COL3A1 gene, resulting in a pro49-to-ala (P49A) substitution. ⚠︎
+In 2 affected sibs with cobblestone-like cortical malformation, white matter changes, and cerebellar cysts, Vandervore et al. (2017) used exome analysis to identify a homozygous c.145C-G transversion [passage identical to curator text removed]. ⚠︎
 
 Horn et al. (2017) reported 2 sibs homozygous for the P49A variant. Both had cobblestone-like cortical malformation, cerebellar cysts, white matter abnormalities, developmental delay, and seizures.
 
 **.0005 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, ARG428TER [c.1282C>T; p.Arg428*]
 
-Horn et al. (2017) studied a 3-year-old girl with developmental delay, bilateral clubfoot, joint laxity, dysmorphic facial features, an aneurysmal brain hemorrhage at age 2 years, and bilateral frontoparietal polymicrogyria of the cobblestone type. She was compound heterozygous for a c.1282C-T transition in the COL3A1 gene, resulting in an arg428-to-ter (R428X) substitution, and a 1-bp deletion (c.2057delC). Both variants were novel.
+Horn et al. (2017) studied a 3-year-old girl with developmental delay, bilateral clubfoot, joint laxity, dysmorphic facial features, an aneurysmal brain hemorrhage at age 2 years, and bilateral frontoparietal polymicrogyria of the cobblestone type. She was compound heterozygous for a c.1282C-T transition in the COL3A1 gene[passage identical to curator text removed]). Both variants were novel.
 
 **.0006 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, 1-BP DEL, 2057C [c.2057delC; p.Pro686Leufs*105]

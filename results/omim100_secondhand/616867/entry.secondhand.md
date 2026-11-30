@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that spinal muscular atrophy with congenital bone fractures-2 (SMABF2) is caused by homozygous or compound heterozygous mutation in the ASCC1 gene. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous or compound heterozygous mutation in the ASCC1 gene. ⚠︎
 
 ### Description
 
-Spinal muscular atrophy with congenital bone fractures-2 (SMABF2) is a rare, severe autosomal recessive neuromuscular disorder. It begins before birth and causes muscle weakness, multiple congenital contractures (arthrogryposis multiplex congenita), congenital bone fractures, neonatal hypotonia and respiratory insufficiency. Its outlook is poor and affected infants often die in the neonatal period (Knierim et al., 2016; Oliveira et al., 2017; Bohm et al., 2019; Giuffrida et al., 2020). ⚠︎
+[passage identical to curator text removed]) is a rare, severe autosomal recessive neuromuscular disorder. It begins before birth and causes muscle weakness, multiple congenital contractures (arthrogryposis multiplex congenita), congenital bone fractures, neonatal hypotonia and respiratory insufficiency. Its outlook is poor and affected infants often die in the neonatal period (Knierim et al., 2016; Oliveira et al., 2017; Bohm et al., 2019; Giuffrida et al., 2020). ⚠︎
 
 ### Clinical Features
 
@@ -46,7 +46,7 @@ In a female newborn with a severe neuromuscular disorder and congenital bone fra
 
 In affected members of 3 families with prenatal-onset muscle weakness, arthrogryposis and congenital bone fractures, Bohm et al. (2019) used sequencing to identify recessive nonsense or frameshift mutations in the ASCC1 gene. Two of the mutations had not been reported before.
 
-In a stillbirth with SMABF2, Giuffrida et al. (2020) identified compound heterozygous mutations in the ASCC1 gene. Microarray analysis found a microdeletion of about 64 kb spanning 4 exons of ASCC1 (exons 7-10). Exome analysis then found a c.1027C-T transition on the other allele, which introduces a premature termination codon (arg343-to-ter; R343X). The authors stated that this was the first reported case of ASCC1 compound heterozygosity involving an exonic deletion and a nucleotide variant. ⚠︎
+In a stillbirth with SMABF2, Giuffrida et al. (2020) [passage identical to curator text removed]. Microarray analysis found a microdeletion of about 64 kb spanning 4 exons of ASCC1 (exons 7-10). Exome analysis then found a c.1027C-T transition on the other allele, which introduces a premature termination codon (arg343-to-ter; R343X)[passage identical to curator text removed] ASCC1 compound heterozygosity involving an exonic deletion and a nucleotide variant. ⚠︎
 
 ### Pathogenesis
 
@@ -99,7 +99,7 @@ In a female newborn with generalized hypotonia, congenital bone fractures, no sp
 **.0002 SPINAL MUSCULAR ATROPHY WITH CONGENITAL BONE FRACTURES 2**  
 ASCC1, ARG343TER [c.1027C>T; p.Arg343Ter]
 
-In a stillbirth with SMABF2, arthrogryposis and hydrops, Giuffrida et al. (2020) identified compound heterozygous mutations in the ASCC1 gene. Exome analysis found a c.1027C-T transition that introduces a premature termination codon (arg343-to-ter; R343X). Microarray analysis found a deletion of about 64 kb spanning 4 exons of ASCC1 (exons 7-10) on the other allele. ⚠︎
+In a stillbirth with SMABF2, arthrogryposis and hydrops, Giuffrida et al. (2020) [passage identical to curator text removed]. Exome analysis found a c.1027C-T transition that introduces a premature termination codon (arg343-to-ter; R343X). Microarray analysis found a deletion of about 64 kb spanning 4 exons of ASCC1 (exons 7-10) on the other allele. ⚠︎
 
 ### REFERENCES
 

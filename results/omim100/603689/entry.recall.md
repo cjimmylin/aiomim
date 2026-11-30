@@ -17,11 +17,11 @@ MYOPATHY, DISTAL, WITH EARLY RESPIRATORY FAILURE, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that myofibrillar myopathy-9 with early respiratory failure (MFM9) is caused by heterozygous mutation in the gene encoding titin (TTN; 188840).
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]) is caused by heterozygous mutation in the gene encoding titin (TTN; 188840).
 
 ### Description
 
-Myofibrillar myopathy-9 with early respiratory failure (MFM9), or hereditary myopathy with early respiratory failure (HMERF), is an autosomal dominant myopathy (Nicolao et al., 1999) that begins in mid-adult life (Chinnery et al., 2001). Weakness may be predominantly distal or proximal (Pfeffer et al., 2012). The respiratory muscles are involved early in the disease (Nicolao et al., 1999), and respiratory failure develops while affected individuals can still walk (Birchall et al., 2005). Muscle biopsies show myofibrillar changes with cytoplasmic bodies (Pfeffer et al., 2014), eosinophilic inclusions, and rimmed vacuoles (Chinnery et al., 2001). ⚠︎
+[passage identical to curator text removed]), or hereditary myopathy with early respiratory failure (HMERF), is an autosomal dominant myopathy (Nicolao et al., 1999) that begins in mid-adult life (Chinnery et al., 2001). Weakness may be predominantly distal or proximal (Pfeffer et al., 2012). The respiratory muscles are involved early in the disease (Nicolao et al., 1999), and respiratory failure develops while affected individuals can still walk (Birchall et al., 2005). Muscle biopsies show myofibrillar changes with cytoplasmic bodies (Pfeffer et al., 2014), eosinophilic inclusions, and rimmed vacuoles (Chinnery et al., 2001). ⚠︎
 
 ### Nomenclature
 
@@ -76,7 +76,7 @@ Pfeffer et al. (2014) found that heterozygous mutations in the TTN gene cause HM
 **.0001 MYOPATHY, MYOFIBRILLAR, 9, WITH EARLY RESPIRATORY FAILURE**  
 TTN, CYS30071ARG [p.Cys30071Arg; g.274375T>C]
 
-In the family with hereditary myopathy with early respiratory failure originally reported by Chinnery et al. (2001) and in additional families, Pfeffer et al. (2012) identified a g.274375T-C change in the TTN gene, resulting in a cys30071-to-arg (C30071R) substitution. The variant segregated with the disease.
+In the family with hereditary myopathy with early respiratory failure originally reported by Chinnery et al. (2001) and in additional families, Pfeffer et al. (2012) identified a g.274375T-C change in [passage identical to curator text removed]. The variant segregated with the disease.
 
 Pfeffer et al. (2014) found the C30071R mutation in the heterozygous state. It lies in the 119th fibronectin type III domain, in the A-band of titin.
 

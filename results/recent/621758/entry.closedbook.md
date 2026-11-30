@@ -4,11 +4,11 @@
 
 ### TEXT
 
-This entry describes arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9), a congenital disorder in which multiple joint contractures present at birth occur together with immunodeficiency. The causal gene is not stated here because it cannot be recalled with confidence. ⚠︎
+This entry describes [passage identical to curator text removed], a congenital disorder in which multiple joint contractures present at birth occur together with immunodeficiency. The causal gene is not stated here because it cannot be recalled with confidence. ⚠︎
 
 ### Description
 
-Arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9) is a congenital disorder. Its main features are contractures of multiple joints present at birth together with immunodeficiency. The specific reports that define this entry, and the gene involved, are not recalled here with enough confidence to describe them. ⚠︎
+[passage identical to curator text removed] congenital disorder. Its main features are contractures of multiple joints present at birth together with immunodeficiency. The specific reports that define this entry, and the gene involved, are not recalled here with enough confidence to describe them. ⚠︎
 
 ### Heterogeneity
 

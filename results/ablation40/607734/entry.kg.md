@@ -34,7 +34,7 @@ Yum et al. (2009) described 4 of 5 children of consanguineous Palestinian parent
 
 ### Inheritance
 
-Both autosomal dominant and autosomal recessive inheritance have been reported. Jordanova et al. (2003) identified NEFL mutations in patients with sporadic or dominantly inherited CMT, including a de novo missense mutation. Abe et al. (2009) found heterozygous NEFL missense mutations in 5 patients and a homozygous nonsense mutation in 1 patient. Yum et al. (2009) described autosomal recessive inheritance in a consanguineous Palestinian family: affected sibs were homozygous for a NEFL nonsense mutation, and both parents were heterozygous carriers. ⚠︎
+[passage identical to curator text removed]ve been reported. Jordanova et al. (2003) identified NEFL mutations in patients with sporadic or dominantly inherited CMT, including a de novo missense mutation. Abe et al. (2009) found heterozygous NEFL missense mutations in 5 patients and a homozygous nonsense mutation in 1 patient. Yum et al. (2009) described autosomal recessive inheritance in a consanguineous Palestinian family: affected sibs were homozygous for a NEFL nonsense mutation, and both parents were heterozygous carriers. ⚠︎
 
 ### Molecular Genetics
 

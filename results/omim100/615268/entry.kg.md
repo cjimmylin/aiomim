@@ -15,11 +15,11 @@ CEREBELLAR ATAXIA, MENTAL RETARDATION, AND DYSEQUILIBRIUM SYNDROME 4
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that cerebellar ataxia, impaired intellectual development, and dysequilibrium syndrome-4 (CAMRQ4) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene (605870) on chromosome 13q12.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene (605870) on chromosome 13q12.
 
 ### Description
 
-Cerebellar ataxia, impaired intellectual development, and dysequilibrium syndrome-4 (CAMRQ4) is an autosomal recessive neurodevelopmental disorder. Its features include cerebellar ataxia, hypotonia, intellectual disability, dysarthria and cerebellar atrophy, and some affected individuals have quadrupedal locomotion (Onat et al., 2013; Mohamadian et al., 2020). Severity varies widely. Some patients cannot sit or hold up their head and have involuntary movements and visual and hearing impairments (Narishige et al., 2022). Others learn to walk and have near-normal cognition (Damasio et al., 2021). ⚠︎
+[passage identical to curator text removed]) is an autosomal recessive neurodevelopmental disorder. Its features include cerebellar ataxia, hypotonia, intellectual disability, dysarthria and cerebellar atrophy, and some affected individuals have quadrupedal locomotion (Onat et al., 2013; Mohamadian et al., 2020). Severity varies widely. Some patients cannot sit or hold up their head and have involuntary movements and visual and hearing impairments (Narishige et al., 2022). Others learn to walk and have near-normal cognition (Damasio et al., 2021). ⚠︎
 
 ### Clinical Features
 
@@ -126,7 +126,7 @@ Onat et al. (2013) found an ile376-to-met (I376M) missense variant in the ATP8A2
 **.0002 CEREBELLAR ATAXIA, IMPAIRED INTELLECTUAL DEVELOPMENT, AND DYSEQUILIBRIUM SYNDROME 4**  
 ATP8A2, GLY447ARG [c.1339G>A; p.G447R]
 
-Mohamadian et al. (2020) found a homozygous c.1339G-A transition (NM_016529.6) in exon 14 of the ATP8A2 gene in 3 sibs with CAMRQ4 from a consanguineous Iranian family of Arab descent. The mutation causes a gly447-to-arg (G447R) substitution at an extremely conserved residue in the ATP-binding (N) domain. It was found by whole-exome sequencing and confirmed by Sanger sequencing. The parents and 2 unaffected sibs were heterozygous, and 1 unaffected sib did not carry it. The mutation was absent from public databases and from 100 ethnically matched controls. Homology modeling predicted severely reduced protein stability (FoldX ddG 7.94 kcal/mol) and an altered ligand-binding pocket next to the active site.
+Mohamadian et al. (2020) found a homozygous c.1339G-A transition (NM_016529.6) in exon 14 of the ATP8A2 gene in 3 sibs with CAMRQ4 from a consanguineous Iranian family of Arab descent. The mutation causes a gly447-to-arg (G447R) substitution at an extremely conserved residue in the ATP-binding (N) domain. It [passage identical to curator text removed] unaffected sibs were heterozygous, and 1 unaffected sib did not carry it. The mutation was absent from public databases and from 100 ethnically matched controls. Homology modeling predicted severely reduced protein stability (FoldX ddG 7.94 kcal/mol) and an altered ligand-binding pocket next to the active site.
 
 **.0003 CEREBELLAR ATAXIA, IMPAIRED INTELLECTUAL DEVELOPMENT, AND DYSEQUILIBRIUM SYNDROME 4**  
 ATP8A2, IVS17AS, C-G, -18 [c.1580-18C>G]

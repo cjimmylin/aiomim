@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that common variab
 
 ### Description
 
-Common variable immunodeficiency-15 (CVID15) is an autosomal dominant primary antibody deficiency. It is characterized by deficiency of several antibody isotypes and recurrent bacterial infections, beginning in infancy or childhood. Peripheral B-cell and T-cell subpopulations are normal, but circulating plasmablasts are reduced and B cells differentiate poorly into plasma cells in vitro. Severity varies from transient hypogammaglobulinemia and specific antibody deficiency to CVID (Schubert et al., 2018). ⚠︎
+[passage identical to curator text removed] primary antibody deficiency. It is characterized by deficiency of several antibody isotypes and recurrent bacterial infections, beginning in infancy or childhood. Peripheral B-cell and T-cell subpopulations are normal, but circulating plasmablasts are reduced and B cells differentiate poorly into plasma cells in vitro. Severity varies from transient hypogammaglobulinemia and specific antibody deficiency to CVID (Schubert et al., 2018). ⚠︎
 
 ### Clinical Features
 
@@ -81,12 +81,12 @@ Schubert et al. (2018) noted that SEC61A1 is a target gene of XBP1s. By proteomi
 **.0001 IMMUNODEFICIENCY, COMMON VARIABLE, 15**  
 SEC61A1, VAL85ASP [c.254T>A; p.V85D]
 
-In 10 affected members of a family (Family I) with CVID15, Schubert et al. (2018) identified a heterozygous c.254T-A transversion in the SEC61A1 gene, resulting in a val85-to-asp (V85D) substitution. Sanger sequencing confirmed that the mutation segregated perfectly with the disease in the family, which showed linkage to chromosome 3 with a peak LOD score of 3.31. The patients had IgM, IgG and IgA deficiency and severe recurrent bacterial infections. In HeLa cells, the mutation impaired cotranslational translocation of preprolactin and lowered the calcium load of the endoplasmic reticulum. In multiple myeloma cell lines, expression of the mutant activated the terminal unfolded protein response.
+In 10 affected members of a family (Family I) with CVID15, Schubert et al. (2018) [passage identical to curator text removed]. Sanger sequencing confirmed that the mutation segregated perfectly with the disease in the family, which showed linkage to chromosome 3 with a peak LOD score of 3.31. The patients had IgM, IgG and IgA deficiency and severe recurrent bacterial infections. In HeLa cells, the mutation impaired cotranslational translocation of preprolactin and lowered the calcium load of the endoplasmic reticulum. In multiple myeloma cell lines, expression of the mutant activated the terminal unfolded protein response.
 
 **.0002 IMMUNODEFICIENCY, COMMON VARIABLE, 15**  
 SEC61A1, GLU381TER [c.1325G>T; p.E381*]
 
-In an 8-year-old boy (II.P3) with hypogammaglobulinemia since birth, Schubert et al. (2018) identified a heterozygous c.1325G-T transversion in the SEC61A1 gene, resulting in a glu381-to-ter (E381X) substitution. His mother and his grandmother (II.P1) also carried the mutation. His grandmother had more frequent upper respiratory infections and recurrent bilateral bacterial otitis media in childhood, and normal immunoglobulin levels at age 66 years. In naive B cells from carriers, SEC61A1 protein was reduced and no truncated protein was detected, consistent with nonsense-mediated mRNA decay and haploinsufficiency. ⚠︎
+In an 8-year-old boy (II.P3) with hypogammaglobulinemia since birth, Schubert et al. (2018) [passage identical to curator text removed] His mother and his grandmother (II.P1) also carried the mutation. His grandmother had more frequent upper respiratory infections and recurrent bilateral bacterial otitis media in childhood, and normal immunoglobulin levels at age 66 years. In naive B cells from carriers, SEC61A1 protein was reduced and no truncated protein was detected, consistent with nonsense-mediated mRNA decay and haploinsufficiency. ⚠︎
 
 ### REFERENCES
 

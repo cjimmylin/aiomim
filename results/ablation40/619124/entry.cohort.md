@@ -248,19 +248,19 @@ In 2 sibs (cases 5 and 6) with DEE89, born to Turkish first-cousin parents, Chat
 **.0004 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ARG531TER [c.1591C>T; g.171715383C>T; p.R531*]
 
-In affected members of 2 consanguineous families with DEE89, Chatron et al. (2020) identified a homozygous c.1591C-T transition in the GAD1 gene, resulting in an arg531-to-ter (R531X) substitution. One family was Iranian (Family D, cases 7 and 8) and the other Turkish (Family E, cases 9 and 10), and Sanger sequencing confirmed segregation with the disease. The patients had neonatal-onset myoclonic seizures or epileptic spasms. Pes equinovarus, joint contractures, and clefting were present in Family E but absent in Family D. The authors suggested that the variant may lie on a common haplotype, given the relative geographic proximity of the 2 families.
+In affected members of 2 consanguineous families with DEE89, Chatron et al. (2020) [passage identical to curator text removed] in [passage identical to curator text removed] One family was Iranian (Family D, cases 7 and 8) and the other Turkish (Family E, cases 9 and 10), and Sanger sequencing confirmed segregation with the disease. The patients had neonatal-onset myoclonic seizures or epileptic spasms. Pes equinovarus, joint contractures, and clefting were present in Family E but absent in Family D. The authors suggested that the variant may lie on a common haplotype, given the relative geographic proximity of the 2 families.
 
 Neuray et al. (2020) identified the R531X variant in compound heterozygous state with a 1-bp deletion (c.670delC) in an African American boy (Family C) with DEE89. The boy had seizure onset at 2 months of age, refractory epilepsy, and severe intellectual disability. His mother carried c.670delC, and his father was not available for testing.
 
 **.0005 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, GLU509LYS [c.1525G>A; p.E509K]
 
-In a girl (case 11) with DEE89, born to Brazilian first-cousin parents of Caucasian and African ancestry, Chatron et al. (2020) identified a homozygous c.1525G-A transition in the GAD1 gene, resulting in a glu509-to-lys (E509K) substitution. Sanger sequencing confirmed segregation with the disease. The residue is highly conserved and lies in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that the substitution would disrupt salt bridges with arg316, lys318, and lys389 and that the residue would no longer fit into the domain core. The patient had facial twitches from 7 days of age, a suppression-burst EEG, epileptic spasms, and profound developmental delay, but no dysmorphic facial features.
+In a girl (case 11) with DEE89, born to Brazilian first-cousin parents of Caucasian and African ancestry, Chatron et al. (2020) [passage identical to curator text removed]. Sanger sequencing confirmed segregation with the disease. The residue is highly conserved and lies in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that the substitution would disrupt salt bridges with arg316, lys318, and lys389 and that the residue would no longer fit into the domain core. The patient had facial twitches from 7 days of age, a suppression-burst EEG, epileptic spasms, and profound developmental delay, but no dysmorphic facial features.
 
 **.0006 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ASN564SER [c.1691A>G; g.171716298A>G; p.N564S]
 
-In a Persian girl (Family A) with DEE89, born to consanguineous parents, Neuray et al. (2020) identified a homozygous c.1691A-G transition in the GAD1 gene, resulting in an asn564-to-ser (N564S) substitution. The variant was found by exome sequencing, and Sanger sequencing confirmed segregation. It was reported only once in heterozygous state in gnomAD. The patient had focal seizures with impaired awareness from 2 months of age and moderate intellectual disability.
+In a Persian girl (Family A) with DEE89, born to consanguineous parents, Neuray et al. (2020) [passage identical to curator text removed] in the GAD1 gene, resulting in an asn564-to-ser (N564S) substitution. The variant was found by exome sequencing, and Sanger sequencing confirmed segregation. It was reported only once in heterozygous state in gnomAD. The patient had focal seizures with impaired awareness from 2 months of age and moderate intellectual disability.
 
 **.0007 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, PHE324CYS [c.971T>G; g.171702542T>G; p.F324C]
@@ -270,7 +270,7 @@ In a Pakistani boy (Family B) with DEE89, born to consanguineous parents, Neuray
 **.0008 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 670C [c.670delc; g.171700586delc; p.L224Sfs; p.L224fs]
 
-In an African American boy (Family C) with DEE89, Neuray et al. (2020) identified compound heterozygous variants in the GAD1 gene: a 1-bp deletion (c.670delC), resulting in a frameshift (Leu224SerfsTer5), and the R531X nonsense variant. The variants were found by exome sequencing. His mother carried c.670delC, and his father was not available for testing. The boy had refractory epilepsy with onset at 2 months of age, a burst-suppression EEG at onset, and severe intellectual disability.
+In an African American boy [passage identical to curator text removed] Neuray et al. (2020) [passage identical to curator text removed] variants in the GAD1 gene: a 1-bp deletion (c.670delC), resulting in a frameshift (Leu224SerfsTer5), and the R531X nonsense variant. The variants were found by exome sequencing. His mother carried c.670delC, and his father was not available for testing. The boy had refractory epilepsy with onset at 2 months of age, a burst-suppression EEG at onset, and severe intellectual disability.
 
 **.0009 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, THR347MET [c.1040C>T; g.171704223C>T; p.T347M]
@@ -280,7 +280,7 @@ In a Sudanese boy (Family D) with DEE89, born to consanguineous parents, Neuray 
 **.0010 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, TYR29TER [c.87C>G; g.171678601C>G; p.Y29*]
 
-In an Egyptian girl (Family E) with DEE89, born to consanguineous parents, Neuray et al. (2020) identified a homozygous c.87C-G transversion in the GAD1 gene, resulting in a tyr29-to-ter (Y29X) substitution. The variant was found by exome sequencing. The patient had refractory bilateral tonic-clonic seizures from 6 months of age, severe intellectual disability, cleft palate, congenital bilateral hip dislocation, talipes equinovarus, and hearing impairment. A similarly affected sib had died without genetic testing.
+In an Egyptian girl (Family E) with DEE89, born to consanguineous parents, Neuray et al. (2020) identified a homozygous c.87C-G transversion [passage identical to curator text removed] variant was found by exome sequencing. The patient had refractory bilateral tonic-clonic seizures from 6 months of age, severe intellectual disability, cleft palate, congenital bilateral hip dislocation, talipes equinovarus, and hearing impairment. A similarly affected sib had died without genetic testing.
 
 **.0011 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 568C [c.568delc; g.171693323delc; p.Q190Sfs; p.Q190fs]

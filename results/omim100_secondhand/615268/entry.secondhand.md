@@ -15,11 +15,11 @@ CEREBELLAR ATAXIA, MENTAL RETARDATION, AND DYSEQUILIBRIUM SYNDROME 4
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that cerebellar ataxia, impaired intellectual development, and dysequilibrium syndrome-4 (CAMRQ4) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene on chromosome 13q12. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene on chromosome 13q12. ⚠︎
 
 ### Description
 
-Cerebellar ataxia, impaired intellectual development, and dysequilibrium syndrome-4 (CAMRQ4) is a rare, early-onset autosomal recessive neurodevelopmental disorder. Its features include nonprogressive cerebellar ataxia, intellectual disability, hypotonia, dysarthria, and global developmental delay, often with cerebellar atrophy. Quadrupedal locomotion was described in the first reported family (Onat et al., 2013; Mohamadian et al., 2020). The phenotype varies widely. At the severe end are nonambulatory patients with involuntary movements, feeding difficulties, and visual and hearing impairment (Narishige et al., 2022). At the mild end is congenital ataxia with independent gait and near-normal cognition (Damasio et al., 2021). ⚠︎
+[passage identical to curator text removed]) is a rare, early-onset autosomal recessive neurodevelopmental disorder. Its features include nonprogressive cerebellar ataxia, intellectual disability, hypotonia, dysarthria, and global developmental delay, often with cerebellar atrophy. Quadrupedal locomotion was described in the first reported family (Onat et al., 2013; Mohamadian et al., 2020). The phenotype varies widely. At the severe end are nonambulatory patients with involuntary movements, feeding difficulties, and visual and hearing impairment (Narishige et al., 2022). At the mild end is congenital ataxia with independent gait and near-normal cognition (Damasio et al., 2021). ⚠︎
 
 ### Clinical Features
 
@@ -106,7 +106,7 @@ In affected members of a consanguineous Turkish family with CAMRQ4, Onat et al. 
 **.0002 CEREBELLAR ATAXIA, IMPAIRED INTELLECTUAL DEVELOPMENT, AND DYSEQUILIBRIUM SYNDROME 4**  
 ATP8A2, GLY447ARG [NM_016529.6:c.1339G>A; NP_057613.4:p.Gly447Arg]
 
-In 3 sibs from a consanguineous Iranian family with CAMRQ4, Mohamadian et al. (2020) identified a homozygous c.1339G-A transition in exon 14 of the ATP8A2 gene, predicting a gly447-to-arg (G447R) substitution. The mutation was found by whole-exome sequencing and confirmed by Sanger sequencing. It segregated with the disorder in the family; the parents were heterozygous. It was absent from public databases and from 100 ethnically matched controls. The substitution affects a highly conserved residue in the ATP-binding domain, and in silico modeling predicted reduced protein stability.
+In 3 sibs from a consanguineous Iranian family with CAMRQ4, Mohamadian et al. (2020) identified a homozygous c.1339G-A transition in exon 14 of the ATP8A2 gene, predicting a gly447-to-arg (G447R[passage identical to curator text removed] in the family; the parents were heterozygous. It was absent from public databases and from 100 ethnically matched controls. The substitution affects a highly conserved residue in the ATP-binding domain, and in silico modeling predicted reduced protein stability.
 
 **.0003 CEREBELLAR ATAXIA, IMPAIRED INTELLECTUAL DEVELOPMENT, AND DYSEQUILIBRIUM SYNDROME 4**  
 ATP8A2, IVS17AS, C-G, -18 [c.1580-18C>G]
@@ -116,12 +116,12 @@ In 2 sibs with congenital ataxia, near-normal cognition, mild pyramidal signs, a
 **.0004 CEREBELLAR ATAXIA, IMPAIRED INTELLECTUAL DEVELOPMENT, AND DYSEQUILIBRIUM SYNDROME 4**  
 ATP8A2, ARG581TER [NM_016529.6:c.1741C>T; p.(Arg581*)]
 
-In Japanese sibs with CAMRQ4, Narishige et al. (2022) identified compound heterozygous mutations in the ATP8A2 gene by whole-exome sequencing. One was a previously reported c.1741C-T transition, predicting an arg581-to-ter (R581X) substitution. The other was a novel nonsense mutation, R720X.
+In Japanese sibs with CAMRQ4, Narishige et al. (2022) [passage identical to curator text removed] by whole-exome sequencing. One was a previously reported c.1741C-T transition, predicting an arg581-to-ter (R581X) substitution. The other was a novel nonsense mutation, R720X.
 
 **.0005 CEREBELLAR ATAXIA, IMPAIRED INTELLECTUAL DEVELOPMENT, AND DYSEQUILIBRIUM SYNDROME 4**  
 ATP8A2, ARG720TER [NM_016529.6:c.2158C>T; p.(Arg720*)]
 
-In Japanese sibs with CAMRQ4, Narishige et al. (2022) identified compound heterozygous mutations in the ATP8A2 gene by whole-exome sequencing. One was a novel c.2158C-T transition, predicting an arg720-to-ter (R720X) substitution. The other was the R581X mutation.
+In Japanese sibs with CAMRQ4, Narishige et al. (2022) [passage identical to curator text removed] by whole-exome sequencing. One was a novel c.2158C-T transition, predicting an arg720-to-ter (R720X) substitution. The other was the R581X mutation.
 
 ### REFERENCES
 

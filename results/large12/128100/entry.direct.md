@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that autosomal dom
 
 ### Description
 
-Idiopathic torsion dystonia is a neurologic disorder characterized by sustained muscle contractions that appear as twisting movements of the limbs, trunk, and/or neck, which can progress to abnormal postures (Kramer et al., 1990; Kwiatkowski et al., 1991). The DYT1 form begins early, usually in childhood, and typically starts in a limb (Bressman et al., 1994; Ozelius et al., 1997). It is inherited in an autosomal dominant manner with reduced penetrance of 30 to 40% (Ozelius et al., 1997), and it is particularly frequent among Ashkenazi Jews (Kramer et al., 1990). ⚠︎
+Idiopathic torsion dystonia is a neurologic disorder characterized by sustained muscle contractions that appear as twisting movements of the limbs, trunk, and/or neck, which can progress to abnormal postures (Kramer et al., 1990; Kwiatkowski et al., 1991). The DYT1 form begins early, usually in childhood, and typically starts in a limb (Bressman et al., 1994; Ozelius et al., 1997)[passage identical to curator text removed] of 30 to 40% (Ozelius et al., 1997), and it is particularly frequent among Ashkenazi Jews (Kramer et al., 1990). ⚠︎
 
 ### Nomenclature
 
@@ -104,7 +104,7 @@ In the Serbian DYT1 family reported by Kostic et al. (2006), 3 family members wi
 
 Ozelius et al. (1997) identified the DYT1 gene on chromosome 9q34 as responsible for early-onset torsion dystonia. Almost all cases of early-onset dystonia had a unique 3-bp deletion that appeared to have arisen independently in different ethnic populations. The deletion removes one of a pair of glutamic acid residues in a conserved region of a novel ATP-binding protein, torsinA. TorsinA has homologs in nematode, rat, mouse, and humans and some resemblance to the heat-shock protein and Clp protease families.
 
-Kamm et al. (1999) screened 57 German patients with idiopathic torsion dystonia for the GAG deletion. It was present in 3 of 5 patients with early limb-onset dystonia, 1 of whom had a positive family history, and in 1 young patient with multifocal dystonia and a short disease course. The deletion was absent in 2 patients with early-onset generalized dystonia beginning in the cervical muscles, 5 other patients with multifocal dystonia, 14 with segmental dystonia, and 30 with focal cervical dystonia.
+Kamm et al. (1999) screened 57 German patients with idiopathic torsion dystonia for the GAG deletion. It was present in 3 of 5 patients with early limb-onset dystonia, 1 of whom had a positive family history, and in 1 young patient with multifocal dystonia and a short disease course. The deletion was absent in 2 [passage identical to curator text removed] 5 other patients with multifocal dystonia, 14 with segmental dystonia, and 30 with focal cervical dystonia.
 
 Leung et al. (2001) screened the TOR1A gene in 40 patients with early-onset dystonia or early-onset parkinsonism. In a patient with early-onset dystonia and myoclonic features, they identified an 18-bp deletion (Phe323_Tyr328del) that would remove 6 amino acids near the C terminus, including a putative phosphorylation site.
 
@@ -120,7 +120,7 @@ In a man with late-onset focal oromandibular dystonia, Calakos et al. (2010) fou
 
 ### Genotype/Phenotype Correlations
 
-Risch et al. (2007) studied the D216H coding variant in DYT1 GAG deletion carriers with dystonia (n = 119), carriers without dystonia (n = 113), and controls (n = 197). Compared with controls, the 216H allele was more frequent in carriers without dystonia and less frequent in carriers with dystonia. Haplotype analysis showed a highly protective effect of the H allele in trans with the GAG deletion, with suggestive evidence that the D216 allele in cis is required for penetrance. Kamm et al. (2008) reported that the D216H polymorphism also modifies susceptibility to DYT1 dystonia in European patients.
+Risch et al. (2007) studied the D216H coding variant in DYT1 GAG deletion carriers with dystonia (n = 119), carriers without dystonia (n = 113), and controls (n = 197). Compared with controls, the 216H allele was more frequent in carriers without dystonia and less frequent in carriers with dystonia. Haplotype analysis show[passage identical to curator text removed], with [passage identical to curator text removed] penetrance. Kamm et al. (2008) reported that the D216H polymorphism also modifies susceptibility to DYT1 dystonia in European patients.
 
 ### Pathogenesis
 
@@ -205,7 +205,7 @@ In a patient with early-onset dystonia and myoclonic features, Leung et al. (200
 **.0003 DYSTONIA 1, TORSION**  
 TOR1A, ARG288GLN [c.863G>A; p.Arg288Gln]
 
-In a patient with DYT1, Zirn et al. (2008) identified a c.863G-A transition in exon 5 of the TOR1A gene, resulting in an arg288-to-gln (R288Q) substitution in subdomain alpha-5. The change was absent from 1,000 control chromosomes, and arg288 is conserved throughout vertebrate evolution. HEK293 cells overexpressing the mutant showed an enlarged perinuclear space. Cells overexpressing the GAG deletion showed the same change, whereas cells overexpressing wildtype TOR1A did not.
+In a patient with DYT1, Zirn et al. (2008) identified a [passage identical to curator text removed] in subdomain alpha-5. The change was absent from 1,000 control chromosomes, and arg288 is conserved throughout vertebrate evolution. HEK293 cells overexpressing the mutant showed an enlarged perinuclear space. Cells overexpressing the GAG deletion showed the same change, whereas cells overexpressing wildtype TOR1A did not.
 
 **.0004 DYSTONIA 1, TORSION**  
 TOR1A, PHE205ILE [c.613T>A; p.F205I]

@@ -17,11 +17,11 @@ MYOPATHY, DISTAL, WITH EARLY RESPIRATORY FAILURE, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that myofibrillar myopathy-9 with early respiratory failure (MFM9), also called hereditary myopathy with early respiratory failure (HMERF), is caused by heterozygous mutation in the gene encoding titin (TTN) on chromosome 2q. ⚠︎
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]), also called hereditary myopathy with early respiratory failure (HMERF), is caused by heterozygous mutation in the gene encoding titin (TTN) on chromosome 2q. ⚠︎
 
 ### Description
 
-Myofibrillar myopathy-9 with early respiratory failure (MFM9) is an autosomal dominant myopathy that starts in adulthood. Respiratory muscle weakness appears early, often while patients can still walk, and limb weakness may be distal, proximal, or both (Edstrom et al., 1990; Chinnery et al., 2001; Pfeffer et al., 2012). Muscle biopsy shows myofibrillar abnormalities, including eosinophilic inclusions, rimmed vacuoles, and cytoplasmic accumulation of myofibrillar proteins. Muscle MRI shows a characteristic pattern of selective involvement, including the semitendinosus muscle (Birchall et al., 2005; Pfeffer et al., 2012, 2014). ⚠︎
+[passage identical to curator text removed]) is an autosomal dominant myopathy that starts in adulthood. Respiratory muscle weakness appears early, often while patients can still walk, and limb weakness may be distal, proximal, or both (Edstrom et al., 1990; Chinnery et al., 2001; Pfeffer et al., 2012). Muscle biopsy shows myofibrillar abnormalities, including eosinophilic inclusions, rimmed vacuoles, and cytoplasmic accumulation of myofibrillar proteins. Muscle MRI shows a characteristic pattern of selective involvement, including the semitendinosus muscle (Birchall et al., 2005; Pfeffer et al., 2012, 2014). ⚠︎
 
 ### Nomenclature
 

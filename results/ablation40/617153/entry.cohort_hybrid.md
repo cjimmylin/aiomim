@@ -26,7 +26,7 @@ Epi4K Consortium et al. (2013) studied 264 probands with one of 2 classic epilep
 
 Lien et al. (2016) reported a second patient with epileptic encephalopathy who had a de novo GABRB1 mutation.
 
-Burgess et al. (2019) described a patient (patient 63) with epilepsy of infancy with migrating focal seizures (EIMFS) in a cohort of 135 patients with EIMFS. In this cohort, EIMFS was defined as focal seizures that migrated between the hemispheres clinically and/or electrically, with seizure onset before 6 months of age. Patient 63 had onset of focal seizures at 4 months and was 2 years old when studied. He or she had severe to profound developmental impairment and hypotonia, and was listed as seizure-free in the summary table.
+Burgess et al. (2019) described a patient (patient 63) [passage identical to curator text removed] in a cohort of 135 patients with EIMFS. In this cohort, EIMFS was defined as focal seizures that migrated between the hemispheres clinically and/or electrically, with seizure onset before 6 months of age. Patient 63 had onset of focal seizures at 4 months and was 2 years old when studied. He or she had severe to profound developmental impairment and hypotonia, and was listed as seizure-free in the summary table.
 
 ### Inheritance
 

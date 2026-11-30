@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that nephrotic syn
 
 ### Description
 
-Nephrotic syndrome type 23 (NPHS23) is an autosomal recessive kidney disorder. It presents with proteinuria and steroid-resistant nephrotic syndrome. Some patients progress to end-stage renal disease. Renal biopsy may show focal segmental glomerulosclerosis (FSGS) or other glomerular changes. KIRREL1 (NEPH1) is a component of the podocyte slit diaphragm. ✗
+[passage identical to curator text removed] kidney disorder. It presents with proteinuria and steroid-resistant nephrotic syndrome. Some patients progress to end-stage renal disease. Renal biopsy may show focal segmental glomerulosclerosis (FSGS) or other glomerular changes. KIRREL1 (NEPH1) is a component of the podocyte slit diaphragm. ✗
 
 ### Clinical Features
 

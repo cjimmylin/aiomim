@@ -32,7 +32,7 @@ The heterozygous RRAGC mutations in patients with Long-Olsen-Distelmaier syndrom
 
 ### Molecular Genetics
 
-In a girl with Long-Olsen-Distelmaier syndrome, Long et al. (2016) identified a de novo heterozygous c.224C-A transversion in the RRAGC gene, resulting in a ser75-to-tyr (S75Y) substitution. SIFT and PolyPhen2 predicted the variant to be damaging, and after filtering it remained the single most plausible candidate. The mutation lay in the highly conserved P-loop (G1) of the GTPase domain and was absent from the ExAC database. ExAC controls carried no missense or truncating variants in the RRAGC GTPase binding domain. The authors could not exclude synergistic heterozygosity involving other candidate variants. In silico modeling and molecular dynamics simulation predicted that the S75Y mutant could not coordinate Mg(2+), would disrupt ligand interactions, and would expand the GDP-bound conformation, similar to the engineered GDP-bound mutant S75L. In AD293 cells overexpressing RagC S75Y, phosphorylation of S6K and S6 after amino acid deprivation was increased compared with wildtype. This indicated that the mutation made cells partly insensitive to amino acid deprivation and activated mTORC1 signaling.
+In a girl with Long-Olsen-Distelmaier syndrome, Long et al. (2016) [passage identical to curator text removed]. SIFT and PolyPhen2 predicted the variant to be damaging, and after filtering it remained the single most plausible candidate. The mutation lay in the highly conserved P-loop (G1) of the GTPase domain and was absent from the ExAC database. ExAC controls carried no missense or truncating variants in the RRAGC GTPase binding domain. The authors could not exclude synergistic heterozygosity involving other candidate variants. In silico modeling and molecular dynamics simulation predicted that the S75Y mutant could not coordinate Mg(2+), would disrupt ligand interactions, and would expand the GDP-bound conformation, similar to the engineered GDP-bound mutant S75L. In AD293 cells overexpressing RagC S75Y, phosphorylation of S6K and S6 after amino acid deprivation was increased compared with wildtype. This indicated that the mutation made cells partly insensitive to amino acid deprivation and activated mTORC1 signaling.
 
 Kim et al. (2021) noted that further evidence, including functional studies in animal models and additional RRAGC mutations in dilated cardiomyopathy cohorts, was needed to prove the pathogenicity of the S75Y variant. They also noted that recurrent somatic RRAGC missense mutations had been found in 17% of patients with follicular lymphoma. These mutations cluster around the nucleotide-binding domain and include S75C, S75N, and S75F, and they result in greater GDP binding affinity and hyperactive mTORC1 signaling. In silico modeling predicted that S75Y likewise increases the GDP-bound state, which supports a gain-of-function mechanism.
 
@@ -103,24 +103,24 @@ Kim et al. (2021) found that the mTOR inhibitors rapamycin and torin did not nor
 **.0001 LONG-OLSEN-DISTELMAIER SYNDROME**  
 RRAGC, SER75TYR [c.224C>A; p.S75Y]
 
-In a girl of white European ancestry with Long-Olsen-Distelmaier syndrome, Long et al. (2016) identified a de novo heterozygous c.224C-A transversion (NM_022157.3) in the RRAGC gene, resulting in a ser75-to-tyr (S75Y) substitution in the conserved P-loop of the GTPase domain. Her features included fetal cardiomegaly and hydrops, dilated cardiomyopathy, cataracts, and facial dysmorphism, and she died at 22 months of age. The variant was absent from ExAC. In AD293 cells overexpressing the mutant, S6K and S6 phosphorylation after amino acid deprivation was increased compared with wildtype, indicating activation of mTORC1 signaling.
+In a girl of white European ancestry with Long-Olsen-Distelmaier syndrome, Long et al. (2016) [passage identical to curator text removed] in the conserved P-loop of the GTPase domain. Her features included fetal cardiomegaly and hydrops, dilated cardiomyopathy, cataracts, and facial dysmorphism, and she died at 22 months of age. The variant was absent from ExAC. In AD293 cells overexpressing the mutant, S6K and S6 phosphorylation after amino acid deprivation was increased compared with wildtype, indicating activation of mTORC1 signaling.
 
 Kim et al. (2021) showed that RagC S75Y increased the size of neonatal rat cardiomyocytes, caused hyperactive mTORC1 signaling, retained TFEB in the cytosol, and impaired autophagy. Zebrafish carrying the corresponding knock-in mutation developed cardiomyopathy. The authors concluded that S75Y is a pathogenic gain-of-function mutation.
 
 **.0002 LONG-OLSEN-DISTELMAIER SYNDROME**  
 RRAGC, THR90ASN [c.269C>A; p.T90N]
 
-Reijnders et al. (2023) identified a de novo heterozygous c.269C-A transversion (NM_022157.4) in the RRAGC gene, resulting in a thr90-to-asn (T90N) substitution, in 1 of 3 infants with Long-Olsen-Distelmaier syndrome. The variant was found by trio exome sequencing and had previously been reported as a somatic variant in follicular lymphoma. Fibroblasts from the patient showed increased cell size and dysregulated p70S6K and TFEB signaling. In these cells, mTOR subcellular localization was decoupled from metabolic state. Studies in HEK293 cells confirmed the key findings.
+Reijnders et al. (2023) [passage identical to curator text removed], in 1 of 3 infants with Long-Olsen-Distelmaier syndrome. The variant was found by trio exome sequencing and had previously been reported as a somatic variant in follicular lymphoma. Fibroblasts from the patient showed increased cell size and dysregulated p70S6K and TFEB signaling. In these cells, mTOR subcellular localization was decoupled from metabolic state. Studies in HEK293 cells confirmed the key findings.
 
 **.0003 LONG-OLSEN-DISTELMAIER SYNDROME**  
 RRAGC, PRO118LEU [c.353C>T; p.P118L]
 
-Reijnders et al. (2023) identified a de novo heterozygous c.353C-T transition in the RRAGC gene, resulting in a pro118-to-leu (P118L) substitution, in 1 of 3 infants with Long-Olsen-Distelmaier syndrome. The variant was found by trio exome sequencing and had previously been reported as a somatic variant in follicular lymphoma. Studies in HEK293 cells confirmed key findings consistent with constitutive overactivation of mTORC1.
+Reijnders et al. (2023) [passage identical to curator text removed], in 1 of 3 infants with Long-Olsen-Distelmaier syndrome. The variant was found by trio exome sequencing and had previously been reported as a somatic variant in follicular lymphoma. Studies in HEK293 cells confirmed key findings consistent with constitutive overactivation of mTORC1.
 
 **.0004 LONG-OLSEN-DISTELMAIER SYNDROME**  
 RRAGC, TRP115ARG [c.343T>C; p.W115R]
 
-Reijnders et al. (2023) identified a de novo heterozygous c.343T-C transition in the RRAGC gene, resulting in a trp115-to-arg (W115R) substitution, in 1 of 3 infants with Long-Olsen-Distelmaier syndrome. The variant was found by trio exome sequencing and had previously been reported as a somatic variant in follicular lymphoma. Studies in HEK293 cells confirmed key findings consistent with constitutive overactivation of mTORC1.
+Reijnders et al. (2023) [passage identical to curator text removed], in 1 of 3 infants with Long-Olsen-Distelmaier syndrome. The variant was found by trio exome sequencing and had previously been reported as a somatic variant in follicular lymphoma. Studies in HEK293 cells confirmed key findings consistent with constitutive overactivation of mTORC1.
 
 ### REFERENCES
 

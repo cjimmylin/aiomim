@@ -15,7 +15,7 @@ CEREBELLAR ATAXIA, MENTAL RETARDATION, AND DYSEQUILIBRIUM SYNDROME 4
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that cerebellar ataxia, impaired intellectual development, and dysequilibrium syndrome-4 (CAMRQ4) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene (605870) on chromosome 13q12.13.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene (605870) on chromosome 13q12.13.
 
 ### Description
 
@@ -23,7 +23,7 @@ CAMRQ4 is an autosomal recessive neurodevelopmental disorder (Mohamadian et al.,
 
 ### Clinical Features
 
-Onat et al. (2013) described a consanguineous family from Turkey with 4 affected individuals who had cerebellar ataxia, impaired intellectual development, and dysequilibrium. The disorder in this family was associated with quadrupedal locomotion and cerebellar atrophy.
+Onat et al. (2013) described a consanguineous family from Turkey with 4 affected individuals who had [passage identical to curator text removed]. The disorder in this family was associated with quadrupedal locomotion and cerebellar atrophy.
 
 Mohamadian et al. (2020) summarized the patients with ATP8A2 mutations reported by Martin-Hernandez et al. (2016). These patients had encephalopathy, impaired intellectual development, hypotonia, and optic atrophy.
 

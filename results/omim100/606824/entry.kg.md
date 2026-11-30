@@ -132,7 +132,7 @@ Xin and Wang (2011) found a homozygous c.1231G-A transition in the SLC5A1 gene, 
 **.0004 GLUCOSE/GALACTOSE MALABSORPTION**  
 SLC5A1, ARG558HIS [c.1673G>A; p.R558H]
 
-Xin and Wang (2011) found a homozygous c.1673G-A transition in the SLC5A1 gene, resulting in an arg558-to-his (R558H) substitution, in all 33 patients with GGM from a large Old Order Amish pedigree. It was 1 of 4 homozygous missense mutations that cosegregated with the phenotype; the others were N51S, A411T, and H615Q.
+Xin and Wang (2011) found a homozygous c.1673G-A transition in [passage identical to curator text removed], in all 33 patients with GGM from a large Old Order Amish pedigree. It was 1 of 4 homozygous missense mutations that cosegregated with the phenotype; the others were N51S, A411T, and H615Q.
 
 **.0005 GLUCOSE/GALACTOSE MALABSORPTION**  
 SLC5A1, HIS615GLN [c.1845C>G; p.H615Q]

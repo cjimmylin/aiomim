@@ -14,7 +14,7 @@ PHA I, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant pseudohypoaldosteronism type I (PHA1A) is caused by heterozygous mutation in the mineralocorticoid receptor gene (NR3C2; 600983) on chromosome 4q31.23.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the mineralocorticoid receptor gene (NR3C2; 600983) on chromosome 4q31.23.
 
 ### Description
 
@@ -72,7 +72,7 @@ Hanukoglu (1991) treated the proband of a dominant kindred in infancy with salt 
 
 3. Hanukoglu A. Type I pseudohypoaldosteronism includes two clinically and genetically distinct entities with either renal or multiple target organ defects. J Clin Endocrinol Metab 73: 936-44, 1991. [PubMed: 1939532]
 
-4. Tajima T, Kitagawa H, Yokoya S, Tachibana K, Adachi M, Nakae J, Suwa S, Katoh S, Fujieda K. A novel missense mutation of mineralocorticoid receptor gene in one Japanese family with a renal form of pseudohypoaldosteronism type 1. J Clin Endocrinol Metab 85: 4690-4, 2000. [PubMed: 11134129]
+4. Tajima T, Kitagawa H, Yokoya S, Tachibana K, Adachi M, Nakae J, Suwa S, Katoh S, Fujieda K. A novel missense mutation of mineralocorticoid receptor gene in one [passage identical to curator text removed] 1. J Clin Endocrinol Metab 85: 4690-4, 2000. [PubMed: 11134129]
 
 5. Viemann M, Peter M, López-Siguero JP, Simic-Schleicher G, Sippell WG. Evidence for genetic heterogeneity of pseudohypoaldosteronism type 1: identification of a novel mutation in the human mineralocorticoid receptor in one sporadic case and no mutations in two autosomal dominant kindreds. J Clin Endocrinol Metab 86: 2056-9, 2001. [PubMed: 11344206]
 

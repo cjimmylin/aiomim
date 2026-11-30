@@ -470,7 +470,7 @@ Napirei et al. (2000) found that Dnase1-deficient mice develop antinuclear antib
 **.0001 SYSTEMIC LUPUS ERYTHEMATOSUS, SUSCEPTIBILITY TO**  
 FASLG, 84-BP DEL, EX4
 
-In 1 of 75 SLE patients, who had lymphadenopathy, Wu et al. (1996) identified a heterozygous 84-bp deletion in exon 4 of FASL, predicted to cause an in-frame deletion of 28 amino acids. The patient's PBMCs had reduced FasL activity and activation-induced cell death.
+In 1 of 75 SLE patients, who ha[passage identical to curator text removed] Wu et al. (1996) [passage identical to curator text removed] in exon 4 of FASL, predicted to cause an in-frame deletion of 28 amino acids. The patient's PBMCs had reduced FasL activity and activation-induced cell death.
 
 **.0002 SYSTEMIC LUPUS ERYTHEMATOSUS, SUSCEPTIBILITY TO**  
 DNASE1, NONSENSE MUTATION, EX2

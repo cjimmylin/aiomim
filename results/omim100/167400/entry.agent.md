@@ -99,7 +99,7 @@ In the 3-year-old girl reported by Meglič et al. (2014), significant reduction 
 **.0001 PAROXYSMAL EXTREME PAIN DISORDER**  
 SCN9A, ARG185HIS [c.554G>A; p.Arg185His]
 
-In a 3-year-old girl with paroxysmal extreme pain disorder manifesting as extremely painful voiding since birth, Meglič et al. (2014) identified a heterozygous c.554G-A transition in the SCN9A gene, resulting in an arg185-to-his (R185H) substitution. The mutation was inherited from her father, who had occasionally had pain in his jaw while yawning since childhood. The authors noted that the same mutation had been found in patients with small fiber sensory neuropathy. Carbamazepine significantly reduced the girl's pain.
+In a 3-year-old girl with paroxysmal extreme pain disorder manifesting as extremely painful voiding since birth, Meglič et al. (2014) [passage identical to curator text removed], resulting in an arg185-to-his (R185H) substitution. The mutation was inherited from her father, who had occasionally had pain in his jaw while yawning since childhood. The authors noted that the same mutation had been found in patients with small fiber sensory neuropathy. Carbamazepine significantly reduced the girl's pain.
 
 ### REFERENCES
 

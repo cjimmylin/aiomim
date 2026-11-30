@@ -23,7 +23,7 @@ Retinitis pigmentosa-7 is a form of retinitis pigmentosa caused by mutation in t
 
 ### Clinical Features
 
-Weleber et al. (1993) described a family in which a 75-year-old woman, her 2 daughters (aged 44 and 50 years), and her 49-year-old son showed 3 different phenotypes. The mother presented at age 63 years with adult-onset retinitis pigmentosa and a profoundly abnormal ERG; over 12 years her disease progressed dramatically, with marked loss of peripheral visual field. One daughter developed pattern macular dystrophy at age 31 years; at age 44 her ERG was moderately abnormal, but her disease was limited to the macula. The other daughter presented with macular degeneration at age 42 years and over 10 years developed the picture of fundus flavimaculatus, with preserved peripheral field and a moderately abnormal ERG. The son had onset of macular degeneration at age 44 years, with pericentral scotomas, a markedly abnormal ERG, and punctate pigment epithelial transmission defects on fluorescein angiography. ⚠︎
+Weleber et al. (1993) described a family in which a 75-year-old woman, her 2 daughters (aged 44 and 50 years), and her 49-year-old son showed 3 different phenotypes. The mother presented at age 63 years with adult-onset retinitis pigmentosa and a profoundly abnormal ERG; over 12 years her disease progressed dramatically[passage identical to curator text removed] macular dystrophy at age 31 years; at age 44 her ERG was moderately abnormal, but her disease was limited to the macula. The other daughter presented with macular degeneration at age 42 years and over 10 years developed the picture of fundus flavimaculatus, with preserved peripheral field and a moderately abnormal ERG. The son had onset of macular degeneration at age 44 years, with pericentral scotomas, a markedly abnormal ERG, and punctate pigment epithelial transmission defects on fluorescein angiography. ⚠︎
 
 Wang et al. (2013) described 3 unrelated patients (1318, 3256, and 741) who were homozygous for PRPH2 missense mutations; 2 had Leber congenital amaurosis (LCA) and 1 had juvenile RP. All had visual impairment within the first year of life, nondetectable or reduced ERGs, and a very similar maculopathy in the fundus. The 2 LCA patients also had nystagmus. Fundus findings included a multilobulated central atrophic maculopathy, vessel narrowing, peripheral pigment deposits or diffuse retinal dystrophy, and optic disc pallor in 1 patient.
 
@@ -33,7 +33,7 @@ Manes et al. (2015) found that disease severity was moderate in French patients 
 
 RP7 is usually transmitted in an autosomal dominant pattern, as shown in the families reported by Kajiwara et al. (1991), Farrar et al. (1991), Jordan et al. (1992), Wells et al. (1993), Weleber et al. (1993), Kikawa et al. (1994), and Manes et al. (2015).
 
-Kajiwara et al. (1994) identified digenic inheritance of RP in 3 families in which only individuals who were double heterozygotes for mutations in the unlinked ROM1 and peripherin/RDS genes developed retinitis pigmentosa. They concluded that the allelic and nonallelic heterogeneity of monogenic RP is further complicated by interactions between unlinked mutations causing digenic RP, and suggested that recognition of this inheritance pattern might help identify other examples of digenic inheritance in human disease.
+Kajiwara et al. (1994) identified digenic inheritance of RP in 3 families in which only individuals who were double heterozygotes for mutations in the unlinked ROM1 and peripherin/RDS genes developed retinitis pigmentosa. They concluded that the allelic and nonallelic heterogeneity of monogenic RP [passage identical to curator text removed] causing digenic RP, and suggested that recognition of this inheritance pattern might help identify other examples of digenic inheritance in human disease.
 
 Wang et al. (2013) found homozygous PRPH2 mutations in patients with severe early-onset disease (LCA or juvenile RP), whereas heterozygous relatives had no symptoms but showed detectable macular pattern dystrophy; the authors suggested a dose-dependent effect.
 
@@ -51,13 +51,13 @@ Farrar et al. (1991) concluded that the linkage of autosomal dominant RP to 6p i
 
 Kajiwara et al. (1991) identified 3 mutations in RDS, the human homolog of the murine retinal degeneration slow (rds) gene, in separate families with autosomal dominant retinitis pigmentosa. In each family the mutation cosegregated with the disease. The authors concluded that some cases of autosomal dominant RP are due to mutations at the RDS locus.
 
-In affected members of a large Irish pedigree with autosomal dominant RP linked to 6p, in which the disease gene was tightly linked to the gene encoding peripherin, Farrar et al. (1991) identified a 3-bp deletion in the peripherin/RDS gene that removed one of a pair of highly conserved cysteine residues in the predicted third transmembrane domain of peripherin. The deletion segregated with the disease and was not found in unaffected controls.
+In affected members of a large Irish pedigree with autosomal dominant RP linked to 6p, in which the disease gene was tightly linked to the gene encoding peripherin, Farrar et al. (1991) identified a 3-bp deletion in the peripherin/RDS gene that removed [passage identical to curator text removed]. The deletion segregated with the disease and was not found in unaffected controls.
 
 Wells et al. (1993) screened the RDS gene in families with autosomal dominant retinal dystrophies and found deletion of a cysteine at codon 118/119 in 1 family with retinitis pigmentosa.
 
 In a family whose members had retinitis pigmentosa, pattern macular dystrophy, and fundus flavimaculatus, Weleber et al. (1993) found a 3-bp deletion of codon 153 or 154 of the peripherin/RDS gene. They concluded that this single mutation can produce clinically disparate phenotypes even within the same family.
 
-Kikawa et al. (1994) identified an asn244-to-lys (N244K) mutation in the peripherin/RDS gene, detected by nonradioisotopic SSCP analysis, as the cause of autosomal dominant retinitis pigmentosa associated with bull's-eye maculopathy.
+Kikawa et al. (1994) [passage identical to curator text removed] peripherin/RDS gene, detected by nonradioisotopic SSCP analysis, as the cause of autosomal dominant retinitis pigmentosa associated with bull's-eye maculopathy.
 
 Kajiwara et al. (1994) identified 3 families with mutations in the unlinked photoreceptor-specific genes ROM1 and peripherin/RDS. In these families, only individuals who were double heterozygotes, carrying a mutation in both genes, developed retinitis pigmentosa.
 
@@ -108,7 +108,7 @@ Kajiwara et al. (1991) noted that the murine retinal degeneration slow (rds) mut
 **.0001 RETINITIS PIGMENTOSA 7**  
 PRPH2, 3-BP DEL, CYS, TM3
 
-In affected members of a large Irish pedigree with autosomal dominant retinitis pigmentosa linked to 6p, Farrar et al. (1991) identified a 3-bp deletion in the peripherin/RDS gene that removed one of a pair of highly conserved cysteine residues in the predicted third transmembrane domain of peripherin. The deletion segregated with the disease and was not found in unaffected controls.
+In affected members of [passage identical to curator text removed] linked to 6p, Farrar et al. (1991) identified a 3-bp deletion in the peripherin/RDS gene that removed [passage identical to curator text removed]. The deletion segregated with the disease and was not found in unaffected controls.
 
 **.0002 RETINITIS PIGMENTOSA 7**  
 PRPH2, CYS DEL, CODON 118/119
@@ -138,7 +138,7 @@ Weleber et al. (1993) found a 3-bp deletion of codon 153 or 154 of the peripheri
 **.0007 RETINITIS PIGMENTOSA 7**  
 PRPH2, ASN244LYS [p.N244K]
 
-Kikawa et al. (1994) identified an asn244-to-lys (N244K) mutation in the peripherin/RDS gene, detected by nonradioisotopic SSCP analysis, as the cause of autosomal dominant retinitis pigmentosa associated with bull's-eye maculopathy.
+Kikawa et al. (1994) [passage identical to curator text removed] peripherin/RDS gene, detected by nonradioisotopic SSCP analysis, as the cause of autosomal dominant retinitis pigmentosa associated with bull's-eye maculopathy.
 
 **.0008 RETINITIS PIGMENTOSA 7, DIGENIC; JUVENILE RETINITIS PIGMENTOSA (HOMOZYGOUS)**  
 PRPH2, LEU185PRO [c.554T>C; p.L185P]

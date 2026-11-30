@@ -240,7 +240,7 @@ Nichols et al. (2005) screened 767 affected individuals from 358 multiplex PD fa
 
 Di Fonzo et al. (2005) identified heterozygous G2019S in 4 of 61 unrelated families with autosomal dominant PD, originating from Italy, Portugal, and Brazil. The associated phenotype was broad and included both early and late onset.
 
-Gilks et al. (2005) found a heterozygous 2877510G-A transition in the LRRK2 gene, resulting in a gly2019-to-ser (G2019S) substitution, in 8 (1.6%) of 482 patients with idiopathic PD.
+Gilks et al. (2005) found a heterozygous 2877510G-A transition in [passage identical to curator text removed], in 8 (1.6%) of 482 patients with idiopathic PD.
 
 Paisán-Ruíz et al. (2005) identified heterozygous G2019S in 2 of 23 probands with dominantly inherited PD. In a large family, the mutation segregated completely with PD, and the phenotype was indistinguishable from typical PD, with very variable age at onset.
 

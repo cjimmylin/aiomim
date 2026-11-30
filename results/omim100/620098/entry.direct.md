@@ -91,7 +91,7 @@ Zahir et al. (2016) found that a copy number variant involving only exon 6 of JA
 **.0001 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, 1-BP DUP, 2866G [NM_004973.4:c.2866dupG; p.(Glu956GlyfsTer72)]
 
-Verberne et al. (2022) reported a de novo heterozygous 1-bp duplication (c.2866dupG, NM_004973.4) in the JARID2 gene in a 14-year-old boy (patient 4) with developmental delay and moderate intellectual disability. The duplication was predicted to cause a frameshift (Glu956GlyfsTer72). He also had autism spectrum disorder, behavioral abnormalities, high anterior hairline, short philtrum, and full lips. The variant was classified as pathogenic. His blood DNA methylation profile matched the JARID2 episignature.
+Verberne et al. (2022) report[passage identical to curator text removed] the JARID2 gene in a 14-year-old boy (patient 4) with developmental delay and moderate intellectual disability. The duplication was predicted to cause a frameshift (Glu956GlyfsTer72). He also had autism spectrum disorder, behavioral abnormalities, high anterior hairline, short philtrum, and full lips. The variant was classified as pathogenic. His blood DNA methylation profile matched the JARID2 episignature.
 
 **.0002 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, 2731+1G-C [NM_004973.4:c.2731+1G>C]

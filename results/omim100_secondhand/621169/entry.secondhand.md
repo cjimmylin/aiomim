@@ -20,7 +20,7 @@ Monilethrix is a rare autosomal dominant hair disorder. Its hallmark is beaded, 
 
 Winter et al. (1997) studied a family with monilethrix in which the affected members carried a mutation in the hHb1 (KRT81) gene. The abstract does not describe the clinical features of this family beyond the beaded or moniliform hair that defines monilethrix, which results from periodic thinning of the hair shaft and is prone to excess weathering and fracturing.
 
-Winter et al. (1998) reported a French family with monilethrix in which the phenotype was particularly variable. One infant had pronounced dystrophic alopecia, follicular keratosis, and clear-cut moniliform hair. A second infant had no hair loss at all, and the moniliform hair could be detected only by electron microscopy. An adult family member had no symptoms detectable clinically or by electron microscopy but had clear historical proof of the disease.
+Winter et al. (1998) reported a French family with monilethrix in which the phenotype was particularly variable. One infant had [passage identical to curator text removed]-cut moniliform hair. A second infant had no hair loss at all, and the moniliform hair could be detected only by electron microscopy. An adult family member had no symptoms detectable clinically or by electron microscopy but had clear historical proof of the disease.
 
 ### Inheritance
 

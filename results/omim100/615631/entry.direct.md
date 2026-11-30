@@ -76,7 +76,7 @@ Babbs et al. (2013) studied a consanguineous pedigree of Middle Eastern origin w
 **.0002 ANEMIA, CONGENITAL DYSERYTHROPOIETIC, TYPE IB**  
 C15ORF41, TYR94CYS [c.281A>G; p.Y94C]
 
-Babbs et al. (2013) identified a homozygous c.281A-G transition in the C15ORF41 gene in 2 pedigrees of Southeast Asian origin with CDAN1 mutation-negative congenital dyserythropoietic anemia type I. The mutation was predicted to result in a tyr94-to-cys (Y94C) substitution. The haplotype surrounding the mutation suggested a founder effect in Pakistan.
+Babbs et al. (2013) [passage identical to curator text removed] the C15ORF41 gene in 2 pedigrees of Southeast Asian origin with CDAN1 mutation-negative congenital dyserythropoietic anemia type I. The mutation was predicted to result in a tyr94-to-cys (Y94C) substitution. The haplotype surrounding the mutation suggested a founder effect in Pakistan.
 
 ### REFERENCES
 

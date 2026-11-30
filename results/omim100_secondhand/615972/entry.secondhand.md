@@ -72,7 +72,7 @@ Khorram et al. (2015) performed exome sequencing in an affected member of family
 **.0001 NANOPHTHALMOS 4**  
 TMEM98, ALA193PRO [c.577G>C; p.Ala193Pro]
 
-Awadalla et al. (2014) studied a large white Australian family with autosomal dominant nanophthalmos. In affected members they identified a heterozygous c.577G-C transversion in exon 8 of the TMEM98 gene, resulting in an ala193-to-pro (A193P) substitution. The mutation was found by exome sequencing within a region of chromosome 17 linked to the disease, and it segregated with the disease in the family. It was absent from the Exome Variant Server database and from 285 local white controls. ⚠︎
+Awadalla et al. (2014) studied a large white Australian family with autosomal dominant nanophthalmos. In affected members they identified a heterozygous [passage identical to curator text removed]. The mutation was found by exome sequencing within a region of chromosome 17 linked to the disease, and it segregated with the disease in the family. It was absent from the Exome Variant Server database and from 285 local white controls. ⚠︎
 
 **.0002 NANOPHTHALMOS 4**  
 TMEM98, HIS196PRO [p.His196Pro]

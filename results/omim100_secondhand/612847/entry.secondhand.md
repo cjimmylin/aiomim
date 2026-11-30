@@ -32,7 +32,7 @@ Ahmad et al. (1998) described a large inbred kindred from a remote area of Pakis
 
 Noordam et al. (2009) reported a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, and increased androgen levels.
 
-Miyake et al. (2012) studied 3 affected members of a Turkish family with autosomal recessive brachyolmia and 3 patients with similar phenotypes (2 Japanese and 1 Korean). All 6 patients had short-trunk short stature that became obvious during childhood, with normal intelligence and facies. Radiographic features included rectangular vertebral bodies with irregular end plates and narrow intervertebral discs, precocious calcification of the rib cartilages, short femoral neck, and mildly shortened metacarpals. Spinal changes were very similar in all 6 patients, but epiphyseal and metaphyseal changes of the tubular bones varied.
+Miyake et al. (2012) studied 3 affected members of a Turkish family with autosomal recessive brachyolmia and 3 patients with similar phenotypes (2 Japanese and 1 Korean). All 6 patients had short-trunk short stature that became obvious during childhood, with normal intelligence and facies. Radiographic features included rectangular vertebral bodies with irregular end [passage identical to curator text removed] the rib cartilages, short femoral neck, and mildly shortened metacarpals. Spinal changes were very similar in all 6 patients, but epiphyseal and metaphyseal changes of the tubular bones varied.
 
 ### Biochemical Features
 
@@ -50,9 +50,9 @@ In a large inbred Pakistani family with recessively inherited SEMD, Faiyaz ul Ha
 
 In an inbred Pakistani SEMD family, Faiyaz ul Haque et al. (1998) found a nonsense mutation in the ATPSK2 (PAPSS2) gene. ATPSK2 encodes an ATP sulfurylase/APS kinase that converts inorganic sulfate into PAPS, the universal sulfate donor for posttranslational protein sulfation.
 
-In a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, and increased androgen levels, Noordam et al. (2009) identified compound heterozygous mutations in the PAPSS2 gene. In vitro, human SULT2A1 was incubated with either wild-type or mutant PAPSS2 protein, and the results confirmed that the mutations were inactivating.
+In a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, and increased androgen levels, Noordam et al. (2009) [passage identical to curator text removed]. In vitro, human SULT2A1 was incubated with either wild-type or mutant PAPSS2 protein, and the results confirmed that the mutations were inactivating.
 
-In 3 affected members of a Turkish family with autosomal recessive brachyolmia, Miyake et al. (2012) used exon capture followed by next-generation sequencing and identified a homozygous loss-of-function mutation in the PAPSS2 gene (c.337_338insG; p.A113GfsX18). In 3 further patients with similar brachyolmia phenotypes (2 Japanese and 1 Korean), they also found loss-of-function mutations in PAPSS2. One patient was homozygous for an IVS3+2delT mutation. The second was compound heterozygous for c.616_634del19 (p.V206SfsX9) and c.1309_1310delAG (p.R437GfsX19). The third was compound heterozygous for c.480_481insCGTA (p.K161RfsX6) and c.661delA (p.I221SfsX40).
+In 3 affected members of a Turkish family with autosomal recessive brachyolmia, Miyake et al. (2012) used exon capture followed by next-generation sequencing and [passage identical to curator text removed] (c.337_338insG; p.A113GfsX18). In 3 further patients with similar brachyolmia phenotypes (2 Japanese and 1 Korean), they also found loss-of-function mutations in PAPSS2. One patient was homozygous for an IVS3+2delT mutation. The second was compound heterozygous for c.616_634del19 (p.V206SfsX9) and c.1309_1310delAG (p.R437GfsX19). The third was compound heterozygous for c.480_481insCGTA (p.K161RfsX6) and c.661delA (p.I221SfsX40).
 
 ### Genotype/Phenotype Correlations
 
@@ -102,7 +102,7 @@ In the brachymorphic mouse, Faiyaz ul Haque et al. (1998) found a missense mutat
 **.0001 BRACHYOLMIA 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, THR48ARG [T48R]
 
-In a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, increased androgen levels, short stature, and skeletal dysplasia, Noordam et al. (2009) identified compound heterozygous mutations in the PAPSS2 gene. In vitro coincubation of human SULT2A1 with wild-type or mutant PAPSS2 protein confirmed that the mutations were inactivating. ✗
+In a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, increased androgen levels, short stature, and skeletal dysplasia, Noordam et al. (2009) [passage identical to curator text removed]. In vitro coincubation of human SULT2A1 with wild-type or mutant PAPSS2 protein confirmed that the mutations were inactivating. ✗
 
 **.0002 BRACHYOLMIA 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 1-BP INS, 337G [c.337_338insG; p.A113GfsX18]

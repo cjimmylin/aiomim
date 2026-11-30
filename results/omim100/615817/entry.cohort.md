@@ -14,11 +14,11 @@ MENTAL RETARDATION, AUTOSOMAL RECESSIVE 43
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive intellectual developmental disorder-43 (MRT43) is caused by homozygous or compound heterozygous mutation in the WASHC4 gene (615748) on chromosome 12q23. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by homozygous or compound heterozygous mutation in the WASHC4 gene (615748) on chromosome 12q23. ⚠︎
 
 ### Description
 
-Autosomal recessive intellectual developmental disorder-43 (MRT43) is characterized by intellectual disability or learning difficulties. It was first described as nonsyndromic (Ropers et al., 2011). Later reports described motor problems, including clumsiness, dysmetria, dysdiadochokinesia, and mild dysarthria (Courtland et al., 2021). Some patients have a syndromic presentation with dysmorphic features, macrocephaly or microcephaly, skeletal anomalies, subependymal heterotopic nodules, or skeletal muscle involvement (Assoum et al., 2020; Gangfuss et al., 2022). ⚠︎
+[passage identical to curator text removed]ntellectual disability or learning difficulties. It was first described as nonsyndromic (Ropers et al., 2011). Later reports described motor problems, including clumsiness, dysmetria, dysdiadochokinesia, and mild dysarthria (Courtland et al., 2021). Some patients have a syndromic presentation with dysmorphic features, macrocephaly or microcephaly, skeletal anomalies, subependymal heterotopic nodules, or skeletal muscle involvement (Assoum et al., 2020; Gangfuss et al., 2022). ⚠︎
 
 ### Clinical Features
 
@@ -38,7 +38,7 @@ The transmission pattern of MRT43 in the family reported by Ropers et al. (2011)
 
 In a large consanguineous family with autosomal recessive intellectual disability, Ropers et al. (2011) used homozygosity mapping, targeted exon enrichment, and high-throughput sequencing. After filtering for SNPs, only 2 changes remained. One was a homozygous nonsynonymous change in the SWIP (WASHC4) gene, which the authors considered causative based on high pathogenicity and conservation scores and functional considerations. The mutation led to significantly reduced SWIP levels and destabilized the entire WASH complex, which is involved in actin polymerization and endosomal transport. Courtland et al. (2021) later identified this mutation as c.3056C-G (P1019R) and noted that cell lines from the patients showed decreased abundance of WASH proteins. ⚠︎
 
-In 2 sisters with syndromic intellectual disability, Assoum et al. (2020) identified compound heterozygous mutations in the WASHC4 gene: a nonsense mutation (Q442X) and a missense mutation (D1048G). Each mutation was inherited from one parent. In a third, unrelated patient, they found compound heterozygous missense mutations in WASHC4 (K1079R and H503R), one inherited from each parent.
+In 2 sisters with syndromic intellectual disability, Assoum et al. (2020) [passage identical to curator text removed] nonsense mutation (Q442X) and a missense mutation (D1048G). Each mutation was inherited from one parent. In a third, unrelated patient, they found compound heterozygous missense mutations in WASHC4 (K1079R and H503R), one inherited from each parent.
 
 Courtland et al. (2021) showed that the P1019R substitution lies in a region of SWIP thought to be critical for binding to the WASH component Strumpellin. In HEK cells, mutant SWIP co-immunoprecipitated significantly less Strumpellin and WASH1 than wildtype SWIP (54.8% and 41.4% of wildtype, respectively), indicating that the mutation interferes with WASH complex formation.
 
@@ -107,7 +107,7 @@ Courtland et al. (2021) re-evaluated 7 Omani children who were homozygous for a 
 **.0002 INTELLECTUAL DEVELOPMENTAL DISORDER, AUTOSOMAL RECESSIVE 43**  
 WASHC4, GLN442TER [p.Q442*]
 
-In 2 sisters, aged 4 and 5.5 years, with syndromic intellectual disability, Assoum et al. (2020) identified compound heterozygous mutations in the WASHC4 gene: a gln442-to-ter (Q442X) nonsense mutation and an asp1048-to-gly (D1048G) missense mutation. Each mutation was inherited from one parent. Both sisters had learning disabilities, macrocephaly, dysmorphic features, skeletal anomalies, and subependymal heterotopic nodules.
+In 2 sisters, aged 4 and 5.5 years, with syndromic intellectual disability, Assoum et al. (2020) [passage identical to curator text removed] gln442-to-ter (Q442X) nonsense mutation and an asp1048-to-gly (D1048G) missense mutation. Each mutation was inherited from one parent. Both sisters had learning disabilities, macrocephaly, dysmorphic features, skeletal anomalies, and subependymal heterotopic nodules.
 
 **.0003 INTELLECTUAL DEVELOPMENTAL DISORDER, AUTOSOMAL RECESSIVE 43**  
 WASHC4, ASP1048GLY [p.D1048G]
@@ -117,7 +117,7 @@ For discussion of the asp1048-to-gly (D1048G) mutation in the WASHC4 gene, found
 **.0004 INTELLECTUAL DEVELOPMENTAL DISORDER, AUTOSOMAL RECESSIVE 43**  
 WASHC4, LYS1079ARG [p.K1079R]
 
-In a 34-year-old patient with mild intellectual disability, short stature, and microcephaly, Assoum et al. (2020) identified compound heterozygous missense mutations in the WASHC4 gene: a lys1079-to-arg (K1079R) substitution and a his503-to-arg (H503R) substitution. One mutation was inherited from each parent.
+In a 34-year-old patient with mild intellectual disability, short stature, and microcephaly, Assoum et al. (2020) [passage identical to curator text removed] WASHC4 gene: a lys1079-to-arg (K1079R) substitution and a his503-to-arg (H503R) substitution. One mutation was inherited from each parent.
 
 **.0005 INTELLECTUAL DEVELOPMENTAL DISORDER, AUTOSOMAL RECESSIVE 43**  
 WASHC4, HIS503ARG [p.H503R]

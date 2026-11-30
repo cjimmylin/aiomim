@@ -96,7 +96,7 @@ Kong et al. (2018) subsequently identified a homozygous splice site mutation in 
 **.0001 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, 192-KB DEL [chr15:48835480-49028171 del (hg18)]
 
-In 2 sibs, born of consanguineous Palestinian-Jordanian parents, with spastic tetraplegic cerebral palsy, profound intellectual disability, microcephaly, and epilepsy, Moreno-De-Luca et al. (2011) identified a homozygous 192-kb deletion on chromosome 15q21.2 (chr15:48835480-49028171, hg18) that included the 5-prime ends of the AP4E1 and SPPL2A genes. The deletion was identified by chromosomal microarray analysis and confirmed by FISH. The mother was heterozygous for the deletion, and the father was inferred to be a carrier.
+In 2 sibs, born of consanguineous Palestinian-Jordanian parents, with spastic tetraplegic cerebral palsy, profound intellectual disability, microcephaly, and epilepsy, Moreno-De-Luca et al. (2011) [passage identical to curator text removed]48835480-49028171, hg18) that included the 5-prime ends of the AP4E1 and SPPL2A genes. The deletion was identified by chromosomal microarray analysis and confirmed by FISH. The mother was heterozygous for the deletion, and the father was inferred to be a carrier.
 
 **.0002 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, 4-BP DEL, 542+1GTAA [NM_007347.3:c.542+1_542+4delGTAA; r.421_542del; p.Glu181Glyfs*20]

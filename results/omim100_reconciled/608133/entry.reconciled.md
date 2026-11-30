@@ -27,7 +27,7 @@ Kajiwara et al. (1991) studied 3 separate families with autosomal dominant retin
 
 Farrar et al. (1991) and Jordan et al. (1992) studied a large pedigree of Irish origin with late-onset autosomal dominant retinitis pigmentosa.
 
-Weleber et al. (1993) described a family in which a 75-year-old woman, her 2 daughters (aged 44 and 50 years), and her 49-year-old son all carried the same peripherin/RDS deletion. The mother presented at age 63 years with a profoundly abnormal electroretinogram (ERG) and adult-onset retinitis pigmentosa. Her disease progressed dramatically over 12 years, with marked loss of peripheral visual field. One daughter developed pattern macular dystrophy at age 31 years. At age 44, her ERG was moderately abnormal, but her clinical disease was limited to the macula. The other daughter presented at age 42 years with macular degeneration and over 10 years developed the clinical picture of fundus flavimaculatus. Her peripheral visual field was preserved, but her ERG was moderately abnormal. The son had onset of macular degeneration at age 44 years. He had pericentral scotomas and a markedly abnormal ERG, and fluorescein angiography showed punctate pigment epithelial transmission defects. ⚠︎
+Weleber et al. (1993) described a family in which a 75-year-old woman, her 2 daughters (aged 44 and 50 years), and her 49-year-old son all carried the same peripherin/RDS deletion. The mother presented at age 63 years with a profoundly abnormal electroretinogram (ERG) and adult-onset retinitis pigmentosa. Her disease [passage identical to curator text removed] macular dystrophy at age 31 years. At age 44[passage identical to curator text removed] The [passage identical to curator text removed] and over 10 years developed the clinical picture of fundus flavimaculatus. Her peripheral visual field was preserved, but her ERG was moderately abnormal. The son had onset of macular degeneration at age 44 years. He had pericentral scotomas and a markedly abnormal ERG, and fluorescein angiography showed punctate pigment epithelial transmission defects. ⚠︎
 
 Wells et al. (1993) searched for RDS mutations in families with autosomal dominant retinal dystrophies. They identified 1 family in which retinitis pigmentosa was associated with a cysteine deletion at codon 118/119.
 
@@ -57,13 +57,13 @@ Jordan et al. (1992) further studied the large Irish family with late-onset adRP
 
 Farrar et al. (1991) noted that autosomal dominant RP is genetically heterogeneous, with loci mapped to chromosome 3q near the rhodopsin gene, to chromosome 8p, and to chromosome 6p.
 
-Kajiwara et al. (1994) concluded that the allelic and nonallelic heterogeneity of monogenic RP is further complicated by interactions between unlinked mutations that cause digenic RP.
+Kajiwara et al. (1994) concluded that the allelic and nonallelic heterogeneity of monogenic RP [passage identical to curator text removed] that cause digenic RP.
 
 ### Molecular Genetics
 
 Kajiwara et al. (1991) identified 3 mutations in the human homolog of the mouse rds gene (RDS; PRPH2). Each mutation cosegregated with autosomal dominant retinitis pigmentosa in a separate family. They concluded that some cases of adRP are due to mutations at the RDS locus.
 
-In a large Irish pedigree with adRP linked to 6p, Farrar et al. (1991) identified a heterozygous 3-bp deletion in the peripherin-RDS gene. The deletion results in loss of one of a pair of highly conserved cysteine residues in the predicted third transmembrane domain of peripherin. It segregated with the disease phenotype and was not present in unaffected controls. ⚠︎
+In a large Irish pedigree with adRP linked to 6p, Farrar et al. (1991) identified a heterozygous 3-bp deletion in the peripherin-RDS gene. The deletion results [passage identical to curator text removed]. It segregated with the disease phenotype and was not present in unaffected controls. ⚠︎
 
 Jordan et al. (1992) concluded that their linkage results gave strong evidence for a role of peripherin-RDS, a photoreceptor-specific protein, in the cause of one form of adRP.
 
@@ -71,7 +71,7 @@ In a family with variable retinal phenotypes, Weleber et al. (1993) found a 3-bp
 
 In a family with adRP, Wells et al. (1993) found a heterozygous deletion of a cysteine codon at codon 118/119 of the RDS gene. ⚠︎
 
-In patients with adRP associated with bull's-eye maculopathy, Kikawa et al. (1994) used nonradioactive single-strand conformation polymorphism (SSCP) analysis to identify an asn244-to-lys (N244K) mutation in the peripherin/RDS gene.
+In patients with adRP associated with bull's-eye maculopathy, Kikawa et al. (1994) used nonradioactive [passage identical to curator text removed]sn244-to-lys (N244K) mutation in the peripherin/RDS gene.
 
 In 3 families with retinitis pigmentosa, Kajiwara et al. (1994) found heterozygous mutations in both ROM1 and peripherin/RDS. Only double heterozygotes developed RP.
 
@@ -127,7 +127,7 @@ Kajiwara et al. (1991) noted that the mouse retinal degeneration slow (rds) muta
 **.0001 RETINITIS PIGMENTOSA 7**  
 PRPH2, 3-BP DEL
 
-In a large Irish pedigree with autosomal dominant RP (RP7), Farrar et al. (1991) identified a heterozygous 3-bp deletion in the peripherin-RDS gene. The deletion results in loss of one of a pair of highly conserved cysteine residues in the predicted third transmembrane domain of peripherin. It segregated with the disease phenotype and was not present in unaffected controls. ⚠︎
+In a large Irish pedigree with autosomal dominant RP (RP7), Farrar et al. (1991) identified a heterozygous 3-bp deletion in the peripherin-RDS gene. The deletion results [passage identical to curator text removed]. It segregated with the disease phenotype and was not present in unaffected controls. ⚠︎
 
 **.0002 RETINITIS PIGMENTOSA 7**  
 PRPH2, 3-BP DEL, CODON 153/154
@@ -137,12 +137,12 @@ In a family with variable retinal phenotypes, Weleber et al. (1993) found a 3-bp
 **.0003 RETINITIS PIGMENTOSA 7**  
 PRPH2, 3-BP DEL, CYS118/119
 
-In a family with autosomal dominant retinitis pigmentosa (RP7), Wells et al. (1993) found a heterozygous deletion of a cysteine codon at codon 118/119 of the RDS gene. ⚠︎
+[passage identical to curator text removed]7), Wells et al. (1993) found a heterozygous deletion of a cysteine codon at codon 118/119 of the RDS gene. ⚠︎
 
 **.0004 RETINITIS PIGMENTOSA 7**  
 PRPH2, ASN244LYS [p.N244K]
 
-In patients with autosomal dominant retinitis pigmentosa (RP7) associated with bull's-eye maculopathy, Kikawa et al. (1994) identified an asn244-to-lys (N244K) mutation in the peripherin/RDS gene. They detected it by nonradioactive SSCP analysis.
+In patients with autosomal dominant retinitis pigmentosa (RP7) associated with bull's-eye maculopathy, Kikawa et al. (1994) [passage identical to curator text removed] peripherin/RDS gene. They detected it by nonradioactive SSCP analysis.
 
 **.0005 RETINITIS PIGMENTOSA 7**  
 PRPH2, CYS213ARG [c.637T>C; p.C213R]

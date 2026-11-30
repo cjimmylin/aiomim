@@ -115,7 +115,7 @@ Kilic et al. (2012) suggested that TYK2 deficiency should be considered in patie
 **.0001 IMMUNODEFICIENCY 35**  
 TYK2, 4-BP DEL, NT550 [c.550_553delGCTT; C70HfsX21]
 
-In a Japanese man (P1) born to consanguineous parents, who had features of hyper-IgE syndrome with BCGitis, Salmonella sepsis, and viral infections, Minegishi et al. (2006) identified a homozygous mutation in the TYK2 gene. Kreins et al. (2015) reported that the mutation was a 4-bp deletion in exon 4, predicted to result in a frameshift and premature termination (C70HfsX21). TYK2 protein was undetectable in the patient's cells. Wu et al. (2020) listed the mutation as c.550_553delGCTT. ⚠︎
+In a Japanese man (P1) born to consanguineous parents, who had features of hyper-IgE syndrome with BCGitis, Salmonella sepsis, and viral infections, Minegishi et al. (2006) identified a homozygous mutation in the TYK2 gene. Kreins et al. (2015) reported that the mutation was a 4-bp deletion [passage identical to curator text removed]C70HfsX21). TYK2 protein was undetectable in the patient's cells. Wu et al. (2020) listed the mutation as c.550_553delGCTT. ⚠︎
 
 **.0002 IMMUNODEFICIENCY 35**  
 TYK2, 9-BP DEL, NT2303 [c.2303_2311del; c.2302_2310del; L767X]
@@ -125,22 +125,22 @@ In a Turkish boy born to first-cousin parents, who had disseminated BCG infectio
 **.0003 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP INS, 3318C [c.3318_3319insC; T1106HfsX4]
 
-In 2 Moroccan sibs (P3 and P4) born to first-cousin parents, Kreins et al. (2015) identified a homozygous 1-bp insertion in exon 23 of the TYK2 gene (c.3318_3319insC), resulting in a frameshift and premature stop codon (T1106HfsX4). The mutation was found by whole-exome sequencing. TYK2 protein was undetectable in patient cells. P3 died of disseminated tuberculosis, and P4 had meningitis of unknown origin.
+In 2 Moroccan sibs (P3 and P4) born to first-cousin parents, Kreins et al. (2015) [passage identical to curator text removed] in exon 23 of the TYK2 gene (c.3318_3319insC), resulting in a frameshift and premature stop codon (T1106HfsX4). The mutation was found by whole-exome sequencing. TYK2 protein was undetectable in patient cells. P3 died of disseminated tuberculosis, and P4 had meningitis of unknown origin.
 
 **.0004 IMMUNODEFICIENCY 35**  
 TYK2, GLU154TER [c.462G>T; E154X]
 
-In 2 Iranian sibs (P5 and P6) born to consanguineous parents, both with BCG disease and one also with a viral skin infection, Kreins et al. (2015) identified a homozygous c.462G-T transversion in exon 5 of the TYK2 gene, resulting in a glu154-to-ter (E154X) substitution. The mutation was found by whole-exome sequencing. TYK2 protein was undetectable in patient cells.
+In 2 Iranian sibs (P5 and P6) born to consanguineous parents, both with BCG disease and one also with a viral skin infection, Kreins et al. (2015) [passage identical to curator text removed]YK2 protein was undetectable in patient cells.
 
 **.0005 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 149C [c.149delC; S50HfsX1]
 
-In a 9-year-old Iranian girl (P7) born to consanguineous parents who had miliary tuberculosis, Kreins et al. (2015) identified a homozygous 1-bp deletion in exon 3 of the TYK2 gene (c.149delC), resulting in a frameshift and premature stop codon at position 50 (S50HfsX1). The mutation was found by whole-exome sequencing. TYK2 protein was undetectable in the patient's cells.
+In a 9-year-old Iranian girl (P7) born to consanguineous parents who had miliary tuberculosis, Kreins et al. (2015) [passage identical to curator text removed] in exon 3 of the TYK2 gene (c.149delC), resulting in a frameshift and premature stop codon at position 50 (S50HfsX1). The mutation was found by whole-exome sequencing. TYK2 protein was undetectable in the patient's cells.
 
 **.0006 IMMUNODEFICIENCY 35**  
 TYK2, ARG638TER [c.1912C>T; R638X]
 
-In an 11-year-old boy from Argentina (P8) with recurrent and disseminated HSV disease, including aseptic herpes meningitis, Kreins et al. (2015) used targeted next-generation sequencing to identify a homozygous c.1912C-T transition in exon 13 of the TYK2 gene, resulting in an arg638-to-ter (R638X) substitution. TYK2 protein was undetectable in the patient's EBV-B cells.
+In an 11-year-old boy from Argentina (P8) with recurrent and disseminated HSV disease, including aseptic herpes meningitis, Kreins et al. (2015) used targeted next-generation sequencing to identify [passage identical to curator text removed]YK2 protein was undetectable in the patient's EBV-B cells.
 
 **.0007 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 647C [c.647delC; P216RfsX14; P216Rfs*14]
@@ -152,7 +152,7 @@ Zhang et al. (2022) identified homozygosity for the P216Rfs*14 variant in 3 unre
 **.0008 IMMUNODEFICIENCY 35**  
 TYK2, GLY799ARG [c.2395G>A; p.G799R]
 
-In a Chinese boy born to nonconsanguineous parents, who had BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R) substitution. Both parents were heterozygous for the mutation. The patient's cells had reduced TYK2 mRNA and no detectable TYK2 protein, and the mutant reduced TYK2 mRNA and protein expression in transfected HEK293T cells. Wu et al. (2020) noted that the variant is present in the gnomAD database.
+In a Chinese boy born to nonconsanguineous parents, who had BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R[passage identical to curator text removed] patient's cells had reduced TYK2 mRNA and no detectable TYK2 protein, and the mutant reduced TYK2 mRNA and protein expression in transfected HEK293T cells. Wu et al. (2020) noted that the variant is present in the gnomAD database.
 
 ### REFERENCES
 

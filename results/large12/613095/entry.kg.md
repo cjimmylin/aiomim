@@ -42,7 +42,7 @@ In a European multicenter survey, Hateboer et al. (1999) compared clinical data 
 
 Pei et al. (2001) studied a large ADPKD family (NFL10) that had previously been excluded from linkage to both the PKD1 and PKD2 loci. Of 48 family members screened by ultrasonography and genotyped at both loci, 28 had ADPKD. Haplotype inspection suggested bilineal disease, with PKD1 and PKD2 mutations segregating independently.
 
-Bergmann et al. (2008) reported perinatal deaths in a family with autosomal dominant polycystic kidney disease and a PKD2 mutation.
+Bergmann et al. (2008) reported perinatal deaths [passage identical to curator text removed] and a PKD2 mutation.
 
 Bataille et al. (2011) reported 3 unrelated patients with ADPKD who also had left-right laterality defects. One had dextrocardia and 2 had situs inversus totalis. No left-right anomalies were found in other members of the 3 families.
 
@@ -227,7 +227,7 @@ In the large ADPKD family NFL10, which had bilineal disease, Pei et al. (2001) u
 
 3. Bear JC, Parfrey PS, Morgan JM, Martin CJ, Cramer BC. Autosomal dominant polycystic kidney disease: new information for genetic counselling. Am J Med Genet 43: 548-53, 1992. [PubMed: 1605247]
 
-4. Bergmann C, Brüchle NO, Frank V, Rehder H, Zerres K. Perinatal deaths in a family with autosomal dominant polycystic kidney disease and a PKD2 mutation. N Engl J Med 359: 318-9, 2008. [PubMed: 18635443]
+4. Bergmann C, Brüchle NO, Frank V, Rehder H, Zerres K. Perinatal deaths [passage identical to curator text removed] and a PKD2 mutation. N Engl J Med 359: 318-9, 2008. [PubMed: 18635443]
 
 5. Coto E, Sanz de Castro S, Aguado S, Alvarez J, Arias M, Menéndez MJ, López-Larrea C. DNA microsatellite analysis of families with autosomal dominant polycystic kidney disease types 1 and 2: evaluation of clinical heterogeneity between both forms of the disease. J Med Genet 32: 442-5, 1995. [PubMed: 7666395]
 

@@ -90,7 +90,7 @@ In a Japanese patient with xeroderma pigmentosum variant, Itoh et al. (2000) ide
 **.0002 XERODERMA PIGMENTOSUM, VARIANT TYPE**  
 POLH, 2003A-C [2003A-C; K589]
 
-In a Japanese patient with xeroderma pigmentosum variant, Itoh et al. (2000) identified an A-to-C transversion at nucleotide 2003 of the POLH gene, resulting in a missense change at lys589, inherited from a heterozygous parent, together with the K535E mutation. The mutation was absent in 52 unrelated Japanese individuals. ⚠︎
+In a Japanese patient with xeroderma pigmentosum variant, Itoh et al. (2000) [passage identical to curator text removed] 2003 of the POLH gene, resulting in a missense change at lys589, inherited from a heterozygous parent, together with the K535E mutation. The mutation was absent in 52 unrelated Japanese individuals. ⚠︎
 
 ### REFERENCES
 

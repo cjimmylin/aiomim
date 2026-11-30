@@ -21,7 +21,7 @@ A number sign (#) is used with this entry because of evidence that immunodeficie
 
 ### Description
 
-Immunodeficiency-35 (IMD35) is an autosomal recessive primary immunodeficiency caused by complete TYK2 deficiency. Kreins et al. (2015) concluded that the core clinical phenotype is mycobacterial and/or viral infections, caused by impaired cellular responses to IL-12 and IFN-alpha/beta. Affected individuals may have bacille Calmette-Guerin (BCG) disease, tuberculosis, or other intracellular bacterial infections such as Salmonella and Brucella, as well as herpesvirus and other viral infections.
+[passage identical to curator text removed]aused by complete TYK2 deficiency. Kreins et al. (2015) concluded that the core clinical phenotype is mycobacterial and/or viral infections, caused by impaired cellular responses to IL-12 and IFN-alpha/beta. Affected individuals may have bacille Calmette-Guerin (BCG) disease, tuberculosis, or other intracellular bacterial infections such as Salmonella and Brucella, as well as herpesvirus and other viral infections.
 
 The first reported patient had been clinically diagnosed with hyper-IgE syndrome (HIES), with atopic dermatitis and elevated serum IgE (Minegishi et al., 2006). Most patients reported since then have not had features of HIES, and Kreins et al. (2015) concluded that impaired IL-6 responses and HIES did not appear to be intrinsic features of TYK2 deficiency in humans.
 
@@ -61,7 +61,7 @@ Kreins et al. (2015) reported that the patient of Minegishi et al. (2006) carrie
 
 In a TYK2-deficient patient with eczema, skin abscesses, respiratory infections, and IgE above 1,000 U/mL, Fuchs et al. (2016) used a diagnostic monocyte assay to show that the TYK2 mutation completely abolished the IFN-alpha-mediated antiviral response. The mutation partly reduced IL-10 signaling, which was associated with reduced IL-10R-beta expression, but did not reduce IL-6 signaling.
 
-In a Chinese boy with BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R) substitution. The mutation was heterozygous in both parents. TYK2 mRNA expression was reduced in the patient's cells, and no TYK2 protein was detected by Western blot. When the mutation was introduced into tagged TYK2 constructs in HEK293T cells, mRNA and protein expression were both reduced. The patient was also heterozygous for variants in the CFH, LRRC8A, and NIPBL genes. The authors considered the evidence for pathogenicity of these variants insufficient but stated that a pathogenic role could not be excluded.
+In a Chinese boy with BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene[passage identical to curator text removed] was heterozygous in both parents. TYK2 mRNA expression was reduced in the patient's cells, and no TYK2 protein was detected by Western blot. When the mutation was introduced into tagged TYK2 constructs in HEK293T cells, mRNA and protein expression were both reduced. The patient was also heterozygous for variants in the CFH, LRRC8A, and NIPBL genes. The authors considered the evidence for pathogenicity of these variants insufficient but stated that a pathogenic role could not be excluded.
 
 In 5 TYK2-deficient patients, Lv et al. (2022) identified novel TYK2 mutations by high-throughput sequencing and confirmed them by Sanger sequencing. They confirmed the pathogenic effects of the mutations with qRT-PCR, Western blot, and protein stability assays.
 
@@ -168,22 +168,22 @@ Kreins et al. (2015) designated the mutation in this patient (P2) as c.2303_2311
 **.0003 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP INS, 3318C [c.3318_3319insc; p.T1106Hfs; p.T1106fs; c.3318_3319insC; p.T1106HfsX4]
 
-In 2 Moroccan sibs born to first-cousin parents, Kreins et al. (2015) identified a homozygous 1-bp insertion in exon 23 of the TYK2 gene (c.3318_3319insC), identified by whole-exome sequencing. The insertion caused a frameshift (T1106HfsX4) that generated a premature stop codon at position 1110. P3 died of disseminated tuberculosis, and her brother (P4) had meningitis of unknown origin. TYK2 protein was undetectable in EBV-B cells from P3.
+In 2 Moroccan sibs born to first-cousin parents, Kreins et al. (2015) [passage identical to curator text removed] in exon 23 of the TYK2 gene (c.3318_3319insC), identified by whole-exome sequencing. The insertion caused a frameshift (T1106HfsX4) that generated a premature stop codon at position 1110. P3 died of disseminated tuberculosis, and her brother (P4) had meningitis of unknown origin. TYK2 protein was undetectable in EBV-B cells from P3.
 
 **.0004 IMMUNODEFICIENCY 35**  
 TYK2, GLU154TER [c.462G>T; p.E154*; p.E154X]
 
-In 2 Iranian sibs (P5 and P6) born to consanguineous parents who had BCG disease, Kreins et al. (2015) identified a homozygous c.462G-T transversion in exon 5 of the TYK2 gene, resulting in a glu154-to-ter (E154X) substitution. The mutation was identified by whole-exome sequencing. P6 also had a viral skin infection. TYK2 protein was undetectable in EBV-B cells from P5.
+In 2 Iranian sibs (P5 and P6) born to consanguineous parents who had BCG disease, Kreins et al. (2015) [passage identical to curator text removed] P6 also had a viral skin infection. TYK2 protein was undetectable in EBV-B cells from P5.
 
 **.0005 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 149C [c.149delc; p.S50Hfs; p.S50fs; c.149delC; p.S50HfsX1]
 
-In a 9-year-old Iranian girl (P7) with miliary tuberculosis, born to consanguineous parents, Kreins et al. (2015) identified a homozygous 1-bp deletion in exon 3 of the TYK2 gene (c.149delC). The deletion led to a premature stop codon at position 50 (S50HfsX1). TYK2 protein was undetectable in the patient's EBV-B cells.
+In a 9-year-old Iranian girl (P7) with miliary tuberculosis, born to consanguineous parents, Kreins et al. (2015) [passage identical to curator text removed] in exon 3 of the TYK2 gene (c.149delC). The deletion led to a premature stop codon at position 50 (S50HfsX1). TYK2 protein was undetectable in the patient's EBV-B cells.
 
 **.0006 IMMUNODEFICIENCY 35**  
 TYK2, ARG638TER [c.1912C>T; p.R638*; p.R638X]
 
-In an 11-year-old boy from Argentina (P8) with recurrent herpes gingivostomatitis, aseptic herpes meningitis, and disseminated cutaneous herpetic lesions, Kreins et al. (2015) used targeted next-generation sequencing to identify a homozygous c.1912C-T transition in exon 13 of the TYK2 gene, resulting in an arg638-to-ter (R638X) substitution. TYK2 protein was undetectable in the patient's EBV-B cells.
+In an 11-year-old boy from Argentina (P8) with recurrent herpes gingivostomatitis, aseptic herpes meningitis, and disseminated cutaneous herpetic lesions, Kreins et al. (2015) used targeted next-generation sequencing to identify [passage identical to curator text removed]YK2 protein was undetectable in the patient's EBV-B cells.
 
 **.0007 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 647C [p.P216Rfs; p.P216fs; c.647delC; p.P216RfsX14]
@@ -197,7 +197,7 @@ Zhang et al. (2022) identified homozygosity for P216Rfs*14 in 3 unrelated Turkis
 **.0008 IMMUNODEFICIENCY 35**  
 TYK2, GLY799ARG [c.2395G>A; p.G799R]
 
-In a Chinese boy born to nonconsanguineous parents who had BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R) substitution. Both parents were heterozygous for the mutation. The patient's cells had reduced TYK2 mRNA and no detectable TYK2 protein. In HEK293T cells, the mutation reduced expression of tagged TYK2 at both the mRNA and protein levels. The variant was present in the gnomAD database.
+In a Chinese boy born to nonconsanguineous parents who had BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R[passage identical to curator text removed] patient's cells had reduced TYK2 mRNA and no detectable TYK2 protein. In HEK293T cells, the mutation reduced expression of tagged TYK2 at both the mRNA and protein levels. The variant was present in the gnomAD database.
 
 ### REFERENCES
 

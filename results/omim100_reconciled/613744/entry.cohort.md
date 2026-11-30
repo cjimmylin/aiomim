@@ -34,7 +34,7 @@ Kong et al. (2018) restudied these Moroccan twin sisters at 8 years of age. They
 
 ### Inheritance
 
-In the consanguineous Palestinian-Jordanian family reported by Moreno-De-Luca et al. (2011), the mother was a heterozygous carrier of the deletion. SNRPN methylation analysis showed that the probands had inherited chromosome 15 from both parents, so the father was inferred to be a carrier. These findings were consistent with autosomal recessive inheritance.
+In the consanguineous Palestinian-Jordanian family reported by Moreno-De-Luca et al. (2011), the mother was a heterozygous carrier of the deletion. SNRPN methylation analysis showed that the probands had inherited chromosome 15 from both parents, so the father was inferred to be a carrier. Thes[passage identical to curator text removed]
 
 Abou Jamra et al. (2011) described the disorder in consanguineous families as autosomal recessive. In the consanguineous Moroccan family reported by Kong et al. (2013), both affected twins were homozygous for the AP4E1 mutation, both parents were heterozygous, and a healthy sib was wildtype.
 

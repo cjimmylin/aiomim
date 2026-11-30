@@ -32,7 +32,7 @@ Rad et al. (2022) described 2 sibs (family 3), a boy aged 11.8 years and a girl 
 
 ### Inheritance
 
-The transmission pattern of Stickler syndrome type VI is autosomal recessive. Faletra et al. (2014), Hanson-Kahn et al. (2018), Markova et al. (2021), and Rad et al. (2022) each reported recessive disease with biallelic COL9A3 mutations. In the family reported by Hanson-Kahn et al. (2018), the unaffected parents and an unaffected sib were heterozygous for the mutation.
+The transmission pattern of Stickler syndrome type VI is autosomal recessive. Faletra et al. (2014), Hanson-Kahn et al. (2018), Markova et al. (2021), and Rad et al. (2022) each reported recessive disease with biallelic COL9A3 mutations. In the family reported by Hanson-Kahn et al. (2018), [passage identical to curator text removed].
 
 Rad et al. (2022) observed no mild phenotypes in heterozygous carriers in their 3 families. They noted that this differed from the report of Nixon et al., who stated that carrier parents can show mild features of Stickler syndrome.
 
@@ -44,11 +44,11 @@ Faletra et al. (2014) noted that Stickler syndrome is genetically heterogeneous.
 
 Faletra et al. (2014) described the first family with autosomal recessive Stickler syndrome due to a loss-of-function mutation in the COL9A3 gene. The mutation was a 23-bp deletion (c.1176_1198del) predicted to cause a frameshift and premature termination (Gln393CysfsTer25). ⚠︎
 
-In a boy from a consanguineous Indian family (R08-308) with autosomal recessive Stickler syndrome, Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous 1-bp duplication (c.650dupC, NM_001853.3) in exon 13 of the COL9A3 gene. The duplication was predicted to cause a frameshift, premature termination, and absence of the gene product. Sanger sequencing confirmed the mutation, which was not found in public SNP databases. The unaffected parents and an unaffected sib were heterozygous. Earlier targeted analysis of COL2A1, COL11A1, COL11A2, and specific exons of COL9A1, COL9A2, and COL9A3 had been negative.
+In a boy from a consanguineous Indian family (R08-308) with autosomal recessive Stickler syndrome, Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous [passage identical to curator text removed]. The duplication was predicted to cause a frameshift, premature termination, and absence of the gene product. Sanger sequencing confirmed the mutation, which was not found in public SNP databases[passage identical to curator text removed]. Earlier targeted analysis of COL2A1, COL11A1, COL11A2, and specific exons of COL9A1, COL9A2, and COL9A3 had been negative.
 
 In 2 patients from 1 family with recessive Stickler syndrome, Nixon et al. (2019) identified a homozygous variant in the COL9A3 gene. Of the variants they found in their 4 families (in COL9A1, COL9A2, or COL9A3), 3 were novel.
 
-Markova et al. (2021) performed targeted sequencing of 166 skeletal disorder genes in a Russian boy with autosomal recessive Stickler syndrome. They found compound heterozygous nonsense mutations in the COL9A3 gene: c.268C-T (R90X) in exon 5 and c.1729C-T (R577X) in exon 30. Sanger sequencing showed that the 2 mutations were in trans. His healthy sibs did not carry pathogenic COL9A3 variants. The authors stated that this was the first reported case of COL9A3-related recessive Stickler syndrome that was not caused by a homozygous mutation.
+Markova et al. (2021) performed targeted sequencing of 166 skeletal disorder genes in a Russian boy with autosomal recessive Stickler syndrome. They found compound heterozygous nonsense mutations in the COL9A3 gene: c.268C-T (R90X) in exon 5 and c.1729C-T (R577X) in exon 30. Sanger sequencing showed that the 2 mutations were in trans. His healthy sibs did not carry pathogenic COL9A3 variant[passage identical to curator text removed] COL9A3-related recessive Stickler syndrome that was not caused by a homozygous mutation.
 
 Rad et al. (2022) used exome sequencing to study 3 consanguineous Iranian families with Stickler syndrome. In the proband of family 1, they identified a homozygous 10-bp deletion in exon 2 of COL9A3 (c.107_116del, NM_001853.3), predicted to cause a frameshift (Pro36ArgfsTer49). In gnomAD this deletion had an allele frequency of 0.0000139 (2 carriers), and it was not reported in Iranome, GME, or 1000 Genomes. Segregation was checked by Sanger sequencing in available family members. In 2 affected brothers from family 2, they identified a homozygous nonsense mutation in exon 23 (c.1204C-T, R402X). In 2 affected sibs from family 3, they identified a homozygous 1-bp deletion in exon 7 (c.355delC). The variants in families 2 and 3 were not reported in public databases.
 
@@ -139,12 +139,12 @@ Nixon et al. (2019) suggested adding COL9A1, COL9A2, and COL9A3 to genetic scree
 **.0001 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 23-BP DEL, NT1176 [c.1176_1198del; p.Q393C]
 
-In a family with autosomal recessive Stickler syndrome (STL6), Faletra et al. (2014) identified a 23-bp deletion (c.1176_1198del) in the COL9A3 gene. The deletion was predicted to cause a frameshift and premature termination (Gln393CysfsTer25), resulting in loss of function.
+In a family with autosomal recessive Stickler syndrome (STL6), Faletra et al. (2014) identified a 23-bp deletion (c.1176_1198del) in the COL9A3 gene[passage identical to curator text removed]Gln393CysfsTer25), resulting in loss of function.
 
 **.0002 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DUP, 650C [c.650dupc]
 
-In a boy from a consanguineous Indian family with Stickler syndrome type VI (STL6), Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous 1-bp duplication (c.650dupC, NM_001853.3) in exon 13 of the COL9A3 gene. The duplication was predicted to cause a frameshift, premature termination, and absence of the gene product. Sanger sequencing confirmed the mutation, which was not found in public SNP databases. The unaffected parents and an unaffected sib were heterozygous.
+In a boy from a consanguineous Indian family with Stickler syndrome type VI (STL6), Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous [passage identical to curator text removed]. The duplication was predicted to cause a frameshift, premature termination, and absence of the gene product. Sanger sequencing confirmed the mutation, which was not found in public SNP databases[passage identical to curator text removed].
 
 **.0003 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [c.268C>T; p.R90*]
@@ -154,7 +154,7 @@ In a Russian boy with Stickler syndrome type VI (STL6), Markova et al. (2021) us
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [c.1729C>T; p.R577*]
 
-In a Russian boy with Stickler syndrome type VI (STL6), Markova et al. (2021) identified compound heterozygous nonsense mutations in the COL9A3 gene. One was a c.1729C-T transition in exon 30, resulting in an arg577-to-ter (R577X) substitution. The other was R90X. Sanger sequencing showed that the mutations were in trans. The boy's healthy sibs did not carry pathogenic COL9A3 variants.
+In a Russian boy with Stickler syndrome type VI (STL6), Markova et al. (2021) identified compound heterozygous nonsense mutations in the COL9A3 gene. One was [passage identical to curator text removed]) substitution. The other was R90X. Sanger sequencing showed that the mutations were in trans. The boy's healthy sibs did not carry pathogenic COL9A3 variants.
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 10-BP DEL, NT107 [c.107_116del; p.P36R]
@@ -164,7 +164,7 @@ In a 28-year-old Iranian woman with Stickler syndrome type VI (STL6) born to fir
 **.0006 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG402TER [c.1204C>T; p.R402*]
 
-In 2 Iranian brothers with Stickler syndrome type VI (STL6) born to first-cousin parents (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition in exon 23 of the COL9A3 gene, resulting in an arg402-to-ter (R402X) substitution. The mutation was found by exome sequencing of the proband and was not reported in public databases.
+In 2 Iranian brothers with Stickler syndrome type VI (STL6) born to first-cousin parents (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition [passage identical to curator text removed] The mutation was found by exome sequencing of the proband and was not reported in public databases.
 
 **.0007 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DEL, 355C [c.355delc; p.L119S]

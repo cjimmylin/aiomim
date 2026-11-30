@@ -86,17 +86,17 @@ Mitchison et al. (2012) found that the Chlamydomonas pf22 strain carries a nonse
 **.0001 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, LEU108PRO [c.323T>C; p.L108P; p.Leu108Pro]
 
-In affected members of a consanguineous Arabic family (UCL89) with CILD2, Mitchison et al. (2012) identified a homozygous c.323T-C transition in exon 3 of the DNAAF3 gene, resulting in a leu108-to-pro (L108P) substitution at a residue that is highly conserved across ciliated species. The mutation was predicted to be probably damaging. It was not found in 148 population-matched control Arabic chromosomes, and unaffected parents and sibs were heterozygous. Electron microscopy of cilia from affected individuals showed loss of both outer and inner dynein arms, and immunofluorescence showed absence of DNAH5 and DNALI1 from cilia.
+In affected members of a consanguineous Arabic family (UCL89) with CILD2, Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] residue that is highly conserved across ciliated species. The mutation was predicted to be probably damaging. It was not found in 148 population-matched control Arabic chromosomes, and unaffected parents and sibs were heterozygous. Electron microscopy of cilia from affected individuals showed loss of both outer and inner dynein arms, and immunofluorescence showed absence of DNAH5 and DNALI1 from cilia.
 
 **.0002 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, ARG136TER [c.406C>T; p.R136*; p.Arg136X]
 
-In affected members of an Arabic family (UCL66/67) with CILD2, Mitchison et al. (2012) identified a homozygous c.406C-T transition in exon 4 of the DNAAF3 gene, resulting in an arg136-to-ter (R136X) substitution. The mutation was not found in 148 population-matched control Arabic chromosomes, and unaffected parents and sibs were heterozygous.
+In affected members of an Arabic family (UCL66/67) with CILD2, Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] population-matched control Arabic chromosomes, and unaffected parents and sibs were heterozygous.
 
 **.0003 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, 1-BP INS, 762T [c.762_763inst; p.V255Cfs; p.V255fs; c.762_763insT; p.Val255CysfsX12]
 
-In affected members of a first-cousin union UK-Pakistani family (UCL71) with CILD2, Mitchison et al. (2012) identified a homozygous 1-bp insertion (c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion was predicted to cause a frameshift that generates 11 novel amino acids after a val255-to-cys change, followed by a premature stop codon (Val255CysfsX12). The variant was absent from 172 control UK-Pakistani chromosomes, and unaffected parents and sibs were heterozygous.
+In affected members of a first-cousin union UK-Pakistani family (UCL71) with CILD2, Mitchison et al. (2012) [passage identical to curator text removed]c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion was predicted to cause a frameshift that generates 11 novel amino acids after a val255-to-cys change, followed by a premature stop codon (Val255CysfsX12). The variant was absent from 172 control UK-Pakistani chromosomes, and unaffected parents and sibs were heterozygous.
 
 ### REFERENCES
 

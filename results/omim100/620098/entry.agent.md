@@ -95,7 +95,7 @@ Verberne et al. (2022) identified a DNA methylation episignature in peripheral b
 **.0001 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, 1-BP DUP, 2866G [c.2866dupG; p.(Glu956GlyfsTer72)]
 
-In a 14-year-old boy (patient 4) with moderate intellectual disability, autism spectrum disorder, and a small posterior fossa cyst or mega cisterna magna, Verberne et al. (2022) reported a de novo heterozygous 1-bp duplication (c.2866dupG, NM_004973.4) in the JARID2 gene, resulting in a frameshift (Glu956GlyfsTer72). The variant was classified as pathogenic. The patient's peripheral blood DNA methylation profile clustered with the JARID2 episignature.
+In a 14-year-old boy (patient 4) with moderate intellectual disability, autism spectrum disorder, and a small posterior fossa cyst or mega cisterna magna, Verberne et al. (2022) report[passage identical to curator text removed] the JARID2 gene, resulting in a frameshift (Glu956GlyfsTer72). The variant was classified as pathogenic. The patient's peripheral blood DNA methylation profile clustered with the JARID2 episignature.
 
 **.0002 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, IVS, G-C, +1 (2731+1G-C) [c.2731+1G>C]

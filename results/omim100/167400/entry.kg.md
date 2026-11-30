@@ -44,7 +44,7 @@ Fertleman et al. (2007) described paroxysmal extreme pain disorder as an autosom
 
 Fertleman et al. (2006) carried out a genome-wide linkage search followed by mutation analysis of the candidate gene SCN9A, which encodes the sodium channel Nav1.7. They identified 8 missense mutations in 11 families with PEPD and in 2 sporadic cases. In vitro, 3 of the mutant Nav1.7 channels showed reduced fast inactivation, leading to a persistent sodium current.
 
-In a 3-year-old girl with PEPD presenting with painful micturition, Meglič et al. (2014) identified a heterozygous c.554G-A transition in the SCN9A gene, resulting in an arg185-to-his (R185H) substitution. The mutation was inherited from her mildly affected father, who also carried it. The authors noted that the same mutation had been found in patients with small fiber sensory neuropathy, and suggested that intra- and interfamilial phenotypic diversity associated with gain-of-function Nav1.7 variants may explain their case.
+In a 3-year-old girl with PEPD presenting with painful micturition, Meglič et al. (2014) [passage identical to curator text removed], resulting in an arg185-to-his (R185H) substitution. The mutation was inherited from her mildly affected father, who also carried it. The authors noted that the same mutation had been found in patients with small fiber sensory neuropathy, and suggested that intra- and interfamilial phenotypic diversity associated with gain-of-function Nav1.7 variants may explain their case.
 
 ### Pathogenesis
 
@@ -94,7 +94,7 @@ Meglič et al. (2014) reported that carbamazepine significantly reduced pain in 
 **.0001 PAROXYSMAL EXTREME PAIN DISORDER**  
 SCN9A, ARG185HIS [c.554G>A; p.R185H]
 
-In a 3-year-old girl with paroxysmal extreme pain disorder who presented with extremely painful micturition since birth, Meglič et al. (2014) identified a heterozygous c.554G-A transition in the SCN9A gene, resulting in an arg185-to-his (R185H) substitution. The mutation was inherited from her mildly affected father, who had occasional jaw pain while yawning since childhood. The authors noted that the same mutation had been found in patients with small fiber sensory neuropathy, and suggested that intra- and interfamilial phenotypic diversity associated with gain-of-function Nav1.7 variants may explain their case.
+In a 3-year-old girl with paroxysmal extreme pain disorder who presented with extremely painful micturition since birth, Meglič et al. (2014) [passage identical to curator text removed], resulting in an arg185-to-his (R185H) substitution. The mutation was inherited from her mildly affected father, who had occasional jaw pain while yawning since childhood. The authors noted that the same mutation had been found in patients with small fiber sensory neuropathy, and suggested that intra- and interfamilial phenotypic diversity associated with gain-of-function Nav1.7 variants may explain their case.
 
 ### REFERENCES
 

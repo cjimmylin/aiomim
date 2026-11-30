@@ -37,7 +37,7 @@ Inoue et al. (2000) identified a homozygous missense mutation, gly931-to-asp (G9
 
 In 2 cases of EB-PA, Mellerio et al. (1998) suggested that the ITGB4 mutations might allow synthesis of some functional, albeit perturbed, beta-4 polypeptide. They concluded that working out the molecular mechanisms in such cases might enable correlation between genotype and phenotype.
 
-In a single patient with a mild EBS-like phenotype, Jonkman et al. (2002) found an ITGB4 allele that caused in-frame skipping of exon 36 and a deduced 50-amino acid deletion (residues 1450-1499). Immunoblot analysis showed a beta-4 polypeptide that was 5 kD shorter than normal.
+In a single patient with a mild EBS-like phenotype, Jonkman et al. (2002) found an ITGB4 allele that caused [passage identical to curator text removed]residues 1450-1499). Immunoblot analysis showed a beta-4 polypeptide that was 5 kD shorter than normal.
 
 ### Clinical Synopsis
 

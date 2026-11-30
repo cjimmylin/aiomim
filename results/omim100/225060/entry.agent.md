@@ -48,9 +48,9 @@ Using an affected-only DNA-pooling strategy, Suzuki et al. (1998) carried out li
 
 By positional cloning, Suzuki et al. (2000) identified PVRL1, encoding nectin-1, an immunoglobulin-related transmembrane cell-cell adhesion molecule, as the gene responsible for autosomal recessive CLPED1. Nectin-1 is also the principal cell surface receptor for alpha-herpesviruses, and the authors suggested that the high frequency of CLPED1 on Margarita Island might result from resistance of heterozygotes to infection by these viruses.
 
-Sözen et al. (2001) stated that homozygosity for a nonsense mutation in PVRL1, W185X, results in CLPED1 on Margarita Island. They demonstrated a highly significant association between heterozygosity for this mutation and sporadic, nonsyndromic cleft lip/palate in northern Venezuela.
+Sözen et al. (2001) stated that homozygosity for a nonsense mutation in PVRL1, W185X, results in CLPED1 on Margarita Island. They [passage identical to curator text removed]is mutation and sporadic, nonsyndromic cleft lip/palate in northern Venezuela.
 
-In a 7-year-old Japanese boy with CLPED1, born to consanguineous parents, Yoshida et al. (2015) identified a homozygous nonsense mutation (c.400C-T; R134X) in exon 2 of the PVRL1 gene. His parents were heterozygous for the mutation. The authors noted that all 4 PVRL1 mutations identified in the disorder to date resulted in truncated proteins lacking the transmembrane and intracellular domains of nectin-1.
+In a 7-year-old Japanese boy with CLPED1[passage identical to curator text removed] Yoshida et al. (2015) [passage identical to curator text removed] nonsense mutation (c.400C-T; R134X) in exon 2 of the PVRL1 gene. His parents were heterozygous for the mutation. The authors noted that all 4 PVRL1 mutations identified in the disorder to date resulted in truncated proteins lacking the transmembrane and intracellular domains of nectin-1.
 
 ### Clinical Synopsis
 
@@ -95,12 +95,12 @@ In a 7-year-old Japanese boy with CLPED1, born to consanguineous parents, Yoshid
 **.0001 CLEFT LIP/PALATE-ECTODERMAL DYSPLASIA SYNDROME**  
 PVRL1, TRP185TER [W185X]
 
-Sözen et al. (2001) stated that homozygosity for a nonsense mutation in the PVRL1 gene, trp185-to-ter (W185X), results in autosomal recessive CLPED1 on Margarita Island. They found a highly significant association between heterozygosity for this mutation and sporadic, nonsyndromic cleft lip/palate in northern Venezuela.
+Sözen et al. (2001) stated that homozygosity for a nonsense mutation in the PVRL1 gene, trp185-to-ter (W185X), results in autosomal recessive CLPED1 on Margarita Island. They foun[passage identical to curator text removed]is mutation and sporadic, nonsyndromic cleft lip/palate in northern Venezuela.
 
 **.0002 CLEFT LIP/PALATE-ECTODERMAL DYSPLASIA SYNDROME**  
 PVRL1, ARG134TER [c.400C>T; p.Arg134*]
 
-In a 7-year-old Japanese boy with CLPED1, the first child of a consanguineous marriage, Yoshida et al. (2015) identified a homozygous c.400C-T transition in exon 2 of the PVRL1 gene, resulting in an arg134-to-ter (R134X) substitution. His parents were heterozygous for the mutation. The predicted truncated protein lacks the transmembrane and intracellular domains of nectin-1.
+In a 7-year-old Japanese boy with CLPED1, the first child of a consanguineous marriage, Yoshida et al. (2015) [passage identical to curator text removed] PVRL1 gene, resulting in an arg134-to-ter (R134X) substitution. His parents were heterozygous for the mutation. The predicted truncated protein lacks the transmembrane and intracellular domains of nectin-1.
 
 ### REFERENCES
 

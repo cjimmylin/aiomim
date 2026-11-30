@@ -38,7 +38,7 @@ Peschel et al. (2025) reported a previously undescribed IRF6 variant that caused
 
 Zhang et al. (2026) reported that gain-of-function variants in the IRF6 gene cause a syndrome of hidradenitis suppurativa, ectodermal dysplasia, and deafness.
 
-Schneider et al. (2026) studied 2 unrelated males with ectodermal dysplasia with natal teeth (P1 and P2). Both carried the same de novo heterozygous c.653T-A change in exon 6 of the IRF6 gene, resulting in an ile218-to-asn (I218N) substitution. The mutation was found by exome sequencing in P1. In P2, it was found by Sanger sequencing after testing of EDA, EDAR, EDARADD, and TP63 was negative. The variant was absent from parental DNA and was predicted to be deleterious. ⚠︎
+Schneider et al. (2026) studied 2 unrelated males with ectodermal dysplasia with natal teeth (P1 and P2). Both carried the same de novo heterozygous c.653T-A change in exon 6 of [passage identical to curator text removed] was found by exome sequencing in P1. In P2, it was found by Sanger sequencing after testing of EDA, EDAR, EDARADD, and TP63 was negative. The variant was absent from parental DNA and was predicted to be deleterious. ⚠︎
 
 In a third patient (P3), Schneider et al. (2026) used trio whole-genome sequencing to identify a de novo heterozygous c.658T-C transition in the IRF6 gene, resulting in a ser220-to-pro (S220P) substitution. A variant allele frequency of 30.5% indicated mosaicism. In silico analyses supported pathogenicity, although the variant was formally classified as of unknown significance.
 
@@ -96,7 +96,7 @@ Schneider et al. (2026) found focal subcorneal clefting, basal spongiosis, and a
 **.0001 ECTODERMAL DYSPLASIA 19, HYPOHIDROTIC/TOOTH/NAIL TYPE**  
 IRF6, ILE218ASN [c.653T>A; p.I218N]
 
-Schneider et al. (2026) studied 2 unrelated male teenagers with ectodermal dysplasia with natal teeth (ECTD19). Both carried a de novo heterozygous c.653T-A change in exon 6 of the IRF6 gene, resulting in an ile218-to-asn (I218N) substitution. The mutation was identified by exome sequencing in 1 patient and by Sanger sequencing in the other. It was absent from parental DNA and was predicted to be deleterious. A skin biopsy from 1 patient showed stronger nuclear IRF6 immunostaining in keratinocytes than in controls, which the authors interpreted as consistent with a gain-of-function mechanism. ⚠︎
+Schneider et al. (2026) studied 2 unrelated male teenagers with ectodermal dysplasia with natal teeth (ECTD19). Both carried a de novo heterozygous c.653T-A change in exon 6 of [passage identical to curator text removed] was identified by exome sequencing in 1 patient and by Sanger sequencing in the other. It was absent from parental DNA and was predicted to be deleterious. A skin biopsy from 1 patient showed stronger nuclear IRF6 immunostaining in keratinocytes than in controls, which the authors interpreted as consistent with a gain-of-function mechanism. ⚠︎
 
 **.0002 ECTODERMAL DYSPLASIA 19, HYPOHIDROTIC/TOOTH/NAIL TYPE**  
 IRF6, SER220PRO [c.658T>C; p.S220P]

@@ -149,14 +149,14 @@ Howles et al. (2016) identified a heterozygous R15C mutation in 1 of 3 unrelated
 **.0002 HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III**  
 AP2S1, ARG15HIS [p.H15; p.R15H]
 
-Nesbit et al. (2013) found a heterozygous CGC-to-CAC change in the AP2S1 gene, resulting in an arg15-to-his (R15H) substitution, in 3 unrelated FHH probands who lacked CASR mutations: a woman diagnosed at age 19, a man diagnosed at age 73, and a woman diagnosed at age 49. All 3 had hypercalcemia (serum calcium 2.62 to 2.85 mmol/l). In HEK293 cells stably expressing CaSR, the R15H mutant raised the EC50 for extracellular calcium (2.73 mM vs 2.53 mM for wildtype; p less than 0.0001).
+Nesbit et al. (2013) found a heterozygous CGC-to-CAC change in [passage identical to curator text removed], in 3 unrelated FHH probands who lacked CASR mutations: a woman diagnosed at age 19, a man diagnosed at age 73, and a woman diagnosed at age 49. All 3 had hypercalcemia (serum calcium 2.62 to 2.85 mmol/l). In HEK293 cells stably expressing CaSR, the R15H mutant raised the EC50 for extracellular calcium (2.73 mM vs 2.53 mM for wildtype; p less than 0.0001).
 
 Howles et al. (2016) identified a heterozygous R15H mutation in 1 of 3 unrelated FHH3 probands. Cinacalcet at 10 nM corrected the abnormal intracellular calcium and MAPK responses to extracellular calcium in cells expressing the his15 mutant.
 
 **.0003 HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III**  
 AP2S1, ARG15LEU [p.L15; p.R15L]
 
-Nesbit et al. (2013) found a heterozygous CGC-to-CTC change in the AP2S1 gene, resulting in an arg15-to-leu (R15L) substitution, in 4 unrelated FHH probands or families who lacked CASR mutations. Ages at diagnosis ranged from 0.02 years to 52 years, and serum calcium levels were 3.03 to 3.3 mmol/l. In HEK293 cells stably expressing CaSR, the R15L mutant raised the EC50 for extracellular calcium (2.86 mM vs 2.53 mM for wildtype; p less than 0.0001).
+Nesbit et al. (2013) found a heterozygous CGC-to-CTC change in [passage identical to curator text removed], in 4 unrelated FHH probands or families who lacked CASR mutations. Ages at diagnosis ranged from 0.02 years to 52 years, and serum calcium levels were 3.03 to 3.3 mmol/l. In HEK293 cells stably expressing CaSR, the R15L mutant raised the EC50 for extracellular calcium (2.86 mM vs 2.53 mM for wildtype; p less than 0.0001).
 
 In a Japanese female infant with hypercalcemia, hypercalciuria, and poor weight gain, Fujisawa et al. (2013) identified a heterozygous R15L mutation in AP2S1, which they presumed to be de novo. No pathologic mutation was found in CASR or GNA11.
 

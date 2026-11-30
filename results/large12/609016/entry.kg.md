@@ -46,7 +46,7 @@ Treem et al. (1994) reported a full-term infant who seemed normal at birth and p
 
 Sims et al. (1995) studied 3 families with LCHAD deficiency in which the children had sudden unexplained death or hypoglycemia with abnormal liver enzymes (Reye-like syndrome). In all 3 families, the mothers had acute fatty liver of pregnancy with severe complications while pregnant with the affected infants.
 
-Tyni et al. (1997) reported the clinical findings in 13 patients with LCHAD deficiency. At presentation, during the first 2 years of life, the patients had hypoglycemia, cardiomyopathy, muscle hypotonia, and hepatomegaly. Seven patients had recurrent metabolic crises and 6 had a steadily progressive course. Two patients had cholestatic liver disease, which the authors noted is uncommon in beta-oxidation defects. One patient had peripheral neuropathy, and 6 had retinopathy with focal pigmentary aggregations or retinal hypopigmentation. Neuroimaging showed bilateral periventricular or focal cortical lesions in 3 patients and brain atrophy in 1.
+Tyni et al. (1997) reported the clinical findings in 13 patients with LCHAD deficiency. At presentation, during the first 2 years of life, [passage identical to curator text removed]. Seven patients had recurrent metabolic crises and 6 had a steadily progressive course. Two patients had cholestatic liver disease, which the authors noted is uncommon in beta-oxidation defec[passage identical to curator text removed] Neuroimaging showed [passage identical to curator text removed]
 
 Schrijver-Wieling et al. (1997) reported 2 girls with LCHAD deficiency, aged 8 and 15 years. Both had extensive macular pigment deposits and a 'salt and pepper' scattering of pigment in the retina, and both had decreasing visual acuity.
 

@@ -14,7 +14,7 @@ CHARCOT-MARIE-TOOTH NEUROPATHY, TYPE 2EE
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive axonal Charcot-Marie-Tooth disease type 2EE (CMT2EE) is caused by homozygous or compound heterozygous mutation in the MPV17 gene (137960) on chromosome 2p23. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]EE (CMT2EE) is caused by homozygous or compound heterozygous mutation in the MPV17 gene (137960) on chromosome 2p23. ⚠︎
 
 ### Description
 

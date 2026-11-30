@@ -80,17 +80,17 @@ Zech et al. (2022) estimated that phenotypes caused by mutations in nuclear ATPa
 **.0001 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, ASN106LYS [c.318C>G; p.N106K]
 
-Zech et al. (2022) studied a 12-year-old boy (patient 8) from a dystonia cohort who had isolated upper-limb dystonia. In this patient, they identified a de novo heterozygous c.318C-G transversion in the ATP5MC3 gene, resulting in an asn106-to-lys (N106K) substitution. The mutation had also been found in an unrelated multigenerational family in which 18 of 40 relatives had dystonia and/or spasticity. It was not present in gnomAD. Structural modeling placed Asn106 at the interaction site between the FO and F1 subcomplexes. In the patient's fibroblasts, ATPase activity was slightly but significantly decreased and the oxygen consumption rate was reduced. The ATPase enzyme deficit was significantly smaller than that caused by the G79V mutation.
+Zech et al. (2022) studied a 12-year-old boy (patient 8) from a dystonia cohort who had isolated upper-limb dystonia. In this patient, they identified a de novo heterozygous c.318C-G transversion [passage identical to curator text removed]. The mutation had also been found in an unrelated multigenerational family in which 18 of 40 relatives had dystonia and/or spasticity. It was not present in gnomAD. Structural modeling placed Asn106 at the interaction site between the FO and F1 subcomplexes. In the patient's fibroblasts, ATPase activity was slightly but significantly decreased and the oxygen consumption rate was reduced. The ATPase enzyme deficit was significantly smaller than that caused by the G79V mutation.
 
 **.0002 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, PRO107ALA [c.319C>G; p.P107A]
 
-Zech et al. (2022) studied a 15-year-old girl (patient 9) with delayed milestones, pyramidal signs, and generalized dystonia. Exome sequencing identified a de novo heterozygous c.319C-G transversion in the ATP5MC3 gene, resulting in a pro107-to-ala (P107A) substitution. The mutation was not present in gnomAD or in local control exomes and was predicted to be deleterious. It alters a conserved residue at the interaction site between the FO and F1 subcomplexes.
+Zech et al. (2022) studied a 15-year-old girl (patient 9) with delayed milestones, pyramidal signs, and generalized dystonia. Exome sequencing identified a de novo heterozygous c.319C-G transversion [passage identical to curator text removed]. The mutation was not present in gnomAD or in local control exomes and was predicted to be deleterious. It alters a conserved residue at the interaction site between the FO and F1 subcomplexes.
 
 **.0003 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, GLY79VAL [c.236G>T; p.G79V]
 
-Zech et al. (2022) studied a 6-year-old boy (patient 10) with delayed psychomotor development, lower-limb spasticity, and raised blood lactate. In this patient, they identified a de novo heterozygous c.236G-T transversion in the ATP5MC3 gene, resulting in a gly79-to-val (G79V) substitution. The mutation was not present in gnomAD. Structural modeling predicted that it would disrupt a contact between helices in the c-ring. In the patient's fibroblasts, ATPase enzyme activity was deficient, and BN-PAGE showed a moderate decrease in assembled ATPase. The ATPase deficit was significantly larger than that caused by the N106K mutation.
+Zech et al. (2022) studied a 6-year-old boy (patient 10) with delayed psychomotor development, lower-limb spasticity, and raised blood lactate. In this patient, they identified a de novo heterozygous c.236G-T transversion [passage identical to curator text removed]. The mutation was not present in gnomAD. Structural modeling predicted that it would disrupt a contact between helices in the c-ring. In the patient's fibroblasts, ATPase enzyme activity was deficient, and BN-PAGE showed a moderate decrease in assembled ATPase. The ATPase deficit was significantly larger than that caused by the N106K mutation.
 
 ### REFERENCES
 

@@ -36,9 +36,9 @@ Rendu et al. (2019) concluded that this is a novel autosomal recessive metabolic
 
 ### Molecular Genetics
 
-In 2 affected brothers (II.5 and II.7) from the family with a deep cavitating state reported by Rendu et al. (2019), exome sequencing identified compound heterozygous mutations in the NIT1 gene: a c.457G-A transition (gly153-to-arg; G153R) at a highly conserved residue on the last nucleotide of exon 4, and a 1-bp duplication (c.670dupA) causing a frameshift (Thr224AsnfsTer41) predicted to cause loss of function. Sequencing of the NIT1 transcript from a skin biopsy of patient II.5 showed that the c.457G-A variant affected splicing. Cloning showed that the 2 variants were on different alleles. The duplication was inherited from the asymptomatic mother; the father's DNA was not available. Asymptomatic sibs whose DNA was available carried neither variant. NIT1 protein was undetectable on Western blot of the patient's fibroblasts. ⚠︎
+In 2 affected brothers (II.5 and II.7) from the family with a deep cavitating state reported by Rendu et al. (2019), exome sequencing [passage identical to curator text removed]gly153-to-arg; G153R) at a highly conserved residue on the last nucleotide of exon 4, and a 1-bp duplication (c.670dupA) causing a frameshift (Thr224AsnfsTer41) predicted to cause loss of function. Sequencing of the NIT1 transcript from a skin biopsy of patient II.5 showed that the c.457G-A variant affected splicing. Cloning showed that the 2 variants were on different alleles. The duplication was inherited from the asymptomatic mother; the father's DNA was not available. Asymptomatic sibs whose DNA was available carried neither variant. NIT1 protein was undetectable on Western blot of the patient's fibroblasts. ⚠︎
 
-By exome sequencing in 3 sibs with NIT1-small vessel disease, Rutten et al. (2024) identified compound heterozygous mutations in the NIT1 gene: c.727C-T (arg243-to-trp; R243W) and c.198_199del (ala68-to-ter; A68X). Four additional patients, each a single case from 1 of 4 unrelated pedigrees, were homozygous for the R243W mutation. NIT1 protein was absent from patient fibroblasts on Western blotting, and metabolic analysis of patient urine confirmed loss of NIT1 enzyme function.
+By exome sequencing in 3 sibs with NIT1-small vessel disease, Rutten et al. (2024) [passage identical to curator text removed] c.727C-T (arg243-to-trp; R243W) and c.198_199del (ala68-to-ter; A68X). Four additional patients, each a single case from 1 of 4 unrelated pedigrees, were homozygous for the R243W mutation. NIT1 protein was absent from patient fibroblasts on Western blotting, and metabolic analysis of patient urine confirmed loss of NIT1 enzyme function.
 
 ### Pathogenesis
 
@@ -80,7 +80,7 @@ Rendu et al. (2019) suggested that the urine sulfite test could easily be used t
 **.0001 BRAIN SMALL VESSEL DISEASE 4**  
 NIT1, GLY153ARG [c.457G>A; p.G153R]
 
-In 2 brothers (II.5 and II.7) with a deep cavitating state of the basal ganglia and a positive urine sulfite test, Rendu et al. (2019) identified compound heterozygous mutations in the NIT1 gene by exome sequencing: a c.457G-A transition, resulting in a gly153-to-arg (G153R) substitution at a highly conserved residue on the last nucleotide of exon 4, and a 1-bp duplication (c.670dupA). Sequencing of the NIT1 transcript from a skin biopsy of patient II.5 showed that the c.457G-A variant affected splicing. Cloning showed that the 2 variants were on different alleles, and asymptomatic sibs whose DNA was available carried neither variant. NIT1 protein was undetectable on Western blot of the patient's fibroblasts. ⚠︎
+In 2 brothers (II.5 and II.7) with a deep cavitating state of the basal ganglia and a positive urine sulfite test, Rendu et al. (2019) [passage identical to curator text removed] by exome sequencing: a c.457G-A transition, resulting in a gly153-to-arg (G153R) substitution at a highly conserved residue on the last nucleotide of exon 4, and a 1-bp duplication (c.670dupA). Sequencing of the NIT1 transcript from a skin biopsy of patient II.5 showed that the c.457G-A variant affected splicing. Cloning showed that the 2 variants were on different alleles, and asymptomatic sibs whose DNA was available carried neither variant. NIT1 protein was undetectable on Western blot of the patient's fibroblasts. ⚠︎
 
 **.0002 BRAIN SMALL VESSEL DISEASE 4**  
 NIT1, 1-BP DUP, 670A [c.670dupa; p.T224N]
@@ -90,7 +90,7 @@ In 2 brothers with a deep cavitating state of the basal ganglia, Rendu et al. (2
 **.0003 BRAIN SMALL VESSEL DISEASE 4**  
 NIT1, ARG243TRP [c.727C>T; p.R243W]
 
-In 3 sibs with NIT1-small vessel disease, Rutten et al. (2024) identified compound heterozygosity for a c.727C-T transition in the NIT1 gene, resulting in an arg243-to-trp (R243W) substitution, and a 2-bp deletion (c.198_199del) resulting in an ala68-to-ter (A68X) substitution, by exome sequencing. Four additional patients, each a single case from 1 of 4 unrelated pedigrees, were homozygous for the R243W mutation. NIT1 protein was absent from patient fibroblasts on Western blotting.
+In 3 sibs with NIT1-small vessel disease, Rutten et al. (2024) identified compound heterozygosity for a c.727C-T transition in [passage identical to curator text removed], and a 2-bp deletion (c.198_199del) resulting in an ala68-to-ter (A68X) substitution, by exome sequencing. Four additional patients, each a single case from 1 of 4 unrelated pedigrees, were homozygous for the R243W mutation. NIT1 protein was absent from patient fibroblasts on Western blotting.
 
 **.0004 BRAIN SMALL VESSEL DISEASE 4**  
 NIT1, 2-BP DEL, NT198 [c.198_199del; p.A68; p.A68*]

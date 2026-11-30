@@ -14,11 +14,11 @@ NEUROPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is caused by homozygous mutation in the COQ7 gene (601683) on chromosome 16p12.3.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the COQ7 gene (601683) on chromosome 16p12.3.
 
 ### Description
 
-Autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is a progressive, length-dependent, pure motor axonal neuropathy. Onset is in late childhood or early adolescence with walking difficulties and distal weakness and amyotrophy, mainly in the lower limbs, followed by hand involvement; sensation is preserved and there is no cognitive impairment (Jacquier et al., 2023; Smith et al., 2023). Patient cells have reduced coenzyme Q10 and accumulate the COQ7 substrate 6-demethoxycoenzyme Q10 (Jacquier et al., 2023; Smith et al., 2023).
+[passage identical to curator text removed] progressive, length-dependent, pure motor axonal neuropathy. Onset is in late childhood or early adolescence with walking difficulties and distal weakness and amyotrophy, mainly in the lower limbs, followed by hand involvement; sensation is preserved and there is no cognitive impairment (Jacquier et al., 2023; Smith et al., 2023). Patient cells have reduced coenzyme Q10 and accumulate the COQ7 substrate 6-demethoxycoenzyme Q10 (Jacquier et al., 2023; Smith et al., 2023).
 
 ### Clinical Features
 
@@ -127,7 +127,7 @@ In 3 Portuguese sibs with HMNR9, Jacquier et al. (2023) identified a homozygous 
 **.0002 NEURONOPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9**  
 COQ7, 1A-G [c.1A>G]
 
-In 3 sibs with HMNR9 from a consanguineous Syrian family, Smith et al. (2023) identified a homozygous c.1A-G mutation in the COQ7 gene (NM_016138.5), found by duo-exome sequencing and confirmed by Sanger sequencing. The mutation was predicted to abolish the initiating methionine, so that translation would start at met39 and the N-terminal mitochondrial targeting sequence would be lost. The parents and an unaffected sib were heterozygous carriers, and the mutation was absent from gnomAD. In patient fibroblasts, COQ7 protein was reduced by about 85%, and CoQ10 was on average 87% lower than in carriers, with accumulation of DMQ10. COQ7 protein was undetectable in muscle from 1 sib.
+In 3 sibs with HMNR9 from a consanguineous Syrian family, Smith et al. (2023) identified a homozygous c.1A-G mutation in the COQ7 gene (NM_016138.5), found by duo[passage identical to curator text removed] predicted to abolish the initiating methionine, so that translation would start at met39 and the N-terminal mitochondrial targeting sequence would be lost. The parents and an unaffected sib were heterozygous carriers, and the mutation was absent from gnomAD. In patient fibroblasts, COQ7 protein was reduced by about 85%, and CoQ10 was on average 87% lower than in carriers, with accumulation of DMQ10. COQ7 protein was undetectable in muscle from 1 sib.
 
 ### REFERENCES
 

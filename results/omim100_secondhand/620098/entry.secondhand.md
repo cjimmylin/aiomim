@@ -101,7 +101,7 @@ Verberne et al. (2022) identified a sensitive and specific peripheral blood DNA 
 **.0001 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, 1-BP DUP, 2866G [NM_004973.4:c.2866dupG; p.Glu956GlyfsTer72]
 
-Verberne et al. (2022) reported a 14-year-old boy (patient 4) with DIDDF who carried a de novo heterozygous 1-bp duplication (c.2866dupG, NM_004973.4) in the JARID2 gene. The duplication results in a frameshift and premature termination (Glu956GlyfsTer72). He had moderate intellectual disability, behavior abnormalities, autism spectrum disorder, and a small posterior fossa cyst or mega cisterna magna. His facial features included a high anterior hairline, short philtrum, and full lips. The variant was classified as pathogenic. His blood DNA methylation profile clustered with the JARID2 episignature.
+Verberne et al. (2022) reported a 14-year-old boy (patient 4) with DIDDF who carr[passage identical to curator text removed] the JARID2 gene. The duplication results [passage identical to curator text removed] He had moderate intellectual disability, behavior abnormalities, autism spectrum disorder, and a small posterior fossa cyst or mega cisterna magna. His facial features included a high anterior hairline, short philtrum, and full lips. The variant was classified as pathogenic. His blood DNA methylation profile clustered with the JARID2 episignature.
 
 **.0002 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, 2731+1G-C [NM_004973.4:c.2731+1G>C]

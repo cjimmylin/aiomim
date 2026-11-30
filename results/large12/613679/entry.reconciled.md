@@ -58,7 +58,7 @@ Valls-de-Ruiz et al. (1987) found a functionally normal but structurally abnorma
 
 Lutze et al. (1989) reported prothrombin Magdeburg in 7 members of a family spanning 3 generations. In affected members, the ratio of factor II clotting activity to factor II concentration was reduced to about 0.5. Five of the 7 had a slightly increased bleeding tendency, seen especially as more marked or prolonged bleeding after trauma and surgery.
 
-Morishita et al. (1992) studied a woman with prothrombin Himi, a congenitally dysfunctional prothrombin. It had reduced fibrinogen clotting activity but retained full hydrolytic activity toward synthetic substrates.
+Morishita et al. (1992) studied a woman with prothrombin Himi, a congenitally dysfunctional prothrombin. It had reduced fibrinogen clotting activity bu[passage identical to curator text removed]
 
 Poort et al. (1994) reported a man with a severe bleeding tendency and hypoprothrombinemia (factor II activity 2%, factor II antigen 5%). Of his family members, only his 5 brothers and sisters who were also homozygous for the mutation were clinically affected. All 5 had severe hemorrhages including epistaxis and soft tissue, muscle, and joint bleeding, and the 2 women had severe hemorrhages.
 
@@ -108,13 +108,13 @@ Josso et al. (1982) studied a French family with prothrombin Metz. The father wa
 
 On the basis of family studies, Rubio et al. (1983) suggested that the propositus with prothrombin Habana was a compound heterozygote. They proposed that she carried an abnormal prothrombin allele from her mother, who had 45% activity but normal antigen, and a true prothrombin deficiency allele from her father, who had about 50% activity and antigen. ⚠︎
 
-In the proband with prothrombin Tokushima, first studied by Inomoto et al. (1987), Iwahana et al. (1992) found a C-to-T change at nucleotide 9490 of the F2 gene, resulting in an arg418-to-trp (R418W) substitution. The mutant gene was inherited from the proband's mother. Southern blot analysis showed no distinct changes, the variant protein had the same molecular weight as the abnormal gene product, and no other amino acid abnormalities were found in proteolytic peptide fragments. On this basis the authors considered the mutation the likely molecular basis of prothrombin Tokushima. They detected it by altered migration on PCR-SSCP and by the loss of an MspI site on PCR-RFLP. ⚠︎
+In the proband with prothrombin Tokushima, first studied by Inomoto et al. (1987), Iwahana et al. (1992) found a C-to-T change at nucleotide 9490 of [passage identical to curator text removed]. The mutant gene was inherited from the proband's mother. Southern blot analysis showed no distinct changes, the variant protein had the same molecular weight as the abnormal gene product, and no other amino acid abnormalities were found in proteolytic peptide fragments. On this basis the authors considered the mutation the likely molecular basis of prothrombin Tokushima. They detected it by altered migration on PCR-SSCP and by the loss of an MspI site on PCR-RFLP. ⚠︎
 
 In a second report on the same proband, Iwahana et al. (1992) found that the proband was a compound heterozygote for the prothrombin Tokushima dysprothrombinemia allele and a hypoprothrombinemia allele. The hypoprothrombinemia allele was a 1-bp insertion of T at position 4177 in exon 6 of the F2 gene. It caused a frameshift altering the amino acid sequence from codon 114 and created a premature stop codon (TGA) at codon 174 in exon 7. Exon 7 encodes the kringle 2 domain preceding the thrombin sequence, so the authors concluded that the frameshift leads to a null prothrombin phenotype. They showed by PCR-SSCP with endonuclease digestion and by mutated primer-mediated PCR-RFLP that this allele was inherited from the father.
 
 Morishita et al. (1992) performed PCR-SSCP analysis of exons 8 through 14 of the F2 gene, which encode the thrombin moiety, in a family with prothrombin Himi. They identified 2 variant conformers in exon 10. Sequencing showed that the proband was a compound heterozygote for a T-to-C transition at position 8751, resulting in a met337-to-thr (M337T) substitution (thrombin Himi I), and a G-to-A transition at position 8904, resulting in an arg388-to-his (R388H) substitution (thrombin Himi II). Sequencing of the parents showed that M337T was inherited from the father and R388H from the mother. One of the proband's sisters had also inherited both alleles.
 
-In a man with severe bleeding and hypoprothrombinemia, Poort et al. (1994) screened the F2 gene and found a homozygous A-to-G substitution in exon 3, predicting a tyr44-to-cys (Y44C) substitution. Both parents were heterozygous for the mutation. Family studies showed complete cosegregation of the mutation with prothrombin deficiency, and the 5 clinically affected sibs were also homozygous.
+In a man with severe bleeding and hypoprothrombinemia, Poort et al. (1994) screened the F2 gene and found a homozygous A-to-G substitution in exon 3, predicting a tyr44-to-cys (Y44[passage identical to curator text removed] Family studies showed complete cosegregation of the mutation with prothrombin deficiency, and the 5 clinically affected sibs were also homozygous.
 
 Lefkowitz et al. (2000) found that the original patient with prothrombin Denver, who had moderately severe dysprothrombinemia, was compound heterozygous for 2 different glu-to-lys point mutations in the F2 gene, at amino acid positions 300 (E300K) and 309 (E309K).
 
@@ -209,7 +209,7 @@ F2, ARG418TRP [c.9490C>T; p.R418W]
 
 Inomoto et al. (1987) purified a mutant prothrombin, prothrombin Tokushima, from the plasma of a proband with 12% of normal clotting activity and 42% of normal prothrombin antigen. Thrombin Tokushima had a normal molecular weight but less than 22% of normal clotting activity, a kcat/Km for a synthetic substrate less than one-tenth of normal, and reduced effectiveness in inducing platelet aggregation and in forming a complex with antithrombin III.
 
-In the proband with prothrombin Tokushima, Iwahana et al. (1992) found a C-to-T change at nucleotide 9490 of the F2 gene, resulting in an arg418-to-trp (R418W) substitution. The mutant gene was inherited from the proband's mother and could be detected by PCR-SSCP and by the loss of an MspI site on PCR-RFLP. In a second report, Iwahana et al. (1992) found that the proband was a compound heterozygote for this dysprothrombinemia mutation and a 1-bp insertion causing hypoprothrombinemia (4177insT), which was inherited from the father. ⚠︎
+In the proband with prothrombin Tokushima, Iwahana et al. (1992) found a C-to-T change at nucleotide 9490 of [passage identical to curator text removed]. The mutant gene was inherited from the proband's mother and could be detected by PCR-SSCP and by the loss of an MspI site on PCR-RFLP. In a second report, Iwahana et al. (1992) found that the proband was a compound heterozygote for this dysprothrombinemia mutation and a 1-bp insertion causing hypoprothrombinemia (4177insT), which was inherited from the father. ⚠︎
 
 **.0004 DYSPROTHROMBINEMIA**  
 F2, PROTHROMBIN MAGDEBURG
@@ -224,7 +224,7 @@ In the proband with prothrombin Tokushima, Iwahana et al. (1992) identified a 1-
 **.0006 DYSPROTHROMBINEMIA**  
 F2, MET337THR [c.8751T>C; p.M337T]
 
-Morishita et al. (1992) found that a woman with prothrombin Himi was compound heterozygous for 2 mutations in exon 10 of the F2 gene. One was a T-to-C transition at position 8751, resulting in a met337-to-thr (M337T) substitution (thrombin Himi I). The other was the R388H mutation. M337T was inherited from her father, and a sister also carried both mutations. Prothrombin Himi showed reduced fibrinogen clotting activity but retained full hydrolytic activity toward synthetic substrates.
+Morishita et al. (1992) found that a woman with prothrombin Himi was compound heterozygous for 2 mutations in exon 10 of the F2 gene. One was a T-to-C transition at position 8751, resulting in a met337-to-thr (M337T) substitution (thrombin Himi I). The other was the R388H mutation. M337T was inherited from her father, and a sister also carried both mutations. Prothrombin Himi showed reduced fibrinogen clotting activity bu[passage identical to curator text removed]
 
 **.0007 DYSPROTHROMBINEMIA**  
 F2, ARG388HIS [c.8904G>A; p.R388H]

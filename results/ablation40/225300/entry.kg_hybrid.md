@@ -105,7 +105,7 @@ In affected members of a large consanguineous kindred with autosomal recessive S
 **.0002 SPLIT-HAND/FOOT MALFORMATION 6**  
 WNT10B, 4-BP DUP
 
-In a patient with sporadic SHFM6, Blattner et al. (2010) identified a homozygous 4-bp duplication in the WNT10B gene that results in a premature termination codon. Nine relatives who were heterozygous for the duplication had no sign of SHFM.
+In a patient with sporadic SHFM6, Blattner et al. (2010) [passage identical to curator text removed] in the WNT10B gene that results in a premature termination codon. Nine relatives who were heterozygous for the duplication had no sign of SHFM.
 
 **.0003 SPLIT-HAND/FOOT MALFORMATION 6**  
 WNT10B, 3-BP DEL, 695ACA [c.695_697delaca; p.N232del; c.695_697delACA; p.Asn232del]

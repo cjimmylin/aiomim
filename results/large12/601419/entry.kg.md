@@ -121,7 +121,7 @@ Hedberg et al. (2012) concluded that some dominantly inherited muscle diseases a
 
 ### Molecular Genetics
 
-In a family with adult-onset skeletal myopathy and mild cardiac involvement, Goldfarb et al. (1998) identified a heterozygous A337P mutation in the DES gene, located in the highly conserved carboxy-terminal end of the desmin rod domain. In a family with childhood-onset aggressive cardiac and skeletal myopathy, they found compound heterozygosity for 2 DES mutations in the carboxy-terminal end of the rod domain, A360P and N393I.
+In a family with adult-onset skeletal myopathy [passage identical to curator text removed] Goldfarb et al. (1998) [passage identical to curator text removed] A337P mutation in the DES gene, located in the highly conserved carboxy-terminal end of the desmin rod domain. In a family with childhood-onset aggressive cardiac and skeletal myopathy, they found compound heterozygosity for 2 DES mutations in the carboxy-terminal end of the rod domain, A360P and N393I.
 
 In muscle from a patient with severe generalized myopathy, Muñoz-Mármol et al. (1998) found a DES mutation that encoded a deletion of 7 amino acids within the coiled-coil segment of desmin. The wildtype desmin allele was absent from the patient's muscle. Recombinant desmin carrying the deletion did not form proper desmin intermediate filament networks in cultured cells and did not assemble into 10-nm filaments in vitro.
 
@@ -147,7 +147,7 @@ Otten et al. (2010) identified a DES missense mutation, N342D, in a family with 
 
 Greenberg et al. (2012) sequenced a patient with LGMD1D/1E and family members and found a splice donor site mutation in the DES gene (IVS3+3A-G). LGMD1D/1E had previously been linked to chromosome 6q23.
 
-In the Swedish family with autosomal dominant myofibrillar myopathy and ARVC originally reported by Melberg et al. (1999), Hedberg et al. (2012) used exome sequencing to identify a heterozygous c.1255C-T transition in the DES gene, resulting in a pro419-to-ser (P419S) substitution. Sanger sequencing of 17 family members found the mutation in 7 of the 10 members who had been classified as affected in the earlier study. ⚠︎
+In the Swedish family with autosomal dominant myofibrillar myopathy and ARVC [passage identical to curator text removed] Melberg et al. (1999), Hedberg et al. (2012) used exome sequencing to identify a heterozygous c.1255C-T transition in [passage identical to curator text removed]. Sanger sequencing of 17 family members found the mutation in 7 of the 10 members who had been classified as affected in the earlier study. ⚠︎
 
 In the 2 affected members of a consanguineous family with autosomal recessive LGMD2, Cetin et al. (2013) sequenced the candidate gene DES and found a homozygous splice site mutation (c.1289-2A-G). The mutation added 16 amino acids to the tail domain of desmin, a region suggested to interact with lamin B.
 
@@ -169,7 +169,7 @@ In a review, Goebel (1995) stated that desmin pathology in human neuromuscular d
 
 Muñoz-Mármol et al. (1998) concluded that their findings were direct evidence that a desmin mutation can cause human myopathy. They noted that desmin-null mice form muscle fibers with Z disks and normal sarcomeres, but that these muscles are mechanically fragile and degenerate with repeated contraction.
 
-Sjöberg et al. (1999) found that L345P desmin could not form filamentous networks in transfected HeLa and SW13 cells. They concluded that the mutation causes myopathy by interfering in a dominant-negative manner with the dimerization-polymerization process of intermediate filament assembly.
+Sjöberg et al. (1999) found that L345P desmin could not form filamentous networks in transfected HeLa and SW13 cells. They concluded that the [passage identical to curator text removed]
 
 Park et al. (2000) found that both of the splice mutations they identified caused skipping of exon 3, resulting in an in-frame deletion of 32 codons. The mutant desmin was predicted to lack 32 amino acids from the 1B segment of the alpha-helical rod. When it was expressed in vimentin-deficient SW13 cells, abnormal coarse clumps of desmin-positive material aggregated throughout the cytoplasm.
 
@@ -313,7 +313,7 @@ Shelton et al. (2004) described a 1-year-old male neutered Australian Shepherd d
 **.0001 MYOFIBRILLAR MYOPATHY 1**  
 DES, ALA337PRO [p.A337P]
 
-In a family with adult-onset skeletal myopathy and mild cardiac involvement, Goldfarb et al. (1998) identified a heterozygous ala337-to-pro (A337P) mutation in the DES gene. The mutation lies in the highly conserved carboxy-terminal end of the desmin rod domain.
+In a family with adult-onset skeletal myopathy [passage identical to curator text removed] Goldfarb et al. (1998) [passage identical to curator text removed] ala337-to-pro (A337P) mutation in the DES gene. The mutation lies in the highly conserved carboxy-terminal end of the desmin rod domain.
 
 **.0002 MYOFIBRILLAR MYOPATHY 1**  
 DES, ALA360PRO [p.A360P]
@@ -323,7 +323,7 @@ In a family with childhood-onset aggressive cardiac and skeletal myopathy, Goldf
 **.0003 MYOFIBRILLAR MYOPATHY 1**  
 DES, ASN393ILE [p.N393I]
 
-For discussion of the asn393-to-ile (N393I) mutation in the DES gene, which Goldfarb et al. (1998) found in compound heterozygous state with A360P in a family with childhood-onset aggressive cardiac and skeletal myopathy, see ALA360PRO.
+[passage identical to curator text removed], which Goldfarb et al. (1998) found in compound heterozygous state with A360P in a family with childhood-onset aggressive cardiac and skeletal myopathy, see ALA360PRO.
 
 **.0004 MYOFIBRILLAR MYOPATHY 1**  
 DES, 7-AA DEL
@@ -333,7 +333,7 @@ In muscle from a patient with severe generalized myopathy and sarcoplasmic accum
 **.0005 MYOFIBRILLAR MYOPATHY 1**  
 DES, LEU345PRO [p.L345P]
 
-In affected members of a large 6-generation Ashkenazi Jewish family with autosomal dominant desmin-related myopathy of distal onset, Sjöberg et al. (1999) identified a heterozygous leu345-to-pro (L345P) mutation in the DES gene that cosegregated with the disease. The mutation lies at an evolutionarily highly conserved position in the coiled-coil rod domain that is important for dimer formation. L345P desmin could not form filamentous networks in transfected HeLa and SW13 cells. The authors concluded that the mutation interferes in a dominant-negative manner with the dimerization-polymerization process of intermediate filament assembly. ⚠︎
+In affected members of a large 6-generation Ashkenazi Jewish family with autosomal dominant desmin-related myopathy of distal onset, Sjöberg et al. (1999) identified a heterozygous leu345-to-pro (L345P) mutation in the DES gene that cosegregated with the disease. The mutation lies at an evolutionarily highly conserved position in the coiled-coil rod domain that is important for dimer formation. L345P desmin could not form filamentous networks in transfected HeLa and SW13 cells. The authors concluded that the mutation interferes [passage identical to curator text removed] ⚠︎
 
 **.0006 MYOFIBRILLAR MYOPATHY 1**  
 DES, IVS3DS, A-G, +3
@@ -350,7 +350,7 @@ In a patient with skeletal and cardiac myopathy, Park et al. (2000) identified a
 **.0008 MYOFIBRILLAR MYOPATHY 1**  
 DES, 3-AA DEL, GLU359_SER361DEL [p.E359]
 
-In patients with desmin-related myopathy, Kaminska et al. (2004) identified an in-frame deletion in the DES gene, E359_S361del, that changes the heptad periodicity of the 2B coiled-coil segment. Structural analysis showed that the deletion adds a second stutter immediately downstream of the naturally occurring stutter, doubling the extent of local coiled-coil unwinding. In 2 cell lines, the mutant desmin could not polymerize into a functional filamentous network.
+In patients with desmin-related myopathy, Kaminska et al. (2004) identified an in-frame deletion in the DES gene, E359_S361del, that changes the heptad periodicity of the 2B coiled-coil segment. Structural analysis showed that the deletion adds [passage identical to curator text removed] doubling the extent of local coiled-coil unwinding. In 2 cell lines, the mutant desmin could not polymerize into a functional filamentous network.
 
 **.0009 MYOFIBRILLAR MYOPATHY 1**  
 DES, 1-AA DEL, ASN366DEL [p.N366del]
@@ -416,7 +416,7 @@ Otten et al. (2010) identified an asn342-to-asp (N342D) mutation in the DES gene
 **.0020 MYOFIBRILLAR MYOPATHY 1**  
 DES, PRO419SER [c.1255C>T; p.P419S]
 
-In a Swedish family with autosomal dominant myofibrillar myopathy and ARVC, Hedberg et al. (2012) used exome sequencing to identify a heterozygous c.1255C-T transition in the DES gene, resulting in a pro419-to-ser (P419S) substitution. The family had previously shown linkage to chromosome 10q22.3. Sanger sequencing of 17 family members found the mutation in 7 of the 10 members who had been classified as affected in an earlier study.
+In a Swedish family with autosomal dominant myofibrillar myopathy and ARVC, Hedberg et al. (2012) used exome sequencing to identify a heterozygous c.1255C-T transition in [passage identical to curator text removed]. The family had previously shown linkage to chromosome 10q22.3. Sanger sequencing of 17 family members found the mutation in 7 of the 10 members who had been classified as affected in an earlier study.
 
 **.0021 MYOFIBRILLAR MYOPATHY 1**  
 DES, 1289-2A-G [c.1289-2A>G]

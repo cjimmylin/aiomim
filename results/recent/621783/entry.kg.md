@@ -85,7 +85,7 @@ Gao et al. (2025) studied a Han Chinese man with infertility due to severe asthe
 **.0002 SPERMATOGENIC FAILURE 105**  
 ADGB, THR1056ILE [c.3167C>T; p.T1056I]
 
-Gao et al. (2025) studied 2 unrelated Han Chinese men with infertility due to asthenoteratozoospermia (SPGF105). One man was homozygous for a c.3167C-T transition (NM_024694.4) in the ADGB gene, resulting in a thr1056-to-ile (T1056I) substitution. The other was compound heterozygous for T1056I and a second missense mutation, A1066V. The variant was rare in the general population and was predicted to be damaging.
+Gao et al. (2025) studied 2 unrelated Han Chinese men with infertility due to asthenoteratozoospermia (SPGF105). One man was homozygous for a c.3167C-T transition ([passage identical to curator text removed]. The other was compound heterozygous for T1056I and a second missense mutation, A1066V. The variant was rare in the general population and was predicted to be damaging.
 
 **.0003 SPERMATOGENIC FAILURE 105**  
 ADGB, ALA1066VAL [c.3197C>T; p.A1066V]
@@ -95,12 +95,12 @@ Gao et al. (2025) studied a Han Chinese man with infertility due to asthenoterat
 **.0004 SPERMATOGENIC FAILURE 105**  
 ADGB, ARG1620GLN [c.4859G>A; p.R1620Q]
 
-Wang et al. (2026) studied a Chinese man with primary infertility due to severe oligoasthenoteratozoospermia (SPGF105). Using whole-exome sequencing, they identified compound heterozygous mutations in the ADGB gene and confirmed them by Sanger sequencing. One was a c.4859G-A transition (NM_024694.4), resulting in an arg1620-to-gln (R1620Q) substitution at a residue that is absolutely conserved across vertebrates. The other was K1661E. The R1620Q variant had frequencies of 0.0010 in 1000 Genomes, 0.0001 in ExAC, and 0.00285 in gnomAD. SIFT, PolyPhen-2, and CADD (score 28.2) predicted it to be damaging. ADGB protein was absent from the patient's sperm on Western blot. AlphaFold3 modeling predicted that R1620Q alters the conformation of an alpha-helix.
+Wang et al. (2026) studied a Chinese man with primary [passage identical to curator text removed]). Using whole-exome sequencing, they identified compound heterozygous mutations in the ADGB gene and confirmed them by Sanger sequencing. One was a c.4859G-A transition ([passage identical to curator text removed] at a residue that is absolutely conserved across vertebrates. The other was K1661E. The R1620Q variant had frequencies of 0.0010 in 1000 Genomes, 0.0001 in ExAC, and 0.00285 in gnomAD. SIFT, PolyPhen-2, and CADD (score 28.2) predicted it to be damaging. ADGB protein was absent from the patient's sperm on Western blot. AlphaFold3 modeling predicted that R1620Q alters the conformation of an alpha-helix.
 
 **.0005 SPERMATOGENIC FAILURE 105**  
 ADGB, LYS1661GLU [c.4981A>G; p.K1661E]
 
-Wang et al. (2026) studied a Chinese man with severe oligoasthenoteratozoospermia (SPGF105). He was compound heterozygous for 2 mutations in the ADGB gene. One was a c.4981A-G transition, resulting in a lys1661-to-glu (K1661E) substitution. The other was R1620Q. The K1661E variant was absent from 1000 Genomes and ExAC and had a frequency of 0.0006 in gnomAD. SIFT, PolyPhen-2 (possibly damaging), and CADD (score 20.4) predicted it to be deleterious. Lys1661 is conserved in mammals but not in birds, amphibians, or fish. ADGB protein was absent from the patient's sperm. AlphaFold3 modeling predicted that K1661E alters the conformation of a C-terminal loop.
+Wang et al. (2026) studied [passage identical to curator text removed]). He was compound heterozygous for 2 mutations in the ADGB gene. One was [passage identical to curator text removed]) substitution. The other was R1620Q. The K1661E variant was absent from 1000 Genomes and ExAC and had a frequency of 0.0006 in gnomAD. SIFT, PolyPhen-2 (possibly damaging), and CADD (score 20.4) predicted it to be deleterious. Lys1661 is conserved in mammals but not in birds, amphibians, or fish. ADGB protein was absent from the patient's sperm. AlphaFold3 modeling predicted that K1661E alters the conformation of a C-terminal loop.
 
 ### REFERENCES
 

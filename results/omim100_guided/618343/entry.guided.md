@@ -112,17 +112,17 @@ In a girl with recessive Ehlers-Danlos syndrome born to consanguineous parents, 
 **.0002 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, ARG596TER [c.1786C>T; p.Arg596*]
 
-In 2 sibs with vascular Ehlers-Danlos syndrome, one of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) identified compound heterozygous mutations in the COL3A1 gene. One was a c.1786C-T transition in exon 26, resulting in an arg596-to-ter (R596X) substitution in the triple helical domain. The other was G1284E. The father was heterozygous for R596X and had no abnormal clinical findings at age 63. His fibroblasts produced a reduced amount of apparently normal type III procollagen. Other paternal relatives who carried this variant had no features of vascular EDS.
+In 2 sibs with vascular Ehlers-Danlos syndrome, one of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) [passage identical to curator text removed]. One was [passage identical to curator text removed] in the triple helical domain. The other was G1284E. The father was heterozygous for R596X and had no abnormal clinical findings at age 63. His fibroblasts produced a reduced amount of apparently normal type III procollagen. Other paternal relatives who carried this variant had no features of vascular EDS.
 
 **.0003 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, GLY1284GLU [c.3851G>A; p.Gly1284Glu]
 
-In 2 sibs with vascular Ehlers-Danlos syndrome, one of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) identified compound heterozygous mutations in COL3A1. One was a c.3851G-A transition in exon 50, resulting in a gly1284-to-glu (G1284E) substitution. The other was R596X. The G1284E substitution affects a highly conserved residue in the carboxyl-terminal propeptide, next to a cysteine involved in interchain disulfide bonding and within a calcium-binding region. The mother was heterozygous for G1284E. She had some features, such as thin, translucent skin, but not the complete vascular EDS phenotype. Her fibroblasts produced mostly normal type III procollagen with a small amount of subtly overmodified procollagen. Fibroblasts from the compound heterozygous sister produced a reduced amount of type III procollagen, and all of its chains had abnormal electrophoretic mobility.
+In 2 sibs with vascular Ehlers-Danlos syndrome, one of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) [passage identical to curator text removed] COL3A1. One was [passage identical to curator text removed]) substitution. The other was R596X. The G1284E substitution affects a highly conserved residue in the carboxyl-terminal propeptide, next to a cysteine involved in interchain disulfide bonding and within a calcium-binding region. The mother was heterozygous for G1284E. She had some features, such as thin, translucent skin, but not the complete vascular EDS phenotype. Her fibroblasts produced mostly normal type III procollagen with a small amount of subtly overmodified procollagen. Fibroblasts from the compound heterozygous sister produced a reduced amount of type III procollagen, and all of its chains had abnormal electrophoretic mobility.
 
 **.0004 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, PRO49ALA [c.145C>G; p.Pro49Ala]
 
-In 2 sibs with cobblestone-like cortical malformation, white matter changes, and cerebellar cysts, Vandervore et al. (2017) used exome analysis to identify a homozygous c.145C-G variant in exon 2 of the COL3A1 gene, resulting in a pro49-to-ala (P49A) substitution.
+In 2 sibs with cobblestone-like cortical malformation, white matter changes, and cerebellar cysts, Vandervore et al. (2017) used exome analysis to identify a homozygous c.145C-G variant [passage identical to curator text removed].
 
 Horn et al. (2017) reported 2 affected sibs who were homozygous for the P49A variant. The sibs had cobblestone-like cortical malformation, cerebellar cysts, white matter abnormalities, developmental delay, and seizures.
 

@@ -56,7 +56,7 @@ Deardorff et al. (2012) showed that mutations in RAD21, an integral structural p
 
 Minor et al. (2014) identified RAD21 mutations in 2 patients with atypical CdLS. A patient with mild atypical CdLS had an in-frame intragenic deletion of exon 13. The deletion was inherited from the mother, who had a history of melanoma and other unspecified medical problems, and the authors described this as the first familial case. The second patient had a c.592_593dup frameshift mutation.
 
-Boyle et al. (2017) identified a novel heterozygous 1-bp deletion (c.704delG) in RAD21 in a patient with CdLS. The deletion was predicted to cause a frameshift and premature stop codon (p.Ser235IlefsTer19). The patient's mother and 2 aunts also carried it, and none of them had been suspected of having CdLS or a cohesinopathy before the study. ⚠︎
+Boyle et al. (2017) identified a novel heterozygous 1-bp deletion (c.704delG) in RAD21 in a patient with CdLS[passage identical to curator text removed] stop codon (p.Ser235IlefsTer19). The patient's mother and 2 aunts also carried it, and none of them had been suspected of having CdLS or a cohesinopathy before the study. ⚠︎
 
 Gudmundsson et al. (2019) used exome sequencing in a 15-month-old boy with CDLS4. They identified a de novo heterozygous 3-bp deletion in RAD21 (c.1774_1776del) that removed gln592 (Gln592del). The variant was absent from both healthy parents. In silico structural modeling predicted that it disrupts contacts between RAD21 lys591 and SMC1A glu1191 and glu1192, altering the RAD21-SMC1A interface. ⚠︎
 
@@ -198,14 +198,14 @@ Minor et al. (2014) identified a 2-bp duplication (c.592_593dup) in RAD21, resul
 **.0003 CORNELIA DE LANGE SYNDROME 4 WITH OR WITHOUT MIDLINE BRAIN DEFECTS**  
 RAD21, 1-BP DEL, 704G [c.704delg; p.S235I]
 
-Boyle et al. (2017) identified a novel heterozygous 1-bp deletion (c.704delG) in RAD21 in a patient with mild CdLS (individual IV.16). The deletion was predicted to cause a frameshift and premature stop codon (p.Ser235IlefsTer19). It was also present in the patient's mother and 2 aunts, who did not fulfill the diagnostic criteria for CdLS and had not been suspected of having a cohesinopathy. ⚠︎
+Boyle et al. (2017) identified a novel heterozygous 1-bp deletion (c.704delG) in RAD21 in a patient with mild CdLS (individual IV.16)[passage identical to curator text removed] stop codon (p.Ser235IlefsTer19). It was also present in the patient's mother and 2 aunts, who did not fulfill the diagnostic criteria for CdLS and had not been suspected of having a cohesinopathy. ⚠︎
 
 Krab et al. (2020) updated this family and reported 5 affected members carrying the deletion, with CdLS scores of 9 to 12. Facial morphology varied within the family.
 
 **.0004 CORNELIA DE LANGE SYNDROME 4 WITH OR WITHOUT MIDLINE BRAIN DEFECTS**  
 RAD21, 3-BP DEL, 1774_1776 [c.1774_1776del; c.gln592del; p.Q592del]
 
-Gudmundsson et al. (2019) used exome sequencing in a 15-month-old boy with CDLS4. They identified a de novo heterozygous 3-bp deletion (c.1774_1776del) in RAD21 that removed gln592 (Gln592del). The variant was absent from both healthy parents. In silico modeling predicted that it disrupts contacts between RAD21 lys591 and SMC1A glu1191 and glu1192. ⚠︎
+Gudmundsson et al. (2019) used exome sequencing in a 15-month-old boy with CDLS4. They [passage identical to curator text removed]) in RAD21 that removed gln592 (Gln592del). The variant was absent from both healthy parents. In silico modeling predicted that it disrupts contacts between RAD21 lys591 and SMC1A glu1191 and glu1192. ⚠︎
 
 Krab et al. (2020) noted that this patient had a CdLS score of 8. Molecular dynamics simulation predicted that loss of Gln592 distorts an alpha helix and moves Lys605 away from ATPase site 1 of the SMC1A/SMC3 head, disturbing the cohesin cycle.
 
@@ -242,12 +242,12 @@ Krab et al. (2020) modeled a previously reported de novo c.1127C-G transversion 
 **.0011 CORNELIA DE LANGE SYNDROME 4 WITH OR WITHOUT MIDLINE BRAIN DEFECTS**  
 RAD21, 4-BP DEL, 617_620 [c.617_620del; p.I206T]
 
-In a previously unpublished patient with CdLS, Krab et al. (2020) identified a de novo heterozygous 4-bp deletion (c.617_620del) in RAD21, resulting in a frameshift (p.Ile206Thrfs*3).
+In a previously unpublished patient with CdLS, Krab et al. (2020) [passage identical to curator text removed]617_620del) in RAD21, resulting in a frameshift (p.Ile206Thrfs*3).
 
 **.0012 CORNELIA DE LANGE SYNDROME 4 WITH OR WITHOUT MIDLINE BRAIN DEFECTS**  
 RAD21, 1-BP DEL, 1635 [c.1635del; p.G547A]
 
-In a previously unpublished patient with CdLS, Krab et al. (2020) identified a de novo heterozygous 1-bp deletion (c.1635del) in RAD21, resulting in a frameshift (p.Gly547Alafs*65).
+In a previously unpublished patient with CdLS, Krab et al. (2020) [passage identical to curator text removed]1635del) in RAD21, resulting in a frameshift (p.Gly547Alafs*65).
 
 **.0013 CORNELIA DE LANGE SYNDROME 4 WITH OR WITHOUT MIDLINE BRAIN DEFECTS**  
 RAD21, THR461ILE [c.1382C>T; p.T461I]

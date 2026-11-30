@@ -28,7 +28,7 @@ The E410K mutation in TUBB3 arose de novo in reported patients (Tischfield et al
 
 ### Molecular Genetics
 
-In patients with syndromic CFEOM3, Tischfield et al. (2010) identified a de novo heterozygous E410K mutation in the TUBB3 gene. Functional studies of TUBB3 mutations showed altered microtubule dynamics and impaired interaction with kinesin motors, and the authors proposed that this disrupts axon guidance. ⚠︎
+In patients with syndromic CFEOM3, Tischfield et al. (2010) [passage identical to curator text removed]UBB3 mutations showed altered microtubule dynamics and impaired interaction with kinesin motors, and the authors proposed that this disrupts axon guidance. ⚠︎
 
 Chew et al. (2013) identified the same recurrent de novo heterozygous E410K mutation in TUBB3 in all patients in their series and defined the associated syndrome. ⚠︎
 
@@ -69,7 +69,7 @@ Tischfield et al. (2010) found that different TUBB3 substitutions produced diffe
 **.0001 CONGENITAL FIBROSIS OF EXTRAOCULAR MUSCLES 3A, SYNDROMIC 1, WITH ANOSMIA AND DEVELOPMENTAL DELAY**  
 TUBB3, GLU410LYS [c.1228G>A; p.Glu410Lys]
 
-In patients with CFEOM3 accompanied by facial weakness, intellectual disability, and Kallmann syndrome, Tischfield et al. (2010) identified a de novo heterozygous c.1228G-A transition in the TUBB3 gene, resulting in a glu410-to-lys (E410K) substitution. ⚠︎
+In patients with CFEOM3 accompanied by facial weakness, intellectual disability, and Kallmann syndrome, Tischfield et al. (2010) identified a de novo heterozygous c.1228G-A transition in [passage identical to curator text removed]. ⚠︎
 
 Chew et al. (2013) reported additional unrelated patients with the de novo E410K mutation and defined the TUBB3 E410K syndrome.
 

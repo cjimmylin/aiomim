@@ -48,7 +48,7 @@ The reports disagreed on the usual secretory pattern. In their literature review
 
 ### Inheritance
 
-The reports were consistent with autosomal dominant inheritance with incomplete penetrance. Comino-Méndez et al. (2011) suggested that MAX mutations were transmitted preferentially from the father. In the family reported by Cardot Bauters et al. (2020), the heterozygous MAX variant was present in 3 generations; the father of the proband carried the variant but had no symptomatic adrenal lesion, which the authors interpreted as incomplete penetrance. In their literature review, Lian et al. (2024) found that only 22 of 87 families (25.3%) had a family history of pheochromocytoma/paraganglioma and 8 (9.2%) had a clear paternal family history. They suggested that de novo MAX mutations may be common. ⚠︎
+The reports were [passage identical to curator text removed]. Comino-Méndez et al. (2011) suggested that MAX mutations were transmitted preferentially from the father. In the family reported by Cardot Bauters et al. (2020), the heterozygous MAX variant was present in 3 generations; the father of the proband carried the variant but had no symptomatic adrenal lesion, which the authors interpreted as incomplete penetrance. In their literature review, Lian et al. (2024) found that only 22 of 87 families (25.3%) had a family history of pheochromocytoma/paraganglioma and 8 (9.2%) had a clear paternal family history. They suggested that de novo MAX mutations may be common. ⚠︎
 
 ### Molecular Genetics
 
@@ -88,7 +88,7 @@ Lian et al. (2024) stated that MAX mutations account for 0.8 to 1.9% of pheochro
 
 ### History
 
-Schlisio et al. (2008) reported inherited loss-of-function missense mutations in KIF1B-beta in neuroblastomas and pheochromocytomas. KIF1B maps to chromosome 1p36.2, a region often deleted in neural crest-derived tumors, and the authors proposed it as a tumor suppressor. In 2 later reports, Cardot Bauters et al. (2020) followed a family from this earlier work in which predisposition to pheochromocytoma had segregated over 3 generations with a heterozygous KIF1B variant, c.4442G-A (S1481N). After a brother without the KIF1B variant developed bilateral pheochromocytoma, reanalysis found that a MAX variant was shared by the family members with pheochromocytoma. The authors concluded that pheochromocytoma in this family was linked to the MAX variant rather than the KIF1B variant. They suggested that the KIF1B variant might have contributed to the proband's neuroblastoma. ⚠︎
+Schlisio et al. (2008) reported inherited loss-of-function missense mutations in KIF1B-beta in neuroblastomas and pheochromocytomas. KIF1B maps to chromosome 1p36.2, a region often deleted in neural crest-derived tumors, and the authors proposed it as a tumor suppressor. In 2 later reports, Cardot Bauters et al. (2020) followed a family from this earlier work in which predisposition to pheochromocytoma had segregated over 3 generations with a heterozygous KIF1B variant, c.4442G-A (S1481N). After a brother without the KIF1B variant developed bilateral pheochromocytoma, reanalysis found that a MAX variant was shared by the family members with pheochromocytoma[passage identical to curator text removed] pheochromocytoma [passage identical to curator text removed] variant rather than the KIF1B variant. They suggested that the KIF1B variant might have contributed to the proband's neuroblastoma. ⚠︎
 
 ### Clinical Synopsis
 
@@ -132,7 +132,7 @@ Schlisio et al. (2008) reported inherited loss-of-function missense mutations in
 **.0001 MULTIPLE ENDOCRINE NEOPLASIA, TYPE V**  
 MAX, SER49PRO [NM_002382.5:c.145T>C; p.Ser49Pro]
 
-In a 3-generation family with pheochromocytoma, Cardot Bauters et al. (2020) identified a heterozygous germline c.145T-C transition in the MAX gene, resulting in a ser49-to-pro (S49P) substitution. It was first found by next-generation panel sequencing in a man who developed bilateral pheochromocytoma at 31 years. The variant was also present in his sister, who had neuroblastoma in infancy, bilateral pheochromocytoma, and multiple other tumors; in their grandfather, who had bilateral pheochromocytoma at 70 years; in their father, who had no adrenal lesion; and in a paternal uncle with an [18F]-DOPA-avid adrenal nodule. By ACMG criteria the variant was classified as a variant of uncertain significance. Both of the brother's pheochromocytomas had lost the wildtype MAX allele, but no loss of heterozygosity was found in his sister's tumors. Structural modeling predicted that the proline substitution was incompatible with the native conformation of the protein. ⚠︎
+In a 3-generation family with pheochromocytoma, Cardot Bauters et al. (2020) identified a heterozygous germline c.145T-C transition in the MAX gene, resulting in a ser49-to-pro (S49P) substitution. It was first found by next-generation panel sequencing in a man who developed bilateral pheochromocytoma at 31 years. The variant was also present in his sister, who had neuroblastoma in infancy, bilateral pheochromocytoma, and multiple other tumors; in their grandfather, who had bilateral pheochromocytoma at 70 years; in their father, who had no adrenal lesion; and in a paternal uncle with an [18F]-DOPA-avid adrenal nodule. By ACMG criteria the [passage identical to curator text removed]. Both of the brother's pheochromocytomas had lost the wildtype MAX allele, but no loss of heterozygosity was found in his sister's tumors. Structural modeling predicted that the proline substitution was incompatible with the native conformation of the protein. ⚠︎
 
 **.0002 MULTIPLE ENDOCRINE NEOPLASIA, TYPE V**  
 MAX, ALA67ASP [c.200C>A; p.Ala67Asp]
@@ -149,12 +149,12 @@ In the proband of family B, Seabrook et al. (2021) identified a truncating germl
 **.0004 MULTIPLE ENDOCRINE NEOPLASIA, TYPE V**  
 MAX, ARG75TER [NM_002382.5:c.223C>T; p.Arg75Ter]
 
-In a man with metachronous bilateral pheochromocytoma diagnosed at 24 and 36 years of age (family A), Lian et al. (2024) identified a heterozygous c.223C-T transition in exon 4 of the MAX gene, resulting in an arg75-to-ter (R75X) substitution. His 13-year-old son also carried the mutation but had no abnormalities on screening. The CADD score was 36, and modeling predicted a truncated protein. In their literature review, R75X was the second most common germline MAX mutation (13.8% of carriers).
+In a man with metachronous bilateral pheochromocytoma diagnosed at 24 and 36 years of age (family A), Lian et al. (2024) [passage identical to curator text removed] His 13-year-old son also carried the mutation but had no abnormalities on screening. The CADD score was 36, and modeling predicted a truncated protein. In their literature review, R75X was the second most common germline MAX mutation (13.8% of carriers).
 
 **.0005 MULTIPLE ENDOCRINE NEOPLASIA, TYPE V**  
 MAX, 2-BP DUP, 242AC [NM_002382.5:c.242_243dupAC; p.Gln82ThrfsTer89]
 
-In a 34-year-old man with asymptomatic, simultaneous bilateral pheochromocytomas (family B), Lian et al. (2024) identified a heterozygous 2-bp duplication (c.242_243dupAC) in exon 4 of the MAX gene, resulting in a frameshift and premature termination (Gln82Thrfs*89). The authors considered the mutation pathogenic given the clinical features, and modeling predicted a shortened C terminus. The parents were not tested.
+In a 34-year-old man with asymptomatic, simultaneous bilateral pheochromocytomas (family B), Lian et al. (2024) identified a heterozygous 2-bp duplication (c.242_243dupAC[passage identical to curator text removed]n82Thrfs*89). The authors considered the mutation pathogenic given the clinical features, and modeling predicted a shortened C terminus. The parents were not tested.
 
 **.0006 MULTIPLE ENDOCRINE NEOPLASIA, TYPE V**  
 MAX, GLU158ALA [NM_002382.5:c.473A>C; p.Glu158Ala]

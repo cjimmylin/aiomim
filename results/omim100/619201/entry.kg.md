@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that nephrotic syn
 
 ### Description
 
-Nephrotic syndrome type 23 (NPHS23) is an autosomal recessive form of steroid-resistant nephrotic syndrome (SRNS) caused by mutation in KIRREL1, a component of the glomerular slit diaphragm. Solanki et al. (2019) concluded that KIRREL1 has an important role in modulating the integrity of the slit diaphragm and maintaining glomerular filtration function.
+[passage identical to curator text removed] form of steroid-resistant nephrotic syndrome (SRNS) caused by mutation in KIRREL1, a component of the glomerular slit diaphragm. Solanki et al. (2019) concluded that KIRREL1 has an important role in modulating the integrity of the slit diaphragm and maintaining glomerular filtration function.
 
 ### Clinical Features
 

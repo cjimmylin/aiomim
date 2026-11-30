@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant autoinflammation, panniculitis, and dermatosis syndrome (AIPDSA) is caused by heterozygous mutation in the OTULIN gene (615712) on chromosome 5p15.2.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the OTULIN gene (615712) on chromosome 5p15.2.
 
 ### Description
 
-Autosomal dominant autoinflammation, panniculitis, and dermatosis syndrome (AIPDSA) is an inflammatory disorder caused by heterozygous defects in OTULIN, a deubiquitinase that removes linear (M1-linked) polyubiquitin chains (Davidson et al., 2024). Affected individuals have inflammatory skin lesions, such as panniculitis or necrotizing skin lesions (Davidson et al., 2024).
+[passage identical to curator text removed] an inflammatory disorder caused by heterozygous defects in OTULIN, a deubiquitinase that removes linear (M1-linked) polyubiquitin chains (Davidson et al., 2024). Affected individuals have inflammatory skin lesions, such as panniculitis or necrotizing skin lesions (Davidson et al., 2024).
 
 ### Nomenclature
 

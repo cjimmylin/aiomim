@@ -14,11 +14,11 @@ NEUROPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is caused by homozygous or biallelic mutation in the COQ7 gene (601683) on chromosome 16p12.3. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous or biallelic mutation in the COQ7 gene (601683) on chromosome 16p12.3. ⚠︎
 
 ### Description
 
-Autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is a length-dependent pure motor axonal neuropathy that begins in childhood and causes progressive walking difficulties. Patients have distal weakness and atrophy, affecting the lower limbs more than the upper limbs, and pes cavus. Sensation is preserved (Jacquier et al., 2023; Smith et al., 2023). In 1 family, pyramidal signs suggested upper motor neuron involvement (Jacquier et al., 2023). In another family, upper motor neuron signs were not present (Smith et al., 2023).
+[passage identical to curator text removed] length-dependent pure motor axonal neuropathy that begins in childhood and causes progressive walking difficulties. Patients have distal weakness and atrophy, affecting the lower limbs more than the upper limbs, and pes cavus. Sensation is preserved (Jacquier et al., 2023; Smith et al., 2023). In 1 family, pyramidal signs suggested upper motor neuron involvement (Jacquier et al., 2023). In another family, upper motor neuron signs were not present (Smith et al., 2023).
 
 ### Clinical Features
 
@@ -114,7 +114,7 @@ Wongkittichote et al. (2023) found that a yeast strain lacking CAT5, the ortholo
 **.0001 NEURONOPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9**  
 COQ7, 3G-T [c.3G>T; p.M1]
 
-Jacquier et al. (2023) identified a homozygous c.3G-T mutation in the start codon of COQ7 isoform 1 (p.Met1?) in 3 sibs from a nonconsanguineous Portuguese family with HMNR9. The sibs had onset at 9 to 12 years of age of a pure motor axonal neuropathy. The mutation was found by whole-exome sequencing and segregated with the disorder; the unaffected parents were heterozygous. It was present once, in the heterozygous state, in gnomAD. In transfected SH-EP cells, the mutation reduced COQ7 protein levels by 85% without changing mRNA levels. COQ7 protein was barely detectable in patient fibroblasts, which had decreased CoQ10 and accumulated 6-demethoxy-CoQ10. 6-Demethoxy-CoQ10 was also detected in patient plasma.
+Jacquier et al. (2023) identified a homozygous c.3G-T mutation in the start codon of COQ7 isoform 1 (p.Met1?) in 3 sibs from a nonconsanguineous Portuguese family with HMNR9. The sibs had onset at 9 to 12 years of age of a pure motor axonal neuropathy[passage identical to curator text removed] the disorder; the unaffected parents were heterozygous. It was present once, in the heterozygous state, in gnomAD. In transfected SH-EP cells, the mutation reduced COQ7 protein levels by 85% without changing mRNA levels. COQ7 protein was barely detectable in patient fibroblasts, which had decreased CoQ10 and accumulated 6-demethoxy-CoQ10. 6-Demethoxy-CoQ10 was also detected in patient plasma.
 
 **.0002 NEURONOPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9**  
 COQ7, 1A-G [c.1A>G]

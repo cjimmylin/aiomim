@@ -808,8 +808,10 @@ def summarize(systems: Iterable[str] | None = None, out_dir: Path = RESULTS) -> 
                 f"{_label(b)} {t['revised']} / {t['deleted']} / {t['paragraphs']}" for b, t in repairs.items()) + ".")
     report["deviations"] = deviations
     out_dir.mkdir(parents=True, exist_ok=True)
-    _write(out_dir / "external.json", report)
-    (out_dir / "external.md").write_text(summary_markdown(report), encoding="utf-8")
+    from ..redact import write_redacted, write_result_json   # passages identical to curator text are removed
+
+    write_result_json(out_dir / "external.json", report)
+    write_redacted(out_dir / "external.md", summary_markdown(report))
     return report
 
 

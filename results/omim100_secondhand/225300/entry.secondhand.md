@@ -95,7 +95,7 @@ In affected members of a large consanguineous Turkish kindred with autosomal rec
 **.0002 SPLIT-HAND/FOOT MALFORMATION 6**  
 WNT10B, 4-BP DUP, 458AGCA [c.458_461dupAGCA]
 
-In a Swiss woman with sporadic SHFM6, Blattner et al. (2010) identified a homozygous 4-bp duplication (c.458_461dupAGCA) in the WNT10B gene, resulting in a premature termination codon. Nine heterozygous relatives had no sign of SHFM. ⚠︎
+In a Swiss woman with sporadic SHFM6, Blattner et al. (2010) [passage identical to curator text removed]c.458_461dupAGCA) in the WNT10B gene, resulting in a premature termination codon. Nine heterozygous relatives had no sign of SHFM. ⚠︎
 
 **.0003 SPLIT-HAND/FOOT MALFORMATION 6**  
 WNT10B, 3-BP DEL, 695ACA [c.695_697delACA; p.Asn232del]

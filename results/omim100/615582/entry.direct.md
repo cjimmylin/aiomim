@@ -34,7 +34,7 @@ Bertoli-Avella et al. (2015) studied a large Dutch family (family 1) with clinic
 
 Bertoli-Avella et al. (2015) identified 10 further families with TGFB3 mutations, giving a total of 43 patients from 11 families. The phenotypes overlapped significantly with Loeys-Dietz syndrome. Vascular involvement ranged from no cardiovascular abnormalities at age 64 years to type A aortic dissection (median age, 51 years; range, 40 to 80) or type B aortic dissection (median age, 44.5 years; range, 30 to 57). It also included abdominal aortic dissection, and 1 patient died from cerebral aneurysm dissection at age 55. The authors observed no early arterial dissections and no dissections at small aortic dimensions. Other cardiovascular features were mitral valve disease, persistent foramen ovale, and atrial or ventricular septal defects. Iliac and subclavian artery aneurysms were found in 2 patients, and no striking arterial tortuosity was seen. Systemic features included tall stature (12 patients), arachnodactyly (16), pectus deformity (8), kyphoscoliosis (11), joint hypermobility (9), hypertelorism (14), bifid uvula (11), and cleft palate (5). Cervical spine instability, clubfoot, dolichocephaly, high-arched palate, retrognathia, and inguinal hernia also occurred. No ectopia lentis was documented, and early-onset osteoarthritis was reported in only 2 individuals. One patient had short stature and received growth hormone during puberty. The aortic wall of 1 patient showed elastic fiber fragmentation with increased collagen and proteoglycan deposition. The authors noted striking intrafamilial and interfamilial variability: some patients had typical LDS features and others had none.
 
-Kuechler et al. (2015) reported a family in which a father and his 2 children were affected. All 3 had tall stature, arachnodactyly, hyperextensible joints, hypertelorism, and bifid uvula, without cardiac involvement, aortic dilation, or eye involvement.
+Kuechler et al. (2015) reported a family in which a father and his 2 children were affected. All 3 had [passage identical to curator text removed] without cardiac involvement, aortic dilation, or eye involvement.
 
 ### Inheritance
 
@@ -171,7 +171,7 @@ In a proband with LDS5 (family 6), Bertoli-Avella et al. (2015) identified a de 
 **.0007 LOEYS-DIETZ SYNDROME 5**  
 TGFB3, ARG300GLY [c.898C>G; p.Arg300Gly]
 
-In a father and his 2 children with LDS5, Kuechler et al. (2015) identified a heterozygous c.898C-G mutation in the TGFB3 gene by whole-exome sequencing, predicting an arg300-to-gly (R300G) substitution. All 3 had tall stature, arachnodactyly, hyperextensible joints, hypertelorism, and bifid uvula, without cardiac, aortic, or eye involvement. Sanger sequencing confirmed the mutation and its segregation with the phenotype. ⚠︎
+In a father and his 2 children with LDS5, Kuechler et al. (2015) identified a heterozygous c.898C-G mutation in the TGFB3 gene by whole-exome sequencing, predicting an arg300-to-gly (R300G) substitution. All 3 had [passage identical to curator text removed] without cardiac, aortic, or eye involvement. Sanger sequencing confirmed the mutation and its segregation with the phenotype. ⚠︎
 
 ### REFERENCES
 

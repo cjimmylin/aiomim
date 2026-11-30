@@ -108,7 +108,7 @@ Verberne et al. (2022) built a support vector machine classifier from a JARID2-s
 **.0001 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, 1-BP DUP, 2866G [NM_004973.4:c.2866dupG; p.(Glu956GlyfsTer72)]
 
-Verberne et al. (2022) reported a 14-year-old boy with DIDDF (patient 4) who had a de novo heterozygous 1-bp duplication (c.2866dupG, NM_004973.4) in the JARID2 gene. The duplication was predicted to cause a frameshift and premature termination (Glu956GlyfsTer72). He had moderate intellectual disability, autism spectrum disorder, behavioral abnormalities, a high anterior hairline, short philtrum, full lips, and a small posterior fossa cyst or mega cisterna magna. He had previously been described in the literature. His blood DNA showed the JARID2-associated DNA methylation episignature.
+Verberne et al. (2022) reported a 14-year-old boy with DIDDF (patient 4) who ha[passage identical to curator text removed] the JARID2 gene. The duplic[passage identical to curator text removed]Glu956GlyfsTer72). He had moderate intellectual disability, autism spectrum disorder, behavioral abnormalities, a high anterior hairline, short philtrum, full lips, and a small posterior fossa cyst or mega cisterna magna. He had previously been described in the literature. His blood DNA showed the JARID2-associated DNA methylation episignature.
 
 **.0002 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, 2731+1G-C [NM_004973.4:c.2731+1G>C]

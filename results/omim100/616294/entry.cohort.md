@@ -18,11 +18,11 @@ Cole-Carpenter syndrome-2 is an autosomal recessive syndromic form of osteogenes
 
 ### Clinical Features
 
-Garbes et al. (2015) reported 3 affected individuals from 2 families with a similar skeletal phenotype. One was a 7-year-old boy and the other 2 were fetuses from 1 family, initially suspected to have a severe type of osteogenesis imperfecta. All 3 had severely disturbed ossification of the skull and multiple fractures that began before birth. The boy had short stature and craniofacial malformations including macrocephaly, midface hypoplasia, micrognathia, frontal bossing, and down-slanting palpebral fissures. Garbes et al. (2015) noted that cranio-lenticulo-sutural dysplasia (CLSD) has a largely overlapping craniofacial phenotype but lacks generalized bone fragility, and that cataracts were present in the original CLSD family. ⚠︎
+Garbes et al. (2015) reported 3 affected individuals from 2 families with a similar skeletal phenotype. One was a 7-year-old boy and the other 2 were fetuses from 1 family, initially suspected to have a severe type of osteogenesis imperfecta. All 3 [passage identical to curator text removed] that began before birth. The boy had short stature and craniofacial malformations including macrocephaly, midface hypoplasia, micrognathia, frontal bossing, and down-slanting palpebral fissures. Garbes et al. (2015) noted that cranio-lenticulo-sutural dysplasia (CLSD) has a largely overlapping craniofacial phenotype but lacks generalized bone fragility, and that cataracts were present in the original CLSD family. ⚠︎
 
 Zhang et al. (2017) reported 2 Chinese families with autosomal recessive osteogenesis imperfecta. The proband in family 1 was a 23-year-old man with recurrent fractures and dentinogenesis imperfecta. His anterior fontanel had not closed, and he showed facial dysmorphism. Three-dimensional computed tomography of the cranium showed skull deformities with a broad ossification defect in the frontoapical area, a widened sagittal suture, and Wormian bones. The proband in family 2 was a 7-year-old boy who also had recurrent fractures, dentinogenesis imperfecta and an unclosed anterior fontanel, but no obvious facial dysmorphism.
 
-Takeyari et al. (2018) described a 15-year-old Japanese boy with Cole-Carpenter syndrome type 2. He had short-trunk short stature and craniofacial abnormalities including ocular proptosis, marked frontal bossing, midface hypoplasia, and micrognathia. He also had low bone mineral density and basilar impression.
+Takeyari et al. (2018) described a 15-year-old Japanese boy with Cole-Carpenter syndrome type 2. He had short-trunk short stature and craniofacial abnormalities including ocular proptosis, [passage identical to curator text removed]. He also had low bone mineral density and basilar impression.
 
 ### Inheritance
 
@@ -82,12 +82,12 @@ Garbes et al. (2015) used electron and immunofluorescence microscopy to examine 
 **.0001 COLE-CARPENTER SYNDROME 2**  
 SEC24D, SER1015PHE [c.3044C>T; p.S1015F]
 
-Garbes et al. (2015) used whole-exome sequencing to identify a c.3044C-T transition in the SEC24D gene, resulting in a ser1015-to-phe (S1015F) substitution in a cargo-binding pocket. They found it in 3 individuals from 2 families with a syndromic form of osteogenesis imperfecta: a 7-year-old boy and 2 fetuses. Each was compound heterozygous for S1015F and a second mutant SEC24D allele. The S1015F mutation lay on a 14-Mb founder haplotype shared by all 3 individuals. Skin fibroblasts from the affected boy showed inefficient export of procollagen from the endoplasmic reticulum and dilated ER tubules.
+Garbes et al. (2015) used whole-exome sequencing to identify a c.3044C-T transition in [passage identical to curator text removed] in a cargo-binding pocket. They found it in 3 individuals from 2 families with a syndromic form of osteogenesis imperfecta: a 7-year-old boy and 2 fetuses. Each was compound heterozygous for S1015F and a second mutant SEC24D allele. The S1015F mutation lay on a 14-Mb founder haplotype shared by all 3 individuals. Skin fibroblasts from the affected boy showed inefficient export of procollagen from the endoplasmic reticulum and dilated ER tubules.
 
 **.0002 COLE-CARPENTER SYNDROME 2**  
 SEC24D, CYS908TYR [c.2723G>A; p.C908Y]
 
-Zhang et al. (2017) studied a 23-year-old Chinese man (family 1) with osteogenesis imperfecta. He had recurrent fractures, dentinogenesis imperfecta, an unclosed anterior fontanel, facial dysmorphism, and skull ossification defects. In this patient they identified compound heterozygous missense mutations in the SEC24D gene: a c.2723G-A transition, resulting in a cys908-to-tyr (C908Y) substitution, and a c.2842T-C transition, resulting in a ser948-to-pro (S948P) substitution.
+Zhang et al. (2017) studied a 23-year-old Chinese man (family 1) with osteogenesis imperfecta. He had recurrent fractures, dentinogenesis imperfecta, an unclosed anterior fontanel, facial dysmorphism, and skull ossification defects. In this patient they [passage identical to curator text removed]C24D gene: a c.2723G-A transition[passage identical to curator text removed]) substitution.
 
 **.0003 COLE-CARPENTER SYNDROME 2**  
 SEC24D, SER948PRO [c.2842T>C; p.S948P]
@@ -97,7 +97,7 @@ In a 23-year-old Chinese man with osteogenesis imperfecta, Zhang et al. (2017) i
 **.0004 COLE-CARPENTER SYNDROME 2**  
 SEC24D, ARG313HIS [c.938G>A; p.R313H]
 
-Zhang et al. (2017) studied a 7-year-old Chinese boy (family 2) with osteogenesis imperfecta. He had recurrent fractures, dentinogenesis imperfecta, and an unclosed anterior fontanel. In this patient they identified compound heterozygous missense mutations in the SEC24D gene: a c.938G-A transition, resulting in an arg313-to-his (R313H) substitution, and a c.875C-T transition, resulting in a pro292-to-leu (P292L) substitution.
+Zhang et al. (2017) studied a 7-year-old Chinese boy (family 2) with osteogenesis imperfecta. He had recurrent fractures, dentinogenesis imperfecta, and an unclosed anterior fontanel. In this patient they [passage identical to curator text removed]C24D gene: a c.938G-A transition[passage identical to curator text removed]) substitution.
 
 Takeyari et al. (2018) used whole-exome sequencing in a 15-year-old Japanese boy with Cole-Carpenter syndrome type 2. They identified compound heterozygosity for the R313H mutation and a nonsense mutation (R484X) in the SEC24D gene.
 

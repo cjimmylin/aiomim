@@ -22,7 +22,7 @@ Developmental and epileptic encephalopathy-45 (DEE45) is a severe neurologic dis
 
 ### Clinical Features
 
-The Epi4K Consortium and Epilepsy Phenome/Genome Project (2013) carried out exome sequencing of patients with infantile spasms or Lennox-Gastaut syndrome and their unaffected parents. One of these patients had seizures that began in infancy, along with developmental delay. ✗
+[passage identical to curator text removed]Genome Project (2013) carried out exome sequencing of patients with infantile spasms or Lennox-Gastaut syndrome and their unaffected parents. One of these patients had seizures that began in infancy, along with developmental delay. ✗
 
 ### Inheritance
 
@@ -30,7 +30,7 @@ The heterozygous GABRB1 mutation in the reported patient arose de novo (Epi4K Co
 
 ### Molecular Genetics
 
-In a patient with epileptic encephalopathy, the Epi4K Consortium and Epilepsy Phenome/Genome Project (2013) found a de novo heterozygous missense mutation in the GABRB1 gene (phe246-to-ser; F246S) using trio exome sequencing. ⚠︎
+In a patient with epileptic encephalopathy[passage identical to curator text removed]Genome Project (2013) found a de novo heterozygous missense mutation in the GABRB1 gene (phe246-to-ser; F246S) using trio exome sequencing. ⚠︎
 
 Janve et al. (2016) studied the function of de novo GABRB mutations associated with epileptic encephalopathy, including the GABRB1 mutation, by expressing them in heterologous cells. The mutations altered GABA-A receptor function.
 
@@ -50,7 +50,7 @@ Janve et al. (2016) studied the function of de novo GABRB mutations associated w
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, PHE246SER [p.Phe246Ser]
 
-In a patient with epileptic encephalopathy, the Epi4K Consortium and Epilepsy Phenome/Genome Project (2013) found a de novo heterozygous phe246-to-ser (F246S) mutation in the GABRB1 gene using trio exome sequencing. Janve et al. (2016) studied the mutation in vitro and found that it impaired GABA-A receptor function. ⚠︎
+In a patient with epileptic encephalopathy[passage identical to curator text removed]Genome Project (2013) found a de novo heterozygous phe246-to-ser (F246S) mutation in the GABRB1 gene using trio exome sequencing. Janve et al. (2016) studied the mutation in vitro and found that it impaired GABA-A receptor function. ⚠︎
 
 ### REFERENCES
 

@@ -152,14 +152,14 @@ In 2 sibs with DEE89 born to first-cousin Turkish parents (family C), Chatron et
 **.0004 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ARG531TER [c.1591C>T; g.171715383C>T; p.R531*; p.Arg531Ter]
 
-Chatron et al. (2020) identified a homozygous c.1591C-T transition in the GAD1 gene, resulting in an arg531-to-ter (R531X) substitution, in patients with DEE89 from 2 consanguineous families: an Iranian family (family D) and a Turkish family (family E). Because the families came from relatively nearby regions, the authors suggested that a common haplotype was possible. The phenotypes of the 2 families differed: pes equinovarus, joint contractures, and cleft palate were absent in family D.
+Chatron et al. (2020) [passage identical to curator text removed] in [passage identical to curator text removed], in patients with DEE89 from 2 consanguineous families: an Iranian family (family D) and a Turkish family (family E). Because the families came from relatively nearby regions, the authors suggested that a common haplotype was possible. The phenotypes of the 2 families differed: pes equinovarus, joint contractures, and cleft palate were absent in family D.
 
-In an African American boy with DEE89 (family C), Neuray et al. (2020) identified compound heterozygous mutations in the GAD1 gene: the R531X mutation and a 1-bp deletion (c.670delC). The R531X variant had been reported only in the heterozygous state in gnomAD and had a CADD score of 43. The boy's mother carried c.670delC; his father was not available for testing.
+In an African American boy with DEE89 (family C), Neuray et al. (2020) [passage identical to curator text removed] the R531X mutation and a 1-bp deletion (c.670delC). The R531X variant had been reported only in the heterozygous state in gnomAD and had a CADD score of 43. The boy's mother carried c.670delC; his father was not available for testing.
 
 **.0005 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, GLU509LYS [c.1525G>A; p.E509K; p.Glu509Lys]
 
-In a Brazilian girl with DEE89 born to first-cousin parents (family F), Chatron et al. (2020) identified a homozygous c.1525G-A transition in the GAD1 gene, resulting in a glu509-to-lys (E509K) substitution. The mutation was absent from gnomAD. It affects an evolutionarily highly conserved residue in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that it disrupts salt bridges with arg316, lys318, and lys389. Modeling further predicted that the larger, positively charged lysine would no longer fit into the domain core.
+In a Brazilian girl with DEE89 born to first-cousin parents (family F), Chatron et al. (2020) [passage identical to curator text removed]. The mutation was absent from gnomAD. It affects an evolutionarily highly conserved residue in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that it disrupts salt bridges with arg316, lys318, and lys389. Modeling further predicted that the larger, positively charged lysine would no longer fit into the domain core.
 
 **.0006 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ASN564SER [c.1691A>G; g.171716298A>G; p.N564S; p.Asn564Ser]
@@ -179,7 +179,7 @@ In a Sudanese boy with DEE89 born to second-cousin parents, Neuray et al. (2020)
 **.0009 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, TYR29TER [c.87C>G; g.171678601C>G; p.Y29*; p.Tyr29Ter]
 
-In an Egyptian patient with DEE89 and cleft palate whose parents were first cousins, Neuray et al. (2020) identified a homozygous c.87C-G transversion in the GAD1 gene, resulting in a tyr29-to-ter (Y29X) substitution. The variant was absent from all population databases queried and had a CADD score of 35. It was predicted to cause nonsense-mediated mRNA decay and complete loss of function.
+In an Egyptian patient with DEE89 and cleft palate whose parents were first cousins, Neuray et al. (2020) identified a homozygous c.87C-G transversion [passage identical to curator text removed] variant was absent from all population databases queried and had a CADD score of 35. It was predicted to cause nonsense-mediated mRNA decay and complete loss of function.
 
 **.0010 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 568C [c.568delc; g.171693323delc; p.Q190Sfs; p.Q190fs; c.568delC; p.Gln190SerfsTer11]
@@ -189,7 +189,7 @@ In a Turkish patient with DEE89 whose parents were first cousins, Neuray et al. 
 **.0011 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 670C [c.670delc; g.171700586delc; p.L224Sfs; p.L224fs; c.670delC; p.Leu224SerfsTer5]
 
-In an African American boy with DEE89, Neuray et al. (2020) identified compound heterozygous mutations in the GAD1 gene: a 1-bp deletion (c.670delC), resulting in a frameshift (Leu224SerfsTer5), and the R531X mutation. The c.670delC variant was predicted to be disease-causing by MutationTaster and affects a highly conserved residue (GERP score 6.17). It was inherited from the mother; the father was not available for testing.
+In an African American boy [passage identical to curator text removed] Neuray et al. (2020) [passage identical to curator text removed] a 1-bp deletion (c.670delC), resulting in a frameshift (Leu224SerfsTer5), and the R531X mutation. The c.670delC variant was predicted to be disease-causing by MutationTaster and affects a highly conserved residue (GERP score 6.17). It was inherited from the mother; the father was not available for testing.
 
 ### REFERENCES
 

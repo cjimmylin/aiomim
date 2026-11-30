@@ -14,15 +14,15 @@ NEUROPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is caused by homozygous or compound heterozygous mutation in the COQ7 gene (601683) on chromosome 16p12. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous or compound heterozygous mutation in the COQ7 gene (601683) on chromosome 16p12. ⚠︎
 
 ### Description
 
-Autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is a neurologic disorder. Affected individuals have slowly progressive distal muscle weakness and atrophy, mainly in the lower limbs, because of a length-dependent loss of motor nerve function. Sensory involvement is absent or minimal. Some patients also have upper motor neuron signs. Unlike the more severe multisystem primary coenzyme Q10 deficiency caused by other COQ7 mutations, the disorder is mostly limited to the peripheral motor system.
+[passage identical to curator text removed] neurologic disorder. Affected individuals have slowly progressive distal muscle weakness and atrophy, mainly in the lower limbs, because of a length-dependent loss of motor nerve function. Sensory involvement is absent or minimal. Some patients also have upper motor neuron signs. Unlike the more severe multisystem primary coenzyme Q10 deficiency caused by other COQ7 mutations, the disorder is mostly limited to the peripheral motor system.
 
 ### Clinical Features
 
-Rebelo et al. (2023) reported patients from several unrelated families with distal hereditary motor neuropathy. Distal weakness and wasting began in childhood or adolescence and mainly affected the lower limbs. Some patients also had upper motor neuron signs. Electrophysiologic studies showed a motor axonal neuropathy with little or no sensory involvement. ✗
+Rebelo et al. (2023) reported patients from several unrelated families with distal hereditary motor neuropathy. Distal weakness and wasting began in childhood or adolescence and mainly affected the lower limbs. Some patients also had upper motor neuron signs[passage identical to curator text removed] little or no sensory involvement. ✗
 
 ### Inheritance
 

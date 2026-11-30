@@ -26,7 +26,7 @@ Epi4K Consortium et al. (2013) studied 264 probands with infantile spasms (IS) o
 
 Lien et al. (2016) reported a second patient with epileptic encephalopathy and a de novo GABRB1 mutation.
 
-Burgess et al. (2019) studied a cohort of patients with epilepsy of infancy with migrating focal seizures (EIMFS). It included 1 patient (patient 63) with a de novo GABRB1 variant. In this patient, focal seizures began at 4 months of age. At the time of study, at 2 years of age, the patient had profound to severe developmental impairment and hypotonia and had become seizure-free.
+Burgess et al. (2019) studied a cohort of patient[passage identical to curator text removed]. It included 1 patient (patient 63) with a de novo GABRB1 variant. In this patient, focal seizures began at 4 months of age. At the time of study, at 2 years of age, the patient had profound to severe developmental impairment and hypotonia and had become seizure-free.
 
 ### Inheritance
 
@@ -66,7 +66,7 @@ In a patient with EIMFS (patient 63), Burgess et al. (2019) used whole-exome seq
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, PHE246SER [F246S]
 
-Epi4K Consortium et al. (2013) found a de novo heterozygous GABRB1 mutation in a patient with developmental and epileptic encephalopathy-45 (DEE45) who had infantile spasms. The mutation was identified by trio exome sequencing and confirmed by Sanger sequencing. Janve et al. (2016) identified the mutation as a phe246-to-ser (F246S) substitution at an invariant residue in transmembrane domain 1. In HEK293T cells, the mutant subunit caused a minor (25%) reduction in peak GABA-evoked current when expressed alone and no reduction when coexpressed with wildtype. It slowed current deactivation, increased single-channel mean open time (about 3.75-fold) and burst duration (about 3.2-fold), and increased spontaneous channel open probability 4-fold. ⚠︎
+Epi4K Consortium et al. (2013) found a de novo heterozygous GABRB1 mutation [passage identical to curator text removed]45 (DEE45) who had infantile spasms. The mutation was identified by trio exome sequencing and confirmed by Sanger sequencing. Janve et al. (2016) identified the mutation as a phe246-to-ser (F246S) substitution at an invariant residue in transmembrane domain 1. In HEK293T cells, the mutant subunit caused a minor (25%) reduction in peak GABA-evoked current when expressed alone and no reduction when coexpressed with wildtype. It slowed current deactivation, increased single-channel mean open time (about 3.75-fold) and burst duration (about 3.2-fold), and increased spontaneous channel open probability 4-fold. ⚠︎
 
 **.0002 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, ILE247THR [p.I247T; Chr4:47405633T>C]

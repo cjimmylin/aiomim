@@ -30,7 +30,7 @@ Nixon et al. (2019) described 2 patients from 1 family with recessive Stickler s
 
 Markova et al. (2021) reported a boy from a nonconsanguineous Russian family. The pregnancy was complicated by oligohydramnios and fetal growth retardation. At 1 month, he had hip dysplasia on ultrasound and bilateral absence of ossification centers. Congenital high bilateral myopia was found at 3 months. Bilateral sensorineural hearing loss of grade 3 to 4 was diagnosed at 11 months, and auditory thresholds were 75 dB on the right and 70 dB on the left. Speech development was delayed. Ophthalmic examination showed peripheral pigment rearrangement, small whitish dystrophic foci at the periphery, multiple vitreous floaters, and a preretinal membrane in the right eye. The electroretinogram was normal. Radiographs at 1 and 3 years showed spina bifida occulta of the sacral vertebrae, mild platyspondyly, kyphosis with the apex at T11, flattened and irregular femoral heads with broadened, shortened necks, coxa valga, and flattened distal femoral epiphyses, which were consistent with mild spondyloepiphyseal dysplasia. At 2 years and 5 months, height was 88 cm (25th to 50th percentile). He had genu valgum, a waddling gait, rapid fatigability, and pain in the lower limb joints from 3 years of age. He also had a slightly flattened nasal bridge, small nose, mild midface hypoplasia, high palate, lumbar lordosis, limited hip abduction, long fingers, and planovalgus foot deformity. The authors considered that this case widened the phenotype to include early-onset arthropathy and vitreoretinal degeneration. ⚠︎
 
-Rad et al. (2022) reported 5 affected individuals from 3 unrelated consanguineous Iranian families. In each family the parents were first cousins. The proband of family 1 was a 28-year-old woman. She had high myopia and vitreoretinal degeneration with empty vitreous, multiple lattice degenerations, and retinal pigmentary changes. Optical coherence tomography showed retinal detachment. She also had severe progressive sensorineural hearing loss and knee pain, but skeletal examination and x-rays were normal. In family 2, 2 sibs aged 65 and 57 years had high myopia and advanced vitreoretinal degeneration with recurrent rhegmatogenous retinal detachments that required multiple surgeries. Both were left with severely reduced vision or blindness. They also had cataract, profound progressive sensorineural hearing loss, and herniated cervical discs. In family 3, a boy aged 11.8 years and his sister aged 3.1 years had myopia, congenital moderate to severe progressive sensorineural hearing loss, and spondyloepiphyseal dysplasia. They also had pes planus, a depressed nasal bridge, and anteverted nares. Midface hypoplasia and downslanting palpebral fissures were more pronounced in the girl. The boy had knee pain, genu valgum, bowed tibiae, short metacarpals, and flattened femoral heads. None of the patients had short stature, cleft palate, or intellectual disability. Rad et al. (2022) concluded that high myopia and moderate to severe hearing loss were consistent features, whereas skeletal findings were more variable. The older patients in family 2 had fewer skeletal findings than the young patients in family 3. ⚠︎
+Rad et al. (2022) reported 5 affected individuals from 3 unrelated consanguineous Iranian families. In each family the parents were first cousins. The proband of family 1 was a 28-year-old woman. She had high myopia and vitreoretinal degeneration with empty vitreous, multiple lattice degenerations, and retinal pigmentary changes. Optical coherence tomography showed retinal detachment. She also had severe progressive sensorineural hearing loss and knee pain, but skeletal examination and x-rays were normal. In family 2, 2 sibs aged 65 and 57 years had high myopia and advanced vitreoretinal degeneration with recurrent rhegmatogenous retinal detachments that required multiple surgeries. Both were left with severely reduced vision or blindness. They also had cataract, profound progressive sensorineural hearing loss, and herniated cervical discs. In family 3, a boy aged 11.8 years and his sister aged 3.1 years had myopia, congenital moderate to severe progressive [passage identical to curator text removed]. They also had pes planus, a depressed nasal bridge, and anteverted nares. Midface hypoplasia and downslanting palpebral fissures were more pronounced in the girl. The boy had knee pain, genu valgum, bowed tibiae, short metacarpals, and flattened femoral heads. None of the patients had short stature, cleft palate, or intellectual disability. Rad et al. (2022) concluded that high myopia and moderate to severe hearing loss were consistent features, whereas skeletal findings were more variable. The older patients in family 2 had fewer skeletal findings than the young patients in family 3. ⚠︎
 
 ### Inheritance
 
@@ -44,7 +44,7 @@ Markova et al. (2021) stated that the COL9A3 gene maps to chromosome 20q13.3.
 
 In a family with autosomal recessive Stickler syndrome, Faletra et al. (2014) identified a loss-of-function mutation in the COL9A3 gene, c.1176_1198del (Gln393CysfsTer25). Hanson-Kahn et al. (2018) and Rad et al. (2022) stated that the affected sibs were homozygous for this mutation.
 
-Hanson-Kahn et al. (2018) used exome sequencing to study a boy with autosomal recessive Stickler syndrome born to consanguineous Indian parents. They found that he was homozygous for a 1-bp duplication (c.650dupC) in exon 13 of the COL9A3 gene, which was predicted to cause a frameshift and premature termination. Sanger sequencing confirmed the mutation and showed that both parents and an unaffected sib were heterozygous. The mutation was not found in public SNP databases. Earlier targeted testing of COL2A1, COL11A1, COL11A2, and specific exons of COL9A1, COL9A2, and COL9A3 had been negative.
+Hanson-Kahn et al. (2018) used exome sequencing to study a boy with autosomal recessive Stickler syndrome born to consanguineous Indian parents. They found that he was homozygous for a 1-bp duplication (c.650dupC) in exon 13 of the COL9A3 gene, which [passage identical to curator text removed]. Sanger sequencing confirmed the mutation and showed that both parents and an unaffected sib were heterozygous. The mutation was not found in public SNP databases. Earlier targeted testing of COL2A1, COL11A1, COL11A2, and specific exons of COL9A1, COL9A2, and COL9A3 had been negative.
 
 Nixon et al. (2019) identified COL9A3 variants in 1 family with recessive Stickler syndrome, which had 2 affected members. Rad et al. (2022) listed the variant as a homozygous nonsense mutation, c.1411C-T (Arg471Ter).
 
@@ -114,27 +114,27 @@ Faletra et al. (2014) identified a loss-of-function mutation in the COL9A3 gene,
 **.0002 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DUP, 650C [c.650dupC]
 
-Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous 1-bp duplication (c.650dupC, NM_001853.3) in exon 13 of the COL9A3 gene in a boy with autosomal recessive Stickler syndrome whose parents were consanguineous and from India. The frameshift was predicted to cause premature termination and absence of the gene product. Both parents and an unaffected sib were heterozygous, and the variant was not found in public SNP databases. Rad et al. (2022) gave the protein change as Gly217TrpfsTer50 in one table and Pro218AlafsTer49 in another.
+Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous [passage identical to curator text removed] in a boy with autosomal recessive Stickler syndrome whose parents were consanguineous and from India. The frameshift was predicted to cause premature termination and absence of the gene product. Both parents and an unaffected sib were heterozygous, and the variant was not found in public SNP databases. Rad et al. (2022) gave the protein change as Gly217TrpfsTer50 in one table and Pro218AlafsTer49 in another.
 
 **.0003 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG471TER [c.1411C>T; p.Arg471Ter]
 
-Rad et al. (2022) listed a homozygous c.1411C-T transition in exon 28 of the COL9A3 gene, resulting in an arg471-to-ter (R471X) substitution, as the mutation in 2 sibs with recessive Stickler syndrome reported by Nixon et al. (2019). ⚠︎
+Rad et al. (2022) listed a homozygous c.1411C-T transition in exon 28 of [passage identical to curator text removed], as the mutation in 2 sibs with recessive Stickler syndrome reported by Nixon et al. (2019). ⚠︎
 
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [c.268C>T; p.Arg90Ter]
 
-Markova et al. (2021) studied a Russian boy from a nonconsanguineous family who had autosomal recessive Stickler syndrome. He was compound heterozygous for 2 mutations in the COL9A3 gene: a c.268C-T transition in exon 5, resulting in an arg90-to-ter (R90X) substitution, and a c.1729C-T transition in exon 30, resulting in an arg577-to-ter (R577X) substitution. The mutations were found by targeted next-generation sequencing and confirmed by Sanger sequencing. Segregation analysis in the family showed that they were in trans. ⚠︎
+Markova et al. (2021) studied a Russian boy from a nonconsanguineous family who had autosomal recessive Stickler syndrome. He was compound heterozygous for 2 mutations in the COL9A3 gene: a c.268C-T transition [passage identical to curator text removed]) substitution. The mutations were [passage identical to curator text removed] Segregation analysis in the family showed that they were in trans. ⚠︎
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [c.1729C>T; p.Arg577Ter]
 
-For discussion of the c.1729C-T transition in the COL9A3 gene, resulting in an arg577-to-ter (R577X) substitution, which was found in compound heterozygous state in a patient with Stickler syndrome type VI by Markova et al. (2021), see COL9A3, ARG90TER.
+For discussion of the c.1729C-T transition in [passage identical to curator text removed] which [passage identical to curator text removed]tickler syndrome type VI by Markova et al. (2021), see COL9A3, ARG90TER.
 
 **.0006 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 10-BP DEL, NT107 [c.107_116del; p.Pro36ArgfsTer49]
 
-Rad et al. (2022) used exome sequencing to identify a homozygous 10-bp deletion (c.107_116del, NM_001853.3) in exon 2 of the COL9A3 gene in a 28-year-old woman with Stickler syndrome type VI. Her parents were Iranian first cousins. The deletion caused a frameshift (Pro36ArgfsTer49). The allele frequency in gnomAD was 0.00001390, with 2 carriers, and the variant was not reported in the Iranome, GME, or 1000 Genomes databases.
+Rad et al. (2022) used exome sequencing to identify a homozygous [passage identical to curator text removed] in a 28-year-old woman with Stickler syndrome type VI. Her parents were Iranian first cousins. The deletion caused a frameshift (Pro36ArgfsTer49). The allele frequency in gnomAD was 0.00001390, with 2 carriers, and the variant was not reported in the Iranome, GME, or 1000 Genomes databases.
 
 **.0007 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DEL, 355C [c.355delC; p.Leu119SerfsTer9]
@@ -144,7 +144,7 @@ Rad et al. (2022) used exome sequencing to identify a homozygous 1-bp deletion (
 **.0008 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG402TER [c.1204C>T; p.Arg402Ter]
 
-Rad et al. (2022) used exome sequencing to identify a homozygous c.1204C-T transition in exon 23 of the COL9A3 gene, resulting in an arg402-to-ter (R402X) substitution, in the proband of a consanguineous Iranian family with Stickler syndrome type VI. The family had 2 affected sibs, aged 65 and 57 years. The variant was not reported in public databases.
+Rad et al. (2022) used exome sequencing to identify a homozygous c.1204C-T transition [passage identical to curator text removed], in the proband of a consanguineous Iranian family with Stickler syndrome type VI. The family had 2 affected sibs, aged 65 and 57 years. The variant was not reported in public databases.
 
 ### REFERENCES
 

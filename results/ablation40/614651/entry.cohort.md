@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that primary coenz
 
 ### Description
 
-Primary coenzyme Q10 deficiency-2 (COQ10D2) is an autosomal recessive disorder caused by a defect in coenzyme Q10 (CoQ10) biosynthesis. It reduces quinone-dependent oxidative phosphorylation (OXPHOS) activities. Reported clinical features include sensorineural hearing loss, optic atrophy, intellectual disability, muscle weakness, and cardiac valve involvement. One reported patient had a severe infantile-onset progressive multisystem disorder that was fatal in early childhood. ⚠︎
+Primary coenzyme [passage identical to curator text removed]aused by a defect in coenzyme Q10 (CoQ10) biosynthesis. It reduces quinone-dependent oxidative phosphorylation (OXPHOS) activities. Reported clinical features include sensorineural hearing loss, optic atrophy, intellectual disability, muscle weakness, and cardiac valve involvement. One reported patient had a severe infantile-onset progressive multisystem disorder that was fatal in early childhood. ⚠︎
 
 ### Clinical Features
 
@@ -46,7 +46,7 @@ Mollet et al. (2007) studied family 1 (see Mapping). Sequencing of the PDSS1 gen
 
 Vasta et al. (2012) performed targeted next-generation sequencing of the exons of 908 known and candidate nuclear genes in 26 patients with known or suspected mitochondrial disorders. Among the variants they identified in known pathogenic genes were variants in PDSS1.
 
-In 2 sisters from a consanguineous Egyptian family with COQ10D2, Nardecchia et al. (2021) used whole-exome sequencing to identify a homozygous c.735G-T transversion in the PDSS1 gene, resulting in a gln245-to-his (Q245H) substitution. The variant affected a highly conserved residue (98.5% conservation across 184 eukaryotic sequences). It was absent from gnomAD and lay within a 12-Mb region of homozygosity. Both parents were heterozygous for the mutation. Of the unaffected sibs, a sister was homozygous wildtype and a brother was heterozygous. ⚠︎
+In 2 sisters from a consanguineous Egyptian family with COQ10D2, Nardecchia et al. (2021) used whole-exome sequencing to identify a homozygous c.735G-T transversion [passage identical to curator text removed]. The variant affected a highly conserved residue (98.5% conservation across 184 eukaryotic sequences). It was absent from gnomAD and lay within a 12-Mb region of homozygosity. Both parents were heterozygous for the mutation. Of the unaffected sibs, a sister was homozygous wildtype and a brother was heterozygous. ⚠︎
 
 In a boy with severe infantile-onset COQ10D2, Bellusci et al. (2021) identified biallelic mutations in the PDSS1 gene: a c.716T-G transversion resulting in a val239-to-gly (V239G) substitution, and a c.1183C-T transition resulting in an arg395-to-ter (R395X) substitution.
 
@@ -134,7 +134,7 @@ In family 1 with CoQ10 deficiency, Mollet et al. (2007) identified a homozygous 
 **.0002 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, GLN245HIS [c.735G>T; p.Q245H]
 
-In 2 sisters born to consanguineous Egyptian parents, who had sensorineural hearing loss, optic atrophy, and mild intellectual disability, Nardecchia et al. (2021) used whole-exome sequencing to identify a homozygous c.735G-T transversion in the PDSS1 gene, resulting in a gln245-to-his (Q245H) substitution at a highly conserved residue. The variant was absent from gnomAD and lay within a 12-Mb region of homozygosity. Both parents were heterozygous. An unaffected sister was homozygous wildtype, and an unaffected brother was heterozygous. ⚠︎
+In 2 sisters born to consanguineous Egyptian parents, who had sensorineural hearing loss, optic atrophy, and mild intellectual disability, Nardecchia et al. (2021) used whole-exome sequencing to identify a homozygous c.735G-T transversion [passage identical to curator text removed] absent from gnomAD and lay within a 12-Mb region of homozygosity. Both parents were heterozygous. An unaffected sister was homozygous wildtype, and an unaffected brother was heterozygous. ⚠︎
 
 **.0003 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, VAL239GLY [c.716T>G; p.V239G]
@@ -144,7 +144,7 @@ In a boy with severe infantile-onset COQ10D2 who died at 3 years of age, Bellusc
 **.0004 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, ARG395TER [c.1183C>T; p.R395*]
 
-For discussion of the c.1183C-T transition (NM_014317.3) in the PDSS1 gene, resulting in an arg395-to-ter (R395X) substitution, which Bellusci et al. (2021) found in a patient with COQ10D2, see PDSS1, VAL239GLY. The patient carried this mutation together with V239G as biallelic mutations.
+For discussion of the c.1183C-T transition ([passage identical to curator text removed] which Bellusci et al. (2021) found in a patient with COQ10D2, see PDSS1, VAL239GLY. The patient carried this mutation together with V239G as biallelic mutations.
 
 ### REFERENCES
 

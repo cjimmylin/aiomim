@@ -115,7 +115,7 @@ Muller et al. (2014) found that the C-terminal Q268X mutant, unlike the N-termin
 **.0004 HEMOPHAGOCYTIC LYMPHOHISTIOCYTOSIS, FAMILIAL, 4**  
 STX11, LEU58PRO [c.173T>C; p.L58P]
 
-In 3 patients with FHL4 from 3 unrelated consanguineous Pakistani families, Muller et al. (2014) identified a homozygous c.173T-C transition in the STX11 gene, resulting in a leu58-to-pro (L58P) substitution in an alpha-helix of the N-terminal Habc domain. The parents were heterozygous for the mutation. Patient NK cells had defective cytotoxicity and degranulation, and syntaxin-11 expression was greatly reduced in patient PBMCs and LAK cells. In transfected HEK293T cells, the mutant protein was expressed at levels similar to wildtype but did not bind Munc18-2. ⚠︎
+In 3 patients with FHL4 from 3 unrelated consanguineous Pakistani familie[passage identical to curator text removed] Muller et al. (2014) [passage identical to curator text removed] an alpha-helix of the N-terminal Habc domain. The parents were heterozygous for the mutation. Patient NK cells had defective cytotoxicity and degranulation, and syntaxin-11 expression was greatly reduced in patient PBMCs and LAK cells. In transfected HEK293T cells, the mutant protein was expressed at levels similar to wildtype but did not bind Munc18-2. ⚠︎
 
 ### REFERENCES
 

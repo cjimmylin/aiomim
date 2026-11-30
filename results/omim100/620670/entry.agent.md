@@ -82,12 +82,12 @@ Reimold et al. (2001) found that the transcription factor XBP1 is required for t
 **.0001 IMMUNODEFICIENCY, COMMON VARIABLE, 15**  
 SEC61A1, VAL85ASP [c.254T>A; p.V85D; p.Val85Asp]
 
-In affected members of a family (family I) with CVID15, Schubert et al. (2018) identified a heterozygous c.254T-A transversion in the SEC61A1 gene, resulting in a val85-to-asp (V85D) substitution at a highly conserved residue in the pore ring of the Sec61 channel. The mutation was found by linkage analysis and whole-exome sequencing and segregated perfectly with the disease by Sanger sequencing. In HeLa cells, the mutant impaired cotranslational protein translocation and disturbed cellular calcium homeostasis, and in multiple myeloma cell lines it triggered the terminal unfolded protein response.
+In affected members of a family (family I) with CVID15, Schubert et al. (2018) [passage identical to curator text removed] in the pore ring of the Sec61 channel. The mutation was found by linkage analysis and whole-exome sequencing and segregated perfectly with the disease by Sanger sequencing. In HeLa cells, the mutant impaired cotranslational protein translocation and disturbed cellular calcium homeostasis, and in multiple myeloma cell lines it triggered the terminal unfolded protein response.
 
 **.0002 IMMUNODEFICIENCY, COMMON VARIABLE, 15**  
 SEC61A1, GLU381TER [c.1325G>T; p.E381*]
 
-In an 8-year-old boy (family II) with hypogammaglobulinemia since birth (CVID15), Schubert et al. (2018) identified a heterozygous c.1325G-T transversion in the SEC61A1 gene, resulting in a glu381-to-ter (E381X) substitution. The mutation was found by targeted next-generation sequencing and was also present in his grandmother, who had recurrent otitis media in childhood but normal immunoglobulin levels at age 66 years, and in his mother. SEC61A1 protein was reduced in naive B cells of carriers and no truncated protein was detected, consistent with haploinsufficiency.
+In an 8-year-old boy (family II) with hypogammaglobulinemia since birth (CVID15), Schubert et al. (2018) [passage identical to curator text removed] was found by targeted next-generation sequencing and was also present in his grandmother, who had recurrent otitis media in childhood but normal immunoglobulin levels at age 66 years, and in his mother. SEC61A1 protein was reduced in naive B cells of carriers and no truncated protein was detected, consistent with haploinsufficiency.
 
 ### REFERENCES
 

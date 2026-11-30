@@ -32,7 +32,7 @@ The finding of homozygous DST mutations in affected individuals from consanguine
 
 Groves et al. (2010) studied a patient with EBS from a consanguineous family and found a homozygous nonsense mutation in the DST gene. The mutation lay in the exons that encode the coiled-coil domain of the epithelial isoform, BPAG1-e, and the parents were heterozygous carriers. The mutation caused complete loss of BPAG1-e protein in the skin. ✗
 
-Liu et al. (2012) identified a homozygous loss-of-function mutation in the DST gene in a patient with autosomal recessive EBS. The mutation resulted in absent BPAG1-e expression in skin. ⚠︎
+Liu et al. (2012) [passage identical to curator text removed] DST gene in a patient with autosomal recessive EBS. The mutation resulted in absent BPAG1-e expression in skin. ⚠︎
 
 ### Pathogenesis
 
@@ -59,7 +59,7 @@ Guo et al. (1995) found that mice with targeted disruption of the Bpag1 gene dev
 **.0001 EPIDERMOLYSIS BULLOSA SIMPLEX 3, LOCALIZED OR GENERALIZED INTERMEDIATE, WITH BP230 DEFICIENCY**  
 DST, GLN1124TER [c.3370C>T; p.Gln1124Ter]
 
-Groves et al. (2010) studied a patient with autosomal recessive EBS from a consanguineous family and identified a homozygous C-to-T transition in the DST gene. The change was reported as c.3370C-T and was predicted to cause a gln1124-to-ter (Q1124X) substitution in the coiled-coil domain of BPAG1-e. The parents were heterozygous for the mutation, and BPAG1-e protein was absent from the patient's skin. ✗
+Groves et al. (2010) studied a patient with autosomal recessive EBS from a consanguineous family and identified a homozygous C-to-T transition in the DST gene. The change was reported as c.3370C-T and was predicted to cause [passage identical to curator text removed] of BPAG1-e. The parents were heterozygous for the mutation, and BPAG1-e protein was absent from the patient's skin. ✗
 
 ### REFERENCES
 

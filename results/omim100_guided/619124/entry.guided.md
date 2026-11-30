@@ -128,14 +128,14 @@ Chatron et al. (2020) reported 2 sibs with DEE89 born to Turkish first-cousin pa
 **.0004 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ARG531TER [NM_000817.2:c.1591C>T; p.Arg531*]
 
-Chatron et al. (2020) identified a homozygous c.1591C-T transition in the GAD1 gene, resulting in an arg531-to-ter (R531X) substitution, in patients with DEE89 from 2 consanguineous families. One family was Iranian (2 sibs) and the other was Turkish (2 sibs). The authors suggested that the families might share a haplotype because of their relative geographic proximity. The Iranian sibs had no pes equinovarus, joint contractures, or cleft palate, whereas these features were present in the Turkish family.
+Chatron et al. (2020) [passage identical to curator text removed] in [passage identical to curator text removed], in patients with DEE89 from 2 consanguineous families. One family was Iranian (2 sibs) and the other was Turkish (2 sibs). The authors suggested that the families might share a haplotype because of their relative geographic proximity. The Iranian sibs had no pes equinovarus, joint contractures, or cleft palate, whereas these features were present in the Turkish family.
 
 Neuray et al. (2020) reported an African American boy with DEE89 who was compound heterozygous for the R531X mutation and a 1-bp deletion (c.670delC) in the GAD1 gene. R531X was reported only in the heterozygous state in gnomAD.
 
 **.0005 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, GLU509LYS [NM_000817.2:c.1525G>A; p.Glu509Lys]
 
-Chatron et al. (2020) reported a 7-year-old girl with DEE89 born to Brazilian first-cousin parents. She was homozygous for a c.1525G-A transition in the GAD1 gene, resulting in a glu509-to-lys (E509K) substitution. The mutation was absent from gnomAD. It affects an evolutionarily highly conserved residue in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that it would disrupt salt bridges with arg316, lys318, and lys389.
+Chatron et al. (2020) reported a 7-year-old girl with DEE89 born to Brazilian first-cousin parents. She was homozygous for a c.1525G-A transition [passage identical to curator text removed]. The mutation was absent from gnomAD. It affects an evolutionarily highly conserved residue in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that it would disrupt salt bridges with arg316, lys318, and lys389.
 
 **.0006 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ASN564SER [NM_000817.2:c.1691A>G; p.Asn564Ser]
@@ -155,7 +155,7 @@ Neuray et al. (2020) reported a Sudanese boy with DEE89 born to second-cousin pa
 **.0009 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, TYR29TER [NM_000817.2:c.87C>G; p.Tyr29Ter]
 
-Neuray et al. (2020) reported an Egyptian girl with DEE89 born to first-cousin parents. She had cleft palate, congenital hip dislocation, and hearing impairment. She was homozygous for a c.87C-G transversion in the GAD1 gene, resulting in a tyr29-to-ter (Y29X) substitution. The mutation was absent from all population databases queried.
+Neuray et al. (2020) reported an Egyptian girl with DEE89 born to first-cousin parents. She had cleft palate, congenital hip dislocation, and hearing impairment. She was homozygous for a c.87C-G transversion [passage identical to curator text removed] was absent from all population databases queried.
 
 **.0010 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 568C [NM_000817.2:c.568delC; p.Gln190SerfsTer11]

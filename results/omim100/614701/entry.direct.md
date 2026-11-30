@@ -56,7 +56,7 @@ Deardorff et al. (2012) identified mutations in the RAD21 gene in children with 
 
 In 2 patients with atypical CdLS, Minor et al. (2014) reported the first intragenic deletion and frameshift mutations identified in RAD21. One patient had an in-frame deletion of exon 13 inherited from his mother. The other had a c.592_593dup frameshift mutation. Krab et al. (2020) specified these mutations as a 665-bp in-frame deletion (c.1621-388_1704+193del; Asp541_Gln568del) and c.592_593dupAG (Ser198ArgfsTer6).
 
-In a patient with mild CdLS, Boyle et al. (2017) identified a heterozygous 1-bp deletion (c.704delG) in the RAD21 gene, predicted to result in a frameshift and premature termination (Ser235IlefsTer19). The deletion was also present in the patient's mother and 2 maternal aunts, who did not fulfill the diagnostic criteria for CdLS. ⚠︎
+In a patient with mild CdLS, Boyle et al. (2017) identified a heterozygous 1-bp deletion (c.704delG) [passage identical to curator text removed]. The deletion was also present in the patient's mother and 2 maternal aunts, who did not fulfill the diagnostic criteria for CdLS. ⚠︎
 
 In a 15-month-old boy with CDLS4, Gudmundsson et al. (2019) used exome sequencing to identify a de novo heterozygous 3-bp in-frame deletion (c.1774_1776del) in the RAD21 gene, resulting in deletion of gln592 (Gln592del). An in silico structural model predicted that the variant breaks the contacts between RAD21 lys591 and SMC1A residues glu1191 and glu1192, altering the RAD21-SMC1A interface. ⚠︎
 
@@ -147,12 +147,12 @@ Krab et al. (2020) did not find clear differences between genotype groups. Patie
 **.0001 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, PRO376ARG [c.1127C>G; p.Pro376Arg]
 
-In a patient with CDLS4, Krab et al. (2020) listed a de novo heterozygous c.1127C-G transversion in exon 9 of the RAD21 gene, resulting in a pro376-to-arg (P376R) substitution in the STAG-binding domain. The patient had a CdLS clinical score of at least 10. Molecular dynamics modeling predicted that the substitution forms a new salt bridge between RAD21 and STAG2, over-stabilizing the interaction between the 2 proteins.
+In a patient with CDLS4, Krab et al. (2020) listed a de novo heterozygous c.1127C-G transversion in exon 9 of [passage identical to curator text removed] the STAG-binding domain. The patient had a CdLS clinical score of at least 10. Molecular dynamics modeling predicted that the substitution forms a new salt bridge between RAD21 and STAG2, over-stabilizing the interaction between the 2 proteins.
 
 **.0002 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, CYS585ARG [c.1753T>C; p.Cys585Arg]
 
-In a patient with CDLS4, Krab et al. (2020) listed a de novo heterozygous c.1753T-C transition in exon 14 of the RAD21 gene, resulting in a cys585-to-arg (C585R) substitution in the SMC1A-binding domain. Krab et al. (2020) also found the same variant in 2 affected members of a second family. Molecular dynamics modeling showed that the variant causes the adjacent arg586 to lose its interaction with glu577, destabilizing the RAD21-SMC1A domain.
+In a patient with CDLS4, Krab et al. (2020) listed a de novo heterozygous c.1753T-C transition in exon 14 of [passage identical to curator text removed] the SMC1A-binding domain. Krab et al. (2020) also found the same variant in 2 affected members of a second family. Molecular dynamics modeling showed that the variant causes the adjacent arg586 to lose its interaction with glu577, destabilizing the RAD21-SMC1A domain.
 
 **.0003 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, 665-BP DEL, EX13 [c.1621-388_1704+193del; p.Asp541_Gln568del]
@@ -162,12 +162,12 @@ In a patient with atypical CdLS, Minor et al. (2014) identified a heterozygous i
 **.0004 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, 2-BP DUP, 592AG [c.592_593dupAG; p.Ser198Argfs*6]
 
-In a patient with atypical CdLS, Minor et al. (2014) identified a heterozygous 2-bp duplication (c.592_593dup) in the RAD21 gene, resulting in a frameshift. The patient had developmental delay, characteristic facial features, hirsutism, and hand and foot anomalies. Krab et al. (2020) specified the variant as c.592_593dupAG in exon 6, predicted to result in Ser198ArgfsTer6, and reported a CdLS clinical score of 12 for this patient. ⚠︎
+In a patient with atypical CdLS, Minor et al. (2014) [passage identical to curator text removed]) in the RAD21 gene, resulting in a frameshift. The patient had developmental delay, characteristic facial features, hirsutism, and hand and foot anomalies. Krab et al. (2020) specified the variant as c.592_593dupAG in exon 6, predicted to result in Ser198ArgfsTer6, and reported a CdLS clinical score of 12 for this patient. ⚠︎
 
 **.0005 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, 1-BP DEL, 704G [c.704delG; p.Ser235Ilefs*19]
 
-In a patient with mild CdLS (IV.16), Boyle et al. (2017) identified a heterozygous 1-bp deletion (c.704delG) in the RAD21 gene, predicted to result in a frameshift and premature stop codon (Ser235IlefsTer19). The deletion was also found in the patient's mother and 2 aunts. None of them had been suspected of having CdLS, and they did not fulfill its diagnostic criteria. In an update, Krab et al. (2020) reported CdLS clinical scores of 9 to 12 for members of this family. They also identified the variant in an additional, previously unpublished family member, who had inherited it from his or her mother. ⚠︎
+In a patient with mild CdLS (IV.16), Boyle et al. (2017) identified a heterozygous 1-bp deletion (c.704delG) [passage identical to curator text removed] stop codon (Ser235IlefsTer19). The deletion was also found in the patient's mother and 2 aunts. None of them had been suspected of having CdLS, and they did not fulfill its diagnostic criteria. In an update, Krab et al. (2020) reported CdLS clinical scores of 9 to 12 for members of this family. They also identified the variant in an additional, previously unpublished family member, who had inherited it from his or her mother. ⚠︎
 
 **.0006 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, 3-BP DEL, NT1774 [c.1774_1776del; p.Gln592del]

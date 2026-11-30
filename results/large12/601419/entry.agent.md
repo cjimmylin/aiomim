@@ -59,9 +59,9 @@ Melberg et al. (1999) examined 21 members of a Swedish family with myopathy and 
 
 Selcen et al. (2004) reviewed 63 unrelated patients diagnosed with myofibrillar myopathy at the Mayo Clinic between 1977 and 2003. Age at onset was 54 +/- 16 years. Weakness was both proximal and distal in 77% and proximal only in 13%, and cardiomyopathy was diagnosed in 16%. EMG showed a myopathic pattern with abnormal electrical irritability. Abnormal fibers contained amorphous, granular, or pleomorphic hyaline structures, which were strongly congophilic, and vacuoles containing membranous material; electron microscopy showed myofibrillar degeneration commencing at the Z disc.
 
-Bergman et al. (2007) reported 2 distantly related Dutch families with autosomal dominant desmin-related myopathy affecting 15 family members. The clinical picture was highly heterogeneous, varying from isolated dilated cardiomyopathy to a more generalized skeletal myopathy and mild respiratory problems. Muscle biopsies showed intracytoplasmic aggregates staining for desmin and p62.
+Bergman et al. (2007) reported 2 distantly related Dutch families with autosomal dominant desmin-related myopathy affecting 15 family members. The clinical picture was highly heterogeneous, varying from isolated dilated cardiomyopathy to a [passage identical to curator text removed]. Muscle biopsies showed intracytoplasmic aggregates staining for desmin and p62.
 
-Pica et al. (2008) reported a Chinese man with complete heart block and mild proximal and distal limb weakness; family members carrying the same DES mutation showed a similar or milder phenotype.
+Pica et al. (2008) reported a Chinese man [passage identical to curator text removed]; family members carrying the same DES mutation showed a similar or milder phenotype.
 
 Pinol-Ripoll et al. (2009) reported a girl, the only child of consanguineous (uncle-niece) parents, who had recurrent syncope from 6 months of age, initially attributed to Wolff-Parkinson-White syndrome. At age 15 years she had bilateral facial weakness, ptosis, symmetric scapular winging, atrophy of masseter, temporalis, sternocleidomastoid, and trunk muscles, pes cavus, and mild weakness of the shoulder girdle and distal muscles. Creatine kinase was twice normal, and EMG showed complex repetitive discharges, some myotonic discharges, and a myopathic recruitment pattern. Holter monitoring showed ventricular tachycardia, QT prolongation, and second-degree AV block, and a defibrillator and pacemaker were implanted. At age 18 years she had episodes of ventricular tachyarrhythmia, and echocardiography indicated restrictive cardiomyopathy. Diarrhea, vomiting, and weight loss suggested intestinal smooth muscle involvement, and she died from cardiac failure before her 21st birthday. More than 90% of muscle fibers contained subsarcolemmal desmin-immunoreactive, Congo red-positive deposits, and electron microscopy showed granulofilamentous material. ⚠︎
 
@@ -127,7 +127,7 @@ Otten et al. (2010) identified the DES mutations N342D and R454W in a family wit
 
 Using laser capture microdissection and mass spectrometry-based proteomics of cytoplasmic inclusions from skeletal muscle of a patient with LGMD1D/1E, Greenberg et al. (2012) identified desmin as the major constituent. Sequencing in the patient and family members identified an IVS3+3A-G splice donor site mutation in the DES gene as the cause of the previously reported 6q23-linked disorder (Messina et al., 1997). ⚠︎
 
-By exome sequencing in the Swedish family with autosomal dominant myofibrillar myopathy with arrhythmogenic right ventricular cardiomyopathy previously linked to 10q22.3 (Melberg et al., 1999), Hedberg et al. (2012) identified a heterozygous c.1255C-T transition in the DES gene, resulting in a pro419-to-ser (P419S) substitution. Sanger sequencing of 17 family members confirmed the mutation in 7 of the 10 members who had been classified as affected in the previous study.
+By exome sequencing in the Swedish family with autosomal dominant myofibrillar myopathy with arrhythmogenic right ventricular cardiomyopathy previously linked to 10q22.3 (Melberg et al., 1999), Hedberg et al. (2012) identified a heterozygous c.1255C-T transition in [passage identical to curator text removed]. Sanger sequencing of 17 family members confirmed the mutation in 7 of the 10 members who had been classified as affected in the previous study.
 
 In a consanguineous family with autosomal recessive limb-girdle muscular dystrophy, Cetin et al. (2013) used genomewide homozygosity mapping to map the disorder to chromosome 2q35-q36.3 and identified a homozygous splice site mutation (c.1289-2A-G) in the DES gene in the 2 affected members. The mutation results in addition of 16 amino acids within the tail domain; expression and cytoskeletal network formation of mutant desmin were preserved in skeletal muscle, but desmin-lamin B interaction was specifically disrupted.
 
@@ -137,7 +137,7 @@ In 2 sisters with myopathy and cardiac involvement, Riley et al. (2019) identifi
 
 In their meta-analysis of DES mutation carriers, van Spaendonck-Zwarts et al. (2011) found that most DES mutations were missense mutations located mainly in the 2B domain. Mutations in the 2B domain predominated in patients with an isolated neurologic phenotype, whereas head and tail domain mutations predominated in patients with an isolated cardiologic phenotype.
 
-van Tintelen et al. (2009) found that patients with the head domain S13F mutation showed a variable but predominantly cardiologic phenotype, characterized by conduction disease at an early age and right ventricular involvement.
+van Tintelen et al. (2009) found that patients with the head domain S13F mutation showed a variable but [passage identical to curator text removed].
 
 ### Pathogenesis
 
@@ -210,7 +210,7 @@ Shelton et al. (2004) reported a 1-year-old male Australian Shepherd dog with ch
 **.0001 MYOFIBRILLAR MYOPATHY 1**  
 DES, ALA337PRO [A337P]
 
-In a family with adult-onset skeletal myopathy and mild cardiac involvement, Goldfarb et al. (1998) identified a heterozygous ala337-to-pro (A337P) mutation in the highly conserved carboxy-terminal end of the desmin rod domain.
+In a family with adult-onset skeletal myopathy [passage identical to curator text removed] Goldfarb et al. (1998) [passage identical to curator text removed] ala337-to-pro (A337P) mutation in the highly conserved carboxy-terminal end of the desmin rod domain.
 
 **.0002 MYOFIBRILLAR MYOPATHY 1**  
 DES, ALA360PRO [A360P]
@@ -220,7 +220,7 @@ In a family with childhood-onset, aggressive cardiac and skeletal myopathy, Gold
 **.0003 MYOFIBRILLAR MYOPATHY 1**  
 DES, ASN393ILE [N393I]
 
-For discussion of the asn393-to-ile (N393I) mutation in the DES gene, found in compound heterozygous state with A360P in a family with childhood-onset, aggressive cardiac and skeletal myopathy, see Goldfarb et al. (1998).
+[passage identical to curator text removed], found in compound heterozygous state with A360P in a family with childhood-onset, aggressive cardiac and skeletal myopathy, see Goldfarb et al. (1998).
 
 **.0004 MYOFIBRILLAR MYOPATHY 1**  
 DES, 21-BP DEL, ARG173_GLU179DEL [p.R173_E179del; p.Arg173_Glu179del]
@@ -280,7 +280,7 @@ Otten et al. (2010) identified an asn342-to-asp (N342D) mutation in the DES gene
 **.0013 MYOFIBRILLAR MYOPATHY 1**  
 DES, PRO419SER [c.1255C>T; p.Pro419Ser]
 
-In a Swedish family with autosomal dominant myofibrillar myopathy with arrhythmogenic right ventricular cardiomyopathy, Hedberg et al. (2012) used exome sequencing to identify a heterozygous c.1255C-T transition in the DES gene, resulting in a pro419-to-ser (P419S) substitution. The mutation was present in 7 of 10 family members previously classified as affected.
+In a Swedish family with autosomal dominant myofibrillar myopathy with arrhythmogenic right ventricular cardiomyopathy, Hedberg et al. (2012) used exome sequencing to identify a heterozygous c.1255C-T transition in [passage identical to curator text removed]. The mutation was present in 7 of 10 family members previously classified as affected.
 
 **.0014 MUSCULAR DYSTROPHY, LIMB-GIRDLE, AUTOSOMAL RECESSIVE**  
 DES, IVS, A-G, 1289-2 [c.1289-2A>G]

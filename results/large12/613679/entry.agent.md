@@ -64,7 +64,7 @@ Rabiet et al. (1984) found that thrombin Metz, derived from prothrombin Metz, wa
 
 Inomoto et al. (1987) found that thrombin Tokushima had the same molecular weight as normal thrombin but less than 22% of normal clotting activity, a kcat/Km less than one-tenth of normal with a synthetic substrate, and was 2.5% as effective as normal thrombin in inducing platelet aggregation; its interaction with antithrombin III was much slower than normal. They concluded that the molecular defect resided in the thrombin portion of prothrombin Tokushima.
 
-Morishita et al. (1992) found that prothrombin Himi showed reduced fibrinogen clotting activity but retained full hydrolytic activity toward synthetic substrates.
+Morishita et al. (1992) found that prothrombin Himi showed reduced fibrinogen clotting activity bu[passage identical to curator text removed]
 
 ### Inheritance
 
@@ -80,9 +80,9 @@ Girolami et al. (1998) and Lancellotti and De Cristofaro (2009) stated that the 
 
 In the proband with prothrombin Tokushima, Iwahana et al. (1992) used PCR-SSCP and PCR-RFLP analyses and identified a C-to-T substitution at position 9490 of the prothrombin gene, resulting in an arg418-to-trp (R418W) substitution, which caused loss of an MspI site. The mutation was inherited from the mother of the proband. They considered this the molecular basis of prothrombin Tokushima because there were no distinct changes on Southern blot analysis, the mutation was consistent with the molecular weight of the abnormal gene product, and no other amino acid abnormalities were found in proteolytic peptide fragments. Iwahana et al. (1992) stated that this was the first report of gene analysis of dysprothrombinemia.
 
-Iwahana et al. (1992) analyzed a compound heterozygote for dysprothrombinemia of prothrombin Tokushima and hypoprothrombinemia. In addition to the single-nucleotide substitution responsible for prothrombin Tokushima, they identified by PCR-SSCP with endonuclease digestion and sequencing a single-base insertion of T at position 4177 in exon 6, which caused a frameshift altering the amino acid sequence from codon 114 and creating a premature termination codon at codon 174 in exon 7. Because exon 7 encodes the kringle-2 domain preceding the thrombin sequence, the frameshift was predicted to lead to a null prothrombin phenotype. The hypoprothrombinemia allele was shown to be inherited from the father.
+Iwahana et al. (1992) analyzed a compound heterozygote for dysprothrombinemia of prothrombin Tokushima and hypoprothrombinemia. In addition to the single-nucleotide substitution responsible for prothrombin Tokushima, they identified by PCR-SSCP with endonuclease digestion and sequencing a single-base insertion of T at position 4177 in exon 6, which caused a frameshift altering the amino acid sequence from codon 114 and creating a premature termination codon [passage identical to curator text removed] was predicted to lead to a null prothrombin phenotype. The hypoprothrombinemia allele was shown to be inherited from the father.
 
-In the proband with prothrombin Himi, Morishita et al. (1992) performed PCR amplification of exons 8 through 14, which encode the thrombin moiety, followed by SSCP analysis and sequencing, and identified compound heterozygosity for 2 mutations in exon 10: a T-to-C transition at position 8751, resulting in a met337-to-thr (M337T) substitution (thrombin Himi I), inherited from the father, and a G-to-A transition at position 8904, resulting in an arg388-to-his (R388H) substitution (thrombin Himi II), inherited from the mother. Both variant alleles were also inherited by 1 of the proband's sisters.
+In the proband with prothrombin Himi, Morishita et al. (1992) performed PCR amplification of exons 8 through 14, which encode the thrombin moiety, followed by SSCP analysis and sequencing, and [passage identical to curator text removed]0: a T-to-C transition at position 8751, resulting in a met337-to-thr (M337T) substitution (thrombin Himi I), inherited from the father, and a G-to-A transition at position 8904, resulting in an arg388-to-his (R388H) substitution (thrombin Himi II), inherited from the mother. Both variant alleles were also inherited by 1 of the proband's sisters.
 
 In a patient with severe hypoprothrombinemia, Poort et al. (1994) identified by direct sequencing of PCR fragments a homozygous A-to-G substitution in exon 3 of the prothrombin gene, predicting a tyr44-to-cys (Y44C) substitution (TAC-to-TGC). Both parents were heterozygous for the mutation, and family studies showed complete cosegregation of the mutation with prothrombin deficiency.
 
@@ -159,7 +159,7 @@ Iwahana et al. (1992) found that the proband with prothrombin Tokushima was a co
 **.0002 HYPOPROTHROMBINEMIA**  
 F2, 1-BP INS, 4177T [4177insT]
 
-In a compound heterozygote for dysprothrombinemia (prothrombin Tokushima) and hypoprothrombinemia, Iwahana et al. (1992) identified a 1-bp insertion of T at position 4177 in exon 6 of the prothrombin gene, causing a frameshift that altered the amino acid sequence from codon 114 and introduced a premature termination codon (TGA) at codon 174 in exon 7, predicted to lead to a null prothrombin phenotype. The insertion was inherited from the father.
+In a compound heterozygote for dysprothrombinemia (prothrombin Tokushima) and hypoprothrombinemia, Iwahana et al. (1992) identified a 1-bp insertion of T at position 4177 in exon 6 of the prothrombin gene, causing a frameshift that altered the amino acid sequence from codon 114 and introduce[passage identical to curator text removed], predicted to lead to a null prothrombin phenotype. The insertion was inherited from the father.
 
 **.0003 DYSPROTHROMBINEMIA (PROTHROMBIN HIMI)**  
 F2, MET337THR (PROTHROMBIN HIMI I) [T8751C; Met337Thr]

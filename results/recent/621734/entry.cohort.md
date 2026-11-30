@@ -26,7 +26,7 @@ Patient 3 of Badura-Stronka et al. (2025) was an 18-year-old Ukrainian man. He h
 
 Badura-Stronka et al. (2025) noted that muscle atrophy in their patients mainly affected proximal muscles. Increased tone was most marked in the paraspinal muscles and produced a rigid spine, a feature not previously documented in TBCE-related conditions.
 
-Sparber et al. (2025) reported 7 patients with a novel, milder TBCE phenotype. The patients had amyotrophy, testicular failure, and mild intellectual disability, and some also had short stature.
+Sparber et al. (2025) reported 7 patients with a novel, milder TBCE phenotype. The patients had [passage identical to curator text removed] and some also had short stature.
 
 ### Inheritance
 
@@ -136,7 +136,7 @@ TBCE, IVS2DS, G-A, +1 [c.100+1G>A]
 
 Badura-Stronka et al. (2025) used whole-exome sequencing to identify a homozygous c.100+1G-A transition in the intron 2 splice-donor site of the TBCE gene in 3 unrelated patients with MRSG. Two of the patients were Polish (a 13-year-old girl and a 20-year-old man) and 1 was an 18-year-old Ukrainian man. In each family, the parents were heterozygous carriers. ClinVar listed conflicting classifications for the variant. The authors noted that the variant had so far been found only in patients of Central-Eastern European descent, which suggested a possible founder mutation.
 
-Sparber et al. (2025) found the c.100+1G-A mutation (NM_003193.5) in the homozygous or compound heterozygous state in 7 patients with MRSG. The patients had amyotrophy, testicular failure, and mild intellectual disability, and some had short stature. The mutation caused a splicing alteration and an early frameshift. However, translation from an alternative open reading frame produced a partially functional protein, which explained the milder phenotype. The variant was 10 times more frequent in Slavic samples than in gnomAD.
+Sparber et al. (2025) found the c.100+1G-A mutation (NM_003193.5) in the homozygous or compound heterozygous state in 7 patients with MRSG. The patients had [passage identical to curator text removed] and some had short stature. The mutation caused a splicing alteration and an early frameshift. However, translation from an alternative open reading frame produced a partially functional protein, which explained the milder phenotype. The variant was 10 times more frequent in Slavic samples than in gnomAD.
 
 ### REFERENCES
 

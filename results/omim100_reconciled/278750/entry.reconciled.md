@@ -98,7 +98,7 @@ Johnson et al. (1999) identified nonsense or frameshift mutations in hRAD30 in X
 **.0003 XERODERMA PIGMENTOSUM, VARIANT TYPE**  
 XPV GENE, LYS535GLU [p.K535E]
 
-In a photosensitive Japanese patient with XPV, Itoh et al. (2000) identified a heterozygous A-to-G transition at nucleotide 1840 resulting in a lys535-to-glu (K535E) substitution. The patient had inherited it, together with a second missense mutation (2003A-C), from heterozygous parents. The mutation was not found in 52 unrelated Japanese individuals. The patient's cells showed reduced recovery of replicative DNA synthesis after UV irradiation. ⚠︎
+In a photosensitive Japanese patient with XPV, Itoh et al. (2000) [passage identical to curator text removed] nucleotide 1840 resulting in a lys535-to-glu (K535E) substitution. The patient had inherited it, together with a second missense mutation (2003A-C), from heterozygous parents. The mutation was not found in 52 unrelated Japanese individuals. The patient's cells showed reduced recovery of replicative DNA synthesis after UV irradiation. ⚠︎
 
 **.0004 XERODERMA PIGMENTOSUM, VARIANT TYPE**  
 XPV GENE, 2003A-C [p.K589]

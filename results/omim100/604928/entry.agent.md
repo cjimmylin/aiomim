@@ -89,7 +89,7 @@ In affected members of 3 consanguineous Jordanian families with Wolfram syndrome
 **.0002 WOLFRAM SYNDROME 2**  
 CISD2, EX2 DEL [exon 2 deletion]
 
-In an Italian girl with Wolfram syndrome-2, Mozzillo et al. (2014) identified a homozygous intragenic deletion of the CISD2 gene removing the whole of exon 2, detected by failure of exon 2 amplification and cDNA sequencing and confirmed by SNP array, with a maximum size of 2,050 bp spanning from intron 2 to intron 3. Her parents and brother were heterozygous carriers; they were clinically unaffected but had subclinical defective platelet aggregation in response to ADP.
+In an Italian girl with Wolfram syndrome-2, Mozzillo et al. (2014) [passage identical to curator text removed] of the CISD2 gene removing the whole of exon 2, detected by failure of exon 2 amplification and cDNA sequencing and confirmed by SNP array, with a maximum size of 2,050 bp spanning from intron 2 to intron 3. Her parents and brother were heterozygous carriers; they were clinically unaffected but had subclinical defective platelet aggregation in response to ADP.
 
 ### REFERENCES
 

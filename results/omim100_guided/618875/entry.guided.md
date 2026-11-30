@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is caused by homozygous or biallelic mutation in the NRROS gene.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous or biallelic mutation in the NRROS gene.
 
 ### Description
 
-Early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is a severe neurodegenerative disorder. Development is normal or mildly delayed at first. Refractory seizures begin in infancy or early childhood and are followed by developmental regression. Neuroimaging shows intracranial calcification, reduced white matter volume with delayed myelination, and progressive cerebral atrophy, and affected children have died in early childhood (Smith et al., 2020; Dong et al., 2020).
+[passage identical to curator text removed] severe neurodegenerative disorder. Development is normal or mildly delayed at first. Refractory seizures begin in infancy or early childhood and are followed by developmental regression. Neuroimaging shows intracranial calcification, reduced white matter volume with delayed myelination, and progressive cerebral atrophy, and affected children have died in early childhood (Smith et al., 2020; Dong et al., 2020).
 
 ### Clinical Features
 
@@ -71,12 +71,12 @@ Wong et al. (2017) found that Nrros-deficient mice developed spontaneous neurolo
 **.0001 SEIZURES, EARLY-ONSET, WITH NEURODEGENERATION AND BRAIN CALCIFICATIONS**  
 NRROS, GLN593TER [c.1777C>T; p.Gln593Ter]
 
-In 2 sisters of Maori descent with SENEBAC, born to nonconsanguineous parents, Smith et al. (2020) used exome sequencing to identify a homozygous c.1777C-T transition in the NRROS gene, resulting in a gln593-to-ter (Q593X) substitution. The mutation was predicted to produce a truncated protein and had not been previously recorded.
+In 2 sisters of Maori descent with SENEBAC, born to nonconsanguineous parents, Smith et al. (2020) used exome sequencing to identify [passage identical to curator text removed] was predicted to produce a truncated protein and had not been previously recorded.
 
 **.0002 SEIZURES, EARLY-ONSET, WITH NEURODEGENERATION AND BRAIN CALCIFICATIONS**  
 NRROS, 1-BP DEL, 1257 [c.1257del; p.Gly420AlafsTer14]
 
-In a boy with SENEBAC, born to first-cousin South Asian parents, Smith et al. (2020) used exome sequencing to identify a homozygous 1-bp deletion (c.1257del) in the NRROS gene. The deletion was predicted to cause a frameshift and premature termination (Gly420AlafsTer14), producing a truncated protein. The variant had been reported on 1 of 251,438 alleles in gnomAD. Postmortem examination showed foamy perivascular macrophages throughout the white matter and marked abnormalities of the parenchymal microglia.
+In a boy with SENEBAC, born to first-cousin South Asian parents, Smith et al. (2020) used exome sequencing to identify a homozygous 1-bp deletion (c.1257del) in the NRROS gene[passage identical to curator text removed]Gly420AlafsTer14), producing a truncated protein. The variant had been reported on 1 of 251,438 alleles in gnomAD. Postmortem examination showed foamy perivascular macrophages throughout the white matter and marked abnormalities of the parenchymal microglia.
 
 ### REFERENCES
 

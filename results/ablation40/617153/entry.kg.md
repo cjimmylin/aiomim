@@ -26,7 +26,7 @@ The Epi4K Consortium et al. (2013) studied 264 probands with infantile spasms or
 
 Lien et al. (2016) reported a second patient with epileptic encephalopathy who carried a de novo GABRB1 mutation.
 
-Burgess et al. (2019) reported a patient (Patient 63) with epilepsy of infancy with migrating focal seizures (EIMFS) who was studied at age 2 years. Focal seizures began at 4 months of age, with interhemispheric seizure migration. The patient had profound to severe developmental impairment and hypotonia. The patient did not have epileptic spasms or microcephaly.
+Burgess et al. (2019) reported a patient (Patient 63) [passage identical to curator text removed] was studied at age 2 years. Focal seizures began at 4 months of age, with interhemispheric seizure migration. The patient had profound to severe developmental impairment and hypotonia. The patient did not have epileptic spasms or microcephaly.
 
 ### Inheritance
 

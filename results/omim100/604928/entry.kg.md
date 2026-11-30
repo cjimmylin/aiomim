@@ -44,7 +44,7 @@ Because WFS1 mutations also cause nonsyndromic low-frequency and progressive hea
 
 ### Molecular Genetics
 
-In affected members of 3 consanguineous Jordanian families with Wolfram syndrome who had previously been shown not to have WFS1 mutations and whose disease mapped to the WFS2 locus on 4q22-q25, Amr et al. (2007) identified a homozygous G-to-C transversion at nucleotide 109 of the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing by eliminating exon 2, resulting in a premature stop codon; the authors concluded that the aberrant splicing, rather than the amino acid change, was the basis of pathogenesis.
+In affected members of 3 consanguineous Jordanian families with Wolfram syndrome who had previously been shown not to have WFS1 mutations and whose disease mapped to the WFS2 locus on 4q22-q25, Amr et al. (2007) [passage identical to curator text removed] 109 of the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing by eliminating exon 2, resulting in a premature stop codon; the authors concluded that the aberrant splicing, rather than the amino acid change, was the basis of pathogenesis.
 
 In an Italian girl with WFS2, Mozzillo et al. (2014) found a novel homozygous deletion of the entire CISD2 exon 2, detected because exon 2 failed to amplify by PCR and confirmed by cDNA sequencing. SNP array analysis restricted the deletion to at most 2,050 bp, extending from intron 2 to intron 3. Her parents and brother were heterozygous for the deletion. The deleted region includes the codons for amino acids 102 to 106 within the 2Fe-2S domain, and the authors suggested that the deletion would result in a nonfunctional protein. Runs-of-homozygosity analysis showed no parental relationship, but microsatellite analysis supported a common ancestor; the grandparents came from the same small Italian island. ⚠︎
 
@@ -104,7 +104,7 @@ Chen et al. (2009) found that Cisd2 deficiency in mice caused mitochondrial brea
 **.0001 WOLFRAM SYNDROME 2**  
 CISD2, GLU37GLN [c.109G>C; p.E37Q]
 
-In affected members of 3 consanguineous Jordanian families with Wolfram syndrome 2, Amr et al. (2007) identified a homozygous c.109G-C transversion in the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing by eliminating exon 2, resulting in a premature stop codon. The authors concluded that the aberrant splicing, rather than the amino acid change, was the basis of pathogenesis.
+In affected members of 3 consanguineous Jordanian families with Wolfram syndrome 2, Amr et al. (2007) [passage identical to curator text removed] ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing by eliminating exon 2, resulting in a premature stop codon. The authors concluded that the aberrant splicing, rather than the amino acid change, was the basis of pathogenesis.
 
 **.0002 WOLFRAM SYNDROME 2**  
 CISD2, EX2DEL

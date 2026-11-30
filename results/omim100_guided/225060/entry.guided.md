@@ -50,9 +50,9 @@ Using an affected-only DNA-pooling strategy, Suzuki et al. (1998) mapped the ED4
 
 By positional cloning, Suzuki et al. (2000) identified PVRL1 as the gene mutated in CLPED1. PVRL1 encodes nectin-1, an immunoglobulin-related transmembrane cell-cell adhesion molecule. In patients from Margarita Island, the disorder results from homozygosity for a nonsense mutation, trp185-to-ter (W185X) (Sözen et al., 2001).
 
-In a Japanese boy with CLPED1 born of consanguineous parents, Yoshida et al. (2015) identified a homozygous nonsense mutation in exon 2 of the PVRL1 gene (R134X). Both parents were heterozygous for the mutation. The authors noted that all 4 PVRL1 mutations reported in CLPED1 to that date predicted truncated proteins that lack the transmembrane and intracellular domains of nectin-1.
+In a Japanese boy with CLPED1 born of [passage identical to curator text removed] Yoshida et al. (2015) [passage identical to curator text removed] nonsense mutation in exon 2 of the PVRL1 gene (R134X). Both parents were heterozygous for the mutation. The authors noted that all 4 PVRL1 mutations reported in CLPED1 to that date predicted truncated proteins that lack the transmembrane and intracellular domains of nectin-1.
 
-Sözen et al. (2001) found a highly significant association between heterozygosity for the W185X mutation in PVRL1 and sporadic, nonsyndromic cleft lip/palate (OFC7) in northern Venezuela.
+Sözen et al. (2001) foun[passage identical to curator text removed] in PVRL1 and sporadic, nonsyndromic cleft lip/palate (OFC7) in northern Venezuela.
 
 ### Population Genetics
 
@@ -108,12 +108,12 @@ PVRL1, TRP185TER [W185X]
 
 In patients with cleft lip/palate-ectodermal dysplasia syndrome (CLPED1) from Margarita Island, Suzuki et al. (2000) identified a mutation in the PVRL1 gene. Sözen et al. (2001) described this mutation as a homozygous nonsense mutation, trp185-to-ter (W185X). ⚠︎
 
-Sözen et al. (2001) found a highly significant association between heterozygosity for the W185X mutation and sporadic, nonsyndromic cleft lip/palate (OFC7) in northern Venezuela.
+Sözen et al. (2001) foun[passage identical to curator text removed] sporadic, nonsyndromic cleft lip/palate (OFC7) in northern Venezuela.
 
 **.0002 CLEFT LIP/PALATE-ECTODERMAL DYSPLASIA SYNDROME**  
 PVRL1, ARG134TER [c.400C>T; p.Arg134*]
 
-In a 7-year-old Japanese boy with cleft lip/palate-ectodermal dysplasia syndrome (CLPED1), the first child of a consanguineous marriage, Yoshida et al. (2015) identified a homozygous c.400C-T transition in exon 2 of the PVRL1 gene, resulting in an arg134-to-ter (R134X) substitution. Both parents were heterozygous for the mutation. The predicted truncated protein lacks the transmembrane and intracellular domains of nectin-1.
+In a 7-year-old Japanese boy with cleft lip/palate-ectodermal dysplasia syndrome (CLPED1), the first child of a consanguineous marriage, Yoshida et al. (2015) [passage identical to curator text removed] PVRL1 gene, resulting in an arg134-to-ter (R134[passage identical to curator text removed] predicted truncated protein lacks the transmembrane and intracellular domains of nectin-1.
 
 ### REFERENCES
 

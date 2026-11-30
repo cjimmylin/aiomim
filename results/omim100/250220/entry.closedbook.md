@@ -19,7 +19,7 @@ A number sign (#) is used with this entry because of evidence that spondylometap
 
 ### Description
 
-Spondylometaphyseal dysplasia of the Sedaghatian type is a rare, usually neonatally lethal, autosomal recessive skeletal dysplasia. Its main features are severe irregular metaphyseal chondrodysplasia with mild limb shortening, platyspondyly, and abnormal iliac crests. Affected infants often have cardiorespiratory problems, including cardiac conduction defects or arrhythmias, and central nervous system malformations such as abnormal neuronal migration with a simplified gyral pattern. Most die within days to weeks of birth. ⚠︎
+Spondylometaphyseal dysplasia of the Sedaghatian type is a rare, usually neonatally lethal, autosomal recessive skeletal dysplasia. Its main features are severe irregular [passage identical to curator text removed] and abnormal iliac crests. Affected infants often have cardiorespiratory problems, including cardiac conduction defects or arrhythmias, and central nervous system malformations such as abnormal neuronal migration with a simplified gyral pattern. Most die within days to weeks of birth. ⚠︎
 
 ### Clinical Features
 

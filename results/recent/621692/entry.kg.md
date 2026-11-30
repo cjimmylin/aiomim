@@ -32,7 +32,7 @@ The transmission pattern of DEE42B is autosomal recessive. Reinson et al. (2016)
 
 ### Molecular Genetics
 
-Reinson et al. (2016) used exome sequencing to study 2 sibs with early-onset epileptic encephalopathy and progressive cerebral, cerebellar, and optic nerve atrophy. They identified compound heterozygous mutations in the CACNA1A gene. One was a c.4315T-A missense mutation in exon 27, resulting in a trp1439-to-arg (W1439R) substitution. The other was a 7-bp deletion in exon 3 (c.472_478delGCCTTCC), predicted to cause a frameshift (Ala158ThrfsTer6). The parents and 2 other sibs were each heterozygous for one of the mutations.
+Reinson et al. (2016) used exome sequencing to study 2 sibs with early-onset epileptic encephalopathy and progressive cerebral, cerebellar, and optic nerve atrophy. They [passage identical to curator text removed]. One was a c.4315T-A missense mutation [passage identical to curator text removed]. The other was a 7-bp deletion in exon 3 (c.472_478delGCCTTCC), predicted to cause a frameshift (Ala158ThrfsTer6). The parents and 2 other sibs were each heterozygous for one of the mutations.
 
 Arteche-López et al. (2021) reported a patient with a homozygous loss-of-function variant in the CACNA1A gene. They presented this patient among the first patients with homozygous disease-related variants in 3 genes previously associated with dominant inheritance. The patient's clinical phenotype was more severe than the typical dominant form, and the authors suggested that codominant or recessive inheritance could explain the difference.
 
@@ -133,7 +133,7 @@ Reinson et al. (2016) studied 2 sibs with DEE42B. By exome sequencing, they foun
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, 2-BP DEL, 2042AG [c.2042_2043delag; p.Q681Rfs; p.Q681fs]
 
-Wong-Spracklen et al. (2022) studied a White British girl with DEE42B. Using a next-generation sequencing panel, with confirmation by Sanger sequencing, they found a maternally inherited 2-bp deletion in the CACNA1A gene (c.2042_2043delAG; NM_001127221.2). The deletion was predicted to cause a frameshift and premature termination (Gln681ArgfsTer100). It was in compound heterozygosity with the E565K variant. This truncating variant had previously been reported as pathogenic in episodic ataxia type 2, with variable expressivity, and the authors classified it as pathogenic by ACMG/AMP criteria. The carrier mother had no neurological symptoms.
+Wong-Spracklen et al. (2022) studied a White British girl with DEE42B. Using a next-generation sequencing panel, with confirmation by Sanger sequencing, they found a maternally inherited 2-bp deletion in the CACNA1A gene (c.2042_2043delAG; NM_001127221.2)[passage identical to curator text removed]Gln681ArgfsTer100). It was in compound heterozygosity with the E565K variant. This truncating variant had previously been reported as pathogenic in episodic ataxia type 2, with variable expressivity, and the authors classified it as pathogenic by ACMG/AMP criteria. The carrier mother had no neurological symptoms.
 
 **.0004 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, GLU565LYS [c.1693G>A; p.E565K]

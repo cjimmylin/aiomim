@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that ABCD syndrome
 
 ### Description
 
-ABCD syndrome is an autosomal recessive neural crest disorder characterized by albinism, black lock, cell migration disorder of the neurocytes of the gut (Hirschsprung disease), and deafness (Gross et al., 1995; Verheij et al., 2002). Verheij et al. (2002) noted that the phenotype clearly overlaps with Shah-Waardenburg syndrome, and suggested that ABCD syndrome is not a separate entity but an expression of Shah-Waardenburg syndrome.
+ABCD syndrome is an autosomal recessive neural crest [passage identical to curator text removed] (Gross et al., 1995; Verheij et al., 2002). Verheij et al. (2002) noted that the phenotype clearly overlaps with Shah-Waardenburg syndrome, and suggested that ABCD syndrome is not a separate entity but an expression of Shah-Waardenburg syndrome.
 
 ### Clinical Features
 
@@ -62,7 +62,7 @@ Because the features of ABCD syndrome overlap with those of Shah-Waardenburg syn
 **.0001 ABCD SYNDROME**  
 EDNRB, ARG201TER [R201X]
 
-In the index patient of the consanguineous Kurdish family with ABCD syndrome reported by Gross et al. (1995), Verheij et al. (2002) identified a homozygous arg201-to-ter (R201X) nonsense mutation in exon 3 of the EDNRB gene. ⚠︎
+In the index patient of the consanguineous Kurdish family with ABCD syndrome report[passage identical to curator text removed] Gross et al. (1995), Verheij et al. (2002) [passage identical to curator text removed] arg201-to-ter (R201X) nonsense mutation in exon 3 of the EDNRB gene. ⚠︎
 
 ### REFERENCES
 

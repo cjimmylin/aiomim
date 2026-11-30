@@ -1253,8 +1253,10 @@ def report(name: str = RUN, out_dir: Path | None = None) -> dict[str, Any]:
                           for m, r in data["cells"][c].items()} for c in CELLS},
     }
     out_dir.mkdir(parents=True, exist_ok=True)
-    _write(out_dir / f"{RUN}.json", result)
-    (out_dir / f"{RUN}.md").write_text(report_markdown(result), encoding="utf-8")
+    from .redact import write_redacted, write_result_json   # passages identical to curator text are removed
+
+    write_result_json(out_dir / f"{RUN}.json", result)
+    write_redacted(out_dir / f"{RUN}.md", report_markdown(result))
     return result
 
 

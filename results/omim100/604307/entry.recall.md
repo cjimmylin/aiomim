@@ -36,7 +36,7 @@ Congenital cataract is genetically heterogeneous (Zhang et al., 2009). Héon et 
 
 Héon et al. (1999) studied cataract families linked to the gamma-crystallin gene cluster. In the original family with Coppock-like cataract, they identified a missense mutation in a highly conserved segment of exon 2 of the CRYGC gene.
 
-Ren et al. (2000) studied a family with autosomal dominant variable zonular pulverulent cataract. They identified a heterozygous 5-bp duplication (insertion) in the CRYGC gene that disrupted the reading frame and was predicted to result in a truncated protein.
+Ren et al. (2000) studied [passage identical to curator text removed]. They identified a heterozygous 5-bp duplication (insertion) in the CRYGC gene that disrupted the reading frame and was predicted to result in a truncated protein.
 
 Santhiya et al. (2002) reported novel mutations in the gamma-crystallin genes causing autosomal dominant congenital cataract.
 
@@ -60,7 +60,7 @@ Santhiya et al. (2002) reported novel mutations in the gamma-crystallin genes ca
 **.0001 CATARACT 2, VARIABLE ZONULAR PULVERULENT**  
 CRYGC, 5-BP DUP
 
-In a family with autosomal dominant variable zonular pulverulent cataract, Ren et al. (2000) found a heterozygous 5-bp duplication in the CRYGC gene. The duplication disrupted the reading frame and was predicted to result in a truncated protein.
+In [passage identical to curator text removed] Ren et al. (2000) [passage identical to curator text removed] the CRYGC gene. The duplication disrupted the reading frame and was predicted to result in a truncated protein.
 
 ### REFERENCES
 
@@ -72,7 +72,7 @@ In a family with autosomal dominant variable zonular pulverulent cataract, Ren e
 
 4. Lubsen NH, Renwick JH, Tsui LC, Breitman ML, Schoenmakers JG. A locus for a human hereditary cataract is closely linked to the gamma-crystallin gene family. Proc Natl Acad Sci U S A 84: 489-92, 1987. [PubMed: 3025877]
 
-5. Ren Z, Li A, Shastry BS, Padma T, Ayyagari R, Scott MH, Parks MM, Kaiser-Kupfer MI, Hejtmancik JF. A 5-base insertion in the gammaC-crystallin gene is associated with autosomal dominant variable zonular pulverulent cataract. Hum Genet 106: 531-7, 2000. [PubMed: 10914683]
+5. Ren Z, Li A, Shastry BS, Padma T, Ayyagari R, Scott MH, Parks MM, Kaiser-Kupfer MI, Hejtmancik JF. A 5-base insertion in the gammaC-crystallin gene is associated [passage identical to curator text removed]. Hum Genet 106: 531-7, 2000. [PubMed: 10914683]
 
 6. Santhiya ST, Shyam Manohar M, Rawlley D, Vijayalakshmi P, Namperumalsamy P, Gopinath PM, Löster J, Graw J. Novel mutations in the gamma-crystallin genes cause autosomal dominant congenital cataracts. J Med Genet 39: 352-8, 2002. [PubMed: 12011157]
 

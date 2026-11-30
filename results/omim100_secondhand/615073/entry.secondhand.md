@@ -80,22 +80,22 @@ Fuchs et al. (2013) noted that GNAL encodes Gα-olf, a stimulatory G-protein alp
 **.0001 DYSTONIA 25**  
 GNAL, SER293TER [c.878C>A; p.Ser293*; p.S293X]
 
-Fuchs et al. (2013) used exome sequencing in a family with primary torsion dystonia of mixed Russian and Swiss Mennonite heritage (family P) and identified a heterozygous c.878C-A transversion in the GNAL gene, resulting in a ser293-to-ter (S293X) substitution. The mutation lay within a linkage region and segregated with dystonia in the family. It was not found in about 3,500 European exomes in the NHLBI Exome Sequencing Project database. In a BRET assay, the S293X mutant failed to support any dopamine D1 receptor-driven responses. Affected family members had ages at onset of 25 to 48 years. Onset was in the neck in most of them, and 2 had generalized dystonia.
+Fuchs et al. (2013) used exome sequencing in a family with primary torsion dystonia of mixed Russian and Swiss Mennonite heritage (family P) and identified a heterozygous c.[passage identical to curator text removed] lay within a linkage region and segregated with dystonia in the family. It was not found in about 3,500 European exomes in the NHLBI Exome Sequencing Project database. In a BRET assay, the S293X mutant failed to support any dopamine D1 receptor-driven responses. Affected family members had ages at onset of 25 to 48 years. Onset was in the neck in most of them, and 2 had generalized dystonia.
 
 **.0002 DYSTONIA 25**  
 GNAL, VAL137MET [c.409G>A; p.Val137Met; p.V137M]
 
-Fuchs et al. (2013) used exome sequencing in a family with primary torsion dystonia (family D1) and identified a heterozygous c.409G-A transition in the GNAL gene, resulting in a val137-to-met (V137M) substitution at a residue completely conserved in GNAL orthologs. The mutation segregated with the disease. It was not found in 572 control chromosomes or in about 3,500 European exomes. In a BRET assay, the mutant showed an intermediate phenotype, largely consistent with impaired association with G-beta-gamma subunits. The 7 affected family members had ages at onset of 7 to 50 years. Onset was in the neck in all but 1, who had leg-onset generalized dystonia.
+Fuchs et al. (2013) used exome sequencing in a family with primary torsion dystonia (family D1) and identified a heterozygous c.[passage identical to curator text removed] residue completely conserved in GNAL orthologs. The mutation segregated with the disease. It was not found in 572 control chromosomes or in about 3,500 European exomes. In a BRET assay, the mutant showed an intermediate phenotype, largely consistent with impaired association with G-beta-gamma subunits. The 7 affected family members had ages at onset of 7 to 50 years. Onset was in the neck in all but 1, who had leg-onset generalized dystonia.
 
 **.0003 DYSTONIA 25**  
 GNAL, ARG21TER [c.61C>T; p.R21X]
 
-In affected members of a family with primary torsion dystonia (family T), Fuchs et al. (2013) identified a heterozygous c.61C-T transition in the GNAL gene, resulting in an arg21-to-ter (R21X) substitution. The variant was not found in dbSNP135, about 3,500 European exomes, or 572 control chromosomes. Fuchs et al. (2013) predicted that the mutant transcript is likely degraded by nonsense-mediated decay. Two family members had neck-onset dystonia, and 1 had laryngeal onset.
+In affected members of a family with primary torsion dystonia (family T), Fuchs et al. (2013) identified a heterozygous c.[passage identical to curator text removed] The variant was not found in dbSNP135, about 3,500 European exomes, or 572 control chromosomes. Fuchs et al. (2013) predicted that the mutant transcript is likely degraded by nonsense-mediated decay. Two family members had neck-onset dystonia, and 1 had laryngeal onset.
 
 **.0004 DYSTONIA 25**  
 GNAL, 1-BP INS, 283T [c.283-284insT; p.S95fsX110]
 
-In affected members of a family with primary torsion dystonia (family D2), Fuchs et al. (2013) identified a heterozygous 1-bp insertion (c.283-284insT) in the GNAL gene, predicted to result in a frameshift and premature termination (S95fsX110). The variant was not found in control databases or 572 control chromosomes. The 4 affected women had ages at onset of 11 to 39 years. Sites of onset included the neck, jaw, and tongue.
+In affected members of a family with primary torsion dystonia (family D2), Fuchs et al. (2013) [passage identical to curator text removed]c.283-284insT) in the GNA[passage identical to curator text removed]95fsX110). The variant was not found in control databases or 572 control chromosomes. The 4 affected women had ages at onset of 11 to 39 years. Sites of onset included the neck, jaw, and tongue.
 
 **.0005 DYSTONIA 25**  
 GNAL, 9-BP DEL, NT304 [c.304-312delCCTCCAGTT; p.P102-V104del]
@@ -105,12 +105,12 @@ In a patient with primary torsion dystonia (family N), Fuchs et al. (2013) ident
 **.0006 DYSTONIA 25**  
 GNAL, GLU155LYS [c.463G>A; p.E155K]
 
-In 2 affected members of a family with primary torsion dystonia (family S), Fuchs et al. (2013) identified a heterozygous c.463G-A transition in the GNAL gene, resulting in a glu155-to-lys (E155K) substitution at a residue completely conserved in GNAL orthologs. The variant was not found in control databases or 572 control chromosomes. In a BRET assay, the mutant showed an intermediate phenotype, largely consistent with impaired association with G-beta-gamma subunits. Both patients had neck-onset dystonia at ages 17 and 18 years.
+In 2 affected members of a family with primary torsion dystonia (family S), Fuchs et al. (2013) identified a heterozygous c.[passage identical to curator text removed] residue completely conserved in GNAL orthologs. The variant was not found in control databases or 572 control chromosomes. In a BRET assay, the mutant showed an intermediate phenotype, largely consistent with impaired association with G-beta-gamma subunits. Both patients had neck-onset dystonia at ages 17 and 18 years.
 
 **.0007 DYSTONIA 25**  
 GNAL, 1-BP INS, 591A [c.591-592insA; p.R198fsX210]
 
-In affected members of a family with primary torsion dystonia (family H), Fuchs et al. (2013) identified a heterozygous 1-bp insertion (c.591-592insA) in the GNAL gene, predicted to result in a frameshift and premature termination (R198fsX210). The variant was not found in control databases or 572 control chromosomes. The 3 affected members had focal neck dystonia with onset at ages 31 to 47 years.
+In affected members of a family with primary torsion dystonia (family H), Fuchs et al. (2013) [passage identical to curator text removed]c.591-592insA) in the GNA[passage identical to curator text removed]R198fsX210). The variant was not found in control databases or 572 control chromosomes. The 3 affected members had focal neck dystonia with onset at ages 31 to 47 years.
 
 ### REFERENCES
 

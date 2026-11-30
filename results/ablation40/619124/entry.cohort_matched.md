@@ -183,19 +183,19 @@ Chatron et al. (2020) studied 2 sibs with DEE89 (cases 3 and 4) born to first-co
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 5-BP DEL, NT812 [c.812_816delttaag; p.V271Dfs; p.V271fs]
 
-Chatron et al. (2020) studied 2 sibs with DEE89 (cases 5 and 6) born to first-cousin parents of Turkish origin (family C). Both sibs were homozygous for a 5-bp deletion in the GAD1 gene (c.812_816delTTAAG), resulting in a frameshift and premature termination (Val271AspfsTer9). Sanger sequencing confirmed segregation with the disease. Both sibs had refractory myoclonic seizures beginning in the first weeks of life, a suppression-burst EEG, profound intellectual disability, and cleft palate.
+Chatron et al. (2020) studied 2 sibs with DEE89 (cases 5 and 6) born to first-cousin parents of Turkish origin (family C). Both sibs were homozygous for a 5-bp deletion in the GAD1 gene (c.812_816delTTAAG[passage identical to curator text removed] Sanger sequencing confirmed segregation with the disease. Both sibs had refractory myoclonic seizures beginning in the first weeks of life, a suppression-burst EEG, profound intellectual disability, and cleft palate.
 
 **.0004 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ARG531TER [c.1591C>T; g.171715383C>T; p.R531*]
 
-Chatron et al. (2020) reported this mutation in 2 consanguineous families with DEE89, one Iranian (family D, cases 7 and 8) and one Turkish (family E, cases 9 and 10). The affected members of both families were homozygous for a c.1591C-T transition in the GAD1 gene, resulting in an arg531-to-ter (R531X) substitution. Sanger sequencing confirmed segregation with the disease. Because the 2 families come from neighboring regions, the authors suggested that the mutation may lie on a shared ancestral haplotype. The phenotype differed between the 2 families: those in family D had no cleft palate or pes equinovarus, whereas those in family E had both.
+Chatron et al. (2020) reported this mutation in 2 consanguineous families with DEE89, one Iranian (family D, cases 7 and 8) and one Turkish (family E, cases 9 and 10). The affected members of both families were homozygous for a c.1591C-T transition in [passage identical to curator text removed] Sanger sequencing confirmed segregation with the disease. Because the 2 families come from neighboring regions, the authors suggested that the mutation may lie on a shared ancestral haplotype. The phenotype differed between the 2 families: those in family D had no cleft palate or pes equinovarus, whereas those in family E had both.
 
 Neuray et al. (2020) reported an African American boy from a nonconsanguineous family (family C) with DEE89. He was compound heterozygous for the R531X mutation and a 1-bp deletion in the GAD1 gene (c.670delC). His mother carried c.670delC, and his father was not available for testing.
 
 **.0005 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, GLU509LYS [c.1525G>A; p.E509K]
 
-Chatron et al. (2020) reported a 7-year-old Brazilian girl with DEE89 (case 11) whose parents were first cousins (family F). She was homozygous for a c.1525G-A transition in the GAD1 gene, resulting in a glu509-to-lys (E509K) substitution. The mutation was absent from gnomAD, and Sanger sequencing confirmed segregation with the disease. Structural modeling placed the substitution at a highly conserved residue in the pyridoxal-dependent decarboxylase domain. The model predicted that it would disrupt salt bridges with arg316, lys318, and lys389, and that the larger, positively charged lysine side chain would not fit into the domain core.
+Chatron et al. (2020) reported a 7-year-old Brazilian girl with DEE89 (case 11) whose parents were first cousins (family F). She was homozygous for a c.1525G-A transition [passage identical to curator text removed]. The mutation was absent from gnomAD, and Sanger sequencing confirmed segregation with the disease. Structural modeling placed the substitution at a highly conserved residue in the pyridoxal-dependent decarboxylase domain. The model predicted that it would disrupt salt bridges with arg316, lys318, and lys389, and that the larger, positively charged lysine side chain would not fit into the domain core.
 
 **.0006 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ASN564SER [c.1691A>G; g.171716298A>G; p.N564S]
@@ -210,7 +210,7 @@ Neuray et al. (2020) reported a boy from a consanguineous Pakistani family (fami
 **.0008 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 670C [c.670delc; g.171700586delc; p.L224Sfs; p.L224fs]
 
-Neuray et al. (2020) reported an African American boy with DEE89 from a nonconsanguineous family (family C). He was compound heterozygous for a 1-bp deletion in the GAD1 gene (c.670delC), resulting in a frameshift and premature termination (Leu224SerfsTer5), and the R531X mutation. His mother carried c.670delC, and his father was not available for testing.
+Neuray et al. (2020) reported an African American boy with DEE89 from a nonconsanguineous family (family C). He was compound heterozygous for a 1-bp deletion in the GAD1 gene (c.670delC), resulting [passage identical to curator text removed] and the R531X mutation. His mother carried c.670delC, and his father was not available for testing.
 
 **.0009 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, THR347MET [c.1040C>T; g.171704223C>T; p.T347M]
@@ -220,7 +220,7 @@ Neuray et al. (2020) reported a boy from a consanguineous Sudanese family (famil
 **.0010 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, TYR29TER [c.87C>G; g.171678601C>G; p.Y29*]
 
-Neuray et al. (2020) reported a girl from a consanguineous Egyptian family (family E) with DEE89 and cleft palate. She was homozygous for a c.87C-G transversion in the GAD1 gene, resulting in a tyr29-to-ter (Y29X) substitution. The mutation was absent from all population datasets the authors queried. A similarly affected sib had died without genetic testing.
+Neuray et al. (2020) reported a girl from a consanguineous Egyptian family (family E) with DEE89 and cleft palate. She was homozygous for a c.87C-G transversion [passage identical to curator text removed] was absent from all population datasets the authors queried. A similarly affected sib had died without genetic testing.
 
 **.0011 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 568C [c.568delc; g.171693323delc; p.Q190Sfs; p.Q190fs]

@@ -44,7 +44,7 @@ In affected members of a consanguineous family of Arabic origin (UCL89) with CIL
 
 In affected members of a family of Arabic origin (UCL66/67) with CILD2, Mitchison et al. (2012) identified a homozygous nonsense mutation in the DNAAF3 gene (R136X). The mutation was absent from 148 Arabic control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases. Unaffected parents and sibs were heterozygous.
 
-Mitchison et al. (2012) screened 112 additional PCD families. Affected members of a first-cousin UK-Pakistani family (UCL71) showed linkage to the chromosome 19 locus and carried a homozygous 1-bp insertion in the DNAAF3 gene (c.762_763insT). The insertion was predicted to cause a frameshift and premature termination. It was absent from 172 UK-Pakistani control chromosomes and segregated with the disorder.
+Mitchison et al. (2012) screened 112 additional PCD families. Affected members of a first-cousin UK-Pakistani family (UCL71) showed linkage to the chromosome 19 locus and carried a homozygous 1-bp insertion in the DNAAF3 gene (c.762_763insT). The inser[passage identical to curator text removed]. It was absent from 172 UK-Pakistani control chromosomes and segregated with the disorder.
 
 Mitchison et al. (2012) also found a homozygous c.973G-A variant in the DNAAF3 gene, resulting in an ala325-to-thr (A325T) substitution, in a Belgian patient with PCD. They considered it likely to be a Caucasian polymorphism for three reasons: it was found on 1 of 192 Caucasian control chromosomes, it was predicted to be benign, and it affected a nonconserved residue.
 
@@ -94,17 +94,17 @@ Mitchison et al. (2012) found that morpholino knockdown of dnaaf3 in zebrafish c
 **.0001 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, LEU108PRO [c.323T>C; p.L108P]
 
-In affected members of a consanguineous family of Arabic origin (UCL89) with CILD2, Mitchison et al. (2012) identified a homozygous c.323T-C transition in exon 3 of the DNAAF3 gene. The mutation results in a leu108-to-pro (L108P) substitution at a highly conserved residue. It was absent from 148 population-matched Arabic control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases, and was predicted to be probably damaging. Parents and unaffected sibs were heterozygous.
+In affected members of a consanguineous family of Arabic origin (UCL89) with CILD2, Mitchison et al. (2012) identified a homozygous c.323T-C transition in exon 3 of the DNAAF3 gene. The mutation results [passage identical to curator text removed] It was absent from 148 population-matched Arabic control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases, and was predicted to be probably damaging. Parents and unaffected sibs were heterozygous.
 
 **.0002 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, ARG136TER [c.406C>T; p.R136*]
 
-In affected members of a family of Arabic origin (UCL66/67) with CILD2, Mitchison et al. (2012) identified a homozygous c.406C-T transition in exon 4 of the DNAAF3 gene, resulting in an arg136-to-ter (R136X) substitution. The mutation was absent from 148 Arabic control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases. Unaffected parents and sibs were heterozygous.
+In affected members of a family of Arabic origin (UCL66/67) with CILD2, Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] absent from 148 Arabic control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases. Unaffected parents and sibs were heterozygous.
 
 **.0003 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, 1-BP INS, 762T [c.762_763inst; p.V255C]
 
-In affected members of a first-cousin UK-Pakistani family (UCL71) with PCD linked to the chromosome 19 locus, Mitchison et al. (2012) identified a homozygous 1-bp insertion (c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion was predicted to cause a frameshift and premature termination (Val255CysfsTer12). It was absent from 172 UK-Pakistani control chromosomes and segregated with the disorder.
+In affected members of a first-cousin UK-Pakistani family (UCL71) with PCD linked to the chromosome 19 locus, Mitchison et al. (2012) [passage identical to curator text removed]c.762_763insT) in exon 6 of the DNAAF3 gene. The inser[passage identical to curator text removed]Val255CysfsTer12). It was absent from 172 UK-Pakistani control chromosomes and segregated with the disorder.
 
 ### REFERENCES
 

@@ -14,11 +14,11 @@ MENTAL RETARDATION, AUTOSOMAL RECESSIVE 43
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive intellectual developmental disorder-43 (MRT43) is caused by homozygous or compound heterozygous mutation in the WASHC4 gene (615748) on chromosome 12q23.3. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by homozygous or compound heterozygous mutation in the WASHC4 gene (615748) on chromosome 12q23.3. ⚠︎
 
 ### Description
 
-Autosomal recessive intellectual developmental disorder-43 (MRT43) is an intellectual disability disorder that was first described as nonsyndromic (Ropers et al., 2011). Later reports described syndromic forms with dysmorphic features, skeletal anomalies, macrocephaly or microcephaly, and skeletal muscle involvement (Assoum et al., 2020; Gangfuß et al., 2022). Motor symptoms have also been reported, including clumsiness, fine motor difficulties, dysmetria, dysdiadochokinesia, and mild dysarthria (Courtland et al., 2021). ⚠︎
+[passage identical to curator text removed] an intellectual disability disorder that was first described as nonsyndromic (Ropers et al., 2011). Later reports described syndromic forms with dysmorphic features, skeletal anomalies, macrocephaly or microcephaly, and skeletal muscle involvement (Assoum et al., 2020; Gangfuß et al., 2022). Motor symptoms have also been reported, including clumsiness, fine motor difficulties, dysmetria, dysdiadochokinesia, and mild dysarthria (Courtland et al., 2021). ⚠︎
 
 ### Clinical Features
 
@@ -139,7 +139,7 @@ In a 34-year-old patient with mild intellectual disability, short stature, and m
 **.0005 INTELLECTUAL DEVELOPMENTAL DISORDER, AUTOSOMAL RECESSIVE 43**  
 WASHC4, HIS503ARG [p.H503R]
 
-For discussion of the his503-to-arg (H503R) missense variant in the WASHC4 gene, which was found in compound heterozygous state in a patient with MRT43 by Assoum et al. (2020), see K1079R.
+For discussion of the his503-to-arg (H503R) missense variant in the WASHC4 gene, which [passage identical to curator text removed]RT43 by Assoum et al. (2020), see K1079R.
 
 ### REFERENCES
 

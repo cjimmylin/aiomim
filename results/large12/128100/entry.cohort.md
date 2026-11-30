@@ -44,7 +44,7 @@ Leung et al. (2001) reported a patient with early onset dystonia and myoclonic f
 
 Hjermind et al. (2002) found the DYT1 GAG deletion in 3 Danish probands. All 3 had the classical phenotype of DYT1 dystonia, but only 1 had a family history of dystonia.
 
-Among 6 German carriers of the DYT1 GAG deletion identified in an unselected group of patients with dystonia, Grundmann et al. (2003) found that only 2 presented with classic features of early-onset primary generalized dystonia. Two had multifocal dystonia, 1 of them with involvement of cranial and cervical muscles, and 2 had writer's cramp of both hands with only slight progression.
+Among 6 German carriers of the DYT1 GAG deletion identified in an unselected group of patients with dystonia, Grundmann et al. (2003) found that only 2 presented with [passage identical to curator text removed]. Two had multifocal dystonia, 1 of them with involvement of cranial and cervical muscles, and 2 had writer's cramp of both hands with only slight progression.
 
 Ghilardi et al. (2003) compared motor performance and sequence learning in 12 clinically unaffected DYT1 mutation carriers and 12 age-matched controls. Movement time and spatial accuracy were similar in the two groups, but sequence learning was reduced in gene carriers (p less than 0.01).
 
@@ -74,7 +74,7 @@ Eldridge (1981) discussed the inheritance of torsion dystonia in Jews.
 
 In a nationwide survey of idiopathic torsion dystonia in Israel, Zilber et al. (1984) found that X-linked or simple autosomal recessive models did not fit their data well. An autosomal dominant model with low penetrance could account for the observations and gave an estimated gene frequency in European Jews of 3 to 4 per 100,000. Multifactorial inheritance was also possible, and the authors noted that not all cases need share the same genetic basis.
 
-Breakefield et al. (1986) studied a family showing autosomal dominant inheritance of torsion dystonia, in which over 50 members were examined. Their linkage model assumed autosomal dominant inheritance with incomplete penetrance and allowed for age of onset.
+Breakefield et al. (1986) studied a family showing autosomal dominant inheritance of torsion dystonia, in which over 50 members were examined. Their linkage model assumed [passage identical to curator text removed] allowed for age of onset.
 
 In their study of 43 Ashkenazi Jewish probands with idiopathic torsion dystonia and their relatives, Bressman et al. (1989) found that the age-adjusted risk was 15.5% for first-degree relatives and 6.5% for second-degree relatives, counting definite cases only. There was no significant difference between the sexes or among the risks to parents, offspring, and sibs. The risks were consistent with autosomal dominant inheritance, with an estimated penetrance of 29.4% (definite cases only) or 32.2% (definite and probable cases).
 
@@ -128,7 +128,7 @@ In the Serbian DYT1 family, Kostic et al. (2006) found 3 members without the GAG
 
 Ozelius et al. (1997) identified the DYT1 gene on chromosome 9q34 as responsible for dominant early-onset torsion dystonia. The gene encodes a novel ATP-binding protein, termed torsinA, with homologs in nematode, rat, mouse, and human and some resemblance to the heat-shock protein and Clp protease families. Almost all cases of early-onset dystonia carried a unique heterozygous 3-bp deletion that results in loss of one of a pair of glutamic acid residues in a conserved region of torsinA; the deletion appeared to have arisen independently in different ethnic populations. ⚠︎
 
-Kamm et al. (1999) screened 57 German patients with idiopathic torsion dystonia for the 3-bp GAG deletion in the DYT1 gene and found it in 3 of 5 patients with early limb-onset disease, 1 of whom had a positive family history, and in 1 young patient with multifocal dystonia and a short course of disease. The mutation was absent in 2 patients with early-onset generalized dystonia beginning in the cervical muscles and in 5 other multifocal, 14 segmental, and 30 focal cervical dystonia patients.
+Kamm et al. (1999) screened 57 German [passage identical to curator text removed] and found it in 3 of 5 patients with early limb-onset disease, 1 of whom had a positive family history, and in [passage identical to curator text removed] disease. The mutation was absent in 2 [passage identical to curator text removed] and in 5 other multifocal, 14 segmental, and 30 focal cervical dystonia patients.
 
 Ikeuchi et al. (1999) reported a Japanese patient with primary torsion dystonia with a unique clinical presentation who carried the 3-bp (GAG) deletion in the DYT1 gene.
 
@@ -138,15 +138,15 @@ Hjermind et al. (2002) screened 107 Danish probands with primary torsion dystoni
 
 Grundmann et al. (2003) screened 256 unselected patients with various subtypes of dystonia from 4 movement disorder outpatient clinics in Germany and found the DYT1 GAG deletion in 6: 2 with classic early-onset primary generalized dystonia, 2 with multifocal dystonia, and 2 with bilateral writer's cramp.
 
-Zirn et al. (2008) identified a c.863G-A transition in exon 5 of the TOR1A gene, resulting in an arg288-to-gln (R288Q) substitution in subdomain alpha-5, in a patient with early-onset dystonia. The change was absent from 1000 control chromosomes, and arginine-288 has been conserved throughout vertebrate evolution. HEK293 cells overexpressing TOR1A with R288Q had an enlarged perinuclear space, as did cells overexpressing the common delta-GAG mutation, but not cells overexpressing wildtype TOR1A. The authors concluded that the change may be a novel pathogenic TOR1A mutation in DYT1.
+Zirn et al. (2008) identified a [passage identical to curator text removed] in subdomain alpha-5, in a patient with early-onset dystonia. The change was absent from 1000 control chromosomes, and arginine-288 has been conserved throughout vertebrate evolution. HEK293 cells overexpressing TOR1A with R288Q had an enlarged perinuclear space, as did cells overexpressing the common delta-GAG mutation, but not cells overexpressing wildtype TOR1A. The authors concluded that the change may be a novel pathogenic TOR1A mutation in DYT1.
 
-In a man with late-onset oromandibular focal dystonia, Calakos et al. (2010) identified a heterozygous c.613T-A transversion in exon 3 of the TOR1A gene, resulting in a phe205-to-ile (F205I) substitution at a highly conserved residue in the AAA domain. The variant was not found in 800 population controls (1,600 chromosomes). In transfected BHK cells, F205I TOR1A-EGFP produced inclusions in 44% of cells, compared with 79% for deltaE TOR1A and 10% for wildtype; the F205I inclusions colocalized mainly with the ER marker KDEL rather than with the nuclear envelope marker LaminB1. The authors suggested that the variant may contribute to the expression of dystonia. ⚠︎
+In a man with late-onset oromandibular focal dystonia, Calakos et al. (2010) identified a heterozygous c.[passage identical to curator text removed] at a highly conserved residue in the AAA domain. The variant was not found in 800 population controls (1,600 chromosomes). In transfected BHK cells, F205I TOR1A-EGFP produced inclusions in 44% of cells, compared with 79% for deltaE TOR1A and 10% for wildtype; the F205I inclusions colocalized mainly with the ER marker KDEL rather than with the nuclear envelope marker LaminB1. The authors suggested that the variant may contribute to the expression of dystonia. ⚠︎
 
 ### Genotype/Phenotype Correlations
 
 Bressman et al. (1994) found that Ashkenazi Jewish noncarriers of the DYT1-associated 9q34 haplotype (D9S62, D9S63, ASS) had later onset of idiopathic torsion dystonia than carriers (mean 36.5 vs 12.5 years). In noncarriers, onset was in the neck, larynx, or other cranial muscles in 79% and in the arm in 21%, and never in the leg.
 
-Kamm et al. (1999) suggested that the GAG deletion is responsible for a major portion of typical early limb-onset dystonia, but not for other types of dystonia, in the German population.
+Kamm et al. (1999) suggested that the GAG deletion is responsible for a major portion [passage identical to curator text removed].
 
 Grundmann et al. (2003) found that only 2 of 6 DYT1 GAG deletion carriers had classic early-onset generalized dystonia, the others having multifocal dystonia or bilateral writer's cramp. They concluded that the mutation may be associated with segmental and multifocal forms, making a priori prediction of carrier status and genetic counseling difficult.
 
@@ -264,7 +264,7 @@ Ozelius et al. (1997) found that almost all cases of early-onset torsion dystoni
 **.0002 DYSTONIA 1, TORSION, AUTOSOMAL DOMINANT**  
 TOR1A, 3-BP DEL, GAG
 
-Kamm et al. (1999) found the heterozygous 3-bp GAG deletion in the DYT1 gene in 3 of 5 German patients with early limb-onset idiopathic torsion dystonia, 1 of whom had a positive family history, and in 1 young patient with multifocal dystonia and a short course of disease. ⚠︎
+Kamm et al. (1999) found the heterozygous 3-bp GAG deletion in the DYT1 gene in 3 of 5 German patients with early limb-onset idiopathic torsion dystonia, 1 of whom had a positive family history, and in [passage identical to curator text removed] disease. ⚠︎
 
 **.0003 DYSTONIA 1, TORSION, AUTOSOMAL DOMINANT**  
 TOR1A, 3-BP DEL, GAG
@@ -323,12 +323,12 @@ Frederic et al. (2008) studied 53 French index cases with early-onset torsion dy
 **.0013 DYSTONIA 1, TORSION, AUTOSOMAL DOMINANT**  
 TOR1A, ARG288GLN [c.863G>A; p.R288Q]
 
-In a patient with early-onset dystonia, Zirn et al. (2008) identified a c.863G-A transition in exon 5 of the TOR1A gene, resulting in an arg288-to-gln (R288Q) substitution in subdomain alpha-5. The change was absent from 1000 control chromosomes, and arginine-288 is conserved throughout vertebrate evolution. HEK293 cells overexpressing the R288Q mutant, like those overexpressing the delta-GAG mutant but unlike those overexpressing wildtype TOR1A, had an enlarged perinuclear space. The authors concluded that the change may be a novel pathogenic TOR1A mutation.
+In a patient with early-onset dystonia, Zirn et al. (2008) identified a [passage identical to curator text removed] in subdomain alpha-5. The change was absent from 1000 control chromosomes, and arginine-288 is conserved throughout vertebrate evolution. HEK293 cells overexpressing the R288Q mutant, like those overexpressing the delta-GAG mutant but unlike those overexpressing wildtype TOR1A, had an enlarged perinuclear space. The authors concluded that the change may be a novel pathogenic TOR1A mutation.
 
 **.0014 DYSTONIA 1, TORSION, AUTOSOMAL DOMINANT**  
 TOR1A, PHE205ILE [c.613T>A; p.F205I]
 
-In a man with oromandibular dystonia beginning in his fifth decade, Calakos et al. (2010) identified a heterozygous c.613T-A transversion in exon 3 of the TOR1A gene, resulting in a phe205-to-ile (F205I) substitution at a highly conserved residue in the AAA domain. The variant was not found in 1,600 control chromosomes. In transfected BHK cells, F205I TOR1A produced inclusions in 44% of cells (vs 79% for deltaE and 10% for wildtype) that colocalized mainly with the ER marker KDEL. The authors suggested that the variant may contribute to the expression of dystonia. ⚠︎
+In a man with oromandibular dystonia beginning in his fifth decade, Calakos et al. (2010) identified a heterozygous c.[passage identical to curator text removed] at a highly conserved residue in the AAA domain. The variant was not found in 1,600 control chromosomes. In transfected BHK cells, F205I TOR1A produced inclusions in 44% of cells (vs 79% for deltaE and 10% for wildtype) that colocalized mainly with the ER marker KDEL. The authors suggested that the variant may contribute to the expression of dystonia. ⚠︎
 
 ### REFERENCES
 

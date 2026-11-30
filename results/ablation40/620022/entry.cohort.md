@@ -50,7 +50,7 @@ Hanson-Kahn et al. (2018) used exome sequencing to study the proband from consan
 
 In 2 patients from a family with recessive Stickler syndrome, Nixon et al. (2019) identified a homozygous variant in the COL9A3 gene.
 
-Markova et al. (2021) studied a Russian boy with autosomal recessive Stickler syndrome by targeted sequencing of 166 genes associated with congenital skeletal disorders. They identified 2 previously undescribed heterozygous nonsense variants in the COL9A3 gene: c.268C-T (R90X) in exon 5 and c.1729C-T (R577X) in exon 30. Sanger sequencing in the family showed that the variants were in trans, and the patient's healthy sibs did not carry the pathogenic COL9A3 variants.
+Markova et al. (2021) studied a Russian boy with autosomal recessive Stickler syndrome by [passage identical to curator text removed]. They identified 2 previously undescribed heterozygous nonsense variants in the COL9A3 gene: c.268C-T (R90X) in exon 5 and c.1729C-T (R577X) in exon 30. Sanger sequencing in the family showed that the variants were in trans, and the patient's healthy sibs did not carry the pathogenic COL9A3 variants.
 
 Rad et al. (2022) used exome sequencing to study 5 patients from 3 unrelated consanguineous Iranian families with autosomal recessive Stickler syndrome. They identified 3 different novel homozygous loss-of-function variants in the COL9A3 gene. The family 1 proband had a 10-bp deletion (c.107_116del) in exon 2, causing a frameshift (P36Rfs*49). The family 2 proband had a c.1204C-T nonsense mutation (R402X) in exon 23. The family 3 proband had a 1-bp deletion (c.355delC) in exon 7, causing a frameshift (L119Sfs*9). With these families, the total number of reported families was 7. ⚠︎
 
@@ -154,17 +154,17 @@ In a family with autosomal recessive Stickler syndrome, Faletra et al. (2014) id
 **.0002 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DUP, 650C [c.650dupc]
 
-Hanson-Kahn et al. (2018) studied a boy of Indian ancestry with STL6 whose parents were third cousins. Using exome sequencing, they identified a homozygous 1-bp duplication (c.650dupC, NM_001853.3) in exon 13 of the COL9A3 gene. His parents and an unaffected sister were heterozygous. The frameshift was predicted to cause premature termination of translation and absence of the gene product, and it was not found in public SNP databases. The patient had sensorineural hearing loss, progressive high myopia without vitreoretinal degeneration, femoral and tibial bowing at birth, mild platyspondyly, and midfacial hypoplasia.
+Hanson-Kahn et al. (2018) studied a boy of Indian ancestry with STL6 whose parents were third cousins. Using exome sequencing, they identified a homozygous [passage identical to curator text removed]. His parents and an unaffected sister were heterozygous. The frameshift was predicted to cause premature termination of translation and absence of the gene product, and it was not found in public SNP databases. The patient had sensorineural hearing loss, progressive high myopia without vitreoretinal degeneration, femoral and tibial bowing at birth, mild platyspondyly, and midfacial hypoplasia.
 
 **.0003 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [c.268C>T; p.R90*]
 
-Markova et al. (2021) studied a 3-year-old Russian boy with STL6 using targeted sequencing of 166 skeletal disorder genes. He was compound heterozygous for 2 nonsense mutations in the COL9A3 gene: a c.268C-T transition in exon 5, resulting in an arg90-to-ter (R90X) substitution, and a c.1729C-T transition in exon 30, resulting in an arg577-to-ter (R577X) substitution. Sanger sequencing in the family confirmed that the mutations were in trans, and healthy sibs did not carry the pathogenic variants. The patient had severe sensorineural hearing loss, high myopia, vitreoretinal degeneration, early-onset arthropathy of the lower limbs, and mild spondyloepiphyseal dysplasia.
+Markova et al. (2021) studied a 3-year-old Russian boy with STL6 using targeted sequencing of 166 skeletal disorder genes. He was compound heterozygous [passage identical to curator text removed]) substitution. Sanger sequencing in the family confirmed that the mutations were in trans, and healthy sibs did not carry the pathogenic variants. The patient had [passage identical to curator text removed] early-onset arthropathy of the lower limbs, and mild spondyloepiphyseal dysplasia.
 
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [c.1729C>T; p.R577*]
 
-Markova et al. (2021) studied a Russian boy with STL6 who was compound heterozygous for 2 nonsense mutations in the COL9A3 gene. One was a c.1729C-T transition in exon 30, resulting in an arg577-to-ter (R577X) substitution. The other was a c.268C-T transition resulting in an R90X substitution. Sanger sequencing in the family showed that the mutations were in trans.
+Markova et al. (2021) studied a Russian boy with STL6 who was compound heterozygous for 2 nonsense mutations in the COL9A3 gene. One was [passage identical to curator text removed]) substitution. The other was a c.268C-T transition resulting in an R90X substitution. Sanger sequencing in the family showed that the mutations were in trans.
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 10-BP DEL, NT107 [c.107_116del; p.P36Rfs; p.P36fs]
@@ -174,7 +174,7 @@ Rad et al. (2022) studied a 28-year-old Iranian woman with STL6 who was the daug
 **.0006 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG402TER [c.1204C>T; p.R402*]
 
-Rad et al. (2022) studied 2 Iranian brothers with STL6, aged 65 and 57 years, from a first-cousin marriage (family 2). They identified a homozygous c.1204C-T transition (rs989413835) in exon 23 of the COL9A3 gene, resulting in an arg402-to-ter (R402X) substitution. Both brothers had high myopia, recurrent rhegmatogenous retinal detachments from advanced vitreoretinal degeneration, cataract, profound progressive sensorineural hearing loss, and a herniated cervical disc.
+Rad et al. (2022) studied 2 Iranian brothers with STL6, aged 65 and 57 years, from a first-cousin marriage (family 2). They identified a homozygous c.1204C-T transition (rs989413835[passage identical to curator text removed] Both brothers had high myopia, recurrent rhegmatogenous retinal detachments from advanced vitreoretinal degeneration, cataract, profound progressive sensorineural hearing loss, and a herniated cervical disc.
 
 **.0007 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DEL, 355C [c.355delc; p.L119Sfs; p.L119fs]

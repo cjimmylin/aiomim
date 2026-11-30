@@ -247,7 +247,7 @@ Pramstaller et al. (2005) found del1072T in compound heterozygosity with an exon
 **.0012 PARKINSON DISEASE 2, AUTOSOMAL RECESSIVE JUVENILE**  
 PRKN, IVS1DS, G-T, +1 [IVS1+1G/T]
 
-In a consanguineous genetic isolate from northeastern Brazil, Chien et al. (2006) identified a homozygous splice site mutation (IVS1+1G-T) in 10 patients with early-onset Parkinson disease. Average age at onset was 30.8 years (range 12-46). The mutation completely cosegregated with the phenotype. cDNA analysis showed total loss of parkin transcript in homozygotes. Heterozygous carriers, including 13 of 15 healthy relatives tested, did not have Parkinson disease, although 1 heterozygote had likely neuroleptic-induced parkinsonism.
+In a consanguineous genetic isolate from northeastern Brazil, Chien et al. (2006) [passage identical to curator text removed] (IVS1+1G-T) in 10 patients with early-onset Parkinson disease. Average age at onset was 30.8 years (range 12-46). The mutation completely cosegregated with the phenotype. cDNA analysis showed total loss of parkin transcript in homozygotes. Heterozygous carriers, including 13 of 15 healthy relatives tested, did not have Parkinson disease, although 1 heterozygote had likely neuroleptic-induced parkinsonism.
 
 **.0013 PARKINSON DISEASE 2, AUTOSOMAL RECESSIVE JUVENILE**  
 PRKN, 2-BP DEL, 202AG [202_203delAG; 202delAG]

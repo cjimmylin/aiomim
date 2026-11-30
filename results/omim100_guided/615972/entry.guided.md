@@ -46,7 +46,7 @@ In 2 families with autosomal dominant nanophthalmos, Khorram et al. (2015) found
 
 In a large white family with autosomal dominant nanophthalmos linked to chromosome 17p12-q12, Awadalla et al. (2014) performed whole-exome sequencing. They found a single novel missense variant in the linked region that segregated with the disease: a c.577G-C change in exon 8 of the TMEM98 gene, predicting an ala193-to-pro (A193P) substitution. The variant was absent from the Exome Variant Server database and from 285 local white controls. TMEM98 was expressed in all ocular tissues tested, including the sclera and optic nerve head.
 
-In affected members of a US family with autosomal dominant nanophthalmos, Khorram et al. (2015) identified a his196-to-pro (H196P) mutation in the TMEM98 gene. They found it by exome sequencing within the regions linked to the disease and confirmed it by Sanger sequencing. In affected members of a family from the Mariana Islands, they identified a heterozygous 34-bp deletion in TMEM98 that spans the 3-prime end of exon 4 and the start of intron 4. In each family the mutation segregated with the disease and was absent from healthy family members. Neither mutation was found in the Exome Variant Server or 1000 Genomes Project databases.
+In affected members of a US family with autosomal dominant nanophthalmos, Khorram et al. (2015) identified a his196-to-pro (H196P) mutation in the TMEM98 gene. They found it by exome sequencing within the regions linked to the disease and confirmed it by Sanger sequencing. In affected members of a family from the Mariana Islands, they identified a heterozygous 34-bp deletion in TMEM98 that spans the 3-prime end of exon 4 and the start of intron 4. In each family the mutation segregated with the disease and was absent from healthy family members. Neither mutation was found [passage identical to curator text removed].
 
 ### Clinical Synopsis
 
@@ -73,12 +73,12 @@ In affected members of a US family with autosomal dominant nanophthalmos, Khorra
 **.0001 NANOPHTHALMOS 4**  
 TMEM98, ALA193PRO [c.577G>C; p.Ala193Pro]
 
-Awadalla et al. (2014) studied a large white family with autosomal dominant nanophthalmos (NNO4). In affected members they identified a c.577G-C change in exon 8 of the TMEM98 gene, resulting in an ala193-to-pro (A193P) substitution. The variant was found by whole-exome sequencing within the region linked to the disease on chromosome 17. It segregated with the disease and was absent from the Exome Variant Server database and from 285 local white controls.
+Awadalla et al. (2014) studied a large white family with autosomal dominant nanophthalmos (NNO4). In affected members they identified a c.577G-C change [passage identical to curator text removed]. The variant was found by whole-exome sequencing within the region linked to the disease on chromosome 17. It segregated with the disease and was absent from the Exome Variant Server database and from 285 local white controls.
 
 **.0002 NANOPHTHALMOS 4**  
 TMEM98, HIS196PRO [p.His196Pro]
 
-Khorram et al. (2015) studied a US family of German heritage with autosomal dominant nanophthalmos (NNO4). In affected members they identified a his196-to-pro (H196P) mutation in the TMEM98 gene. The mutation was found by exome sequencing within the linked chromosome 17 region and confirmed by Sanger sequencing. It segregated with the disease, was absent from healthy family members, and was not present in the Exome Variant Server or 1000 Genomes Project databases. The altered histidine is highly conserved across species, and SIFT, PolyPhen-2, and BLOSUM62 all predicted the change to be pathogenic.
+Khorram et al. (2015) studied a US family of German heritage with autosomal dominant nanophthalmos (NNO4). In affected members they identified a his196-to-pro (H196P) mutation in the TMEM98 gene. The mutation was found by exome sequencing within the linked chromosome 17 region [passage identical to curator text removed]ease, was absent from healthy family members, and [passage identical to curator text removed]. The altered histidine is highly conserved across species, and SIFT, PolyPhen-2, and BLOSUM62 all predicted the change to be pathogenic.
 
 **.0003 NANOPHTHALMOS 4**  
 TMEM98, 34-BP DEL, NT694 [c.694_721delAGAATGAAGACTGGATCGAAGATGCCTCgtaagg]

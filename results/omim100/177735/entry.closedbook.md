@@ -14,7 +14,7 @@ PHA I, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant pseudohypoaldosteronism type I (PHA1A) is caused by heterozygous mutation in the mineralocorticoid receptor gene (NR3C2; 600983) on chromosome 4q31.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the mineralocorticoid receptor gene (NR3C2; 600983) on chromosome 4q31.
 
 ### Description
 

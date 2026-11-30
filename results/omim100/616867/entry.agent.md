@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that spinal muscular atrophy with congenital bone fractures-2 (SMABF2) is caused by homozygous or compound heterozygous mutation in the ASCC1 gene, which encodes a subunit of the activating signal cointegrator 1 (ASC-1) complex. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous or compound heterozygous mutation in the ASCC1 gene, which encodes a subunit of the activating signal cointegrator 1 (ASC-1) complex. ⚠︎
 
 ### Description
 
-Spinal muscular atrophy with congenital bone fractures-2 (SMABF2) is a rare autosomal recessive neuromuscular disorder characterized by arthrogryposis multiplex congenita and prenatal fractures of the long bones, with poor prognosis (Giuffrida et al., 2020). Affected individuals present with prenatal-onset muscle weakness, neonatal hypotonia, respiratory distress, and congenital bone fractures (Knierim et al., 2016; Bohm et al., 2019).
+[passage identical to curator text removed]) is a rare autosomal recessive neuromuscular disorder characterized by arthrogryposis multiplex congenita and prenatal fractures of the long bones, with poor prognosis (Giuffrida et al., 2020). Affected individuals present with prenatal-onset muscle weakness, neonatal hypotonia, respiratory distress, and congenital bone fractures (Knierim et al., 2016; Bohm et al., 2019).
 
 ### Clinical Features
 
@@ -82,7 +82,7 @@ Knierim et al. (2016) found that Trip4 and Ascc1 had identical expression patter
 **.0001 SPINAL MUSCULAR ATROPHY WITH CONGENITAL BONE FRACTURES 2**  
 ASCC1, 1-BP DUP, 157G [c.157dupG; p.Glu53Glyfs*19]
 
-In a female newborn with SMABF2 who died within the first days of life, Oliveira et al. (2017) identified a homozygous 1-bp duplication (c.157dupG) in the ASCC1 gene by whole-exome sequencing. The duplication results in a frameshift and premature termination (Glu53GlyfsTer19). A male sib had the same clinical presentation.
+In a female newborn with SMABF2 who died within the first days of life, Oliveira et al. (2017) identified a homozygous 1-bp duplication (c.157dupG) in the ASCC1 gene by whole-exome sequencing. The duplication results [passage identical to curator text removed] A male sib had the same clinical presentation.
 
 **.0002 SPINAL MUSCULAR ATROPHY WITH CONGENITAL BONE FRACTURES 2**  
 ASCC1, ARG343TER [c.1027C>T; p.Arg343*]
@@ -92,7 +92,7 @@ In a stillbirth with SMABF2, arthrogryposis, and hydrops, Giuffrida et al. (2020
 **.0003 SPINAL MUSCULAR ATROPHY WITH CONGENITAL BONE FRACTURES 2**  
 ASCC1, 64-KB DEL
 
-In a stillbirth with SMABF2, Giuffrida et al. (2020) used microarray analysis to identify a deletion of about 64 kb that involved 4 exons of the ASCC1 gene. The deletion was present in compound heterozygous state with a nonsense mutation (R343X).
+In a stillbirth with SMABF2, Giuffrida et al. (2020) used microarray analysis to identify a deletion of about 64 kb that involved 4 exons of the ASCC1 gene. The deletion [passage identical to curator text removed] (R343X).
 
 ### REFERENCES
 

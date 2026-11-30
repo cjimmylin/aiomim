@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that oocyte/zygote
 
 ### Description
 
-Oocyte/zygote/embryo maturation arrest-28 (OZEMA28) is an autosomal recessive form of female infertility. Its main feature is defective oocyte maturation. Fertilization failure and early embryonic arrest have also been seen in infertile women with biallelic variants in genes encoding anaphase-promoting complex/cyclosome (APC/C) subunits.
+[passage identical to curator text removed] form of female infertility. Its main feature is defective oocyte maturation. Fertilization failure and early embryonic arrest have also been seen in infertile women with biallelic variants in genes encoding anaphase-promoting complex/cyclosome (APC/C) subunits.
 
 ### Clinical Features
 

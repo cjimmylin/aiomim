@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that brain small v
 
 ### Description
 
-Brain small vessel disease-4 (BSVD4) is an autosomal recessive cerebral small vessel disease caused by loss-of-function variants in the NIT1 gene. It is characterized by a triad of movement disorders, massively dilated perivascular spaces in the basal ganglia, and intracerebral hemorrhage (Rutten et al., 2024).
+[passage identical to curator text removed] cerebral small vessel disease caused by loss-of-function variants in the NIT1 gene. It is characterized by a triad of movement disorders, massively dilated perivascular spaces in the basal ganglia, and intracerebral hemorrhage (Rutten et al., 2024).
 
 ### Clinical Features
 
@@ -90,7 +90,7 @@ In 3 brothers with BSVD4, Rendu et al. (2019) identified a 1-bp duplication (c.6
 **.0003 BRAIN SMALL VESSEL DISEASE 4**  
 NIT1, ARG243TRP [c.727C>T; p.R243W]
 
-In 3 sibs with BSVD4, Rutten et al. (2024) identified compound heterozygosity for a c.727C-T transition in the NIT1 gene, resulting in an arg243-to-trp (R243W) substitution, and a 2-bp deletion (c.198_199del), resulting in an Ala68Ter change. The variants were found by exome sequencing. Western blotting of patient fibroblasts showed no NIT1 protein, and urine metabolic analysis confirmed loss of NIT1 enzymatic function.
+In 3 sibs with BSVD4, Rutten et al. (2024) identified compound heterozygosity for a c.727C-T transition in [passage identical to curator text removed], and a 2-bp deletion (c.198_199del), resulting in an Ala68Ter change. The variants were found by exome sequencing. Western blotting of patient fibroblasts showed no NIT1 protein, and urine metabolic analysis confirmed loss of NIT1 enzymatic function.
 
 Rutten et al. (2024) identified the R243W mutation in homozygous state in 4 additional patients with BSVD4, each a single case from one of 4 unrelated pedigrees.
 

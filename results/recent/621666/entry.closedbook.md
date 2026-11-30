@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that syndromic congenital fibrosis of the extraocular muscles-3A with joint contractures, developmental delay, and peripheral neuropathy (CFEOM3A2) is caused by heterozygous mutation in the TUBB3 gene (602661) on chromosome 16q24.
+A number sign (#) is used with this entry because of evidence that syndromic congenital fibrosis of the extraocular muscles-3A [passage identical to curator text removed]aused by heterozygous mutation in the TUBB3 gene (602661) on chromosome 16q24.
 
 ### Description
 

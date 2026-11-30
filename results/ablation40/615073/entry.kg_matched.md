@@ -71,12 +71,12 @@ Fuchs et al. (2013) used a cell-based BRET assay to study the Galpha-olf cycle a
 **.0001 DYSTONIA 25**  
 GNAL, SER293TER [c.878C>A; p.S293*]
 
-In affected members of family P, of mixed Russian and Swiss Mennonite heritage, who had primary torsion dystonia (DYT25), Fuchs et al. (2013) identified a heterozygous c.878C-A transversion in the GNAL gene, resulting in a ser293-to-ter (S293X) substitution. They found the mutation by exome sequencing within 3 regions of possible linkage. It cosegregated with dystonia in the other family members and was not present in about 3,500 European exomes in the NHLBI Exome Sequencing Project database. In a BRET assay, the S293X mutant could not support any D1 receptor-driven responses.
+In affected members of family P, of mixed Russian and Swiss Mennonite heritage, who had primary torsion dystonia (DYT25), Fuchs et al. (2013) identified a heterozygous c.[passage identical to curator text removed]y found the mutation by exome sequencing within 3 regions of possible linkage. It cosegregated with dystonia in the other family members and was not present in about 3,500 European exomes in the NHLBI Exome Sequencing Project database. In a BRET assay, the S293X mutant could not support any D1 receptor-driven responses.
 
 **.0002 DYSTONIA 25**  
 GNAL, VAL137MET [c.409G>A; p.V137M]
 
-In affected members of family D1, who had primary torsion dystonia (DYT25), Fuchs et al. (2013) identified a heterozygous c.409G-A transition in the GNAL gene, resulting in a val137-to-met (V137M) substitution at a residue completely conserved in GNAL orthologs. They found the mutation by exome sequencing among 20 missense variants shared by all 4 sequenced family members. It segregated with disease and was absent from 572 control chromosomes and from about 3,500 European exomes. In a BRET assay, the mutant showed an intermediate phenotype that was largely consistent with impaired association with Gbeta-gamma subunits.
+In affected members of family D1, who had primary torsion dystonia (DYT25), Fuchs et al. (2013) identified a heterozygous c.[passage identical to curator text removed] residue completely conserved in GNAL orthologs. They found the mutation by exome sequencing among 20 missense variants shared by all 4 sequenced family members. It segregated with disease and was absent from 572 control chromosomes and from about 3,500 European exomes. In a BRET assay, the mutant showed an intermediate phenotype that was largely consistent with impaired association with Gbeta-gamma subunits.
 
 **.0003 DYSTONIA 25**  
 GNAL, GLU155LYS [c.463G>A; p.E155K]
@@ -86,17 +86,17 @@ In family S, which had primary torsion dystonia (DYT25), Fuchs et al. (2013) ide
 **.0004 DYSTONIA 25**  
 GNAL, ARG21TER [c.61C>T; p.R21*]
 
-In family T, which had primary torsion dystonia (DYT25), Fuchs et al. (2013) identified a heterozygous c.61C-T transition in the GNAL gene, resulting in an arg21-to-ter (R21X) substitution. The authors predicted that this early truncating mutation would cause loss of function. They considered it likely that the transcript is degraded by nonsense-mediated decay, so that no protein would be produced.
+In family T, which had primary torsion dystonia (DYT25), Fuchs et al. (2013) identified a heterozygous c.[passage identical to curator text removed] The authors predicted that this early truncating mutation would cause loss of function. They considered it likely that the transcript is degraded by nonsense-mediated decay, so that no protein would be produced.
 
 **.0005 DYSTONIA 25**  
 GNAL, 1-BP INS, 283T [c.283-284inst; p.S95fs]
 
-In family D2, which had primary torsion dystonia (DYT25), Fuchs et al. (2013) identified a heterozygous 1-bp insertion (c.283_284insT) in the GNAL gene, resulting in a frameshift and premature termination (Ser95fsTer110). The authors predicted that this early truncating mutation would cause loss of function.
+In family D2, which had primary torsion dystonia (DYT25), Fuchs et al. (2013) [passage identical to curator text removed]c.283_284[passage identical to curator text removed] The authors predicted that this early truncating mutation would cause loss of function.
 
 **.0006 DYSTONIA 25**  
 GNAL, 1-BP INS, 591A [c.591-592insa; p.R198fs]
 
-In family H, which had primary torsion dystonia (DYT25), Fuchs et al. (2013) identified a heterozygous 1-bp insertion (c.591_592insA) in the GNAL gene, resulting in a frameshift and premature termination (Arg198fsTer210). The authors predicted that this truncating mutation would cause loss of function.
+In family H, which had primary torsion dystonia (DYT25), Fuchs et al. (2013) [passage identical to curator text removed]c.591_592[passage identical to curator text removed] The authors predicted that this truncating mutation would cause loss of function.
 
 **.0007 DYSTONIA 25**  
 GNAL, 9-BP DEL, NT304 [c.304-312delcctccagtt; p.P102]

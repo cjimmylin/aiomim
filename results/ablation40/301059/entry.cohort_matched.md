@@ -36,7 +36,7 @@ Liu et al. (2021) identified hemizygous missense mutations in the X-linked CFAP4
 
 Liu et al. (2021) also analyzed whole-exome sequencing data from an additional cohort of Australian men with severe asthenoteratozoospermia. In 1 of these men, they identified a hemizygous deletion at Xp21.1 that removed the entire CFAP47 gene.
 
-Liao et al. (2022) screened 7 men with MMAF for mutations. In 1 of them they found 2 novel CFAP47 mutations: a c.706G-A change resulting in a val236-to-met (V236M) substitution, and a c.1337C-T change resulting in a thr446-to-met (T446M) substitution. CFAP47 was dramatically reduced in this man's spermatozoa on immunoblotting and immunofluorescence.
+Liao et al. (2022) screened 7 men with MMAF for mutations. In 1 of them they found 2 novel CFAP47 mutations: a c.706G-A change [passage identical to curator text removed] change resulting in a thr446-to-met (T446M) substitution. CFAP47 was dramatically reduced in this man's spermatozoa on immunoblotting and immunofluorescence.
 
 ### Pathogenesis
 

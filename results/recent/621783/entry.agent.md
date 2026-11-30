@@ -75,22 +75,22 @@ Gao et al. (2025) identified a homozygous 2-bp deletion in the ADGB gene (c.2801
 **.0002 SPERMATOGENIC FAILURE 105**  
 ADGB, THR1056ILE [NM_024694.4:c.3167C>T; p.T1056I]
 
-Gao et al. (2025) identified a c.3167C-T transition in the ADGB gene, resulting in a thr1056-to-ile (T1056I) substitution, in 2 unrelated Han Chinese men with severe asthenoteratozoospermia (SPGF105). The mutation was found by whole-exome sequencing. One man was homozygous for the mutation. The other was compound heterozygous for T1056I and A1066V. The variants were rare in the general population and were predicted to be damaging.
+Gao et al. (2025) identified a c.3167C-T transition [passage identical to curator text removed], in 2 unrelated Han Chinese men with severe asthenoteratozoospermia (SPGF105). The mutation was found by whole-exome sequencing. One man was homozygous for the mutation. The other was compound heterozygous for T1056I and A1066V. The variants were rare in the general population and were predicted to be damaging.
 
 **.0003 SPERMATOGENIC FAILURE 105**  
 ADGB, ALA1066VAL [NM_024694.4:c.3197C>T; p.A1066V]
 
-In a Han Chinese man with severe asthenoteratozoospermia (SPGF105), Gao et al. (2025) identified compound heterozygous mutations in the ADGB gene: a c.3197C-T transition, resulting in an ala1066-to-val (A1066V) substitution, and T1056I.
+In a Han Chinese man with severe asthenoteratozoospermia (SPGF105), Gao et al. (2025) [passage identical to curator text removed] ADGB gene: a c.3197C-T transition, resulting in an ala1066-to-val (A1066V) substitution, and T1056I.
 
 **.0004 SPERMATOGENIC FAILURE 105**  
 ADGB, ARG1620GLN [NM_024694.4:c.4859G>A; p.Arg1620Gln]
 
-In a Chinese man with oligoasthenoteratozoospermia (SPGF105), Wang et al. (2026) identified compound heterozygous missense mutations in the ADGB gene: a c.4859G-A transition, resulting in an arg1620-to-gln (R1620Q) substitution, and K1661E. The mutations were found by whole-exome sequencing and confirmed by Sanger sequencing. The c.4859G-A variant had an allele frequency of 0.00285 in East Asians in gnomAD v4. It was predicted to be deleterious (CADD score 28.2), and arg1620 was conserved across vertebrates. ADGB protein was absent from the patient's sperm.
+In a Chinese man with oligoasthenoteratozoospermia (SPGF105), Wang et al. (2026) [passage identical to curator text removed]DGB gene: a c.4859G-A transition, resulting in an arg1620-to-gln (R1620Q) substitution, and K1661E[passage identical to curator text removed]4859G-A variant had an allele frequency of 0.00285 in East Asians in gnomAD v4. It was predicted to be deleterious (CADD score 28.2), and arg1620 was conserved across vertebrates. ADGB protein was absent from the patient's sperm.
 
 **.0005 SPERMATOGENIC FAILURE 105**  
 ADGB, LYS1661GLU [NM_024694.4:c.4981A>G; p.Lys1661Glu]
 
-In a Chinese man with oligoasthenoteratozoospermia (SPGF105), Wang et al. (2026) identified a c.4981A-G transition in the ADGB gene, resulting in a lys1661-to-glu (K1661E) substitution, in compound heterozygous state with R1620Q. The variant had an allele frequency of 0.0006 in East Asians in gnomAD v4 and a CADD score of 20.4. Lys1661 was conserved in mammals.
+In a Chinese man with oligoasthenoteratozoospermia (SPGF105), Wang et al. (2026) identified a c.4981A-G transition [passage identical to curator text removed] in compound heterozygous state with R1620Q. The variant had an allele frequency of 0.0006 in East Asians in gnomAD v4 and a CADD score of 20.4. Lys1661 was conserved in mammals.
 
 ### REFERENCES
 

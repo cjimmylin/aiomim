@@ -247,7 +247,7 @@ In a Japanese patient with autosomal recessive juvenile parkinsonism, Kitada et 
 **.0002 PARKINSON DISEASE 2, AUTOSOMAL RECESSIVE JUVENILE**  
 PRKN, EX4DEL
 
-Kitada et al. (1998) found a deletion affecting exon 4 alone of the PRKN gene in 4 patients with autosomal recessive juvenile parkinsonism from 3 unrelated families. The parkin transcript was shorter in brain tissue from one group of exon 4-deleted patients.
+Kitada et al. (1998) found a deletion affecting exon 4 alone of the PRKN gene [passage identical to curator text removed] from 3 unrelated families. The parkin transcript was shorter in brain tissue from one group of exon 4-deleted patients.
 
 Hayashi et al. (2000) found a homozygous exon 4 deletion in a man with AR-JP who developed a dystonic gait at age 32 years and was autopsied at age 70 years, and in his sibs. Autopsy showed nigral and locus ceruleus degeneration without Lewy bodies.
 

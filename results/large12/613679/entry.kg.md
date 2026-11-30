@@ -54,11 +54,11 @@ Dumont et al. (1987) described a newborn girl with congenital dysprothrombinemia
 
 Lutze et al. (1989) described dysprothrombinemia (prothrombin Magdeburg) in 7 members of 1 family spanning 3 generations. Five of the 7 had a slightly increased bleeding tendency, seen mainly as heavier or prolonged bleeding after trauma and surgery.
 
-Poort et al. (1994) described a male patient with a severe bleeding tendency and hypoprothrombinemia (factor II activity 2%, factor II antigen 5%). Five homozygous brothers and sisters of the propositus were also clinically affected, with severe hemorrhages including epistaxis and soft tissue, muscle, and joint bleeding in all, and severe hemorrhages in the 2 women.
+Poort et al. (1994) described a male patient with a severe bleeding tendency and hypoprothrombinemia (factor II activity 2%, factor II antigen 5%)[passage identical to curator text removed] also clinically affected, with severe hemorrhages including epistaxis and soft tissue, muscle, and joint bleeding in all, and severe hemorrhages in the 2 women.
 
 Girolami et al. (1998) reported that bleeding can be severe in homozygous true prothrombin deficiency, with hemarthroses and intracranial bleeding described. Bleeding is more variable in dysprothrombinemias, and heterozygotes are usually asymptomatic. Prognosis is variable and generally matches the prothrombin activity level.
 
-Lefkowitz et al. (2000) described the original patient with prothrombin Denver, who had a severe hemophilia-like bleeding disorder and was treated with weekly prophylactic factor replacement. Factor II activity was 5 units/dl and factor II antigen was 21 units/dl, consistent with moderately severe dysprothrombinemia.
+Lefkowitz et al. (2000) described the original patient with prothrombin Denver, who had a severe hemophilia-like bleeding disorder and was treated with weekly prophylactic factor replacement[passage identical to curator text removed], consistent with moderately severe dysprothrombinemia.
 
 Meeks and Abshire (2008) noted that bleeding in prothrombin deficiency is mostly mucosal or follows surgery or trauma, but joint bleeding and intracranial hemorrhage had also been reported.
 
@@ -204,17 +204,17 @@ F2, ARG418TRP [c.9490C>T; p.R418W]
 
 Inomoto et al. (1987) characterized prothrombin Tokushima, purified from a proband with 12% of normal prothrombin clotting activity and 42% of normal prothrombin antigen; the derived thrombin had markedly impaired clotting, substrate, platelet-aggregating, and antithrombin III-binding activities.
 
-Using PCR-SSCP, PCR-RFLP, and sequencing of PCR-amplified genomic DNA, Iwahana et al. (1992) found that prothrombin Tokushima resulted from a C-to-T substitution at nucleotide 9490 of the F2 gene, resulting in an arg418-to-trp (R418W) substitution and abolishing an MspI site. The proband, who was compound heterozygous with a 1-bp insertion (4177insT) causing hypoprothrombinemia, had inherited the R418W mutation from the mother. The authors considered this point mutation the likely molecular basis because Southern blot analysis showed no distinct changes, the variant gene product had the same molecular weight as the abnormal protein, and the proteolytic peptide fragments showed no other amino acid abnormalities. ⚠︎
+Using PCR-SSCP, PCR-RFLP, and sequencing of PCR-amplified genomic DNA, Iwahana et al. (1992) found that prothrombin Tokushima resulted from a C-to-T substitution at nucleotide 9490 of [passage identical to curator text removed] and abolishing an MspI site. The proband, who was compound heterozygous with a 1-bp insertion (4177insT) causing hypoprothrombinemia, had inherited the R418W mutation from the mother. The authors considered this point mutation the likely molecular basis because Southern blot analysis showed no distinct changes, the variant gene product had the same molecular weight as the abnormal protein, and the proteolytic peptide fragments showed no other amino acid abnormalities. ⚠︎
 
 **.0003 PROTHROMBIN DEFICIENCY, CONGENITAL (DYSPROTHROMBINEMIA; PROTHROMBIN HIMI)**  
 F2, MET337THR [c.8751T>C; p.M337T]
 
-In a female proband with prothrombin Himi, a dysfunctional prothrombin with reduced fibrinogen clotting activity but full hydrolytic activity toward synthetic substrates, Morishita et al. (1992) identified compound heterozygosity for 2 mutations in exon 10 of the F2 gene, found by PCR-SSCP screening and sequencing. One was a T-to-C transition at nucleotide 8751, resulting in a met337-to-thr (M337T) substitution (thrombin Himi I), inherited from the father; the other was R388H, inherited from the mother. One of the proband's sisters also inherited both variant alleles.
+In a female proband with prothrombin Himi, a dysfunctional prothrombin with reduced fibrinogen clotting activity but full hydrolytic activity toward synthetic substrates, Morishita et al. (1992) [passage identical to curator text removed]0 of the F2 gene, found by PCR-SSCP screening and sequencing. One was a T-to-C transition at nucleotide 8751, resulting in a met337-to-thr (M337T) substitution (thrombin Himi I), inherited from the father; the other was R388H, inherited from the mother. One of the proband's sisters also inherited both variant alleles.
 
 **.0004 PROTHROMBIN DEFICIENCY, CONGENITAL (DYSPROTHROMBINEMIA; PROTHROMBIN HIMI)**  
 F2, ARG388HIS [c.8904G>A; p.R388H]
 
-In the proband with prothrombin Himi, Morishita et al. (1992) identified a G-to-A transition at nucleotide 8904 in exon 10 of the F2 gene, resulting in an arg388-to-his (R388H) substitution (thrombin Himi II), inherited from her mother. Together with M337T from her father, it made the proband compound heterozygous for 2 dysfunctional prothrombin molecules.
+In the proband with prothrombin Himi, Morishita et al. (1992) [passage identical to curator text removed]904 in exon 10 of the F2 gene, resulting in an arg388-to-his (R388H) substitution (thrombin Himi II), inherited from her mother. Together with M337T from her father, it made the proband compound heterozygous for 2 dysfunctional prothrombin molecules.
 
 **.0005 PROTHROMBIN DEFICIENCY, CONGENITAL (HYPOPROTHROMBINEMIA)**  
 F2, TYR44CYS [p.Y44; p.Y44C]
@@ -224,7 +224,7 @@ In a male patient with a severe bleeding tendency and hypoprothrombinemia (facto
 **.0006 PROTHROMBIN DEFICIENCY, CONGENITAL (DYSPROTHROMBINEMIA; PROTHROMBIN DENVER)**  
 F2, GLU300LYS [p.E300K]
 
-In the original patient with prothrombin Denver, who had a severe hemophilia-like bleeding disorder with factor II activity of 5 units/dl and antigen of 21 units/dl, Lefkowitz et al. (2000) identified compound heterozygosity for 2 mutations in the F2 gene, glu300-to-lys (E300K) and glu309-to-lys (E309K), by sequencing PCR-amplified exons. Plasma assays suggested that the functional defect was in the activation of the zymogen to the enzyme.
+In the original patient with prothrombin Denver, who had a severe hemophilia-like bleeding disorder with factor II activity of 5 units/dl and antigen of 21 units/dl, Lefkowitz et al. (2000) [passage identical to curator text removed]2 gene, glu300-to-lys (E300K) and glu309-to-lys (E309K), by sequencing PCR-amplified exons. Plasma assays suggested that the functional defect was in the activation of the zymogen to the enzyme.
 
 **.0007 PROTHROMBIN DEFICIENCY, CONGENITAL (DYSPROTHROMBINEMIA; PROTHROMBIN DENVER)**  
 F2, GLU309LYS [p.E309K]

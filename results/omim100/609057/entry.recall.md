@@ -30,7 +30,7 @@ Karamatic Crew et al. (2004) found the CD151 mutation in the homozygous state in
 
 ### Molecular Genetics
 
-In 3 MER2-negative patients with hereditary nephritis, 2 of whom were sibs who also had pretibial epidermolysis bullosa and deafness, Karamatic Crew et al. (2004) identified a homozygous single-nucleotide insertion in the CD151 gene that caused a frameshift. The resulting truncated protein would lack its integrin-binding domain. The authors concluded that CD151 is essential for the proper assembly of the glomerular and tubular basement membrane in the kidney, has functional significance in the skin, and is probably a component of the inner ear.
+In 3 MER2-negative patients with hereditary nephritis, 2 of whom were sibs who also had pretibial epidermolysis bullosa and deafness, Karamatic Crew et al. (2004) identified a homozygous single-nucleotide insertion in the CD151 gene that caused a frameshift. The resulting [passage identical to curator text removed] authors conclud[passage identical to curator text removed] the kidney, has functional significance in the skin, and is probably a component of the inner ear.
 
 ### Clinical Synopsis
 

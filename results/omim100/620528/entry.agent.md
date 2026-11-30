@@ -14,7 +14,7 @@ NEUROPATHY, DISTAL HEREDITARY MOTOR, 11
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant distal hereditary motor neuronopathy-11 (HMND11) is caused by heterozygous mutation in the SPTAN1 gene, which encodes alpha-II spectrin.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by heterozygous mutation in the SPTAN1 gene, which encodes alpha-II spectrin.
 
 ### Description
 

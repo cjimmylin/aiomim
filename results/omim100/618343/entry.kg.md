@@ -134,17 +134,17 @@ Plancke et al. (2009) studied a young girl with recessive Ehlers-Danlos syndrome
 **.0002 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, ARG596TER [c.1786C>T; p.R596*]
 
-In 2 sibs with vascular-type EDS, one of whom also had bilateral frontoparietal pachy-micropolygyria, Jørgensen et al. (2015) identified compound heterozygosity for 2 mutations in the COL3A1 gene. One was a c.1786C-T transition in exon 26, resulting in an arg596-to-ter (R596X) substitution within the triple helical domain. The other was G1284E. The sibs had inherited the nonsense mutation from their father, who was clinically unaffected at age 63. An unaffected brother carried neither variant. Cells from the heterozygous father made a reduced amount of apparently normal type III procollagen.
+In 2 sibs with vascular-type EDS, one of whom also had bilateral frontoparietal pachy-micropolygyria, Jørgensen et al. (2015) [passage identical to curator text removed]3A1 gene. One was [passage identical to curator text removed] within the triple helical domain. The other was G1284E. The sibs had inherited the nonsense mutation from their father, who was clinically unaffected at age 63. An unaffected brother carried neither variant. Cells from the heterozygous father made a reduced amount of apparently normal type III procollagen.
 
 **.0003 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, GLY1284GLU [c.3851G>A; p.G1284E]
 
-In the sibs reported by Jørgensen et al. (2015), the second COL3A1 mutation was a c.3851G-A transition in exon 50, resulting in a gly1284-to-glu (G1284E) substitution in the C-terminal propeptide. The sibs had inherited it from their mother, who had only partial features of the disorder. The glycine is highly conserved and lies next to a cysteine involved in interchain disulfide bonding, within a calcium-binding region. The authors predicted that the change would slow assembly of the trimer. Cells from the mother made mostly normal type III procollagen plus a small amount of slightly overmodified procollagen. Cells from the compound heterozygous sister made a reduced amount of type III procollagen, and all of its chains were overmodified.
+In the sibs reported by Jørgensen et al. (2015), the second COL3A1 mutation was [passage identical to curator text removed]) substitution in the C-terminal propeptide. The sibs had inherited it from their mother, who had only partial features of the disorder. The glycine is highly conserved and lies next to a cysteine involved in interchain disulfide bonding, within a calcium-binding region. The authors predicted that the change would slow assembly of the trimer. Cells from the mother made mostly normal type III procollagen plus a small amount of slightly overmodified procollagen. Cells from the compound heterozygous sister made a reduced amount of type III procollagen, and all of its chains were overmodified.
 
 **.0004 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, PRO49ALA [c.145C>G; p.P49A]
 
-Vandervore et al. (2017) studied 2 sibs with cobblestone-like cortical malformation, white matter changes, and cerebellar cysts. Exome analysis identified a novel homozygous c.145C-G transversion in exon 2 of the COL3A1 gene, resulting in a pro49-to-ala (P49A) substitution. Functional assays were performed on dermal fibroblasts. ⚠︎
+Vandervore et al. (2017) studied 2 sibs with cobblestone-like cortical malformation, white matter changes, and cerebellar cysts. Exome analysis identified a novel homozygous c.145C-G transversion [passage identical to curator text removed]. Functional assays were performed on dermal fibroblasts. ⚠︎
 
 Horn et al. (2017) identified a homozygous P49A mutation in COL3A1 in 2 sibs with cobblestone-like cortical malformation, cerebellar cysts, white matter abnormalities, developmental delay, and seizures.
 

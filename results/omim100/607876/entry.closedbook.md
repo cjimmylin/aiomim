@@ -20,7 +20,7 @@ A number sign (#) is used with this entry because of evidence that familial adul
 
 ### Description
 
-Familial adult myoclonic epilepsy-2 (FAME2) is an autosomal dominant disorder. Its main features are cortical tremor, a fine, rhythmic, irregular myoclonic tremor that mostly affects the hands, and infrequent seizures, which are usually generalized tonic-clonic. Onset is typically in adolescence or adulthood. Electrophysiologic studies show features of cortical reflex myoclonus. These include giant somatosensory evoked potentials, an enhanced long-loop (C) reflex, and a cortical correlate preceding the myoclonic jerks on back-averaging. The course is generally benign. ⚠︎
+[passage identical to curator text removed] disorder. Its main features are cortical tremor, a fine, rhythmic, irregular myoclonic tremor that mostly affects the hands, and infrequent seizures, which are usually generalized tonic-clonic. Onset is typically in adolescence or adulthood. Electrophysiologic studies show features of cortical reflex myoclonus. These include giant somatosensory evoked potentials, an enhanced long-loop (C) reflex, and a cortical correlate preceding the myoclonic jerks on back-averaging. The course is generally benign. ⚠︎
 
 ### Clinical Features
 

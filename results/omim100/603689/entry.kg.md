@@ -17,11 +17,11 @@ MYOPATHY, DISTAL, WITH EARLY RESPIRATORY FAILURE, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that myofibrillar myopathy-9 with early respiratory failure (MFM9) is caused by heterozygous mutation in the gene encoding titin (TTN; 188840) on chromosome 2q31.
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]) is caused by heterozygous mutation in the gene encoding titin (TTN; 188840) on chromosome 2q31.
 
 ### Description
 
-Myofibrillar myopathy-9 with early respiratory failure (MFM9) is an autosomal dominant myopathy that begins in adulthood. Patients have weakness that may be mainly proximal, distal, or respiratory. Respiratory muscle weakness appears early, often while patients can still walk, and may be the presenting feature (Edstrom et al., 1990; Birchall et al., 2005; Pfeffer et al., 2012). Muscle biopsy shows myofibrillar changes with eosinophilic cytoplasmic inclusions and rimmed vacuoles. Muscle MRI shows selective early involvement of the semitendinosus muscle (Pfeffer et al., 2012; Pfeffer et al., 2014).
+[passage identical to curator text removed]) is an autosomal dominant myopathy that begins in adulthood. Patients have weakness that may be mainly proximal, distal, or respiratory. Respiratory muscle weakness appears early, often while patients can still walk, and may be the presenting feature (Edstrom et al., 1990; Birchall et al., 2005; Pfeffer et al., 2012). Muscle biopsy shows myofibrillar changes with eosinophilic cytoplasmic inclusions and rimmed vacuoles. Muscle MRI shows selective early involvement of the semitendinosus muscle (Pfeffer et al., 2012; Pfeffer et al., 2014).
 
 ### Nomenclature
 

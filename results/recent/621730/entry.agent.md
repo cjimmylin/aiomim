@@ -53,12 +53,12 @@ Fan et al. (2023) found that Cdc23 Y329C/Y329C mice mimicked the phenotype of th
 **.0001 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 28**  
 CDC23, TYR329CYS [c.986A>G; p.Y329C]
 
-In infertile women with oocyte maturation defects, Fan et al. (2023) identified a homozygous c.986A-G transition in the CDC23 gene, resulting in a tyr329-to-cys (Y329C) substitution. In vitro, the variant led to decreased CDC23 protein levels, and Cdc23 Y329C/Y329C mice mimicked the patients' phenotype.
+In infertile women with oocyte maturation defects, Fan et al. (2023) identified a homozygous c.986A-G transition in [passage identical to curator text removed]. In vitro, the variant led to decreased CDC23 protein levels, and Cdc23 Y329C/Y329C mice mimicked the patients' phenotype.
 
 **.0002 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 28**  
 CDC23, ARG330CYS [c.988C>T; p.R330C]
 
-In infertile women with oocyte maturation defects, Fan et al. (2023) identified a homozygous c.988C-T transition in the CDC23 gene, resulting in an arg330-to-cys (R330C) substitution. The variant changed the localization of CDC23 in HeLa cells and mouse oocytes.
+In infertile women with oocyte maturation defects, Fan et al. (2023) identified a homozygous c.988C-T transition in [passage identical to curator text removed]. The variant changed the localization of CDC23 in HeLa cells and mouse oocytes.
 
 ### REFERENCES
 

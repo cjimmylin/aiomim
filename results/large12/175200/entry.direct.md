@@ -127,7 +127,7 @@ Alhopuro et al. (2008) searched for mutations in the MYH11 gene in patients with
 
 ### Molecular Genetics
 
-Jenne et al. (1998) identified a novel gene encoding the serine/threonine kinase STK11 located 190 kb proximal to D19S886 on 19p13.3. In a 3-generation PJS family, they found an STK11 allele with a deletion of exons 4 and 5 and an inversion of exons 6 and 7 segregating with the disease. Sequence analysis of STK11 in 4 unrelated PJS patients identified 3 nonsense mutations and 1 acceptor splice site mutation. All 5 germline mutations were predicted to disrupt the kinase domain.
+Jenne et al. (1998) identified a novel gene encoding the serine/threonine kinase STK11 located 190 kb proximal to D19S886 on 19p13.3. In a 3-generation PJS family, they found an STK11 allele with [passage identical to curator text removed] segregating with the disease. Sequence analysis of STK11 in 4 unrelated PJS patients identified 3 nonsense mutations and 1 acceptor splice site mutation. All 5 germline mutations were predicted to disrupt the kinase domain.
 
 Hemminki et al. (1998) identified truncating germline mutations in the LKB1 gene on chromosome 19p in multiple individuals with PJS. LKB1 has strong homology to the cytoplasmic Xenopus serine/threonine protein kinase XEEK1.
 
@@ -260,7 +260,7 @@ Westerman et al. (1999) stated that the association of heredity, gastrointestina
 **.0001 PEUTZ-JEGHERS SYNDROME**  
 STK11, EX4-5 DEL AND EX6-7 INV
 
-In a 3-generation family with Peutz-Jeghers syndrome, Jenne et al. (1998) found an STK11 allele with a deletion of exons 4 and 5 and an inversion of exons 6 and 7 that segregated with the disease and was predicted to disrupt the kinase domain.
+In a 3-generation family with Peutz-Jeghers syndrome, Jenne et al. (1998) found an STK11 allele with [passage identical to curator text removed] that segregated with the disease and was predicted to disrupt the kinase domain.
 
 **.0002 PEUTZ-JEGHERS SYNDROME**  
 STK11, 1-BP INS, T, CODON 66

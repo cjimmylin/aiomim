@@ -90,7 +90,7 @@ Khorram et al. (2015) also used Sanger sequencing to study a Mariana Islands fam
 **.0001 NANOPHTHALMOS 4**  
 TMEM98, ALA193PRO [c.577G>C; p.A193P]
 
-In affected members of a large white family from South Australia with autosomal dominant nanophthalmos (NNO-SA1), Awadalla et al. (2014) used whole exome sequencing to identify a heterozygous c.577G-C transversion in exon 8 of the TMEM98 gene, resulting in an ala193-to-pro (A193P) substitution. It was the only novel variant in the linked region on chromosome 17p12-q12 that segregated with the disease. The variant was absent from the Exome Variant Server database and from 285 local white controls. ⚠︎
+In affected members of a large white family from South Australia with autosomal dominant nanophthalmos (NNO-SA1), Awadalla et al. (2014) used whole exome sequencing to identify a heterozygous [passage identical to curator text removed]. It was the only novel variant in the linked region on chromosome 17p12-q12 that segregated with the disease. The variant was absent from the Exome Variant Server database and from 285 local white controls. ⚠︎
 
 **.0002 NANOPHTHALMOS 4**  
 TMEM98, HIS196PRO [p.H196P]
@@ -100,7 +100,7 @@ In affected members of a US family of German heritage with autosomal dominant na
 **.0003 NANOPHTHALMOS 4**  
 TMEM98, 34-BP DEL, NT694 [c.694_721delagaatgaagactggatcgaagatgcctcgtaagg]
 
-In 11 affected members of a Micronesian family from the Mariana Islands with autosomal dominant nanophthalmos (pedigree 951-N), Khorram et al. (2015) identified a heterozygous 34-bp deletion (c.694_721delAGAATGAAGACTGGATCGAAGATGCCTCgtaagg) in the TMEM98 gene. The deletion spans the last 28 bp of exon 4 and the first 6 bp of intron 4 and was predicted to eliminate a splice site and cause premature termination. It was found by Sanger sequencing, segregated with the disease, was absent from 4 healthy relatives, and was not found in the Exome Variant Server or the 1000 Genomes Project.
+In 11 affected members of a Micronesian family from the Mariana Islands with autosomal dominant nanophthalmos (pedigree 951-N), Khorram et al. (2015) [passage identical to curator text removed] (c.694_721delAGAATGAAGACTGGATCGAAGATGCCTCgtaagg) in the TMEM98 gene. The deletion spans the last 28 bp of exon 4 and the first 6 bp of intron 4 and was predicted to eliminate a splice site and cause premature termination. It was found by Sanger sequencing, segregated with the disease, was absent from 4 healthy relatives, and was not found in the Exome Variant Server or the 1000 Genomes Project.
 
 ### REFERENCES
 

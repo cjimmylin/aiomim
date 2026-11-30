@@ -126,7 +126,7 @@ Bonne-Tamir et al. (1987) designated the variant in their Israeli-Arab family PG
 
 Walker et al. (1993) reported DNA sequence abnormalities in patients with GPI deficiency.
 
-In a neurologically affected patient with GPI deficiency (GPI Homburg), Kugler et al. (1998) identified compound heterozygosity for 2 mutations in the GPI gene: a 59A-C transversion resulting in a his20-to-pro (H20P) substitution and a 1016T-C transition resulting in a leu339-to-pro (L339P) substitution. The authors suggested that the insertion of proline was likely to affect folding and activity of the enzyme. In 2 sibs with severe GPI deficiency without neurological symptoms (GPI Calden), Kugler et al. (1998) identified 1166A-G (H389R) and 1549C-G (L517V) mutations in the GPI gene, located at the subunit interface. ⚠︎
+In a neurologically affected patient with GPI deficiency [passage identical to curator text removed] Kugler et al. (1998) [passage identical to curator text removed]I gene: a 59A-C transversion resulting in a his20-to-pro (H20P) substitution and a 1016T-C transition resulting in a leu339-to-pro (L339P) substitution. The authors suggested that the insertion of proline was likely to affect folding and activity of the enzyme. In 2 sibs with severe GPI deficiency without neurological symptoms (GPI Calden), Kugler et al. (1998) identified 1166A-G (H389R) and 1549C-G (L517V) mutations in the GPI gene, located at the subunit interface. ⚠︎
 
 ### Genotype/Phenotype Correlations
 
@@ -273,7 +273,7 @@ In a patient with GPI deficiency (GPI Homburg) who had nonspherocytic hemolytic 
 **.0013 ANEMIA, CONGENITAL, NONSPHEROCYTIC HEMOLYTIC, 4**  
 GPI, LEU339PRO [c.1016T>C; p.L339P]
 
-For discussion of the leu339-to-pro (L339P) mutation in the GPI gene, resulting from a 1016T-C transition, that was found in compound heterozygous state in a neurologically affected patient with GPI deficiency (GPI Homburg) by Kugler et al. (1998), see H20P. ✗
+[passage identical to curator text removed], resulting from a 1016T-C transition, that was found in compound heterozygous state in a neurologically affected patient with GPI deficiency (GPI Homburg) by Kugler et al. (1998), see H20P. ✗
 
 **.0014 ANEMIA, CONGENITAL, NONSPHEROCYTIC HEMOLYTIC, 4**  
 GPI, HIS389ARG [c.1166A>G; p.H389R]

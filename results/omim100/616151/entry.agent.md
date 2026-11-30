@@ -46,9 +46,9 @@ In a 25-year-old woman with early-onset vitelliform dystrophy, Gupta et al. (202
 
 ### Genotype/Phenotype Correlations
 
-Olivier et al. (2021) identified an IMPG1 splice variant by exome sequencing in a family with autosomal dominant retinitis pigmentosa (RP), and found the same variant in individuals from 2 families with either RP or VMD. Screening of 596 RP and VMD families identified 8 additional families with different missense or nonsense IMPG1 variants. Morpholino-mediated knockdown of Impg1 and its paralog Impg2 in medaka fish produced a phenotype including decreased length of rod and cone photoreceptor outer segments. The authors concluded that monoallelic or biallelic IMPG1 variants are associated with RP.
+Olivier et al. (2021) identified an IMPG1 splice variant by exome sequencing [passage identical to curator text removed]), and found the same variant in individuals from 2 families with either RP or VMD. Screening of 596 RP and VMD families identified 8 additional families with different missense or nonsense IMPG1 variants. Morpholino-mediated knockdown of Impg1 and its paralog Impg2 in medaka fish produced a phenotype including decreased length of rod and cone photoreceptor outer segments. The authors concluded that monoallelic or biallelic IMPG1 variants are associated with RP.
 
-Brandl et al. (2017) observed that clinical symptoms tended to be more severe in patients with IMPG1 mutations than in those with IMPG2 mutations.
+Brandl et al. (2017) observed that clinical [passage identical to curator text removed] than in those with IMPG2 mutations.
 
 ### Diagnosis
 
@@ -86,19 +86,19 @@ In 2 individuals from a family with autosomal recessive VMD4, Manes et al. (2013
 **.0003 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, LEU154PRO [c.461T>C; p.Leu154Pro]
 
-In 2 individuals from a family with autosomal recessive VMD4, Manes et al. (2013) identified compound heterozygous mutations in the IMPG1 gene: a c.461T-C transition, resulting in a leu154-to-pro (L154P) substitution, and a c.1519C-T transition, resulting in an arg507-to-ter (R507X) substitution.
+In 2 individuals from a family with autosomal recessive VMD4, Manes et al. (2013) [passage identical to curator text removed] IMPG1 gene: a c.461T-C transition, resulting in a leu154-to-pro (L154P) substitution, and a c.1519C-T transition, resulting in an arg507-to-ter (R507X) substitution.
 
 Gupta et al. (2021) identified a heterozygous L154P mutation in the IMPG1 gene in a 25-year-old woman with symptomatic scotoma, decreased vision, and bilateral small foveal yellow spots, and suggested that the mutation may cause symptomatic outer retinal disturbance in the heterozygous state.
 
 **.0004 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, ARG507TER [c.1519C>T; p.Arg507Ter]
 
-For discussion of the c.1519C-T transition in the IMPG1 gene, resulting in an arg507-to-ter (R507X) substitution, that was found in compound heterozygous state in 2 individuals from a family with autosomal recessive VMD4 by Manes et al. (2013), see IMPG1, LEU154PRO.
+For discussion of the c.1519C-T transition in [passage identical to curator text removed] individuals from a family with autosomal recessive VMD4 by Manes et al. (2013), see IMPG1, LEU154PRO.
 
 **.0005 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, LEU238PRO [c.713T>C; p.Leu238Pro]
 
-In a German boy with VMD4 who was the only affected member of his family, Brandl et al. (2017) identified a heterozygous c.713T-C transition in exon 7 of the IMPG1 gene, resulting in a leu238-to-pro (L238P) substitution in the SEA I domain. The variant was predicted to be pathogenic by 3 in silico algorithms; parental genetic data were not available. At age 13 years the patient had reduced visual acuity and central RPE abnormalities with foveal detachment.
+In a German boy with VMD4 who was the only affected member of his family, Brandl et al. (2017) identified a heterozygous c.713T-C transit[passage identical to curator text removed] in the SEA I domain. The variant was predicted to be pathogenic by 3 in silico algorithms; parental genetic data were not available. At age 13 years the patient had reduced visual acuity and central RPE abnormalities with foveal detachment.
 
 **.0006 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, IVS7DS, G-A, +5 [c.807+5G>A]

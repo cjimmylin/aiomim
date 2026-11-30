@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that syndromic congenital fibrosis of the extraocular muscles-3A-2 with joint contractures, developmental delay, and peripheral neuropathy (CFEOM3A2) is caused by heterozygous mutation in the TUBB3 gene on chromosome 16q. The mutation is an arg262-to-his (R262H) substitution.
+A number sign (#) is used with this entry because of evidence that syndromic congenital fibrosis of the extraocular muscles-3A-[passage identical to curator text removed]aused by heterozygous mutation in the TUBB3 gene on chromosome 16q. The mutation is an arg262-to-his (R262H) substitution.
 
 ### Description
 
@@ -38,7 +38,7 @@ The heterozygous R262H mutation arose de novo in the patients reported by Tischf
 
 ### Molecular Genetics
 
-Tischfield et al. (2010) sequenced TUBB3 in probands with CFEOM and additional neurologic symptoms. They identified a heterozygous c.785G-A transition in the TUBB3 gene, resulting in an arg262-to-his (R262H) substitution, in 2 pedigrees. The mutation arose de novo, either as sporadic disease or from presumed germline mosaicism. It was absent in the parents of sporadic patients and was not found in more than 1,700 control chromosomes. Residue R262 was predicted to form a hydrogen bond with D417, and the R262H substitution abolished this bond. In vitro, R262H allowed moderate heterodimer formation, and in HeLa cells the mutant protein was incorporated into microtubules at levels similar to wildtype. In heterozygous yeast models, the corresponding substitution produced long astral microtubules with reduced polymerization rates and faster depolymerization. It also caused a marked decrease of the kinesins Kip3p and Kip2p at microtubule plus-ends. ⚠︎
+Tischfield et al. (2010) sequenced TUBB3 in probands with CFEOM and additional neurologic symptoms. They identified a heterozygous c.785G-A transition in [passage identical to curator text removed], in 2 pedigrees. The mutation arose de novo, either as sporadic disease or from presumed germline mosaicism. It was absent in the parents of sporadic patients and was not found in more than 1,700 control chromosomes. Residue R262 was predicted to form a hydrogen bond with D417, and the R262H substitution abolished this bond. In vitro, R262H allowed moderate heterodimer formation, and in HeLa cells the mutant protein was incorporated into microtubules at levels similar to wildtype. In heterozygous yeast models, the corresponding substitution produced long astral microtubules with reduced polymerization rates and faster depolymerization. It also caused a marked decrease of the kinesins Kip3p and Kip2p at microtubule plus-ends. ⚠︎
 
 Whitman et al. (2021) identified the heterozygous R262H mutation in 14 affected individuals from 13 unrelated families. Most were found by clinical targeted, exome, or genome sequencing, and the rest by direct sequencing of TUBB3. In the 11 cases (10 pedigrees) in which parental DNA was tested, the mutation had arisen de novo. All parents were clinically unaffected. ⚠︎
 
@@ -127,7 +127,7 @@ Whitman et al. (2021) reported that substantial physical therapy starting in inf
 **.0001 CONGENITAL FIBROSIS OF EXTRAOCULAR MUSCLES 3A, SYNDROMIC 2, WITH JOINT CONTRACTURES, DEVELOPMENTAL DELAY, AND PERIPHERAL NEUROPATHY**  
 TUBB3, ARG262HIS [c.785G>A; p.Arg262His; R262H]
 
-Tischfield et al. (2010) identified a heterozygous c.785G-A transition in the TUBB3 gene, resulting in an arg262-to-his (R262H) substitution, in 2 pedigrees with severe CFEOM3, congenital facial weakness, and congenital wrist and finger contractures. The mutation arose de novo or from presumed germline mosaicism and was not found in more than 1,700 control chromosomes. In yeast, the substitution reduced kinesin localization at microtubule plus-ends.
+Tischfield et al. (2010) [passage identical to curator text removed], in 2 pedigrees with severe CFEOM3, congenital facial weakness, and congenital wrist and finger contractures. The mutation arose de novo or from presumed germline mosaicism and was not found in more than 1,700 control chromosomes. In yeast, the substitution reduced kinesin localization at microtubule plus-ends.
 
 Whitman et al. (2021) identified the heterozygous c.785G-A (R262H) mutation in 14 individuals from 13 unrelated families. In the 11 cases (10 pedigrees) in which parental DNA was tested, the mutation had arisen de novo. Three of these individuals had been reported by Tischfield et al. (2010).
 

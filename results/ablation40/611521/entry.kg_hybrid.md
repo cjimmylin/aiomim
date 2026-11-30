@@ -59,7 +59,7 @@ Kreins et al. (2015) reinvestigated the original Japanese patient (P1), who carr
 
 In a TYK2-deficient patient with eczema, skin abscesses, respiratory infections, and IgE levels greater than 1,000 U/mL, Fuchs et al. (2016) used a monocyte assay to show that the TYK2 mutation completely abolished the IFN-alpha-mediated antiviral response. The mutation partly reduced IL-10-mediated signaling, in association with reduced IL-10R-beta expression, but did not reduce IL-6-mediated signaling. In their review, Wu et al. (2020) listed this patient as a Kurdish boy carrying the TYK2 mutation c.647delC (P216RfsX14).
 
-In a Chinese boy with BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R) substitution. Both parents were heterozygous for the mutation. The patient also had heterozygous variants in the CFH, LRRC8A, and NIPBL genes, but the authors considered the evidence for their pathogenicity insufficient. In the patient's cells, TYK2 mRNA was decreased and no TYK2 protein was detected by Western blotting. When the mutant was expressed in HEK293T cells, mRNA and protein expression of tagged TYK2 constructs were both decreased.
+In a Chinese boy with BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R[passage identical to curator text removed] patient also had heterozygous variants in the CFH, LRRC8A, and NIPBL genes, but the authors considered the evidence for their pathogenicity insufficient. In the patient's cells, TYK2 mRNA was decreased and no TYK2 protein was detected by Western blotting. When the mutant was expressed in HEK293T cells, mRNA and protein expression of tagged TYK2 constructs were both decreased.
 
 In 5 TYK2-deficient patients, Lv et al. (2022) identified novel TYK2 mutations by high-throughput sequencing and confirmed them by Sanger sequencing. They confirmed the pathogenic effects by qRT-PCR, Western blot, and protein stability assays.
 
@@ -164,7 +164,7 @@ In Moroccan sibs (P3 and P4) born to first-cousin parents, Kreins et al. (2015) 
 **.0004 IMMUNODEFICIENCY 35**  
 TYK2, GLU154TER [c.462G>T; p.E154*; p.E154X]
 
-In Iranian sibs (P5 and P6) with BCG disease, born to consanguineous parents, Kreins et al. (2015) used whole-exome sequencing to identify a homozygous c.462G-T transversion in exon 5 of the TYK2 gene, resulting in a glu154-to-ter (E154X) substitution. TYK2 protein was undetectable in EBV-B cells from P5.
+In Iranian sibs (P5 and P6) with BCG disease, born to consanguineous parents, Kreins et al. (2015) used whole-exome sequencing to identify [passage identical to curator text removed]YK2 protein was undetectable in EBV-B cells from P5.
 
 **.0005 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 149C [c.149delc; p.S50Hfs; p.S50fs; c.149delC; p.S50HfsX1]
@@ -174,7 +174,7 @@ In a 9-year-old Iranian girl (P7) with miliary tuberculosis, born to consanguine
 **.0006 IMMUNODEFICIENCY 35**  
 TYK2, ARG638TER [c.1912C>T; p.R638*; p.R638X]
 
-In an 11-year-old Argentinian boy (P8) with recurrent and disseminated HSV disease, Kreins et al. (2015) used targeted next-generation sequencing to identify a homozygous c.1912C-T transition in exon 13 of the TYK2 gene, resulting in an arg638-to-ter (R638X) substitution. TYK2 protein was undetectable in his EBV-B cells.
+In an 11-year-old Argentinian boy (P8) with recurrent and disseminated HSV disease, Kreins et al. (2015) used targeted next-generation sequencing to identify [passage identical to curator text removed]YK2 protein was undetectable in his EBV-B cells.
 
 **.0007 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 647C [p.P216Rfs; p.P216fs; c.647delC; p.P216RfsX14]
@@ -186,7 +186,7 @@ Zhang et al. (2022) identified the P216Rfs*14 mutation in homozygous state in 3 
 **.0008 IMMUNODEFICIENCY 35**  
 TYK2, GLY799ARG [c.2395G>A; p.G799R]
 
-In a Chinese boy, born to nonconsanguineous parents, who had BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R) substitution. Both parents were heterozygous for the mutation. TYK2 mRNA was decreased and TYK2 protein was not detected in the patient's cells, and the mutant showed decreased mRNA and protein expression in HEK293T cells. The mutation is listed in gnomAD.
+In a Chinese boy, born to nonconsanguineous parents, who had BCG disease and recurrent respiratory infections, Wu et al. (2020) used whole-exome sequencing to identify a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R[passage identical to curator text removed]YK2 mRNA was decreased and TYK2 protein was not detected in the patient's cells, and the mutant showed decreased mRNA and protein expression in HEK293T cells. The mutation is listed in gnomAD.
 
 ### REFERENCES
 

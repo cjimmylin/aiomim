@@ -8,7 +8,7 @@ MUSCULAR DYSTROPHY, LIMB-GIRDLE, TYPE 2Z
 
 ### TEXT
 
-This entry describes autosomal recessive limb-girdle muscular dystrophy-21 (LGMDR21). ✗
+This entry describes [passage identical to curator text removed]. ✗
 
 ### Nomenclature
 

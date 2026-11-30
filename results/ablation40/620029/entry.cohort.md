@@ -195,7 +195,7 @@ Kosaki et al. (2018) used exome analysis to identify a de novo heterozygous arg1
 **.0002 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, VAL1363MET [c.4087G>A; p.V1363M]
 
-Bozarth et al. (2018) used trio exome sequencing to identify a de novo heterozygous c.4087G-A transition in the CACNA1C gene, resulting in a val1363-to-met (V1363M) substitution, in a girl with neonatal-onset drug-resistant epileptic encephalopathy, profound hypotonia, finger and toe syndactyly, clubfeet, and camptodactyly. Structural modeling placed the residue in the fifth transmembrane helix of domain IV, facing the pore-forming sixth helix.
+Bozarth et al. (2018) used trio exome sequencing to identify a de novo heterozygous c.4087G-A transition [passage identical to curator text removed], in a girl with neonatal-onset drug-resistant epileptic encephalopathy, profound hypotonia, finger and toe syndactyly, clubfeet, and camptodactyly. Structural modeling placed the residue in the fifth transmembrane helix of domain IV, facing the pore-forming sixth helix.
 
 **.0003 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, PHE166LEU [c.496T>C; p.F166L]
@@ -235,12 +235,12 @@ Rodan et al. (2021) identified a de novo heterozygous c.1841T-G transversion in 
 **.0010 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, LEU614PRO [c.1841T>C; p.L614P]
 
-Rodan et al. (2021) identified a de novo heterozygous c.1841T-C transition in the CACNA1C gene, resulting in a leu614-to-pro (L614P) substitution, in a 24-year-old man (P8). He was nonambulatory and nonverbal, with hypotonia, autism, and intellectual disability. From 1 year of age he had fever-sensitive generalized epilepsy. He also had kyphosis and hyperopia. In HEK293 cells, L614P produced a modest, nonsignificant increase in current.
+Rodan et al. (2021) identified a de novo heterozygous c.1841T-C transition [passage identical to curator text removed], in a 24-year-old man (P8). He was nonambulatory and nonverbal, with hypotonia, autism, and intellectual disability. From 1 year of age he had fever-sensitive generalized epilepsy. He also had kyphosis and hyperopia. In HEK293 cells, L614P produced a modest, nonsignificant increase in current.
 
 **.0011 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, LEU657PHE [c.1969C>T; p.L657F]
 
-Rodan et al. (2021) identified a de novo heterozygous c.1969C-T transition in the CACNA1C gene, resulting in a leu657-to-phe (L657F) substitution, in a 15-year-old girl (P9). She had motor and language delay, moderate to severe intellectual disability, small-appearing feet, and tapered fingers. From 6 years of age she had behavioral arrest spells with or without head or limb jerking. In HEK293 cells, L657F increased both current and protein level about 2-fold.
+Rodan et al. (2021) [passage identical to curator text removed], in a 15-year-old girl (P9). She had motor and language delay, moderate to severe intellectual disability, small-appearing feet, and tapered fingers. From 6 years of age she had behavioral arrest spells with or without head or limb jerking. In HEK293 cells, L657F increased both current and protein level about 2-fold.
 
 **.0012 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, 3-BP DEL, 2227ATC [c.2227_2229delatc; p.I743del]
@@ -255,7 +255,7 @@ Rodan et al. (2021) identified a de novo heterozygous c.3560T-C transition in th
 **.0014 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, LEU1408VAL [c.4222C>G; p.L1408V]
 
-Rodan et al. (2021) identified a de novo heterozygous c.4222C-G transversion in the CACNA1C gene, resulting in a leu1408-to-val (L1408V) substitution, in a 6.8-year-old girl (P12). She was nonambulatory and nonverbal, with hypotonia and severe intellectual disability. From 6 months of age she had myoclonic seizures that evolved to generalized epilepsy. She also had kyphoscoliosis, coxa valga, strabismus, and a possible ventricular conduction delay. In HEK293 cells, L1408V reduced current density to about 30% of wildtype with unchanged protein expression.
+Rodan et al. (2021) [passage identical to curator text removed], in a 6.8-year-old girl (P12). She was nonambulatory and nonverbal, with hypotonia and severe intellectual disability. From 6 months of age she had myoclonic seizures that evolved to generalized epilepsy. She also had kyphoscoliosis, coxa valga, strabismus, and a possible ventricular conduction delay. In HEK293 cells, L1408V reduced current density to about 30% of wildtype with unchanged protein expression.
 
 **.0015 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, VAL1411LEU [c.4231G>C; c.4231G>T; p.V1411L]
@@ -285,17 +285,17 @@ Rodan et al. (2021) identified a heterozygous splice site variant (c.2663+1G-C) 
 **.0020 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, 1-BP DEL, 2926G [c.2926delg; p.V996Wfs; p.V996fs]
 
-Rodan et al. (2021) identified a de novo heterozygous 1-bp deletion (c.2926delG) in the CACNA1C gene, resulting in a frameshift (Val996TrpfsTer19), in a 6-year-old boy (P19). He had motor and language delay, abnormal balance and coordination, ADHD, and dysmorphic features.
+Rodan et al. (2021) [passage identical to curator text removed]2926delG) in the CACNA1C gene, resulting in a frameshift (Val996TrpfsTer19), in a 6-year-old boy (P19). He had motor and language delay, abnormal balance and coordination, ADHD, and dysmorphic features.
 
 **.0021 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, 1-BP DUP, 4129 [c.4129dup; p.R1377Pfs; p.R1377fs]
 
-Rodan et al. (2021) identified a de novo heterozygous 1-bp duplication (c.4129dup) in the CACNA1C gene, resulting in a frameshift (Arg1377ProfsTer61), in a 4-year-old girl (P20). She had language delay, autism, moderate global developmental delay, and dysmorphic features.
+Rodan et al. (2021) [passage identical to curator text removed]4129dup) in the CACNA1C gene, resulting in a frameshift (Arg1377ProfsTer61), in a 4-year-old girl (P20). She had language delay, autism, moderate global developmental delay, and dysmorphic features.
 
 **.0022 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, 1-BP DEL, 4553 [c.4553del; p.L1518Pfs; p.L1518fs]
 
-Rodan et al. (2021) identified a de novo heterozygous 1-bp deletion (c.4553del) in the CACNA1C gene, resulting in a frameshift (Leu1518ProfsTer3), in a 40-year-old woman (P21). She walked at 26 months and had language delay, moderate intellectual disability, and strabismus.
+Rodan et al. (2021) [passage identical to curator text removed]4553del) in the CACNA1C gene, resulting in a frameshift (Leu1518ProfsTer3), in a 40-year-old woman (P21). She walked at 26 months and had language delay, moderate intellectual disability, and strabismus.
 
 **.0023 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, ARG1989TER [c.5860C>T; p.R189*; p.R1989*]

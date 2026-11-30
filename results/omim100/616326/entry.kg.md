@@ -163,12 +163,12 @@ Muller et al. (2004) concluded that the N88K mutation derives from an ancient In
 **.0002 MYASTHENIC SYNDROME, CONGENITAL, 11, ASSOCIATED WITH ACETYLCHOLINE RECEPTOR DEFICIENCY**  
 RAPSN, LEU14PRO [p.L14P]
 
-In a patient with CMS and endplate AChR deficiency, Ohno et al. (2002) identified compound heterozygosity for 2 mutations in the RAPSN gene. One was a leu14-to-pro (L14P) mutation in TPR1, and the other was N88K. In HEK cell expression studies, the L14P mutation did not hinder rapsyn self-association but diminished coclustering of AChR with rapsyn.
+In a patient with CMS and endplate AChR deficiency, Ohno et al. (2002) [passage identical to curator text removed]. One was a leu14-to-pro (L14P) mutation in TPR1, and the other was N88K. In HEK cell expression studies, the L14P mutation did not hinder rapsyn self-association but diminished coclustering of AChR with rapsyn.
 
 **.0003 MYASTHENIC SYNDROME, CONGENITAL, 11, ASSOCIATED WITH ACETYLCHOLINE RECEPTOR DEFICIENCY**  
 RAPSN, 5-BP INS, 553 [c.553ins5]
 
-In a patient with CMS and endplate AChR deficiency, Ohno et al. (2002) identified compound heterozygosity for 2 mutations in the RAPSN gene. One was a 5-bp insertion (553ins5) causing a frameshift in TPR5, and the other was N88K. In HEK cell expression studies, the mutation did not hinder rapsyn self-association but diminished coclustering of AChR with rapsyn.
+In a patient with CMS and endplate AChR deficiency, Ohno et al. (2002) [passage identical to curator text removed]. One was a 5-bp insertion (553ins5) causing a frameshift in TPR5, and the other was N88K. In HEK cell expression studies, the mutation did not hinder rapsyn self-association but diminished coclustering of AChR with rapsyn.
 
 **.0004 MYASTHENIC SYNDROME, CONGENITAL, 11, ASSOCIATED WITH ACETYLCHOLINE RECEPTOR DEFICIENCY**  
 RAPSN, -27C-G

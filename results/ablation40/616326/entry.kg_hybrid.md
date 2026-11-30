@@ -147,7 +147,7 @@ Engel et al. (2015) reported that rapsyn deficiency accounted for 51 (14.3%) of 
 **.0001 MYASTHENIC SYNDROME, CONGENITAL, 11, ASSOCIATED WITH ACETYLCHOLINE RECEPTOR DEFICIENCY**  
 RAPSN, LEU14PRO [p.L14P]
 
-Ohno et al. (2002) found a leu14-to-pro (L14P) mutation in tetratricopeptide repeat 1 (TPR1) of rapsyn in a patient with endplate AChR deficiency. The patient was compound heterozygous for this mutation and N88K. Endplate studies showed decreased staining for rapsyn and AChR. Expression studies in HEK cells showed that the mutation did not hinder rapsyn self-association but did diminish coclustering of AChR with rapsyn.
+Ohno et al. (2002) found a leu14-to-pro (L14P) mutation in tetratricopeptide repeat 1 (TPR1) of rapsyn in a patient with endplate AChR deficiency[passage identical to curator text removed] N88K. Endplate studies showed decreased staining for rapsyn and AChR. Expression studies in HEK cells showed that the mutation did not hinder rapsyn self-association but did diminish coclustering of AChR with rapsyn.
 
 **.0002 MYASTHENIC SYNDROME, CONGENITAL, 11, ASSOCIATED WITH ACETYLCHOLINE RECEPTOR DEFICIENCY**  
 RAPSN, ASN88LYS [p.N88K]

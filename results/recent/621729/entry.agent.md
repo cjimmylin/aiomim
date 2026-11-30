@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive severe congenital neutropenia-14 (SCN14) is caused by homozygous or biallelic loss-of-function mutation in the CSF3 gene, which encodes colony-stimulating factor 3 (granulocyte colony-stimulating factor, G-CSF). ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by homozygous or biallelic loss-of-function mutation in the CSF3 gene, which encodes colony-stimulating factor 3 (granulocyte colony-stimulating factor, G-CSF). ⚠︎
 
 ### Description
 

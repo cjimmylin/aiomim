@@ -29,7 +29,7 @@ Farrar et al. (1991) used the designation RP6 in the title of their report local
 
 Farrar et al. (1991) studied a large Irish pedigree with late-onset autosomal dominant RP. ⚠︎
 
-Weleber et al. (1993) reported a family in which 3 separate phenotypes occurred. The 75-year-old mother presented at age 63 years with a profoundly abnormal electroretinogram (ERG) and adult-onset RP that progressed dramatically over 12 years, with marked loss of peripheral visual field. One daughter developed pattern macular dystrophy at age 31 years; at age 44 years her ERG was moderately abnormal, but her clinical disease was limited to the macula. Another daughter presented at age 42 years with macular degeneration and over 10 years developed the clinical picture of fundus flavimaculatus, with preserved peripheral visual field and a moderately abnormal ERG. The son had onset of macular degeneration at age 44 years, with pericentral scotomas, a markedly abnormal ERG, and punctate pigment epithelial transmission defects on fluorescein angiography.
+Weleber et al. (1993) reported a family in which 3 separate phenotypes occurred. The 75-year-old mother presented at age 63 years with a profoundly abnormal electroretinogram (ERG) and adult-onset RP [passage identical to curator text removed] macular dystrophy at age 31 years; at age 44 years [passage identical to curator text removed] and over 10 years developed the clinical picture of fundus flavimaculatus, with preserved peripheral visual field and a moderately abnormal ERG. The son had onset of macular degeneration at age 44 years, with pericentral scotomas, a markedly abnormal ERG, and punctate pigment epithelial transmission defects on fluorescein angiography.
 
 Kikawa et al. (1994) reported autosomal dominant RP associated with bull's-eye maculopathy.
 
@@ -49,15 +49,15 @@ In the same Irish family, Jordan et al. (1992) found that an intragenic marker f
 
 ### Molecular Genetics
 
-Kajiwara et al. (1991) identified 3 mutations in the RDS gene, the human homolog of the mouse retinal degeneration slow gene, that cosegregated with autosomal dominant RP in separate families.
+Kajiwara et al. (1991) [passage identical to curator text removed], the human homolog of the mouse retinal degeneration slow gene, that cosegregated with autosomal dominant RP in separate families.
 
-In the Irish pedigree with RP linked to 6p, Farrar et al. (1991) identified a 3-bp deletion in the peripherin-RDS gene that resulted in loss of one of a pair of highly conserved cysteine residues in the predicted third transmembrane domain of peripherin. The deletion segregated with the disease and was not present in unaffected controls.
+In the Irish pedigree with RP linked to 6p, Farrar et al. (1991) identified a 3-bp deletion in the peripherin-RDS gene that resulted [passage identical to curator text removed]. The deletion segregated with the disease and was not present in unaffected controls.
 
 In a family with RP, pattern dystrophy, and fundus flavimaculatus, Weleber et al. (1993) identified a 3-bp deletion of codon 153 or 154 of the PRPH2 gene.
 
 Wells et al. (1993) found a cysteine deletion at codon 118/119 of the RDS gene associated with RP in 1 family, whereas mutations at codon 172 and a stop at codon 258 were found in families with macular dystrophies.
 
-Kikawa et al. (1994) identified an asn244-to-lys (N244K) mutation in the PRPH2 gene in autosomal dominant RP associated with bull's-eye maculopathy, detected by nonradioisotopic SSCP.
+Kikawa et al. (1994) [passage identical to curator text removed] PRPH2 gene in autosomal dominant RP associated with bull's-eye maculopathy, detected by nonradioisotopic SSCP.
 
 Kajiwara et al. (1994) identified 3 families with mutations in the unlinked photoreceptor-specific genes ROM1 and PRPH2 in which only double heterozygotes developed RP.
 
@@ -118,17 +118,17 @@ Wells et al. (1993) found a cysteine deletion at codon 118/119 of the RDS gene a
 **.0003 RETINITIS PIGMENTOSA 7**  
 PRPH2, ASN244LYS [p.Asn244Lys]
 
-Kikawa et al. (1994) identified an asn244-to-lys (N244K) mutation in the PRPH2 gene causing autosomal dominant RP associated with bull's-eye maculopathy; the mutation was detected by nonradioisotopic SSCP.
+Kikawa et al. (1994) [passage identical to curator text removed] PRPH2 gene causing autosomal dominant RP associated with bull's-eye maculopathy; the mutation was detected by nonradioisotopic SSCP.
 
 **.0004 RETINITIS PIGMENTOSA 7, DIGENIC**  
 PRPH2, LEU185PRO [c.554T>C; p.L185P]
 
-Wang et al. (2013) identified a homozygous c.554T-C transition in the PRPH2 gene, resulting in a leu185-to-pro (L185P) substitution at a residue conserved across species, in a patient with LCA (patient 3256) and in a patient with juvenile RP (patient 741). The mutation was found by targeted next-generation sequencing and confirmed by Sanger sequencing; both parents of patient 741 were heterozygous, and the father had macular pattern dystrophy with essentially normal visual acuity. The authors noted that L185P, together with a null mutation in ROM1, had been reported to cause digenic RP. ⚠︎
+Wang et al. (2013) identified a homozygous c.554T-C transition in the PRPH2 gene, resulting in a leu185-to-pro (L185P) substitution at a residue conserved across species, in a patient with LCA (patient 3256) and in a patient with juvenile RP (patient 741). The mutation [passage identical to curator text removed]; both parents of patient 741 were heterozygous, and the father had macular pattern dystrophy with essentially normal visual acuity. The authors noted that L185P, together with a null mutation in ROM1, had been reported to cause digenic RP. ⚠︎
 
 **.0005 RETINITIS PIGMENTOSA 7**  
 PRPH2, CYS213ARG [c.637T>C; p.C213R]
 
-In a patient with LCA (patient 1318), Wang et al. (2013) identified a homozygous c.637T-C transition in the PRPH2 gene, resulting in a cys213-to-arg (C213R) substitution at a residue conserved across species. The mutation, previously associated with autosomal dominant pattern dystrophy, was found by targeted next-generation sequencing and confirmed by Sanger sequencing. Both parents and the patient's son were heterozygous, and a brother with normal vision was homozygous wildtype. The heterozygous mother, at 57 years of age, had 20/20 visual acuity but a florid butterfly-shaped macular pattern dystrophy, and the 7-year-old son had a miniature form of foveal butterfly-shaped macular pattern dystrophy.
+In a patient with LCA (patient 1318), Wang et al. (2013) identified a homozygous c.637T-C transition in the PRPH2 gene, resulting in a cys213-to-arg (C213R) substitution at a residue conserved across species. The mutation, previously associated with autosomal dominant pattern dystrophy, [passage identical to curator text removed] Both parents and the patient's son were heterozygous, and a brother with normal vision was homozygous wildtype. The heterozygous mother, at 57 years of age, had 20/20 visual acuity but a florid butterfly-shaped macular pattern dystrophy, and the 7-year-old son ha[passage identical to curator text removed]
 
 **.0006 RETINITIS PIGMENTOSA 7**  
 PRPH2, LEU254GLN [p.Leu254Gln]

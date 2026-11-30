@@ -97,12 +97,12 @@ FitzPatrick et al. (1999) found a C-terminal peroxisomal targeting sequence (-SK
 **.0001 MALONYL-COA DECARBOXYLASE DEFICIENCY**  
 MLYCD, SER148TER [c.442C>G; p.Ser148Ter; S148X]
 
-FitzPatrick et al. (1999) studied a consanguineous Scottish patient with malonyl-CoA decarboxylase deficiency, previously reported by MacPhee et al. (1993). Using RT-PCR analysis of fibroblast RNA, they found a homozygous 442C-G transversion in the MLYCD gene that creates a premature stop codon (ser148-to-ter; S148X) in the N-terminal half of the protein. The mutation segregated with the disorder in the family and was absent from 100 unrelated normal individuals. ⚠︎
+FitzPatrick et al. (1999) studied a consanguineous Scottish patient with malonyl-CoA decarboxylase deficiency, previously reported by MacPhee et al. (1993). Using RT-PCR analysis of fibroblast RNA, they found a homozygous 442C-G transversion in the MLYCD gene that creates a premature stop codon (ser148-to-ter; S148X) in the N-terminal half of the prote[passage identical to curator text removed] absent from 100 unrelated normal individuals. ⚠︎
 
 **.0002 MALONYL-COA DECARBOXYLASE DEFICIENCY**  
 MLYCD, IVS4AS, A-G, -14 [IVS4-14A>G]
 
-FitzPatrick et al. (1999) studied a second consanguineous Scottish patient with malonyl-CoA decarboxylase deficiency, previously reported by MacPhee et al. (1993). In this patient they found a homozygous A-to-G transition in intron 4 of the MLYCD gene (IVS4-14A-G). The change created a new splice acceptor site, causing a 13-bp insertion in the mature RNA and a frameshift that was predicted to truncate the protein. The mutation segregated with the disorder in the family and was absent from 100 unrelated normal individuals. ⚠︎
+FitzPatrick et al. (1999) studied a second consanguineous Scottish patient with malonyl-CoA decarboxylase deficiency, previously reported by MacPhee et al. (1993). In this patient they found a homozygous A-to-G transition in intron 4 of the MLYCD gene (IVS4-14A-G). The change created a new splice acceptor site, causing a 13-bp insertion in the mature RNA and a frameshift that was predicted to truncate the prote[passage identical to curator text removed] absent from 100 unrelated normal individuals. ⚠︎
 
 **.0003 MALONYL-COA DECARBOXYLASE DEFICIENCY**  
 MLYCD, 2-BP DEL, 947TT [c.947_948delTT]

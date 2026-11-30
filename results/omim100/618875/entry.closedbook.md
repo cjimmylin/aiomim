@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is caused by homozygous or compound heterozygous mutation in the NRROS gene on chromosome 3q29. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous or compound heterozygous mutation in the NRROS gene on chromosome 3q29. ⚠︎
 
 ### Description
 
@@ -26,7 +26,7 @@ The reported patients carried homozygous or compound heterozygous NRROS mutation
 
 ### Molecular Genetics
 
-Smith et al. (2020) and Dong et al. (2020) used exome sequencing to find biallelic loss-of-function mutations in the NRROS gene in affected children. The mutations segregated with the disorder in the families studied. Functional studies suggested that the mutations impaired the ability of NRROS to anchor latent TGF-beta-1 at the cell surface and support its activation. ✗
+Smith et al. (2020) and Dong et al. (2020) used exome sequencing to find biallelic loss-of-function mutations in the NRROS gene in affected children[passage identical to curator text removed] studied. Functional studies suggested that the mutations impaired the ability of NRROS to anchor latent TGF-beta-1 at the cell surface and support its activation. ✗
 
 ### Animal Model
 

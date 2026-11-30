@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9) is caused by homozygous mutation in the SENP7 gene (612846) on chromosome 3q12.3.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the SENP7 gene (612846) on chromosome 3q12.3.
 
 ### Description
 
-Arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9) is an autosomal recessive disorder. Its features include congenital arthrogryposis, neurodevelopmental abnormalities with failure to reach developmental milestones, early respiratory failure, and immunodeficiency with neutropenia, hypogammaglobulinemia, and recurrent infections. Affected individuals have died in infancy or in utero (Samra et al., 2023; Kobayashi et al., 2024; Saad et al., 2025; Pal et al., 2025). ⚠︎
+[passage identical to curator text removed]. Its features include congenital arthrogryposis, neurodevelopmental abnormalities with failure to reach developmental milestones, early respiratory failure, and immunodeficiency with neutropenia, hypogammaglobulinemia, and recurrent infections. Affected individuals have died in infancy or in utero (Samra et al., 2023; Kobayashi et al., 2024; Saad et al., 2025; Pal et al., 2025). ⚠︎
 
 ### Clinical Features
 
@@ -40,7 +40,7 @@ In 4 children with AMC9 from 3 unrelated families, Kobayashi et al. (2024) ident
 
 In a consanguineous family with lethal arthrogryposis multiplex congenita, Kotecha et al. (2025) identified a recessive mutation at the highly conserved splice donor site of the SENP7 gene. The mutation caused mis-splicing of the affected exons.
 
-In a consanguineous Egyptian family with a lethal prenatal form of AMC9, Saad et al. (2025) used singleton exome sequencing of fetal DNA to identify a homozygous c.745C-T nonsense mutation in the SENP7 gene, resulting in an arg249-to-ter (R249X) substitution. The mutation was predicted to produce a transcript degraded by nonsense-mediated decay, which would impair the isopeptidase activity of SENP7 in deconjugating polySUMO chains.
+In a consanguineous Egyptian family with a lethal prenatal form of AMC9, Saad et al. (2025) used singleton exome sequencing of fetal DNA to identify a homozygous c.745C-T nonsense mutation in the SENP[passage identical to curator text removed] mutation was predicted to produce a transcript degraded by nonsense-mediated decay, which would impair the isopeptidase activity of SENP7 in deconjugating polySUMO chains.
 
 In a patient with fatal arthrogryposis multiplex congenita and immunodeficiency, Pal et al. (2025) identified a novel missense variant in the SENP7 gene.
 
@@ -93,7 +93,7 @@ Kotecha et al. (2025) noted that SENP7 is a deSUMOylase that regulates the trans
 **.0001 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, GLN492TER [c.1474C>T; p.Q492*]
 
-In a kindred with 4 individuals affected by AMC9, Samra et al. (2023) used exome sequencing to identify a homozygous c.1474C-T transition in the SENP7 gene, resulting in a gln492-to-ter (Q492X) substitution. The authors performed segregation studies and considered the mutation the probable cause of the disorder. The affected individuals had congenital arthrogryposis, absent developmental milestones, early respiratory failure, neutropenia, and recurrent infections, and all died within 4 months after birth. Patient fibroblasts showed decreased SENP7 mRNA expression. ⚠︎
+In a kindred with 4 individuals affected by AMC9, Samra et al. (2023) used exome sequencing to identify a homozygous c.1474C-T transition in [passage identical to curator text removed] authors performed segregation studies and considered the mutation the probable cause of the disorder. The affected individuals had congenital arthrogryposis, absent developmental milestones, early respiratory failure, neutropenia, and recurrent infections, and all died within 4 months after birth. Patient fibroblasts showed decreased SENP7 mRNA expression. ⚠︎
 
 **.0002 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, ARG249TER [c.745C>T; p.R249*]

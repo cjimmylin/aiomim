@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive severe congenital neutropenia-14 (SCN14) is caused by homozygous or other biallelic mutation in the CSF3 gene (138970) on chromosome 17q21.1.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by homozygous or other biallelic mutation in the CSF3 gene (138970) on chromosome 17q21.1.
 
 ### Description
 
-Autosomal recessive severe congenital neutropenia-14 (SCN14) is a form of severe congenital neutropenia caused by complete deficiency of granulocyte colony-stimulating factor (G-CSF), which is encoded by the CSF3 gene (Khouj et al., 2023; Almannai et al., 2026). Biallelic inactivation of the receptor gene, CSF3R, had already been established as a cause of SCN. Khouj et al. (2023) were the first to attribute a Mendelian disease to CSF3.
+[passage identical to curator text removed] a form of severe congenital neutropenia caused by complete deficiency of granulocyte colony-stimulating factor (G-CSF), which is encoded by the CSF3 gene (Khouj et al., 2023; Almannai et al., 2026). Biallelic inactivation of the receptor gene, CSF3R, had already been established as a cause of SCN. Khouj et al. (2023) were the first to attribute a Mendelian disease to CSF3.
 
 ### Clinical Features
 

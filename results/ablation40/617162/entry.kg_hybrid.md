@@ -24,7 +24,7 @@ Developmental and epileptic encephalopathy-46 is a severe neurodevelopmental dis
 
 Li et al. (2016) reported 2 unrelated children with epileptic encephalopathy. In both, the seizures were refractory to conventional antiepileptic medications. The older proband later developed refractory status epilepticus.
 
-Tsuchida et al. (2018) reported 3 unrelated patients with developmental and epileptic encephalopathy, severe developmental delay, and intractable epilepsy. When they compared these patients with the 2 previously reported patients with a GRIN2D variant, they found that all 5 had similar clinical features.
+Tsuchida et al. (2018) reported 3 [passage identical to curator text removed], severe developmental delay, and intractable epilepsy. When they compared these patients with the 2 previously reported patients with a GRIN2D variant, they found that all 5 had similar clinical features.
 
 ### Inheritance
 
@@ -34,7 +34,7 @@ In the 2 patients reported by Li et al. (2016), the heterozygous GRIN2D mutation
 
 In 2 unrelated children with epileptic encephalopathy, Li et al. (2016) used exome and candidate panel sequencing to identify the same de novo heterozygous missense mutation in the GRIN2D gene, c.1999G-A (V667I). The mutation lies in the M3 transmembrane domain, which is involved in channel gating. Functional studies showed that it was a gain-of-function mutation. It increased glutamate and glycine potency 2-fold, increased channel open probability 6-fold, and reduced receptor sensitivity to endogenous negative modulators such as extracellular protons. It also prolonged the deactivation time course after glutamate removal.
 
-In 3 unrelated patients with developmental and epileptic encephalopathy, Tsuchida et al. (2018) used whole exome sequencing to identify novel heterozygous missense variants in the GRIN2D gene. All of the altered residues were highly conserved across vertebrates and among the 4 GluN2 subunits. Structural analysis indicated that all 3 variants probably impair GluN2D function, either by affecting intersubunit interaction or by altering channel gating activity.
+In 3 [passage identical to curator text removed], Tsuchida et al. (2018) used whole exome sequencing to identify novel heterozygous missense variants in the GRIN2D gene. All of the altered residues were highly conserved across vertebrates and among the 4 GluN2 subunits. Structural analysis indicated that all 3 variants probably impair GluN2D function, either by affecting intersubunit interaction or by altering channel gating activity.
 
 ### Pathogenesis
 

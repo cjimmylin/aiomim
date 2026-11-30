@@ -14,15 +14,15 @@ NEUROPATHY, DISTAL HEREDITARY MOTOR, 11
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant distal hereditary motor neuronopathy-11 (HMND11) is caused by heterozygous mutation in the SPTAN1 gene (182810) on chromosome 9q34.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by heterozygous mutation in the SPTAN1 gene (182810) on chromosome 9q34.
 
 ### Description
 
-Autosomal dominant distal hereditary motor neuronopathy-11 (HMND11) is a neurologic disorder in which degeneration of lower motor neurons causes slowly progressive distal muscle weakness and atrophy, mainly in the lower limbs. Sensory function is largely spared. Onset is usually in childhood or adolescence. ✗
+[passage identical to curator text removed] neurologic disorder in which degeneration of lower motor neurons causes slowly progressive distal muscle weakness and atrophy, mainly in the lower limbs. Sensory function is largely spared. Onset is usually in childhood or adolescence. ✗
 
 ### Clinical Features
 
-Beijer et al. (2023) described several unrelated families with autosomal dominant distal hereditary motor neuropathy that began in childhood or adolescence. Affected individuals had slowly progressive weakness and wasting of the distal lower limbs, with foot deformities. Electrophysiologic studies showed a motor axonal neuropathy, and sensory involvement was absent or minimal. ✗
+Beijer et al. (2023) described several unrelated families with autosomal dominant distal hereditary motor neuropathy that began in childhood or adolescence. Affected individuals had slowly progressive weakness and wasting of the distal lower limbs, with foot deformities[passage identical to curator text removed], and sensory involvement was absent or minimal. ✗
 
 ### Inheritance
 
@@ -30,7 +30,7 @@ The families reported by Beijer et al. (2023) showed autosomal dominant transmis
 
 ### Molecular Genetics
 
-Beijer et al. (2023) found heterozygous nonsense mutations in the SPTAN1 gene, which encodes alpha-II spectrin, in affected members of families with juvenile-onset distal hereditary motor neuropathy. The mutations segregated with the disorder in the families. ⚠︎
+Beijer et al. (2023) found heterozygous nonsense mutations in the SPTAN1 gene, which encodes alpha-II spectrin, in affected members of families with juvenile-onset distal hereditary motor neuropathy[passage identical to curator text removed] ⚠︎
 
 ### Clinical Synopsis
 

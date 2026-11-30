@@ -65,7 +65,7 @@ Turk et al. (1991) noted that intestinal biopsies from GGM patients show a speci
 
 Abdullah et al. (1996) confirmed the diagnosis of GGM in their 8 Arab patients by laboratory investigations that included small-bowel biopsy, histology, and small-bowel enzyme assay.
 
-Martín et al. (1996) performed prenatal screening for GGM in 2 subsequent pregnancies in a large consanguineous family in which 2 proband sibs with GGM carried the D28N mutation in SGLT1. Exon 1 of SGLT1 was PCR-amplified from fetal genomic DNA and screened for D28N by EcoRV restriction digestion. The proband's sib was heterozygous, and a cousin was not a carrier. Both children remained healthy without diarrheal symptoms at 2 years of age.
+Martín et al. (1996) performed prenatal screening for GGM [passage identical to curator text removed] in which 2 proband sibs with GGM carried the D28N mutation in SGLT1. Exon 1 of SGLT1 was PCR-amplified from fetal genomic DNA and screened for D28N by EcoRV restriction digestion. The proband's sib was heterozygous, and a cousin was not a carrier. Both children remained healthy without diarrheal symptoms at 2 years of age.
 
 ### Clinical Management
 
@@ -132,7 +132,7 @@ In 33 Old Order Amish patients with GGM, Xin and Wang (2011) identified a homozy
 **.0005 GLUCOSE/GALACTOSE MALABSORPTION**  
 SLC5A1, ARG558HIS [c.1673G>A; p.R558H]
 
-In 33 Old Order Amish patients with GGM, Xin and Wang (2011) identified a homozygous c.1673G-A transition in the SLC5A1 gene, resulting in an arg558-to-his (R558H) substitution. It occurred together with 3 other homozygous missense mutations (N51S, A411T, and H615Q) that cosegregated with the disease in all affected individuals.
+In 33 Old Order Amish patients with GGM, Xin and Wang (2011) [passage identical to curator text removed]. It occurred together with 3 other homozygous missense mutations (N51S, A411T, and H615Q) that cosegregated with the disease in all affected individuals.
 
 **.0006 GLUCOSE/GALACTOSE MALABSORPTION**  
 SLC5A1, HIS615GLN [c.1845C>G; p.H615Q]

@@ -145,12 +145,12 @@ Deardorff et al. (2012) suggested that dominant missense mutations in RAD21 caus
 **.0001 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, PRO376ARG [c.1127C>G; p.Pro376Arg]
 
-In a patient (P5) with a CdLS-like phenotype (CDLS4), Deardorff et al. (2012) identified a de novo heterozygous c.1127C-G transversion in exon 9 of the RAD21 gene, resulting in a pro376-to-arg (P376R) substitution (Krab et al., 2020). Krab et al. (2020) gave this patient a CdLS score of at least 10. Molecular dynamics modeling predicted that the substitution forms a new salt bridge between RAD21 and STAG2, over-stabilizing the interaction between the 2 proteins.
+In a patient (P5) with a CdLS-like phenotype (CDLS4), Deardorff et al. (2012) [passage identical to curator text removed] c.1127C-G transversion in exon 9 of [passage identical to curator text removed] (Krab et al., 2020). Krab et al. (2020) gave this patient a CdLS score of at least 10. Molecular dynamics modeling predicted that the substitution forms a new salt bridge between RAD21 and STAG2, over-stabilizing the interaction between the 2 proteins.
 
 **.0002 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, CYS585ARG [c.1753T>C; p.Cys585Arg]
 
-In a patient (P6) with CDLS4, Deardorff et al. (2012) identified a de novo heterozygous c.1753T-C transition in exon 14 of the RAD21 gene, resulting in a cys585-to-arg (C585R) substitution (Krab et al., 2020).
+In a patient (P6) with CDLS4, Deardorff et al. (2012) identified a de novo heterozygous c.1753T-C transition in exon 14 of [passage identical to curator text removed] (Krab et al., 2020).
 
 Krab et al. (2020) found the C585R mutation in a second family with 2 affected members. Modeling predicted that the substitution destabilizes the RAD21-SMC1A domain: arg586 loses its interaction with glu577, and the new arg585 interacts with glu583.
 

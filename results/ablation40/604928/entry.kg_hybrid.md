@@ -50,7 +50,7 @@ Mutations in WFS1 had also been found to cause low-frequency nonsyndromic hearin
 
 ### Molecular Genetics
 
-In affected members of 3 consanguineous families of Jordanian descent with WFS2, Amr et al. (2007) identified a homozygous missense mutation in the ZCD2 (CISD2) gene. The mutation was a G-to-C transversion at nucleotide 109 that predicted a glu37-to-gln (E37Q) substitution at a conserved residue. The families had been shown not to carry WFS1 mutations and had been mapped to the WFS2 locus. Although the change was nonsynonymous, Amr et al. (2007) concluded that it causes disease through aberrant splicing: it disrupted mRNA splicing by eliminating exon 2, which introduced a premature stop codon.
+[passage identical to curator text removed]FS2, Amr et al. (2007) identified a homozygous missense mutation in the ZCD2 (CISD2) gene. The mutation was a G-to-C transversion at nucleotide 109 that predicted a glu37-to-gln (E37Q) substitution at a conserved residue. The families had been shown not to carry WFS1 mutations and had been mapped to the WFS2 locus. Although the change was nonsynonymous, Amr et al. (2007) concluded that it causes disease through aberrant splicing: it disrupted mRNA splicing by eliminating exon 2, which introduced a premature stop codon.
 
 In a Caucasian girl with WFS2, Mozzillo et al. (2014) identified a novel homozygous intragenic deletion of the CISD2 gene that removed the whole of exon 2. PCR failed to amplify exon 2 in the patient, and cDNA sequencing showed the deletion. SNP-array analysis of the trio confirmed the deletion and showed that her parents and brother were heterozygous carriers. Combined with the PCR data, the array results restricted the maximum size of the deletion to 2,050 bp, spanning intron 2 to intron 3; the minimum size was 739 bp. The deleted region included the codons for amino acids WRSKT (residues 102 to 106), within the 2Fe-2S domain. The authors suggested that this may result in a nonfunctional protein.
 
@@ -106,12 +106,12 @@ Chen et al. (2009) found that Cisd2 deficiency in mice caused mitochondrial brea
 **.0001 WOLFRAM SYNDROME 2**  
 CISD2, GLU37GLN [c.109G>C; p.E37Q]
 
-In affected members of 3 consanguineous Jordanian families with Wolfram syndrome-2, Amr et al. (2007) identified a homozygous G-to-C transversion at nucleotide 109 of the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing by eliminating exon 2, which introduced a premature stop codon. Amr et al. (2007) concluded that this aberrant splicing is the basis of pathogenesis.
+In affected members of 3 consanguineous Jordanian families with Wolfram syndrome-2, Amr et al. (2007) [passage identical to curator text removed] 109 of the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing by eliminating exon 2, which introduced a premature stop codon. Amr et al. (2007) concluded that this aberrant splicing is the basis of pathogenesis.
 
 **.0002 WOLFRAM SYNDROME 2**  
 CISD2, EX2 DEL
 
-In a Caucasian girl with Wolfram syndrome-2, Mozzillo et al. (2014) identified a homozygous intragenic deletion of the CISD2 gene that removed the whole of exon 2. The maximum size of the deletion was 2,050 bp, spanning intron 2 to intron 3. Her parents and brother were heterozygous carriers and had a subclinical reversible defect of platelet aggregation in response to ADP. The deleted region included the codons for residues 102 to 106 within the 2Fe-2S domain.
+In a Caucasian girl with Wolfram syndrome-2, Mozzillo et al. (2014) [passage identical to curator text removed] of the CISD2 gene that removed the whole of exon 2. The maximum size of the deletion was 2,050 bp, spanning intron 2 to intron 3. Her parents and brother were heterozygous carriers and had a subclinical reversible defect of platelet aggregation in response to ADP. The deleted region included the codons for residues 102 to 106 within the 2Fe-2S domain.
 
 ### REFERENCES
 

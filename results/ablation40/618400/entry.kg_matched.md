@@ -119,7 +119,7 @@ Blakely et al. (2012) studied a 21-year-old Pakistani man, born to nonconsanguin
 **.0002 CHARCOT-MARIE-TOOTH DISEASE, AXONAL, TYPE 2EE**  
 MPV17, ARG41GLN [c.122G>A; p.R41Q]
 
-Choi et al. (2015) studied 2 affected individuals from 2 unrelated Korean families who had axonal sensorimotor polyneuropathy without liver or brain involvement. Using whole-exome sequencing, they identified a homozygous c.122G-A transition in the MPV17 gene, resulting in an arg41-to-gln (R41Q) substitution at a conserved residue. The mutation was confirmed by Sanger sequencing. It was absent from 300 controls, from 302 in-house exomes, and from the dbSNP142 and 1000 Genomes databases, and it was present at very low frequency in ESP (0.00008) and ExAC (0.00002471). Overexpressing the R41Q mutant in NSC34 mouse motor neuronal cells significantly inhibited cell proliferation.
+Choi et al. (2015) studied 2 affected individuals from 2 unrelated Korean families who had axonal sensorimotor polyneuropathy without liver or brain involvement. Using whole-exome sequencing, they [passage identical to curator text removed] conserved residue. The mutation was confirmed by Sanger sequencing. It was absent from 300 controls, from 302 in-house exomes, and from the dbSNP142 and 1000 Genomes databases, and it was present at very low frequency in ESP (0.00008) and ExAC (0.00002471). Overexpressing the R41Q mutant in NSC34 mouse motor neuronal cells significantly inhibited cell proliferation.
 
 Baumann et al. (2019) found the homozygous R41Q mutation in the affected members of a family with axonal sensorimotor neuropathy.
 

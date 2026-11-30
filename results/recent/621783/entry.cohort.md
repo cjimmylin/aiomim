@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that spermatogenic
 
 ### Description
 
-Spermatogenic failure-105 (SPGF105) is an autosomal recessive form of male infertility. Affected men have reduced sperm motility and abnormal sperm morphology (asthenozoospermia or asthenoteratozoospermia), with malformations of the sperm acrosome and flagellum. Severe oligozoospermia has also been reported. Fertilization and pregnancy have been achieved by intracytoplasmic sperm injection (ICSI). ⚠︎
+[passage identical to curator text removed] form of male infertility. Affected men have reduced sperm motility and abnormal sperm morphology (asthenozoospermia or asthenoteratozoospermia), with malformations of the sperm acrosome and flagellum. Severe oligozoospermia has also been reported. Fertilization and pregnancy have been achieved by intracytoplasmic sperm injection (ICSI). ⚠︎
 
 ### Clinical Features
 
@@ -82,22 +82,22 @@ Using whole-exome sequencing, Gao et al. (2025) identified a homozygous 2-bp del
 **.0002 SPERMATOGENIC FAILURE-105**  
 ADGB, THR1056ILE [c.3167C>T; p.T1056I]
 
-Using whole-exome sequencing, Gao et al. (2025) identified a c.3167C-T transition (NM_024694.4) in the ADGB gene, resulting in a thr1056-to-ile (T1056I) substitution, in 2 infertile Han Chinese men with severe asthenoteratozoospermia (SPGF105) from unrelated families. One man was homozygous for the mutation. The other was compound heterozygous for T1056I and an A1066V mutation. Spermatozoa from these patients showed multiple malformations of the acrosome and flagellum. The variants were rare in the general population, and bioinformatics tools predicted them to be damaging.
+Using whole-exome sequencing, Gao et al. (2025) identified a c.3167C-T transition ([passage identical to curator text removed], in 2 infertile Han Chinese men with severe asthenoteratozoospermia (SPGF105) from unrelated families. One man was homozygous for the mutation. The other was compound heterozygous for T1056I and an A1066V mutation. Spermatozoa from these patients showed multiple malformations of the acrosome and flagellum. The variants were rare in the general population, and bioinformatics tools predicted them to be damaging.
 
 **.0003 SPERMATOGENIC FAILURE-105**  
 ADGB, ALA1066VAL [c.3197C>T; p.A1066V]
 
-In an infertile Han Chinese man with severe asthenoteratozoospermia (SPGF105), Gao et al. (2025) identified compound heterozygous mutations in the ADGB gene. One was a c.3197C-T transition, resulting in an ala1066-to-val (A1066V) substitution. The other was the T1056I mutation. They were found by whole-exome sequencing. His spermatozoa showed multiple malformations of the acrosome and flagellum. The variants were rare in the general population, and bioinformatics tools predicted them to be damaging.
+In an infertile Han Chinese man with severe asthenoteratozoospermia (SPGF105), Gao et al. (2025) [passage identical to curator text removed] ADGB gene. One was a c.3197C-T transition, resulting in an ala1066-to-val (A1066V) substitution. The other was the T1056I mutation. They were found by whole-exome sequencing. His spermatozoa showed multiple malformations of the acrosome and flagellum. The variants were rare in the general population, and bioinformatics tools predicted them to be damaging.
 
 **.0004 SPERMATOGENIC FAILURE-105**  
 ADGB, ARG1620GLN [c.4859G>A; p.R1620Q]
 
-In a Chinese man with severe oligoasthenoteratozoospermia (SPGF105), Wang et al. (2026) identified compound heterozygous mutations in the ADGB gene (NM_024694.4). One was a c.4859G-A transition, resulting in an arg1620-to-gln (R1620Q) substitution. The other was a c.4981A-G transition, resulting in a lys1661-to-glu (K1661E) substitution. The mutations were found by whole-exome sequencing and confirmed by Sanger sequencing. ADGB protein was absent from the patient's sperm on Western blot. His sperm showed acrosome loss, a disorganized mitochondrial sheath, and disrupted axonemes.
+[passage identical to curator text removed]), Wang et al. (2026) [passage identical to curator text removed] ADGB gene (NM_024694.4). One was a c.4859G-A transition, resulting in an arg1620-to-gln (R1620Q) substitution. The other was [passage identical to curator text removed] ADGB protein was absent from the patient's sperm on Western blot. His sperm showed acrosome loss, a disorganized mitochondrial sheath, and disrupted axonemes.
 
 **.0005 SPERMATOGENIC FAILURE-105**  
 ADGB, LYS1661GLU [c.4981A>G; p.K1661E]
 
-For discussion of the c.4981A-G transition in the ADGB gene, resulting in a lys1661-to-glu (K1661E) substitution, which was found in compound heterozygous state in a patient with SPGF105 by Wang et al. (2026), see ADGB, ARG1620GLN.
+For discussion of the c.4981A-G transition [passage identical to curator text removed] which [passage identical to curator text removed]GF105 by Wang et al. (2026), see ADGB, ARG1620GLN.
 
 ### REFERENCES
 

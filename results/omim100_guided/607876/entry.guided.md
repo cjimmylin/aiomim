@@ -20,7 +20,7 @@ A number sign (#) is used with this entry because of evidence that familial adul
 
 ### Description
 
-Familial adult myoclonic epilepsy-2 (FAME2) is an autosomal dominant disorder with a core triad of cortical tremor, multifocal myoclonus, and generalized tonic-clonic seizures (Crompton et al., 2012). Cortical myoclonic tremor usually starts in the second decade of life, followed by overt myoclonic or generalized tonic-clonic seizures (Corbett et al., 2019). The course is nonprogressive (Guerrini et al., 2001). Expressivity varies within and between families, and the frequency of generalized tonic-clonic seizures ranges widely between families (Corbett et al., 2019). ⚠︎
+[passage identical to curator text removed] disorder with a core triad of cortical tremor, multifocal myoclonus, and generalized tonic-clonic seizures (Crompton et al., 2012). Cortical myoclonic tremor usually starts in the second decade of life, followed by overt myoclonic or generalized tonic-clonic seizures (Corbett et al., 2019). The course is nonprogressive (Guerrini et al., 2001). Expressivity varies within and between families, and the frequency of generalized tonic-clonic seizures ranges widely between families (Corbett et al., 2019). ⚠︎
 
 ### Nomenclature
 
@@ -30,7 +30,7 @@ Guerrini et al. (2001) called the disorder in their family 'autosomal dominant c
 
 Guerrini et al. (2001) described a pedigree with 8 affected individuals who had a nonprogressive disorder starting between the ages of 12 and 50 years. All patients had predominantly distal, semicontinuous rhythmic myoclonus and generalized tonic-clonic seizures, and 3 had complex partial seizures. Most patients rarely had seizures and had normal cognition, but 3 with intractable seizures had mild mental retardation. All patients had frontotemporal and generalized interictal EEG abnormalities. Neurophysiologic study suggested that the myoclonus was of cortical origin. EEG activity over the contralateral rolandic area was coherent with EMG activity at 8 to 25 Hz and preceded it by 8 to 15 ms. The C-reflex at rest was enhanced, and somatosensory and visual evoked potentials were of high amplitude. Compared with controls, the resting motor threshold to transcranial magnetic stimulation was reduced and the post-motor evoked potential silent period was shortened. The authors concluded that these findings indicated diffuse cortical hyperexcitability.
 
-Labauge et al. (2002) reported a 4-generation European kindred with familial adult myoclonic epilepsy. Ten living and 3 deceased relatives were affected. Mean age at onset in the 10 living patients was 41 years (range, 30-60 years). Eight of the 13 affected individuals had generalized tonic-clonic seizures. Electrophysiologic studies in 5 patients confirmed the diagnosis.
+Labauge et al. (2002) reported a 4-generation European kindred with familial adult myoclonic epilepsy. Ten living and 3 deceased relatives were affected. Mean age at onset in the 10 living patients was 41 years (range, 30-60 years). Eight of the 13 affected individuals ha[passage identical to curator text removed] in 5 patients confirmed the diagnosis.
 
 De Falco et al. (2003) reported the clinical and electrophysiologic findings in 2 Italian families with benign adult familial myoclonic epilepsy.
 

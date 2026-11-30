@@ -113,7 +113,7 @@ Capaci et al. (2023) treated their proband with eltrombopag, starting at 1.4 mg/
 **.0001 AMEGAKARYOCYTIC THROMBOCYTOPENIA, CONGENITAL, 2**  
 THPO, ARG38CYS [c.112C>T; p.R17C; p.R38C]
 
-In 2 Micronesian sibs with autosomal recessive aplastic anemia, Dasouki et al. (2013) identified a homozygous c.112C-T transition in the THPO gene, resulting in an arg38-to-cys (R38C) substitution in the receptor-binding domain. Excluding the 21-amino acid signal peptide, the substitution is designated R17C. The sibs' heterozygous parents and a heterozygous sib had reduced platelet counts. In silico modeling predicted that the extra cysteine may disrupt disulfide bonding among the 4 conserved cysteines of the receptor-binding domain. Media containing the mutant THPO had a 2- to 3-fold reduced ability to sustain proliferation of THPO-dependent UT7-TPO cells, consistent with a partial loss-of-function allele.
+In 2 Micronesian sibs with autosomal recessive aplastic anemia, Dasouki et al. (2013) [passage identical to curator text removed]38-to-cys (R38C) substitution in the receptor-binding domain. Excluding the 21-amino acid signal peptide, the substitution is designated R17C. The sibs' heterozygous parents and a heterozygous sib had reduced platelet counts. In silico modeling predicted that the extra cysteine may disrupt disulfide bonding among the 4 conserved cysteines of the receptor-binding domain. Media containing the mutant THPO had a 2- to 3-fold reduced ability to sustain proliferation of THPO-dependent UT7-TPO cells, consistent with a partial loss-of-function allele.
 
 Pecci et al. (2018) found that the R38C mutant behaved similarly to the R119C mutant in functional studies, which showed impaired secretion and about 50% of wildtype activity in UT7-TPO cells. ⚠︎
 
@@ -130,12 +130,12 @@ Seo et al. (2017) identified a homozygous arg157-to-ter (R157X) nonsense mutatio
 **.0004 AMEGAKARYOCYTIC THROMBOCYTOPENIA, CONGENITAL, 2**  
 THPO, ARG119CYS [c.355C>T; p.R119C]
 
-In 3 Egyptian sibs with CAMT, born to parents who were first cousins, Pecci et al. (2018) identified a homozygous c.355C-T transition in the THPO gene, resulting in an arg119-to-cys (R119C) substitution. The parents were heterozygous. The variant was absent from the dbSNP, 1000 Genomes, and ExAC databases. In transfected HEK293T cells, the mutant was expressed and stable but showed about 23-fold lower concentration in culture supernatants, indicating impaired secretion. At equal concentrations, it had about 50% of wildtype activity in stimulating UT7-TPO cell proliferation and in activating STAT5, ERK1/2, and AKT.
+In 3 Egyptian sibs with CAMT, born to parents who were first cousins, Pecci et al. (2018) [passage identical to curator text removed]. The parents were heterozygous. The variant was absent from the dbSNP, 1000 Genomes, and ExAC databases. In transfected HEK293T cells, the mutant was expressed and stable but showed about 23-fold lower concentration in culture supernatants, indicating impaired secretion. At equal concentrations, it had about 50% of wildtype activity in stimulating UT7-TPO cell proliferation and in activating STAT5, ERK1/2, and AKT.
 
 **.0005 AMEGAKARYOCYTIC THROMBOCYTOPENIA, CONGENITAL, 2**  
 THPO, -323C-T [c.-323C>T]
 
-In a Palestinian boy with CAMT, born to consanguineous parents, Capaci et al. (2023) identified a homozygous c.-323C-T transition in the promoter region of the THPO gene, 45 nucleotides upstream of the transcription start site. The variant was found by whole-exome sequencing. The parents and a younger sib were heterozygous, and the heterozygous mother and sib had asymptomatic mild thrombocytopenia. The variant abolished predicted ETS1 and STAT4 binding sites. In luciferase assays in HEK293T cells, the mutant promoter reduced reporter activity by almost 80%. Chromatin immunoprecipitation showed reduced binding of these transcription factors, at least STAT4, to the mutant promoter.
+In a Palestinian boy with CAMT, born to consanguineous parents, Capaci et al. (2023) [passage identical to curator text removed] in the promoter region of the THPO gene, 45 nucleotides upstream of the transcription start site. The variant was found by whole-exome sequencing. The parents and a younger sib were heterozygous, and the heterozygous mother and sib had asymptomatic mild thrombocytopenia. The variant abolished predicted ETS1 and STAT4 binding sites. In luciferase assays in HEK293T cells, the mutant promoter reduced reporter activity by almost 80%. Chromatin immunoprecipitation showed reduced binding of these transcription factors, at least STAT4, to the mutant promoter.
 
 ### REFERENCES
 

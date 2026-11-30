@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that complex cortical dysplasia with other brain malformations-17 (CDCBM17) is caused by homozygous mutation in the DMRTA2 gene. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the DMRTA2 gene. ⚠︎
 
 ### Description
 
-Complex cortical dysplasia with other brain malformations-17 (CDCBM17) is an autosomal recessive neurodevelopmental disorder. Its main features are microcephaly, pachygyria or a simplified gyral pattern, and agenesis of the corpus callosum (Urquhart et al., 2016; Shen et al., 2025). Affected individuals have also had global developmental delay and could not stand or walk (Shen et al., 2025). ⚠︎
+[passage identical to curator text removed]n autosomal recessive neurodevelopmental disorder. Its main features are microcephaly, pachygyria or a simplified gyral pattern, and agenesis of the corpus callosum (Urquhart et al., 2016; Shen et al., 2025). Affected individuals have also had global developmental delay and could not stand or walk (Shen et al., 2025). ⚠︎
 
 ### Clinical Features
 
@@ -34,7 +34,7 @@ Urquhart et al. (2016) used autozygosity mapping, together with exome sequencing
 
 Urquhart et al. (2016) used autozygosity mapping and exome sequencing in 3 sibs with CDCBM17 from a consanguineous family. They identified a homozygous 1-bp deletion (c.1197delT) in the DMRTA2 gene, predicted to cause a frameshift (Pro400LeufsTer33). The authors noted that data from murine and zebrafish knockout models were consistent with this variant causing the cortical phenotype. They suggested that loss of DMRTA2 function leads to a disorder of cortical development.
 
-Shen et al. (2025) performed whole-exome sequencing in 2 affected members (V-3 and V-5) of a consanguineous Pakistani family with CDCBM17, a family identified through GeneMatcher. They identified a homozygous c.347G-C transversion in the DMRTA2 gene, resulting in an arg116-to-pro (R116P) substitution in the DM domain. Sanger sequencing showed that this was the only shared homozygous variant that segregated with the phenotype in the family. Arg116 is conserved down to C. elegans. In EMSA studies, the mutant protein, produced either in vitro or in transfected HEK293T cells, was unable to bind a DMRTA2 consensus binding site, whereas the transfected mutant protein remained mainly nuclear. The authors proposed that the R116P mutation causes cortical malformations by disrupting DNA binding.
+Shen et al. (2025) performed whole-exome sequencing in 2 affected members (V-3 and V-5) of a consanguineous Pakistani family with CDCBM17, a family identified through GeneMatcher. They identified a homozygous c.347G-C transversion [passage identical to curator text removed] in the DM domain. Sanger sequencing showed that this was the only shared homozygous variant that segregated with the phenotype in the family. Arg116 is conserved down to C. elegans. In EMSA studies, the mutant protein, produced either in vitro or in transfected HEK293T cells, was unable to bind a DMRTA2 consensus binding site, whereas the transfected mutant protein remained mainly nuclear. The authors proposed that the R116P mutation causes cortical malformations by disrupting DNA binding.
 
 ### Animal Model
 
@@ -74,7 +74,7 @@ Urquhart et al. (2016) studied 3 sibs from a consanguineous family with CDCBM17,
 **.0002 CORTICAL DYSPLASIA, COMPLEX, WITH OTHER BRAIN MALFORMATIONS 17**  
 DMRTA2, ARG116PRO [NM_032110.3:c.347G>C; p.(Arg116Pro)]
 
-Shen et al. (2025) studied 3 affected members of a consanguineous Pakistani family with CDCBM17. Their features included microcephaly, pachygyria, an absent cingulate gyrus, agenesis of the corpus callosum, colpocephaly, global developmental delay, and inability to stand or walk. Whole-exome sequencing identified a homozygous c.347G-C transversion in the DMRTA2 gene, resulting in an arg116-to-pro (R116P) substitution at a residue in the DM domain that is conserved down to C. elegans. Sanger sequencing showed that the variant segregated with the phenotype in the family. In EMSA studies, the mutant protein could not bind a DMRTA2 consensus DNA-binding site.
+Shen et al. (2025) studied 3 affected members of a consanguineous Pakistani family with CDCBM17. Their features included microcephaly, pachygyria, an absent cingulate gyrus, agenesis of the corpus callosum, colpocephaly, global developmental delay, and inability to stand or walk. Whole-exome sequencing identified a homozygous c.347G-C transversion [passage identical to curator text removed] at a residue in the DM domain that is conserved down to C. elegans. Sanger sequencing showed that the variant segregated with the phenotype in the family. In EMSA studies, the mutant protein could not bind a DMRTA2 consensus DNA-binding site.
 
 ### REFERENCES
 

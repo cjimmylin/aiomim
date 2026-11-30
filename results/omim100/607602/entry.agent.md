@@ -45,7 +45,7 @@ Mikilita et al. (2020) stated that annular epidermolytic ichthyosis results from
 
 ### Molecular Genetics
 
-In affected members of a family with annular epidermolytic ichthyosis, Joh et al. (1997) identified a tandem CG-to-GA 2-bp mutation on the same allele of the KRT10 gene, resulting in an arg83-to-glu (R83E) substitution in the 2B helical segment.
+In affected members of a family with annular epidermolytic ichthyosis, Joh et al. (1997) identified a tandem CG-to-GA 2-bp mutation on the same allele of [passage identical to curator text removed] in the 2B helical segment.
 
 In a third kindred with annular epidermolytic ichthyosis, Suga et al. (1998) identified a mutation in the KRT10 gene resulting in an ile-to-thr substitution at residue 107 (codon 446) within the highly conserved helix termination motif at the end of the rod domain.
 

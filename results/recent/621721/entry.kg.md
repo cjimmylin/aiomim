@@ -78,12 +78,12 @@ Rezaei et al. (2024) suggested that meiosis I defects affecting synapsis and rec
 **.0001 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, ARG519TER [c.1555C>T; p.R519*]
 
-In a Jordanian woman (patient 439) with 3 hydatidiform moles and 2 miscarriages, Rezaei et al. (2024) identified compound heterozygous mutations in the KASH5 gene: a c.1555C-T transition, resulting in an arg519-to-ter (R519X) substitution, and a c.1604T-A transversion, resulting in a leu535-to-gln (L535Q) substitution (NM_144688). R519X was inherited from her mother.
+In a Jordanian woman (patient 439) with 3 hydatidiform moles and 2 miscarriages, Rezaei et al. (2024) [passage identical to curator text removed] KASH5 gene: a c.1555C-T transition, resulting in an arg519-to-ter (R519X) substitution, and a c.1604T-A transversion, resulting in a leu535-to-gln (L535Q) substitution (NM_144688). R519X was inherited from her mother.
 
 **.0002 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, LEU535GLN [c.1604T>A; p.L535Q]
 
-For discussion of the c.1604T-A transversion in the KASH5 gene, resulting in a leu535-to-gln (L535Q) substitution, that was found in compound heterozygous state in a patient with recurrent hydatidiform mole-6 by Rezaei et al. (2024), see R519X. L535Q was not inherited from the mother, so the 2 variants were most likely on different parental chromosomes. L535Q had previously been reported in the homozygous state in 2 infertile Qatari brothers with azoospermia.
+For discussion of the [passage identical to curator text removed]current hydatidiform mole-6 by Rezaei et al. (2024), see R519X. L535Q was not inherited from the mother, so the 2 variants were most likely on different parental chromosomes. L535Q had previously been reported in the homozygous state in 2 infertile Qatari brothers with azoospermia.
 
 **.0003 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, ARG196HIS [p.R196H]

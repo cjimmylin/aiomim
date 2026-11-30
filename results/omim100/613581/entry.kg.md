@@ -32,7 +32,7 @@ Bandah-Rozenfeld et al. (2010) used autozygosity mapping to identify 2 families,
 
 Bandah-Rozenfeld et al. (2010) studied 3 affected sibs of Iraqi Jewish ancestry with autosomal recessive retinitis pigmentosa. The sibs were homozygous for a nonsense mutation in the IMPG2 gene, which cosegregated with the disease in the family.
 
-In a Dutch family with autosomal recessive retinitis pigmentosa, Bandah-Rozenfeld et al. (2010) found a homozygous 1.8-kb genomic deletion in the IMPG2 gene that removes exon 9. The deletion causes the loss of 7 amino acids in a conserved SEA domain, and it cosegregated with the disease. The authors tested the effect in transfected COS-1 cells. The wildtype SEA domain was targeted to the plasma membrane, but the mutant SEA domain lacking the 7 amino acids appeared to be retained in the endoplasmic reticulum.
+In a Dutch family with autosomal recessive retinitis pigmentosa, Bandah-Rozenfeld et al. (2010) found a homozygous 1.8-kb genomic deletion in the IMPG2 gene that removes exon 9. The deletion causes the loss of 7 amino acids in a conserved SEA domain, and it cosegregated with the disease. The authors tested the effect in transfected COS-1 cells. The wildtype SEA domain was targeted to the plasma membrane, but the mutant SEA domain [passage identical to curator text removed]
 
 Bandah-Rozenfeld et al. (2010) also analyzed IMPG2 in 10 more index cases of Dutch, Israeli, Italian, and Pakistani origin whose homozygous regions included IMPG2. They found 5 more mutations: 4 nonsense mutations and 1 missense mutation affecting a highly conserved phenylalanine residue.
 
@@ -61,7 +61,7 @@ Bandah-Rozenfeld et al. (2010) studied 3 affected sibs of Iraqi Jewish ancestry 
 **.0002 RETINITIS PIGMENTOSA 56**  
 IMPG2, 1.8-KB DEL, EX9
 
-In a Dutch family with autosomal recessive retinitis pigmentosa (RP56), Bandah-Rozenfeld et al. (2010) found a homozygous 1.8-kb genomic deletion in the IMPG2 gene that removes exon 9. The deletion cosegregated with the disease and causes the loss of 7 amino acids in a conserved SEA domain. In transfected COS-1 cells, the wildtype SEA domain was targeted to the plasma membrane, whereas the mutant lacking the 7 amino acids appeared to be retained in the endoplasmic reticulum.
+In a Dutch family with autosomal recessive retinitis pigmentosa (RP56), Bandah-Rozenfeld et al. (2010) found a homozygous 1.8-kb genomic deletion in the IMPG2 gene that removes exon 9. The deletion cosegregated with the disease and causes the loss of 7 amino acids in a conserved SEA domain. In transfected COS-1 cells, the wildtype SEA domain was [passage identical to curator text removed]
 
 **.0003 MACULOPATHY**  
 IMPG2, PHE MISSENSE MUTATION

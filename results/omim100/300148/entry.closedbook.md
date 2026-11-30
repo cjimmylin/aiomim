@@ -25,7 +25,7 @@ MEHMO syndrome is an X-linked recessive intellectual developmental disorder in m
 
 ### Clinical Features
 
-Steinmuller et al. (1998) described a family in which several males in more than one generation had severe mental retardation, epileptic seizures, hypogonadism with hypogenitalism, microcephaly, and obesity. They named the condition with the acronym MEHMO. Some affected boys died in early childhood. ⚠︎
+Steinmuller et al. (1998) described a family in which several males in more than one generation had severe mental retardation[passage identical to curator text removed] They named the condition with the acronym MEHMO. Some affected boys died in early childhood. ⚠︎
 
 Borck et al. (2012) reported a family in which males had X-linked syndromic intellectual disability with microcephaly, among other features.
 

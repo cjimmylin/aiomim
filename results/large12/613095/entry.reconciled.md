@@ -46,7 +46,7 @@ Hateboer et al. (1999) compared clinical data from 291 individuals with PKD2 fro
 
 Pei et al. (2001) found that 2 individuals in a large family (NFL10) who were trans-heterozygous for a PKD2 mutation and a linked PKD1 mutation had renal disease that was more severe than that in affected individuals with either mutation alone.
 
-Bergmann et al. (2008) reported perinatal deaths in a family with autosomal dominant polycystic kidney disease and a PKD2 mutation.
+Bergmann et al. (2008) reported perinatal deaths [passage identical to curator text removed] and a PKD2 mutation.
 
 Bataille et al. (2011) reported 3 unrelated patients with ADPKD and PKD2 mutations who had laterality defects: dextrocardia in 1 and situs inversus totalis in 2. No left-right anomalies were found in other members of the 3 families. Noting that Pkd2-null mouse and zebrafish models have laterality defects and that all 3 probands with ADPKD and laterality defects had a PKD2 mutation, although PKD2 mutations account for only 15% of ADPKD families, the authors suggested a possible association between heterotaxia and PKD2 mutations and recommended systematic screening for laterality defects in larger cohorts of ADPKD patients with PKD2 mutations.
 
@@ -263,7 +263,7 @@ Losekoot et al. (2012) reported a patient with neonatal-onset polycystic kidney 
 
 3. Bear JC, Parfrey PS, Morgan JM, Martin CJ, Cramer BC. Autosomal dominant polycystic kidney disease: new information for genetic counselling. Am J Med Genet 43: 548-53, 1992. [PubMed: 1605247]
 
-4. Bergmann C, Brüchle NO, Frank V, Rehder H, Zerres K. Perinatal deaths in a family with autosomal dominant polycystic kidney disease and a PKD2 mutation. N Engl J Med 359: 318-9, 2008. [PubMed: 18635443]
+4. Bergmann C, Brüchle NO, Frank V, Rehder H, Zerres K. Perinatal deaths [passage identical to curator text removed] and a PKD2 mutation. N Engl J Med 359: 318-9, 2008. [PubMed: 18635443]
 
 5. Coto E, Sanz de Castro S, Aguado S, Alvarez J, Arias M, Menéndez MJ, López-Larrea C. DNA microsatellite analysis of families with autosomal dominant polycystic kidney disease types 1 and 2: evaluation of clinical heterogeneity between both forms of the disease. J Med Genet 32: 442-5, 1995. [PubMed: 7666395]
 

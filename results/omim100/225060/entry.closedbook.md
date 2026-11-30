@@ -40,7 +40,7 @@ In families from Margarita Island, Suzuki et al. (1998) mapped the disease locus
 
 ### Molecular Genetics
 
-In affected individuals from Margarita Island, Suzuki et al. (2000) identified a homozygous nonsense mutation in the PVRL1 gene, trp185-to-ter (W185X). PVRL1 encodes nectin-1, a cell-cell adhesion molecule of adherens junctions that also serves as a receptor for herpesviruses. Suzuki et al. (2000) also found PVRL1 mutations in affected families from other populations. ✗
+In affected individuals from Margarita Island, Suzuki et al. (2000) [passage identical to curator text removed] in the PVRL1 gene, trp185-to-ter (W185X). PVRL1 encodes nectin-1, a cell-cell adhesion molecule of adherens junctions that also serves as a receptor for herpesviruses. Suzuki et al. (2000) also found PVRL1 mutations in affected families from other populations. ✗
 
 Sozen et al. (2001) studied individuals with nonsyndromic cleft lip with or without cleft palate in northern Venezuela. Heterozygosity for the W185X mutation was more common in patients than in controls, suggesting that heterozygous carriers have an increased risk of nonsyndromic orofacial clefting (OFC7). ⚠︎
 

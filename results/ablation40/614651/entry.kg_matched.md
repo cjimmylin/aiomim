@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that primary coenz
 
 ### Description
 
-Primary coenzyme Q10 deficiency-2 (COQ10D2) is an autosomal recessive disorder of CoQ10 biosynthesis. The phenotype varies. Some patients have sensorineural deafness followed by optic atrophy, with mild intellectual disability, muscle weakness, and valvulopathy. Others have a severe, progressive multisystem disorder that can include leukoencephalopathy, nephrotic syndrome, and death in early childhood (Nardecchia et al., 2021; Bellusci et al., 2021). ⚠︎
+Primary coenzyme [passage identical to curator text removed] of CoQ10 biosynthesis. The phenotype varies. Some patients have sensorineural deafness followed by optic atrophy, with mild intellectual disability, muscle weakness, and valvulopathy. Others have a severe, progressive multisystem disorder that can include leukoencephalopathy, nephrotic syndrome, and death in early childhood (Nardecchia et al., 2021; Bellusci et al., 2021). ⚠︎
 
 ### Clinical Features
 
@@ -50,9 +50,9 @@ Mollet et al. (2007) studied a family with CoQ10 deficiency and OXPHOS deficienc
 
 Vasta et al. (2012) performed targeted next-generation sequencing of the exons of 908 known and candidate nuclear genes in 26 patients with known or suspected mitochondrial disorders. Among the variants they identified were variants in PDSS1. Nardecchia et al. (2021) later described this patient as compound heterozygous for a missense and a truncating variant. ⚠︎
 
-Nardecchia et al. (2021) used whole-exome sequencing in 2 Egyptian sisters with sensorineural deafness followed by optic atrophy. They identified a homozygous c.735G-T transversion in the PDSS1 gene, resulting in a gln245-to-his (Q245H) substitution. The variant affects a highly conserved residue, was absent from gnomAD, and lay within a 12-Mb region of homozygosity. Both parents carried the variant. Of the unaffected sibs, one sister was homozygous wildtype and one brother was heterozygous. Sanger sequencing of the OPA1, OPA3, and WFS1 genes found no pathogenic variants. ⚠︎
+Nardecchia et al. (2021) used whole-exome sequencing in 2 Egyptian sisters with sensorineural deafness followed by optic atrophy. They identified a homozygous c.735G-T transversion [passage identical to curator text removed]. The variant affects a highly conserved residue, was absent from gnomAD, and lay within a 12-Mb region of homozygosity. Both parents carried the variant. Of the unaffected sibs, one sister was homozygous wildtype and one brother was heterozygous. Sanger sequencing of the OPA1, OPA3, and WFS1 genes found no pathogenic variants. ⚠︎
 
-In an infant with primary CoQ10 deficiency, Bellusci et al. (2021) identified compound heterozygous mutations in the PDSS1 gene (NM_014317.3): c.716T-G (V239G) and c.1183C-T (R395X).
+In an infant with primary CoQ10 deficiency, Bellusci et al. (2021) [passage identical to curator text removed] (NM_014317.3): c.716T-G (V239G) and c.1183C-T (R395X).
 
 ### Genotype/Phenotype Correlations
 
@@ -141,17 +141,17 @@ In affected members of a family with CoQ10 deficiency and OXPHOS deficiency, Mol
 **.0002 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, GLN245HIS [c.735G>T; p.Q245H]
 
-In 2 sisters born to consanguineous Egyptian parents, who had sensorineural deafness followed by optic atrophy, Nardecchia et al. (2021) identified a homozygous c.735G-T transversion in the PDSS1 gene, resulting in a gln245-to-his (Q245H) substitution at a highly conserved residue. The mutation was found by whole-exome sequencing and was absent from gnomAD. Both parents were heterozygous, an unaffected sister was homozygous wildtype, and an unaffected brother was heterozygous.
+In 2 sisters born to consanguineous Egyptian parents, who had sensorineural deafness followed by optic atrophy, Nardecchia et al. (2021) identified a homozygous c.735G-T transversion [passage identical to curator text removed] absent from gnomAD. Both parents were heterozygous, an unaffected sister was homozygous wildtype, and an unaffected brother was heterozygous.
 
 **.0003 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, VAL239GLY [c.716T>G; p.V239G]
 
-In a boy with severe primary CoQ10 deficiency who died at 3 years of age, Bellusci et al. (2021) identified compound heterozygous mutations in the PDSS1 gene: a c.716T-G transversion, resulting in a val239-to-gly (V239G) substitution, and a c.1183C-T transition, resulting in an arg395-to-ter (R395X) substitution.
+In a boy with severe primary CoQ10 deficiency who died at 3 years of age, Bellusci et al. (2021) [passage identical to curator text removed], resulting in a val239-to-gly (V239G) [passage identical to curator text removed]) substitution.
 
 **.0004 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, ARG395TER [c.1183C>T; p.R395*]
 
-In a boy with severe primary CoQ10 deficiency, Bellusci et al. (2021) identified compound heterozygosity for a c.1183C-T transition in the PDSS1 gene, resulting in an arg395-to-ter (R395X) substitution, and the V239G mutation.
+In a boy with severe primary CoQ10 deficiency, Bellusci et al. (2021) identified compound heterozygosity for a c.1183C-T transition [passage identical to curator text removed] and the V239G mutation.
 
 ### REFERENCES
 

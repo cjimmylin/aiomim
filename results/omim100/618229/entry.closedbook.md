@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that mitochondrial
 
 ### Description
 
-Mitochondrial complex I deficiency nuclear type 7 (MC1DN7) is an autosomal recessive disorder of mitochondrial oxidative phosphorylation. It usually begins in early infancy. Reported features include hypertrophic cardiomyopathy, encephalopathy, hypotonia and lactic acidosis, and the disorder is often fatal in infancy. Mitochondrial complex I deficiency is genetically heterogeneous and can be caused by mutation in many nuclear-encoded and mitochondrial-encoded genes. ✗
+Mitochondrial complex I deficiency nuclear type 7 (MC1DN7) is an autosomal recessive disorder of mitochondrial oxidative phosphorylation. It usually begins in early infancy. Reported features include hypertrophic cardiomyopathy, encephalopathy, hypotonia and lactic acidosis, and the disorder is often fatal in infancy. Mitochondrial complex I deficiency [passage identical to curator text removed] many nuclear-encoded and mitochondrial-encoded genes. ✗
 
 ### Clinical Features
 

@@ -36,7 +36,7 @@ Karamatic Crew et al. (2004) studied 3 MER2-negative patients of Indian Jewish o
 
 ### Pathogenesis
 
-Karamatic Crew et al. (2004) noted that the tetraspanin CD151 forms very stable laminin-binding complexes with integrins: alpha3beta1 and alpha6beta1 in kidney, and alpha3beta1 and alpha6beta4 in skin. From their findings in patients homozygous for a truncating CD151 mutation, they concluded that CD151 is essential for proper assembly of the glomerular and tubular basement membrane in the kidney and has functional significance in the skin. They also concluded that CD151 is probably a component of the inner ear and could play a role in erythropoiesis.
+Karamatic Crew et al. (2004) noted that the tetraspanin CD151 forms very stable laminin-binding complexes with integrins: alpha3beta1 and alpha6beta1 in kidney, and alpha3beta1 and alpha6beta4 in skin. From their findings in patients homozygous for a truncating CD151 mutation, they concluded that CD151 is essential for [passage identical to curator text removed] the kidney and has functional significance in the skin. They also concluded that CD151 is probably a component of the inner ear and could play a role in erythropoiesis.
 
 ### Clinical Synopsis
 

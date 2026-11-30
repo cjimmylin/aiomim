@@ -14,11 +14,11 @@ NEUROPATHY, DISTAL HEREDITARY MOTOR, 11
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant distal hereditary motor neuronopathy-11 (HMND11) is caused by heterozygous mutation in the SPTAN1 gene, which encodes alpha-II spectrin.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by heterozygous mutation in the SPTAN1 gene, which encodes alpha-II spectrin.
 
 ### Description
 
-Autosomal dominant distal hereditary motor neuronopathy-11 (HMND11) is a juvenile-onset form of distal hereditary motor neuropathy. Distal hereditary motor neuropathies are a rare subgroup of inherited peripheral neuropathies characterized by length-dependent axonal degeneration of lower motor neurons without significant involvement of sensory neurons. In HMND11, penetrance can be variable and severity differs greatly between patients (Beijer et al., 2019).
+[passage identical to curator text removed] juvenile-onset form of distal hereditary motor neuropathy. Distal hereditary motor neuropathies are a rare subgroup of inherited peripheral neuropathies characterized by length-dependent axonal degeneration of lower motor neurons without significant involvement of sensory neurons. In HMND11, penetrance can be variable and severity differs greatly between patients (Beijer et al., 2019).
 
 ### Clinical Features
 

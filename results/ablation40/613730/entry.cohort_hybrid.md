@@ -18,7 +18,7 @@ Hemorrhagic destruction of the brain, subependymal calcification, and cataracts 
 
 ### Clinical Features
 
-Mochida et al. (2010) reported a large consanguineous family from the United Arab Emirates in which some members had a rare autosomal recessive syndrome characterized by severe hemorrhagic destruction of the brain, subependymal calcification, and congenital cataracts. The clinical presentation overlapped with some reported cases of pseudo-TORCH syndrome and with patients who have mutations in occludin, another tight-junction component, but massive intracranial hemorrhage distinguished these patients from the others.
+Mochida et al. (2010) reported a large consanguineous family from the United Arab Emirates in which some members had a rare autosomal recessive syndrome characterized by severe [passage identical to curator text removed] The clinical presentation overlapped with some reported cases of pseudo-TORCH syndrome and with patients who have mutations in occludin, another tight-junction component, but massive intracranial hemorrhage distinguished these patients from the others.
 
 Summarizing the original family, Akawi et al. (2013) stated that the affected members were born with congenital cataracts and developed severe brain abnormalities from progressive hemorrhagic destruction of brain tissue, including the cerebral white matter and basal ganglia. Three of the 8 affected individuals died early in infancy. Brain imaging in all of the affected individuals showed calcification in the subependymal region, multifocal intraparenchymal hemorrhage with associated liquefaction, and massive cystic degeneration resulting in large ventricles.
 
@@ -40,13 +40,13 @@ By homozygosity mapping in a large consanguineous family from the United Arab Em
 
 ### Molecular Genetics
 
-In affected members of a consanguineous family from the United Arab Emirates with HDBSCC, Mochida et al. (2010) sequenced genes in the candidate interval on chromosome 11q25 and identified a homozygous mutation in the canonical splice donor site of intron 5 of the JAM3 gene. RT-PCR analysis of a patient lymphoblast cell line confirmed abnormal splicing, which resulted in a frameshift with early termination.
+[passage identical to curator text removed] HDBSCC, Mochida et al. (2010) sequenced genes in the candidate interval on chromosome 11q25 and identified a homozygous mutation in the canonical splice donor site of intron 5 of the JAM3 gene. RT-PCR analysis of a patient lymphoblast cell line confirmed abnormal splicing, which resulted in a frameshift with early termination.
 
 In affected children from 3 families of Turkish, Afghani, and Moroccan origin with HDBSCC, Akawi et al. (2013) identified 3 different homozygous mutations in the JAM3 gene by sequencing its coding exons: C219Y, E116K, and M1R. The mutations segregated with the disorder in each family. Parents were heterozygous, and the available unaffected sibs were either homozygous for the wildtype allele or heterozygous. None of the mutations was found in dbSNP or the 1000 Genomes Project, and all affected highly conserved residues. In transfected HeLa cells, the C219Y mutant was retained predominantly in the endoplasmic reticulum, indicating a trafficking defect. In contrast, the E116K mutant localized to the plasma membrane like the wildtype protein. Because the affected children had similar phenotypes even though the mutations lay in different domains, the authors concluded that the disorder probably resulted from total loss of JAM3 function. ⚠︎
 
 ### Pathogenesis
 
-Mochida et al. (2010) noted that JAM3, a tight-junction protein, is present in vascular endothelium. They concluded that their results suggested JAM3 is essential for maintaining the integrity of the cerebrovascular endothelium and for normal lens development in humans.
+Mochida et al. (2010) noted that JAM3, a tight-junction protein, is present in vascular endothelium. They concluded that their results suggested JAM3 is essential [passage identical to curator text removed]
 
 ### Diagnosis
 
@@ -118,23 +118,23 @@ Akawi et al. (2013) listed this mutation as c.612+1G-T (c.747+1G-T in the nomenc
 **.0002 HEMORRHAGIC DESTRUCTION OF THE BRAIN, SUBEPENDYMAL CALCIFICATION, AND CATARACTS**  
 JAM3, CYS219TYR [c.656G>A; p.C219Y]
 
-In a Turkish girl, born to parents who were second cousins, with HDBSCC, Akawi et al. (2013) identified a homozygous c.656G-A transition in exon 6 of the JAM3 gene, resulting in a cys219-to-tyr (C219Y) substitution. Her parents were heterozygous. The mutation alters 1 of 4 highly conserved cysteine residues and disrupts 1 of the 2 disulfide bonds that stabilize the Ig-like folds. In transfected HeLa and COS7 cells, most of the mutant protein was retained in the endoplasmic reticulum and failed to reach the cell membrane.
+In a Turkish girl, born to parents who were second cousins, with HDBSCC, Akawi et al. (2013) identified a homozygous c.656G-A transition in exon 6 of the JAM3 gene, resulting in a cys219-to-tyr (C219Y) substitution. Her parents were heterozygous. The mutation alters 1 of 4 highly conserved cysteine residues and disrupts 1 of the 2 disulfide bonds that stabilize the Ig-like folds. In transfected HeLa and COS7 cells, most of [passage identical to curator text removed] failed to reach the cell membrane.
 
 **.0003 HEMORRHAGIC DESTRUCTION OF THE BRAIN, SUBEPENDYMAL CALCIFICATION, AND CATARACTS**  
 JAM3, GLU116LYS [c.346G>A; p.E116K]
 
-In 2 brothers, born to nonconsanguineous Afghani parents, with HDBSCC, Akawi et al. (2013) identified a homozygous c.346G-A transition in exon 4 of the JAM3 gene, resulting in a glu116-to-lys (E116K) substitution in the Ig-like V-type domain. The parents were heterozygous. In transfected HeLa cells, the mutant protein localized to the plasma membrane like the wildtype protein. The authors suggested that the mutation might interfere with dimerization or with interactions between JAM3 and its partners.
+In 2 brothers, born to nonconsanguineous Afghani parents, with HDBSCC, Akawi et al. (2013) identified a homozygous c.[passage identical to curator text removed] in the Ig-like V-type domain. The parents were heterozygous. In transfected HeLa cells, the mutant protein localized to the plasma membrane like the wildtype protein. The authors suggested that the mutation might interfere with dimerization or with interactions between JAM3 and its partners.
 
 **.0004 HEMORRHAGIC DESTRUCTION OF THE BRAIN, SUBEPENDYMAL CALCIFICATION, AND CATARACTS**  
 JAM3, MET1ARG [c.2T>G; p.M1R]
 
-In a Moroccan girl, born to first-cousin parents, with HDBSCC, Akawi et al. (2013) identified a homozygous c.2T-G transversion in the JAM3 gene, resulting in a met1-to-arg (M1R) substitution at the initiator codon. Her parents were heterozygous. The authors predicted that the mutation would interfere with translation and that use of an alternative in-frame ATG would encode a nonfunctional or unstable protein.
+In a Moroccan girl, born to first-cousin parents, with HDBSCC, Akawi et al. (2013) identified a homozygous c.[passage identical to curator text removed] Her parents were heterozygous. The authors predicted that the mutation would interfere with translation and that use of an alternative in-frame ATG would encode a nonfunctional or unstable protein.
 
 ### REFERENCES
 
-1. Akawi NA, Canpolat FE, White SM, Quilis-Esquerra J, Morales Sanchez M, Gamundi MJ, Mochida GH, Walsh CA, Ali BR, Al-Gazali L. Delineation of the clinical, molecular and cellular aspects of novel JAM3 mutations underlying the autosomal recessive hemorrhagic destruction of the brain, subependymal calcification, and congenital cataracts. Hum Mutat 34: 498-505, 2013. [PubMed: 23255084]
+1. Akawi NA, Canpolat FE, White SM, Quilis-Esquerra J, Morales Sanchez M, Gamundi MJ, Mochida GH, Walsh CA, Ali BR, Al-Gazali L. Delineation of the clinical, molecular and cellular aspects of novel JAM3 mutations underlying the autosomal recessive [passage identical to curator text removed] Hum Mutat 34: 498-505, 2013. [PubMed: 23255084]
 
-2. Mochida GH, Ganesh VS, Felie JM, Gleason D, Hill RS, Clapham KR, Rakiec D, Tan WH, Akawi N, Al-Saffar M, and others. A homozygous mutation in the tight-junction protein JAM3 causes hemorrhagic destruction of the brain, subependymal calcification, and congenital cataracts. Am J Hum Genet 87: 882-9, 2010. [PubMed: 21109224]
+2. Mochida GH, Ganesh VS, Felie JM, Gleason D, Hill RS, Clapham KR, Rakiec D, Tan WH, Akawi N, Al-Saffar M, and others. A homozygous mutation in the tight-junction protein JAM3 causes [passage identical to curator text removed]m J Hum Genet 87: 882-9, 2010. [PubMed: 21109224]
 
 ---
 *Generated automatically from the cited literature. ⚠︎ marks a paragraph with a claim the audit found only partly supported by its source; ✗ marks one with an unsupported or contradicted claim. Not reviewed by a curator.*

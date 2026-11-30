@@ -34,7 +34,7 @@ El-Shanti et al. (2000) verified genetic heterogeneity for Wolfram syndrome by d
 
 ### Molecular Genetics
 
-Amr et al. (2007) studied 3 consanguineous families of Jordanian descent with Wolfram syndrome that had been shown not to have mutations in the WFS1 gene and had been mapped to the WFS2 locus at 4q22-q25. They identified a homozygous mutation (E37Q) in the CISD2 gene (also called ZCD2), which encodes the protein ERIS (endoplasmic reticulum intermembrane small protein). The mutation predicted a single amino acid substitution, but it was also found to disrupt mRNA splicing by eliminating exon 2, resulting in the introduction of a premature stop codon.
+Amr et al. (2007) studied [passage identical to curator text removed] that had been shown not to have mutations in the WFS1 gene and had been mapped to the WFS2 locus at 4q22-q25. They identified a homozygous mutation (E37Q) in the CISD2 gene (also called ZCD2), which encodes the protein ERIS (endoplasmic reticulum intermembrane small protein). The mutation predicted a single amino acid substitution, but it was also found to disrupt mRNA splicing by eliminating exon 2, resulting in the introduction of a premature stop codon.
 
 ### Animal Model
 
@@ -68,7 +68,7 @@ Chen et al. (2009) found that Cisd2 deficiency in mice drove premature aging and
 **.0001 WOLFRAM SYNDROME 2**  
 CISD2, GLU37GLN [c.109G>C; p.Glu37Gln]
 
-In affected members of 3 consanguineous families of Jordanian descent with WFS2, Amr et al. (2007) identified a homozygous 109G-C transversion in the CISD2 gene, predicting a glu37-to-gln (E37Q) substitution. The mutation caused aberrant splicing with elimination of exon 2, resulting in the introduction of a premature stop codon.
+[passage identical to curator text removed]FS2, Amr et al. (2007) identified a homozygous 109G-C transversion in the CISD2 gene, predicting a glu37-to-gln (E37Q) substitution. The mutation caused aberrant splicing with elimination of exon 2, resulting in the introduction of a premature stop codon.
 
 ### REFERENCES
 

@@ -18,7 +18,7 @@ Primary coenzyme Q10 deficiency-2 is an autosomal recessive mitochondrial disord
 
 ### Clinical Features
 
-Mollet et al. (2007) reported 2 sibs born to consanguineous parents. They had early-onset sensorineural deafness, encephaloneuropathy, obesity, livedo reticularis, and cardiac valvulopathy. Their cultured skin fibroblasts showed low coenzyme Q10 content and reduced activity of the respiratory chain complexes that depend on quinone. ✗
+Mollet et al. (2007) reported 2 sibs born to consanguineous parents. They had early-onset sensorineural deafness, encephalo[passage identical to curator text removed]eir cultured skin fibroblasts showed low coenzyme Q10 content and reduced activity of the respiratory chain complexes that depend on quinone. ✗
 
 ### Biochemical Features
 

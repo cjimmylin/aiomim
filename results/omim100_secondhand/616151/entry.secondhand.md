@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that vitelliform m
 
 ### Description
 
-Vitelliform macular dystrophies are inherited retinal dystrophies in which round, yellow deposits are seen on fundus examination. They include juvenile Best macular dystrophy and adult-onset vitelliform macular dystrophy (Manes et al., 2013). In IMPG1-related VMD, onset is usually in adulthood and visual impairment is moderate. Drusen-like lesions may lie next to the vitelliform deposits, the vitelliform material sits above a well-preserved retinal pigment epithelium (RPE), and the electrooculogram (EOG) is usually normal or only borderline (Manes et al., 2013; Meunier et al., 2014). Inheritance can be autosomal dominant or autosomal recessive (Manes et al., 2013), and onset in early childhood has been reported (Brandl et al., 2017).
+Vitelliform [passage identical to curator text removed] round, yellow deposits are seen on fundus examination. They include juvenile Best macular dystrophy and adult-onset vitelliform macular dystrophy (Manes et al., 2013). In IMPG1-related VMD, onset is usually in adulthood and visual impairment is moderate. Drusen-like lesions may lie next to the vitelliform deposits, the vitelliform material sits above a well-preserved retinal pigment epithelium (RPE), and the electrooculogram (EOG) is usually normal or only borderline (Manes et al., 2013; Meunier et al., 2014). Inheritance can be autosomal dominant or autosomal recessive (Manes et al., 2013), and onset in early childhood has been reported (Brandl et al., 2017).
 
 ### Clinical Features
 
@@ -40,7 +40,7 @@ Brandl et al. (2017) screened IMPG1 and IMPG2 in 106 unrelated patients with VMD
 
 In the 25-year-old woman with early-onset outer retinal disruption and small foveal yellow spots, Gupta et al. (2021) found a heterozygous L154P mutation in the IMPG1 gene. They suggested that this mutation may cause symptomatic outer retinal disturbance in the heterozygous state, while noting that further studies were needed.
 
-Olivier et al. (2021) identified an IMPG1 splice variant by exome sequencing in a family with autosomal dominant retinitis pigmentosa (RP). They then found the same variant in individuals from 2 families with either RP or VMD. A retrospective study of patients with RP or VMD found 8 more families with different IMPG1 missense or nonsense variants.
+Olivier et al. (2021) identified an IMPG1 splice variant by exome sequencing [passage identical to curator text removed]). They then found the same variant in individuals from 2 families with either RP or VMD. A retrospective study of patients with RP or VMD found 8 more families with different IMPG1 missense or nonsense variants.
 
 ### Animal Model
 
@@ -75,7 +75,7 @@ Olivier et al. (2021) knocked down Impg1 and its paralog Impg2 in medaka fish us
 **.0001 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, LEU238ARG [c.713T>G; p.Leu238Arg]
 
-In affected members of a large family with autosomal dominant VMD4, Manes et al. (2013) used gene mapping and whole-exome sequencing to identify a heterozygous c.713T-G mutation in the IMPG1 gene, resulting in a leu238-to-arg (L238R) substitution. They found the same mutation in 2 other families with autosomal dominant VMD and the same phenotype. Structural modeling predicted that the substitution destabilizes the conserved SEA1 domain of SPACR.
+[passage identical to curator text removed] VMD4, Manes et al. (2013) used gene mapping and whole-exome sequencing to identify a heterozygous c.713T-G mutation in the IMPG1 gene, resulting in a leu238-to-arg (L238R) substitution. They found the same mutation in 2 other families with autosomal dominant VMD and the same phenotype. Structural modeling predicted that the substitution destabilizes the conserved SEA1 domain of SPACR.
 
 Meunier et al. (2014) identified the L238R mutation in 2 families with autosomal dominant VMD4. Patients had late onset, moderate visual impairment, and drusen-like lesions next to the vitelliform deposits. ⚠︎
 
@@ -94,12 +94,12 @@ Gupta et al. (2021) found a heterozygous L154P mutation in the IMPG1 gene in a 2
 **.0004 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, ARG507TER [c.1519C>T; p.Arg507Ter]
 
-For discussion of the c.1519C-T transition in the IMPG1 gene, resulting in an arg507-to-ter (R507X) substitution, which Manes et al. (2013) found in compound heterozygous state with L154P in 2 affected members of a family with VMD4, see IMPG1, LEU154PRO.
+For discussion of the c.1519C-T transition in [passage identical to curator text removed] which Manes et al. (2013) found in compound heterozygous state with L154P in 2 affected members of a family with VMD4, see IMPG1, LEU154PRO.
 
 **.0005 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, LEU238PRO [c.713T>C; p.Leu238Pro]
 
-In a sporadic German boy with VMD4 and reduced visual acuity at age 13, Brandl et al. (2017) identified a heterozygous c.713T-C transition in exon 7 of the IMPG1 gene, resulting in a leu238-to-pro (L238P) substitution in the SEA I domain. The mutation was found by next-generation sequencing and confirmed by Sanger sequencing, and all 3 in silico tools predicted it to be pathogenic. His parents were not available for testing. The same codon is affected by the L238R mutation.
+In a sporadic German boy with VMD4 and reduced visual acuity at age 13, Brandl et al. (2017) identified a heterozygous c.713T-C transit[passage identical to curator text removed] in the SEA I domain. The mutation was [passage identical to curator text removed] and all 3 in silico tools predicted it to be pathogenic. His parents were not available for testing. The same codon is affected by the L238R mutation.
 
 **.0006 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, IVS7DS, G-A, +5 [c.807+5G>A]

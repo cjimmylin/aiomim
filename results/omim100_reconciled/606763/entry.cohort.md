@@ -78,17 +78,17 @@ Mitchison et al. (2012) found that morpholino knockdown of dnaaf3 in zebrafish c
 **.0001 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, LEU108PRO [c.323T>C; p.L108P]
 
-In affected members of a consanguineous Arabic family (UCL89) with primary ciliary dyskinesia-2, Mitchison et al. (2012) identified a homozygous c.323T-C transition in exon 3 of the DNAAF3 gene, resulting in a leu108-to-pro (L108P) substitution. All affected individuals were homozygous, and the unaffected parents and sibs were heterozygous. The mutation was not present in dbSNP, 1000 Genomes, or NHLBI-ESP. The patients had neonatal respiratory distress, recurrent chest infections, sinusitis, otitis media, bronchiectasis, and immotile respiratory cilia that lacked both outer and inner dynein arms. ⚠︎
+In affected members of a consanguineous Arabic family (UCL89) with primary ciliary dyskinesia-2, Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed]. All affected individuals were homozygous, and the unaffected parents and sibs were heterozygous. The mutation was not present in dbSNP, 1000 Genomes, or NHLBI-ESP. The patients had neonatal respiratory distress, recurrent chest infections, sinusitis, otitis media, bronchiectasis, and immotile respiratory cilia that lacked both outer and inner dynein arms. ⚠︎
 
 **.0002 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, ARG136TER [c.406C>T; p.R136*]
 
-In affected members of an Arabic family (UCL66/67) with primary ciliary dyskinesia-2, Mitchison et al. (2012) identified a homozygous c.406C-T transition in exon 4 of the DNAAF3 gene, resulting in an arg136-to-ter (R136X) substitution. All affected individuals were homozygous, and the unaffected parents and sibs were heterozygous. The mutation was not present in dbSNP, 1000 Genomes, or NHLBI-ESP. The patients had recurrent chest infections, bronchiectasis, and immotile respiratory cilia with absent outer dynein arms. ⚠︎
+In affected members of an Arabic family (UCL66/67) with primary ciliary dyskinesia-2, Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] All affected individuals were homozygous, and the unaffected parents and sibs were heterozygous. The mutation was not present in dbSNP, 1000 Genomes, or NHLBI-ESP. The patients had recurrent chest infections, bronchiectasis, and immotile respiratory cilia with absent outer dynein arms. ⚠︎
 
 **.0003 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, 1-BP INS, 762T [c.762_763inst; p.V255C]
 
-In affected members of a UK-Pakistani family from a first-cousin union (UCL71) with primary ciliary dyskinesia-2, Mitchison et al. (2012) identified a homozygous 1-bp insertion (c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion is predicted to cause a frameshift that introduces a val255-to-cys change followed by 11 novel amino acids and a premature stop codon (V255CfsX12). This family showed evidence of linkage to the locus. All affected individuals were homozygous, and the unaffected parents and sibs were heterozygous. The variant was absent from 172 control UK-Pakistani chromosomes. The patients had recurrent chest infections, bronchiectasis, and immotile respiratory cilia. ⚠︎
+In affected members of a UK-Pakistani family from a first-cousin union (UCL71) with primary ciliary dyskinesia-2, Mitchison et al. (2012) [passage identical to curator text removed]c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion is predicted to cause a frameshift that introduces a val255-to-cys change followed by 11 novel amino acids and a premature stop codon (V255CfsX12). This family showed evidence of linkage to the locus. All affected individuals were homozygous, and the unaffected parents and sibs were heterozygous. The variant was absent from 172 control UK-Pakistani chromosomes. The patients had recurrent chest infections, bronchiectasis, and immotile respiratory cilia. ⚠︎
 
 ### REFERENCES
 

@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant autoinflammation, panniculitis, and dermatosis syndrome (AIPDSA) is caused by heterozygous mutation in the OTULIN gene (615712) on chromosome 5p15.2.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the OTULIN gene (615712) on chromosome 5p15.2.
 
 ### Description
 
-Autosomal dominant autoinflammation, panniculitis, and dermatosis syndrome is an OTULIN-related autoinflammatory syndrome (ORAS)-like disorder with onset in infancy. Its features include recurrent panniculitis, sterile neutrophilic skin inflammation with pathergy, necrotizing skin and soft tissue lesions, fever, edema, and markedly raised C-reactive protein (CRP) with neutrophilia. It is caused by a heterozygous dominant negative OTULIN variant that arose de novo, unlike the biallelic loss-of-function variants reported earlier in ORAS (Davidson et al., 2024).
+[passage identical to curator text removed] is an OTULIN-related autoinflammatory syndrome (ORAS)-like disorder with onset in infancy. Its features include recurrent panniculitis, sterile neutrophilic skin inflammation with pathergy, necrotizing skin and soft tissue lesions, fever, edema, and markedly raised C-reactive protein (CRP) with neutrophilia. It is caused by a heterozygous dominant negative OTULIN variant that arose de novo, unlike the biallelic loss-of-function variants reported earlier in ORAS (Davidson et al., 2024).
 
 ### Clinical Features
 
@@ -32,7 +32,7 @@ The heterozygous dominant negative OTULIN variant reported by Davidson et al. (2
 
 ### Molecular Genetics
 
-In P1, the Caucasian boy, trio exome sequencing by Davidson et al. (2024) identified a de novo heterozygous c.386G-C transversion in the OTULIN gene, resulting in a cys129-to-ser (C129S) substitution. The variant was absent from gnomAD. Cys129 lies in the catalytic domain and is essential for OTULIN enzymatic activity.
+In P1, the Caucasian boy, trio exome sequencing by Davidson et al. (2024) [passage identical to curator text removed]6G-C transversion [passage identical to curator text removed] variant was absent from gnomAD. Cys129 lies in the catalytic domain and is essential for OTULIN enzymatic activity.
 
 In P2, the Saudi girl, whole-genome sequencing by Davidson et al. (2024) identified a heterozygous c.385T-A transversion in the OTULIN gene, which results in the same C129S substitution. Testing of the parents confirmed that the variant had arisen de novo.
 

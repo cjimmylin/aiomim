@@ -1,0 +1,994 @@
+{
+ "rule": "Every maximal passage of at least 60 characters identical to a passage of the entry's OMIM curator text (whitespace runs collapsed to one space, case-insensitive) is replaced by `[passage identical to curator text removed]`; overlapping and adjacent passages are merged; citations, PMIDs, Markdown headings, JSON keys and table/TSV cell boundaries are kept. Entry names (OMIM titles and alternative titles) are identifiers, not redacted: a passage counts only if 60 of its characters lie outside them.",
+ "marker": "[passage identical to curator text removed]",
+ "files": {
+  "118210/entry.direct.json": {
+   "spans": 2,
+   "chars": 222
+  },
+  "118210/entry.direct.md": {
+   "spans": 2,
+   "chars": 222
+  },
+  "186100/entry.direct.json": {
+   "spans": 2,
+   "chars": 86
+  },
+  "186100/entry.direct.md": {
+   "spans": 1,
+   "chars": 43
+  },
+  "186100/entry.guided.json": {
+   "spans": 2,
+   "chars": 86
+  },
+  "186100/entry.guided.md": {
+   "spans": 1,
+   "chars": 43
+  },
+  "225060/entry.direct.json": {
+   "spans": 8,
+   "chars": 507
+  },
+  "225060/entry.direct.md": {
+   "spans": 3,
+   "chars": 197
+  },
+  "225060/entry.guided.json": {
+   "spans": 11,
+   "chars": 709
+  },
+  "225060/entry.guided.md": {
+   "spans": 5,
+   "chars": 339
+  },
+  "225060/papers.json": {
+   "spans": 1,
+   "chars": 60
+  },
+  "236730/papers.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "250220/entry.direct.json": {
+   "spans": 7,
+   "chars": 604
+  },
+  "250220/entry.direct.md": {
+   "spans": 2,
+   "chars": 194
+  },
+  "250220/entry.guided.json": {
+   "spans": 4,
+   "chars": 282
+  },
+  "250220/entry.guided.md": {
+   "spans": 1,
+   "chars": 77
+  },
+  "250220/papers.json": {
+   "spans": 1,
+   "chars": 83
+  },
+  "251950/entry.direct.json": {
+   "spans": 4,
+   "chars": 249
+  },
+  "251950/entry.direct.md": {
+   "spans": 3,
+   "chars": 187
+  },
+  "251950/entry.guided.json": {
+   "spans": 16,
+   "chars": 1323
+  },
+  "251950/entry.guided.md": {
+   "spans": 12,
+   "chars": 893
+  },
+  "251950/papers.json": {
+   "spans": 1,
+   "chars": 143
+  },
+  "278750/entry.guided.json": {
+   "spans": 3,
+   "chars": 193
+  },
+  "278750/entry.guided.md": {
+   "spans": 2,
+   "chars": 130
+  },
+  "500001/entry.direct.json": {
+   "spans": 10,
+   "chars": 804
+  },
+  "500001/entry.direct.md": {
+   "spans": 3,
+   "chars": 168
+  },
+  "500001/entry.guided.json": {
+   "spans": 12,
+   "chars": 924
+  },
+  "500001/entry.guided.md": {
+   "spans": 3,
+   "chars": 168
+  },
+  "500001/papers.json": {
+   "spans": 1,
+   "chars": 319
+  },
+  "603689/entry.direct.json": {
+   "spans": 4,
+   "chars": 257
+  },
+  "603689/entry.direct.md": {
+   "spans": 2,
+   "chars": 122
+  },
+  "603689/entry.guided.json": {
+   "spans": 5,
+   "chars": 316
+  },
+  "603689/entry.guided.md": {
+   "spans": 3,
+   "chars": 189
+  },
+  "604307/entry.direct.json": {
+   "spans": 15,
+   "chars": 1184
+  },
+  "604307/entry.direct.md": {
+   "spans": 7,
+   "chars": 576
+  },
+  "604307/entry.guided.json": {
+   "spans": 14,
+   "chars": 1069
+  },
+  "604307/entry.guided.md": {
+   "spans": 5,
+   "chars": 413
+  },
+  "604307/papers.json": {
+   "spans": 5,
+   "chars": 368
+  },
+  "604928/entry.direct.json": {
+   "spans": 8,
+   "chars": 440
+  },
+  "604928/entry.direct.md": {
+   "spans": 3,
+   "chars": 154
+  },
+  "604928/entry.guided.json": {
+   "spans": 6,
+   "chars": 407
+  },
+  "604928/entry.guided.md": {
+   "spans": 1,
+   "chars": 76
+  },
+  "604928/papers.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "606763/entry.direct.json": {
+   "spans": 5,
+   "chars": 419
+  },
+  "606763/entry.direct.md": {
+   "spans": 4,
+   "chars": 343
+  },
+  "606763/entry.guided.json": {
+   "spans": 5,
+   "chars": 374
+  },
+  "606763/entry.guided.md": {
+   "spans": 4,
+   "chars": 334
+  },
+  "606824/entry.direct.json": {
+   "spans": 2,
+   "chars": 134
+  },
+  "606824/entry.direct.md": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.guided.json": {
+   "spans": 2,
+   "chars": 134
+  },
+  "606824/entry.guided.md": {
+   "spans": 1,
+   "chars": 67
+  },
+  "607721/entry.direct.json": {
+   "spans": 6,
+   "chars": 528
+  },
+  "607721/entry.direct.md": {
+   "spans": 2,
+   "chars": 130
+  },
+  "607721/entry.guided.json": {
+   "spans": 10,
+   "chars": 736
+  },
+  "607721/entry.guided.md": {
+   "spans": 4,
+   "chars": 275
+  },
+  "607721/papers.json": {
+   "spans": 2,
+   "chars": 280
+  },
+  "607734/entry.direct.json": {
+   "spans": 1,
+   "chars": 69
+  },
+  "607734/entry.direct.md": {
+   "spans": 1,
+   "chars": 69
+  },
+  "607734/entry.guided.json": {
+   "spans": 2,
+   "chars": 179
+  },
+  "607734/entry.guided.md": {
+   "spans": 1,
+   "chars": 92
+  },
+  "607876/entry.direct.json": {
+   "spans": 4,
+   "chars": 297
+  },
+  "607876/entry.direct.md": {
+   "spans": 2,
+   "chars": 131
+  },
+  "607876/entry.guided.json": {
+   "spans": 3,
+   "chars": 229
+  },
+  "607876/entry.guided.md": {
+   "spans": 2,
+   "chars": 131
+  },
+  "607876/papers.json": {
+   "spans": 1,
+   "chars": 63
+  },
+  "608133/entry.direct.json": {
+   "spans": 15,
+   "chars": 1309
+  },
+  "608133/entry.direct.md": {
+   "spans": 7,
+   "chars": 649
+  },
+  "608133/entry.guided.json": {
+   "spans": 21,
+   "chars": 1671
+  },
+  "608133/entry.guided.md": {
+   "spans": 9,
+   "chars": 771
+  },
+  "608133/papers.json": {
+   "spans": 5,
+   "chars": 594
+  },
+  "608885/entry.direct.json": {
+   "spans": 2,
+   "chars": 146
+  },
+  "608885/entry.direct.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "608885/entry.guided.json": {
+   "spans": 3,
+   "chars": 230
+  },
+  "608885/entry.guided.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "608885/papers.json": {
+   "spans": 1,
+   "chars": 84
+  },
+  "609057/entry.direct.json": {
+   "spans": 4,
+   "chars": 318
+  },
+  "609057/entry.guided.json": {
+   "spans": 4,
+   "chars": 308
+  },
+  "609057/entry.guided.md": {
+   "spans": 1,
+   "chars": 61
+  },
+  "609057/papers.json": {
+   "spans": 3,
+   "chars": 276
+  },
+  "611521/entry.direct.json": {
+   "spans": 9,
+   "chars": 650
+  },
+  "611521/entry.direct.md": {
+   "spans": 4,
+   "chars": 308
+  },
+  "611521/entry.guided.json": {
+   "spans": 8,
+   "chars": 741
+  },
+  "611521/entry.guided.md": {
+   "spans": 3,
+   "chars": 307
+  },
+  "611521/papers.json": {
+   "spans": 3,
+   "chars": 209
+  },
+  "613744/entry.direct.json": {
+   "spans": 4,
+   "chars": 367
+  },
+  "613744/entry.direct.md": {
+   "spans": 2,
+   "chars": 222
+  },
+  "613744/entry.guided.json": {
+   "spans": 6,
+   "chars": 409
+  },
+  "613744/entry.guided.md": {
+   "spans": 4,
+   "chars": 260
+  },
+  "613848/entry.direct.json": {
+   "spans": 2,
+   "chars": 184
+  },
+  "613848/entry.direct.md": {
+   "spans": 2,
+   "chars": 184
+  },
+  "613848/entry.guided.json": {
+   "spans": 1,
+   "chars": 92
+  },
+  "613848/entry.guided.md": {
+   "spans": 1,
+   "chars": 92
+  },
+  "614651/entry.direct.json": {
+   "spans": 4,
+   "chars": 289
+  },
+  "614651/entry.direct.md": {
+   "spans": 4,
+   "chars": 289
+  },
+  "614651/entry.guided.json": {
+   "spans": 4,
+   "chars": 243
+  },
+  "614651/entry.guided.md": {
+   "spans": 4,
+   "chars": 243
+  },
+  "614856/entry.direct.json": {
+   "spans": 25,
+   "chars": 1834
+  },
+  "614856/entry.direct.md": {
+   "spans": 5,
+   "chars": 352
+  },
+  "614856/entry.guided.json": {
+   "spans": 23,
+   "chars": 1648
+  },
+  "614856/entry.guided.md": {
+   "spans": 3,
+   "chars": 189
+  },
+  "614856/papers.json": {
+   "spans": 8,
+   "chars": 706
+  },
+  "615073/entry.direct.json": {
+   "spans": 12,
+   "chars": 756
+  },
+  "615073/entry.direct.md": {
+   "spans": 8,
+   "chars": 550
+  },
+  "615073/entry.guided.json": {
+   "spans": 8,
+   "chars": 509
+  },
+  "615073/entry.guided.md": {
+   "spans": 6,
+   "chars": 425
+  },
+  "615268/entry.direct.json": {
+   "spans": 12,
+   "chars": 1136
+  },
+  "615268/entry.direct.md": {
+   "spans": 8,
+   "chars": 834
+  },
+  "615268/entry.guided.json": {
+   "spans": 8,
+   "chars": 708
+  },
+  "615268/entry.guided.md": {
+   "spans": 5,
+   "chars": 456
+  },
+  "615425/entry.direct.json": {
+   "spans": 3,
+   "chars": 249
+  },
+  "615425/entry.direct.md": {
+   "spans": 2,
+   "chars": 180
+  },
+  "615425/entry.guided.json": {
+   "spans": 2,
+   "chars": 150
+  },
+  "615425/entry.guided.md": {
+   "spans": 1,
+   "chars": 81
+  },
+  "615493/entry.direct.json": {
+   "spans": 4,
+   "chars": 260
+  },
+  "615493/entry.direct.md": {
+   "spans": 2,
+   "chars": 130
+  },
+  "615493/entry.guided.json": {
+   "spans": 2,
+   "chars": 130
+  },
+  "615493/entry.guided.md": {
+   "spans": 1,
+   "chars": 65
+  },
+  "615582/entry.direct.json": {
+   "spans": 7,
+   "chars": 506
+  },
+  "615582/entry.direct.md": {
+   "spans": 2,
+   "chars": 170
+  },
+  "615582/entry.guided.json": {
+   "spans": 16,
+   "chars": 1180
+  },
+  "615582/entry.guided.md": {
+   "spans": 3,
+   "chars": 239
+  },
+  "615582/papers.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "615631/entry.direct.json": {
+   "spans": 4,
+   "chars": 188
+  },
+  "615631/entry.direct.md": {
+   "spans": 1,
+   "chars": 46
+  },
+  "615631/entry.guided.json": {
+   "spans": 3,
+   "chars": 142
+  },
+  "615710/entry.direct.json": {
+   "spans": 5,
+   "chars": 409
+  },
+  "615710/entry.direct.md": {
+   "spans": 3,
+   "chars": 260
+  },
+  "615710/entry.guided.json": {
+   "spans": 3,
+   "chars": 237
+  },
+  "615710/entry.guided.md": {
+   "spans": 3,
+   "chars": 237
+  },
+  "615817/entry.direct.json": {
+   "spans": 5,
+   "chars": 336
+  },
+  "615817/entry.direct.md": {
+   "spans": 2,
+   "chars": 140
+  },
+  "615817/papers.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "615972/entry.direct.json": {
+   "spans": 8,
+   "chars": 653
+  },
+  "615972/entry.direct.md": {
+   "spans": 4,
+   "chars": 387
+  },
+  "615972/entry.guided.json": {
+   "spans": 9,
+   "chars": 607
+  },
+  "615972/entry.guided.md": {
+   "spans": 4,
+   "chars": 280
+  },
+  "616151/entry.direct.json": {
+   "spans": 5,
+   "chars": 315
+  },
+  "616151/entry.direct.md": {
+   "spans": 4,
+   "chars": 255
+  },
+  "616151/entry.guided.json": {
+   "spans": 7,
+   "chars": 505
+  },
+  "616151/entry.guided.md": {
+   "spans": 4,
+   "chars": 334
+  },
+  "616294/entry.direct.json": {
+   "spans": 18,
+   "chars": 1265
+  },
+  "616294/entry.direct.md": {
+   "spans": 11,
+   "chars": 741
+  },
+  "616294/entry.guided.json": {
+   "spans": 15,
+   "chars": 1058
+  },
+  "616294/entry.guided.md": {
+   "spans": 7,
+   "chars": 475
+  },
+  "616294/papers.json": {
+   "spans": 2,
+   "chars": 147
+  },
+  "616482/entry.direct.json": {
+   "spans": 11,
+   "chars": 744
+  },
+  "616482/entry.direct.md": {
+   "spans": 2,
+   "chars": 149
+  },
+  "616482/entry.guided.json": {
+   "spans": 11,
+   "chars": 740
+  },
+  "616482/entry.guided.md": {
+   "spans": 3,
+   "chars": 213
+  },
+  "616482/papers.json": {
+   "spans": 3,
+   "chars": 245
+  },
+  "617153/entry.direct.json": {
+   "spans": 2,
+   "chars": 128
+  },
+  "617153/entry.direct.md": {
+   "spans": 1,
+   "chars": 64
+  },
+  "617153/entry.guided.json": {
+   "spans": 3,
+   "chars": 189
+  },
+  "617153/entry.guided.md": {
+   "spans": 2,
+   "chars": 125
+  },
+  "617232/entry.direct.json": {
+   "spans": 9,
+   "chars": 648
+  },
+  "617232/entry.direct.md": {
+   "spans": 5,
+   "chars": 430
+  },
+  "617232/entry.guided.json": {
+   "spans": 7,
+   "chars": 526
+  },
+  "617232/entry.guided.md": {
+   "spans": 5,
+   "chars": 377
+  },
+  "617927/entry.direct.json": {
+   "spans": 2,
+   "chars": 131
+  },
+  "617927/entry.direct.md": {
+   "spans": 1,
+   "chars": 70
+  },
+  "617927/entry.guided.json": {
+   "spans": 2,
+   "chars": 131
+  },
+  "617927/entry.guided.md": {
+   "spans": 1,
+   "chars": 70
+  },
+  "618229/entry.direct.json": {
+   "spans": 2,
+   "chars": 133
+  },
+  "618229/entry.direct.md": {
+   "spans": 1,
+   "chars": 66
+  },
+  "618229/entry.guided.json": {
+   "spans": 4,
+   "chars": 196
+  },
+  "618229/entry.guided.md": {
+   "spans": 2,
+   "chars": 98
+  },
+  "618343/entry.direct.json": {
+   "spans": 15,
+   "chars": 1311
+  },
+  "618343/entry.direct.md": {
+   "spans": 6,
+   "chars": 486
+  },
+  "618343/entry.guided.json": {
+   "spans": 6,
+   "chars": 449
+  },
+  "618343/entry.guided.md": {
+   "spans": 5,
+   "chars": 340
+  },
+  "618400/entry.direct.json": {
+   "spans": 5,
+   "chars": 600
+  },
+  "618400/entry.direct.md": {
+   "spans": 3,
+   "chars": 444
+  },
+  "618400/entry.guided.json": {
+   "spans": 12,
+   "chars": 992
+  },
+  "618400/entry.guided.md": {
+   "spans": 7,
+   "chars": 571
+  },
+  "618808/entry.direct.json": {
+   "spans": 6,
+   "chars": 353
+  },
+  "618808/entry.direct.md": {
+   "spans": 3,
+   "chars": 198
+  },
+  "618808/entry.guided.json": {
+   "spans": 10,
+   "chars": 788
+  },
+  "618808/entry.guided.md": {
+   "spans": 5,
+   "chars": 521
+  },
+  "618875/entry.direct.json": {
+   "spans": 3,
+   "chars": 245
+  },
+  "618875/entry.direct.md": {
+   "spans": 2,
+   "chars": 164
+  },
+  "618875/entry.guided.json": {
+   "spans": 6,
+   "chars": 511
+  },
+  "618875/entry.guided.md": {
+   "spans": 4,
+   "chars": 358
+  },
+  "619124/entry.direct.json": {
+   "spans": 21,
+   "chars": 1499
+  },
+  "619124/entry.direct.md": {
+   "spans": 13,
+   "chars": 972
+  },
+  "619124/entry.guided.json": {
+   "spans": 8,
+   "chars": 497
+  },
+  "619124/entry.guided.md": {
+   "spans": 4,
+   "chars": 255
+  },
+  "619201/entry.direct.json": {
+   "spans": 3,
+   "chars": 193
+  },
+  "619201/entry.direct.md": {
+   "spans": 2,
+   "chars": 127
+  },
+  "619201/entry.guided.json": {
+   "spans": 2,
+   "chars": 127
+  },
+  "619201/entry.guided.md": {
+   "spans": 2,
+   "chars": 127
+  },
+  "619816/entry.direct.json": {
+   "spans": 17,
+   "chars": 1689
+  },
+  "619816/entry.direct.md": {
+   "spans": 4,
+   "chars": 273
+  },
+  "619816/entry.guided.json": {
+   "spans": 24,
+   "chars": 2383
+  },
+  "619816/entry.guided.md": {
+   "spans": 3,
+   "chars": 308
+  },
+  "619816/papers.json": {
+   "spans": 7,
+   "chars": 1288
+  },
+  "620022/entry.direct.json": {
+   "spans": 16,
+   "chars": 1185
+  },
+  "620022/entry.direct.md": {
+   "spans": 10,
+   "chars": 755
+  },
+  "620022/entry.guided.json": {
+   "spans": 8,
+   "chars": 651
+  },
+  "620022/entry.guided.md": {
+   "spans": 4,
+   "chars": 339
+  },
+  "620022/papers.json": {
+   "spans": 1,
+   "chars": 122
+  },
+  "620029/entry.direct.json": {
+   "spans": 8,
+   "chars": 792
+  },
+  "620029/entry.direct.md": {
+   "spans": 4,
+   "chars": 396
+  },
+  "620029/entry.guided.json": {
+   "spans": 9,
+   "chars": 683
+  },
+  "620029/entry.guided.md": {
+   "spans": 7,
+   "chars": 573
+  },
+  "620098/entry.direct.json": {
+   "spans": 1,
+   "chars": 71
+  },
+  "620098/entry.direct.md": {
+   "spans": 1,
+   "chars": 71
+  },
+  "620098/entry.guided.json": {
+   "spans": 3,
+   "chars": 208
+  },
+  "620098/entry.guided.md": {
+   "spans": 2,
+   "chars": 139
+  },
+  "620249/entry.direct.json": {
+   "spans": 10,
+   "chars": 745
+  },
+  "620249/entry.direct.md": {
+   "spans": 8,
+   "chars": 567
+  },
+  "620249/entry.guided.json": {
+   "spans": 10,
+   "chars": 618
+  },
+  "620249/entry.guided.md": {
+   "spans": 6,
+   "chars": 390
+  },
+  "620402/entry.direct.json": {
+   "spans": 7,
+   "chars": 542
+  },
+  "620402/entry.direct.md": {
+   "spans": 4,
+   "chars": 325
+  },
+  "620402/entry.guided.json": {
+   "spans": 13,
+   "chars": 876
+  },
+  "620402/entry.guided.md": {
+   "spans": 6,
+   "chars": 500
+  },
+  "620402/papers.json": {
+   "spans": 1,
+   "chars": 87
+  },
+  "620481/entry.direct.json": {
+   "spans": 4,
+   "chars": 288
+  },
+  "620481/entry.direct.md": {
+   "spans": 3,
+   "chars": 224
+  },
+  "620481/entry.guided.json": {
+   "spans": 8,
+   "chars": 555
+  },
+  "620481/entry.guided.md": {
+   "spans": 4,
+   "chars": 327
+  },
+  "620481/papers.json": {
+   "spans": 1,
+   "chars": 67
+  },
+  "620528/entry.direct.json": {
+   "spans": 3,
+   "chars": 212
+  },
+  "620528/entry.direct.md": {
+   "spans": 2,
+   "chars": 142
+  },
+  "620528/entry.guided.json": {
+   "spans": 2,
+   "chars": 140
+  },
+  "620528/entry.guided.md": {
+   "spans": 1,
+   "chars": 70
+  },
+  "620851/entry.direct.json": {
+   "spans": 2,
+   "chars": 138
+  },
+  "620851/entry.guided.json": {
+   "spans": 2,
+   "chars": 137
+  },
+  "621030/entry.direct.json": {
+   "spans": 5,
+   "chars": 369
+  },
+  "621030/entry.direct.md": {
+   "spans": 4,
+   "chars": 281
+  },
+  "621030/entry.guided.json": {
+   "spans": 7,
+   "chars": 585
+  },
+  "621030/entry.guided.md": {
+   "spans": 5,
+   "chars": 423
+  },
+  "621030/papers.json": {
+   "spans": 1,
+   "chars": 75
+  },
+  "621169/entry.direct.json": {
+   "spans": 20,
+   "chars": 1520
+  },
+  "621169/entry.direct.md": {
+   "spans": 1,
+   "chars": 63
+  },
+  "621169/entry.guided.json": {
+   "spans": 15,
+   "chars": 1155
+  },
+  "621169/papers.json": {
+   "spans": 3,
+   "chars": 234
+  },
+  "621214/papers.json": {
+   "spans": 1,
+   "chars": 89
+  },
+  "621224/entry.direct.json": {
+   "spans": 3,
+   "chars": 214
+  },
+  "621224/entry.direct.md": {
+   "spans": 2,
+   "chars": 142
+  },
+  "621224/entry.guided.json": {
+   "spans": 3,
+   "chars": 214
+  },
+  "621224/entry.guided.md": {
+   "spans": 2,
+   "chars": 142
+  },
+  "621313/entry.direct.json": {
+   "spans": 3,
+   "chars": 198
+  },
+  "621313/entry.direct.md": {
+   "spans": 3,
+   "chars": 198
+  },
+  "621313/entry.guided.json": {
+   "spans": 2,
+   "chars": 124
+  },
+  "621313/entry.guided.md": {
+   "spans": 1,
+   "chars": 62
+  }
+ },
+ "total": {
+  "spans": 1254,
+  "chars": 96818
+ }
+}

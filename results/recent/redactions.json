@@ -1,0 +1,1010 @@
+{
+ "rule": "Every maximal passage of at least 60 characters identical to a passage of the entry's OMIM curator text (whitespace runs collapsed to one space, case-insensitive) is replaced by `[passage identical to curator text removed]`; overlapping and adjacent passages are merged; citations, PMIDs, Markdown headings, JSON keys and table/TSV cell boundaries are kept. Entry names (OMIM titles and alternative titles) are identifiers, not redacted: a passage counts only if 60 of its characters lie outside them.",
+ "marker": "[passage identical to curator text removed]",
+ "files": {
+  "301174/entry.agent.json": {
+   "spans": 9,
+   "chars": 500
+  },
+  "301174/entry.agent.md": {
+   "spans": 3,
+   "chars": 157
+  },
+  "301174/entry.cohort.json": {
+   "spans": 4,
+   "chars": 234
+  },
+  "301174/entry.cohort.md": {
+   "spans": 3,
+   "chars": 186
+  },
+  "301174/entry.direct.json": {
+   "spans": 7,
+   "chars": 413
+  },
+  "301174/entry.direct.md": {
+   "spans": 3,
+   "chars": 157
+  },
+  "301174/entry.kg.json": {
+   "spans": 24,
+   "chars": 1280
+  },
+  "301174/entry.kg.md": {
+   "spans": 17,
+   "chars": 767
+  },
+  "301174/extractions.json": {
+   "spans": 3,
+   "chars": 344
+  },
+  "301174/kg.json": {
+   "spans": 1,
+   "chars": 75
+  },
+  "301174/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 75
+  },
+  "621619/entry.agent.json": {
+   "spans": 9,
+   "chars": 690
+  },
+  "621619/entry.agent.md": {
+   "spans": 6,
+   "chars": 481
+  },
+  "621619/entry.cohort.json": {
+   "spans": 8,
+   "chars": 476
+  },
+  "621619/entry.cohort.md": {
+   "spans": 4,
+   "chars": 238
+  },
+  "621619/entry.direct.json": {
+   "spans": 10,
+   "chars": 790
+  },
+  "621619/entry.direct.md": {
+   "spans": 6,
+   "chars": 513
+  },
+  "621619/entry.kg.json": {
+   "spans": 9,
+   "chars": 687
+  },
+  "621619/entry.kg.md": {
+   "spans": 5,
+   "chars": 397
+  },
+  "621619/extractions.json": {
+   "spans": 1,
+   "chars": 72
+  },
+  "621619/kg.json": {
+   "spans": 1,
+   "chars": 72
+  },
+  "621619/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 72
+  },
+  "621620/cohort.json": {
+   "spans": 3,
+   "chars": 186
+  },
+  "621620/entry.agent.json": {
+   "spans": 12,
+   "chars": 736
+  },
+  "621620/entry.agent.md": {
+   "spans": 4,
+   "chars": 241
+  },
+  "621620/entry.closedbook.json": {
+   "spans": 2,
+   "chars": 124
+  },
+  "621620/entry.cohort.json": {
+   "spans": 6,
+   "chars": 379
+  },
+  "621620/entry.cohort.md": {
+   "spans": 3,
+   "chars": 197
+  },
+  "621620/entry.direct.json": {
+   "spans": 18,
+   "chars": 1270
+  },
+  "621620/entry.direct.md": {
+   "spans": 10,
+   "chars": 728
+  },
+  "621620/entry.kg.json": {
+   "spans": 16,
+   "chars": 1127
+  },
+  "621620/entry.kg.md": {
+   "spans": 8,
+   "chars": 588
+  },
+  "621620/extractions.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "621620/papers.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "621639/entry.closedbook.json": {
+   "spans": 1,
+   "chars": 98
+  },
+  "621639/entry.closedbook.md": {
+   "spans": 1,
+   "chars": 98
+  },
+  "621639/entry.cohort.json": {
+   "spans": 7,
+   "chars": 565
+  },
+  "621639/entry.cohort.md": {
+   "spans": 6,
+   "chars": 465
+  },
+  "621639/entry.kg.json": {
+   "spans": 3,
+   "chars": 298
+  },
+  "621639/entry.kg.md": {
+   "spans": 2,
+   "chars": 198
+  },
+  "621642/cohort.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "621642/entry.agent.json": {
+   "spans": 5,
+   "chars": 326
+  },
+  "621642/entry.agent.md": {
+   "spans": 2,
+   "chars": 138
+  },
+  "621642/entry.closedbook.json": {
+   "spans": 3,
+   "chars": 196
+  },
+  "621642/entry.cohort.json": {
+   "spans": 5,
+   "chars": 332
+  },
+  "621642/entry.direct.json": {
+   "spans": 7,
+   "chars": 466
+  },
+  "621642/entry.direct.md": {
+   "spans": 2,
+   "chars": 139
+  },
+  "621642/entry.kg.json": {
+   "spans": 5,
+   "chars": 342
+  },
+  "621642/entry.kg.md": {
+   "spans": 2,
+   "chars": 144
+  },
+  "621642/extractions.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "621644/entry.cohort.json": {
+   "spans": 6,
+   "chars": 404
+  },
+  "621644/entry.cohort.md": {
+   "spans": 3,
+   "chars": 202
+  },
+  "621644/entry.kg.json": {
+   "spans": 3,
+   "chars": 202
+  },
+  "621644/entry.kg.md": {
+   "spans": 3,
+   "chars": 202
+  },
+  "621654/entry.agent.json": {
+   "spans": 12,
+   "chars": 783
+  },
+  "621654/entry.agent.md": {
+   "spans": 8,
+   "chars": 490
+  },
+  "621654/entry.cohort.json": {
+   "spans": 4,
+   "chars": 207
+  },
+  "621654/entry.cohort.md": {
+   "spans": 4,
+   "chars": 207
+  },
+  "621654/entry.direct.json": {
+   "spans": 11,
+   "chars": 752
+  },
+  "621654/entry.direct.md": {
+   "spans": 8,
+   "chars": 523
+  },
+  "621654/entry.kg.json": {
+   "spans": 7,
+   "chars": 471
+  },
+  "621654/entry.kg.md": {
+   "spans": 7,
+   "chars": 471
+  },
+  "621654/extractions.json": {
+   "spans": 1,
+   "chars": 79
+  },
+  "621654/kg.json": {
+   "spans": 1,
+   "chars": 79
+  },
+  "621654/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 79
+  },
+  "621655/entry.agent.json": {
+   "spans": 3,
+   "chars": 221
+  },
+  "621655/entry.agent.md": {
+   "spans": 2,
+   "chars": 143
+  },
+  "621655/entry.closedbook.json": {
+   "spans": 4,
+   "chars": 287
+  },
+  "621655/entry.closedbook.md": {
+   "spans": 2,
+   "chars": 156
+  },
+  "621655/entry.cohort.json": {
+   "spans": 3,
+   "chars": 190
+  },
+  "621655/entry.cohort.md": {
+   "spans": 2,
+   "chars": 125
+  },
+  "621655/entry.direct.json": {
+   "spans": 2,
+   "chars": 130
+  },
+  "621655/entry.direct.md": {
+   "spans": 2,
+   "chars": 130
+  },
+  "621655/entry.kg.json": {
+   "spans": 5,
+   "chars": 305
+  },
+  "621655/entry.kg.md": {
+   "spans": 3,
+   "chars": 168
+  },
+  "621666/entry.agent.json": {
+   "spans": 10,
+   "chars": 861
+  },
+  "621666/entry.agent.md": {
+   "spans": 3,
+   "chars": 270
+  },
+  "621666/entry.closedbook.json": {
+   "spans": 2,
+   "chars": 174
+  },
+  "621666/entry.closedbook.md": {
+   "spans": 1,
+   "chars": 87
+  },
+  "621666/entry.cohort.json": {
+   "spans": 7,
+   "chars": 503
+  },
+  "621666/entry.cohort.md": {
+   "spans": 3,
+   "chars": 235
+  },
+  "621666/entry.direct.json": {
+   "spans": 10,
+   "chars": 726
+  },
+  "621666/entry.direct.md": {
+   "spans": 4,
+   "chars": 301
+  },
+  "621666/entry.kg.json": {
+   "spans": 3,
+   "chars": 258
+  },
+  "621666/entry.kg.md": {
+   "spans": 2,
+   "chars": 169
+  },
+  "621666/papers.json": {
+   "spans": 1,
+   "chars": 71
+  },
+  "621667/entry.closedbook.json": {
+   "spans": 2,
+   "chars": 147
+  },
+  "621667/entry.closedbook.md": {
+   "spans": 1,
+   "chars": 70
+  },
+  "621667/entry.cohort.json": {
+   "spans": 3,
+   "chars": 221
+  },
+  "621667/entry.cohort.md": {
+   "spans": 2,
+   "chars": 148
+  },
+  "621667/entry.direct.json": {
+   "spans": 5,
+   "chars": 361
+  },
+  "621667/entry.direct.md": {
+   "spans": 4,
+   "chars": 288
+  },
+  "621667/entry.kg.json": {
+   "spans": 3,
+   "chars": 256
+  },
+  "621667/entry.kg.md": {
+   "spans": 2,
+   "chars": 183
+  },
+  "621671/entry.agent.json": {
+   "spans": 4,
+   "chars": 324
+  },
+  "621671/entry.agent.md": {
+   "spans": 2,
+   "chars": 176
+  },
+  "621671/entry.direct.json": {
+   "spans": 3,
+   "chars": 248
+  },
+  "621671/entry.direct.md": {
+   "spans": 1,
+   "chars": 100
+  },
+  "621678/cohort.json": {
+   "spans": 3,
+   "chars": 231
+  },
+  "621678/entry.agent.json": {
+   "spans": 5,
+   "chars": 383
+  },
+  "621678/entry.agent.md": {
+   "spans": 1,
+   "chars": 79
+  },
+  "621678/entry.cohort.json": {
+   "spans": 5,
+   "chars": 381
+  },
+  "621678/entry.cohort.md": {
+   "spans": 1,
+   "chars": 76
+  },
+  "621678/entry.direct.json": {
+   "spans": 14,
+   "chars": 1111
+  },
+  "621678/entry.direct.md": {
+   "spans": 5,
+   "chars": 404
+  },
+  "621678/entry.kg.json": {
+   "spans": 9,
+   "chars": 764
+  },
+  "621678/entry.kg.md": {
+   "spans": 2,
+   "chars": 206
+  },
+  "621678/extractions.json": {
+   "spans": 3,
+   "chars": 214
+  },
+  "621678/kg.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "621678/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 61
+  },
+  "621678/papers.json": {
+   "spans": 3,
+   "chars": 237
+  },
+  "621687/cohort.json": {
+   "spans": 1,
+   "chars": 107
+  },
+  "621687/entry.agent.json": {
+   "spans": 9,
+   "chars": 711
+  },
+  "621687/entry.agent.md": {
+   "spans": 3,
+   "chars": 302
+  },
+  "621687/entry.cohort.json": {
+   "spans": 7,
+   "chars": 418
+  },
+  "621687/entry.cohort.md": {
+   "spans": 3,
+   "chars": 171
+  },
+  "621687/entry.direct.json": {
+   "spans": 9,
+   "chars": 619
+  },
+  "621687/entry.direct.md": {
+   "spans": 4,
+   "chars": 277
+  },
+  "621687/entry.kg.json": {
+   "spans": 10,
+   "chars": 697
+  },
+  "621687/entry.kg.md": {
+   "spans": 4,
+   "chars": 315
+  },
+  "621687/extractions.json": {
+   "spans": 3,
+   "chars": 195
+  },
+  "621687/kg.json": {
+   "spans": 2,
+   "chars": 128
+  },
+  "621687/kg_triples.tsv": {
+   "spans": 2,
+   "chars": 128
+  },
+  "621687/papers.json": {
+   "spans": 1,
+   "chars": 107
+  },
+  "621692/entry.agent.json": {
+   "spans": 6,
+   "chars": 372
+  },
+  "621692/entry.agent.md": {
+   "spans": 5,
+   "chars": 309
+  },
+  "621692/entry.closedbook.json": {
+   "spans": 1,
+   "chars": 60
+  },
+  "621692/entry.closedbook.md": {
+   "spans": 1,
+   "chars": 60
+  },
+  "621692/entry.cohort.json": {
+   "spans": 7,
+   "chars": 339
+  },
+  "621692/entry.cohort.md": {
+   "spans": 5,
+   "chars": 253
+  },
+  "621692/entry.direct.json": {
+   "spans": 6,
+   "chars": 475
+  },
+  "621692/entry.direct.md": {
+   "spans": 5,
+   "chars": 387
+  },
+  "621692/entry.kg.json": {
+   "spans": 5,
+   "chars": 338
+  },
+  "621692/entry.kg.md": {
+   "spans": 3,
+   "chars": 203
+  },
+  "621692/extractions.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "621692/kg.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "621692/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 62
+  },
+  "621704/entry.closedbook.json": {
+   "spans": 9,
+   "chars": 783
+  },
+  "621704/entry.closedbook.md": {
+   "spans": 2,
+   "chars": 174
+  },
+  "621704/entry.cohort.json": {
+   "spans": 2,
+   "chars": 204
+  },
+  "621704/entry.cohort.md": {
+   "spans": 1,
+   "chars": 102
+  },
+  "621704/entry.direct.json": {
+   "spans": 11,
+   "chars": 894
+  },
+  "621704/entry.direct.md": {
+   "spans": 8,
+   "chars": 659
+  },
+  "621704/entry.kg.json": {
+   "spans": 2,
+   "chars": 204
+  },
+  "621704/entry.kg.md": {
+   "spans": 1,
+   "chars": 102
+  },
+  "621704/papers.json": {
+   "spans": 2,
+   "chars": 149
+  },
+  "621721/entry.agent.json": {
+   "spans": 8,
+   "chars": 526
+  },
+  "621721/entry.agent.md": {
+   "spans": 3,
+   "chars": 182
+  },
+  "621721/entry.closedbook.json": {
+   "spans": 2,
+   "chars": 144
+  },
+  "621721/entry.cohort.json": {
+   "spans": 7,
+   "chars": 459
+  },
+  "621721/entry.cohort.md": {
+   "spans": 4,
+   "chars": 265
+  },
+  "621721/entry.direct.json": {
+   "spans": 5,
+   "chars": 361
+  },
+  "621721/entry.direct.md": {
+   "spans": 2,
+   "chars": 130
+  },
+  "621721/entry.kg.json": {
+   "spans": 6,
+   "chars": 457
+  },
+  "621721/entry.kg.md": {
+   "spans": 2,
+   "chars": 208
+  },
+  "621721/extractions.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "621721/kg.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "621721/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 61
+  },
+  "621722/entry.agent.json": {
+   "spans": 1,
+   "chars": 72
+  },
+  "621722/entry.agent.md": {
+   "spans": 1,
+   "chars": 72
+  },
+  "621722/entry.direct.json": {
+   "spans": 2,
+   "chars": 194
+  },
+  "621722/entry.direct.md": {
+   "spans": 1,
+   "chars": 126
+  },
+  "621722/entry.kg.json": {
+   "spans": 2,
+   "chars": 136
+  },
+  "621722/entry.kg.md": {
+   "spans": 1,
+   "chars": 68
+  },
+  "621729/entry.agent.json": {
+   "spans": 2,
+   "chars": 130
+  },
+  "621729/entry.agent.md": {
+   "spans": 1,
+   "chars": 65
+  },
+  "621729/entry.cohort.json": {
+   "spans": 4,
+   "chars": 256
+  },
+  "621729/entry.cohort.md": {
+   "spans": 2,
+   "chars": 128
+  },
+  "621729/entry.direct.json": {
+   "spans": 3,
+   "chars": 193
+  },
+  "621729/entry.direct.md": {
+   "spans": 2,
+   "chars": 128
+  },
+  "621729/entry.kg.json": {
+   "spans": 3,
+   "chars": 193
+  },
+  "621729/entry.kg.md": {
+   "spans": 2,
+   "chars": 128
+  },
+  "621730/entry.agent.json": {
+   "spans": 4,
+   "chars": 262
+  },
+  "621730/entry.agent.md": {
+   "spans": 2,
+   "chars": 131
+  },
+  "621730/entry.cohort.json": {
+   "spans": 1,
+   "chars": 77
+  },
+  "621730/entry.cohort.md": {
+   "spans": 1,
+   "chars": 77
+  },
+  "621730/entry.kg.json": {
+   "spans": 2,
+   "chars": 120
+  },
+  "621730/entry.kg.md": {
+   "spans": 1,
+   "chars": 60
+  },
+  "621734/cohort.json": {
+   "spans": 1,
+   "chars": 95
+  },
+  "621734/entry.agent.json": {
+   "spans": 8,
+   "chars": 672
+  },
+  "621734/entry.agent.md": {
+   "spans": 2,
+   "chars": 146
+  },
+  "621734/entry.closedbook.json": {
+   "spans": 1,
+   "chars": 95
+  },
+  "621734/entry.cohort.json": {
+   "spans": 8,
+   "chars": 638
+  },
+  "621734/entry.cohort.md": {
+   "spans": 2,
+   "chars": 130
+  },
+  "621734/entry.direct.json": {
+   "spans": 8,
+   "chars": 605
+  },
+  "621734/entry.direct.md": {
+   "spans": 1,
+   "chars": 95
+  },
+  "621734/entry.kg.json": {
+   "spans": 10,
+   "chars": 876
+  },
+  "621734/entry.kg.md": {
+   "spans": 3,
+   "chars": 248
+  },
+  "621734/extractions.json": {
+   "spans": 2,
+   "chars": 190
+  },
+  "621734/kg.json": {
+   "spans": 1,
+   "chars": 95
+  },
+  "621734/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 95
+  },
+  "621734/papers.json": {
+   "spans": 1,
+   "chars": 95
+  },
+  "621749/entry.agent.json": {
+   "spans": 2,
+   "chars": 145
+  },
+  "621749/entry.agent.md": {
+   "spans": 2,
+   "chars": 145
+  },
+  "621749/entry.direct.json": {
+   "spans": 1,
+   "chars": 70
+  },
+  "621749/entry.direct.md": {
+   "spans": 1,
+   "chars": 70
+  },
+  "621749/entry.kg.json": {
+   "spans": 2,
+   "chars": 158
+  },
+  "621749/entry.kg.md": {
+   "spans": 2,
+   "chars": 158
+  },
+  "621749/extractions.json": {
+   "spans": 1,
+   "chars": 65
+  },
+  "621749/kg.json": {
+   "spans": 1,
+   "chars": 65
+  },
+  "621749/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 65
+  },
+  "621749/papers.json": {
+   "spans": 1,
+   "chars": 77
+  },
+  "621758/entry.agent.json": {
+   "spans": 11,
+   "chars": 666
+  },
+  "621758/entry.agent.md": {
+   "spans": 6,
+   "chars": 381
+  },
+  "621758/entry.closedbook.json": {
+   "spans": 8,
+   "chars": 541
+  },
+  "621758/entry.closedbook.md": {
+   "spans": 2,
+   "chars": 135
+  },
+  "621758/entry.cohort.json": {
+   "spans": 5,
+   "chars": 369
+  },
+  "621758/entry.cohort.md": {
+   "spans": 4,
+   "chars": 301
+  },
+  "621758/entry.direct.json": {
+   "spans": 6,
+   "chars": 388
+  },
+  "621758/entry.direct.md": {
+   "spans": 4,
+   "chars": 255
+  },
+  "621758/entry.kg.json": {
+   "spans": 9,
+   "chars": 614
+  },
+  "621758/entry.kg.md": {
+   "spans": 5,
+   "chars": 363
+  },
+  "621770/entry.agent.json": {
+   "spans": 3,
+   "chars": 188
+  },
+  "621770/entry.agent.md": {
+   "spans": 2,
+   "chars": 128
+  },
+  "621770/entry.cohort.json": {
+   "spans": 8,
+   "chars": 570
+  },
+  "621770/entry.cohort.md": {
+   "spans": 5,
+   "chars": 361
+  },
+  "621770/entry.direct.json": {
+   "spans": 3,
+   "chars": 234
+  },
+  "621770/entry.direct.md": {
+   "spans": 2,
+   "chars": 149
+  },
+  "621770/entry.kg.json": {
+   "spans": 3,
+   "chars": 211
+  },
+  "621770/entry.kg.md": {
+   "spans": 3,
+   "chars": 211
+  },
+  "621770/papers.json": {
+   "spans": 1,
+   "chars": 60
+  },
+  "621777/entry.agent.json": {
+   "spans": 11,
+   "chars": 788
+  },
+  "621777/entry.agent.md": {
+   "spans": 6,
+   "chars": 425
+  },
+  "621777/entry.cohort.json": {
+   "spans": 2,
+   "chars": 146
+  },
+  "621777/entry.cohort.md": {
+   "spans": 2,
+   "chars": 146
+  },
+  "621777/entry.direct.json": {
+   "spans": 5,
+   "chars": 327
+  },
+  "621777/entry.direct.md": {
+   "spans": 3,
+   "chars": 191
+  },
+  "621777/entry.kg.json": {
+   "spans": 2,
+   "chars": 121
+  },
+  "621777/entry.kg.md": {
+   "spans": 2,
+   "chars": 121
+  },
+  "621783/entry.agent.json": {
+   "spans": 6,
+   "chars": 427
+  },
+  "621783/entry.agent.md": {
+   "spans": 5,
+   "chars": 343
+  },
+  "621783/entry.cohort.json": {
+   "spans": 12,
+   "chars": 873
+  },
+  "621783/entry.cohort.md": {
+   "spans": 8,
+   "chars": 601
+  },
+  "621783/entry.direct.json": {
+   "spans": 10,
+   "chars": 735
+  },
+  "621783/entry.direct.md": {
+   "spans": 5,
+   "chars": 375
+  },
+  "621783/entry.kg.json": {
+   "spans": 10,
+   "chars": 670
+  },
+  "621783/entry.kg.md": {
+   "spans": 5,
+   "chars": 335
+  },
+  "621788/cohort.json": {
+   "spans": 2,
+   "chars": 247
+  },
+  "621788/entry.agent.json": {
+   "spans": 6,
+   "chars": 629
+  },
+  "621788/entry.agent.md": {
+   "spans": 2,
+   "chars": 258
+  },
+  "621788/entry.cohort.json": {
+   "spans": 8,
+   "chars": 790
+  },
+  "621788/entry.cohort.md": {
+   "spans": 2,
+   "chars": 273
+  },
+  "621788/entry.direct.json": {
+   "spans": 8,
+   "chars": 946
+  },
+  "621788/entry.direct.md": {
+   "spans": 2,
+   "chars": 226
+  },
+  "621788/entry.kg.json": {
+   "spans": 10,
+   "chars": 963
+  },
+  "621788/entry.kg.md": {
+   "spans": 3,
+   "chars": 308
+  },
+  "621788/extractions.json": {
+   "spans": 4,
+   "chars": 509
+  },
+  "621788/kg.json": {
+   "spans": 2,
+   "chars": 262
+  },
+  "621788/kg_triples.tsv": {
+   "spans": 2,
+   "chars": 262
+  },
+  "621788/papers.json": {
+   "spans": 2,
+   "chars": 273
+  }
+ },
+ "total": {
+  "spans": 1033,
+  "chars": 75455
+ }
+}

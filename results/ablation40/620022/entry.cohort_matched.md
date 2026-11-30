@@ -136,22 +136,22 @@ Nixon et al. (2019) suggested adding COL9A1, COL9A2, and COL9A3 to genetic scree
 **.0001 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 23-BP DEL, NT1176 [c.1176_1198del; p.Q393Cfs; p.Q393fs]
 
-In a family with autosomal recessive Stickler syndrome type VI, Faletra et al. (2014) identified a loss-of-function mutation in the COL9A3 gene, a deletion (c.1176_1198del) predicted to result in a frameshift and premature termination (p.Gln393CysfsTer25).
+In a family with autosomal recessive Stickler syndrome type VI, Faletra et al. (2014) identified a loss-of-function mutation in the COL9A3 gene, a deletion (c.1176_1198del[passage identical to curator text removed].Gln393CysfsTer25).
 
 **.0002 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DUP, 650C [c.650dupc]
 
-In a boy of Indian ancestry from a consanguineous family with Stickler syndrome type VI, Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous 1-bp duplication (c.650dupC, NM_001853.3) in exon 13 of the COL9A3 gene. His parents and an unaffected sib were heterozygous for the mutation. The frameshift was predicted to cause premature termination of translation and absence of the COL9A3 gene product. The mutation was not found in public SNP databases.
+In a boy of Indian ancestry from a consanguineous family with Stickler syndrome type VI, Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous [passage identical to curator text removed]. His [passage identical to curator text removed] frameshift was predicted to cause premature termination of translation and absence of the COL9A3 gene product. The mutation was not found in public SNP databases.
 
 **.0003 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [c.268C>T; p.R90*]
 
-In a 3-year-old boy with Stickler syndrome type VI, born to nonconsanguineous parents, Markova et al. (2021) identified compound heterozygous mutations in the COL9A3 gene. One was a c.268C-T transition in exon 5 resulting in an arg90-to-ter (R90X) substitution, and the other was a c.1729C-T transition in exon 30 resulting in an arg577-to-ter (R577X) substitution. Sanger sequencing of the family showed that the mutations were in trans, and the healthy sibs carried no pathogenic COL9A3 variants. ⚠︎
+In a 3-year-old boy with Stickler syndrome type VI, born to nonconsanguineous parents, Markova et al. (2021) [passage identical to curator text removed] COL9A3 gene. One was a c.268C-T transition in exon 5 resulting in an arg90-to-ter (R90X) substitution, and the other was a c.1729C-T transition in exon 30 resulting in an arg577-to-ter (R577X) substitution. Sanger sequencing of the family showed that the mutations were in trans, and the healthy sibs carried no pathogenic COL9A3 variants. ⚠︎
 
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [c.1729C>T; p.R577*]
 
-In a 3-year-old boy with Stickler syndrome type VI, Markova et al. (2021) identified a c.1729C-T transition in exon 30 of the COL9A3 gene, resulting in an arg577-to-ter (R577X) substitution. The boy was compound heterozygous for this mutation and R90X. Segregation analysis by Sanger sequencing showed that the mutations were in trans.
+In a 3-year-old boy with Stickler syndrome type VI, Markova et al. (2021) identified a c.1729C-T transition [passage identical to curator text removed]. The boy was compound heterozygous for this mutation and R90X. Segregation analysis by Sanger sequencing showed that the mutations were in trans.
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 10-BP DEL, NT107 [c.107_116del; p.P36Rfs; p.P36fs]
@@ -161,7 +161,7 @@ In a 28-year-old Iranian woman with Stickler syndrome type VI, born to first-cou
 **.0006 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG402TER [c.1204C>T; p.R402*]
 
-In 2 Iranian brothers, aged 65 and 57 years, with Stickler syndrome type VI, born to first-cousin parents (family 2), Rad et al. (2022) used exome sequencing to identify a homozygous c.1204C-T transition (rs989413835) in exon 23 of the COL9A3 gene, resulting in an arg402-to-ter (R402X) substitution. ⚠︎
+In 2 Iranian brothers, aged 65 and 57 years, with Stickler syndrome type VI, born to first-cousin parents (family 2), Rad et al. (2022) used exome sequencing to identify a homozygous c.1204C-T transition (rs989413835[passage identical to curator text removed] ⚠︎
 
 **.0007 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DEL, 355C [c.355delc; p.L119Sfs; p.L119fs]

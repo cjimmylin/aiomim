@@ -14,11 +14,11 @@ MENTAL RETARDATION, AUTOSOMAL RECESSIVE 43
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive intellectual developmental disorder-43 (MRT43) is caused by homozygous or compound heterozygous mutation in the WASHC4 gene (also known as KIAA1033 or SWIP). ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by homozygous or compound heterozygous mutation in the WASHC4 gene (also known as KIAA1033 or SWIP). ⚠︎
 
 ### Description
 
-Autosomal recessive intellectual developmental disorder-43 (MRT43) is a neurodevelopmental disorder marked by mild to moderate impaired intellectual development. It was first described as a nonsyndromic form of intellectual disability, and short stature was also noted in the first family reported. Later patients showed a wider, variable syndromic phenotype that can include macrocephaly or microcephaly, dysmorphic features, skeletal anomalies, motor dysfunction, and skeletal muscle involvement (Ropers et al., 2011; Assoum et al., 2020; Courtland et al., 2021; Gangfuss et al., 2022). ⚠︎
+[passage identical to curator text removed] a neurodevelopmental disorder marked by mild to moderate impaired intellectual development. It was first described as a nonsyndromic form of intellectual disability, and short stature was also noted in the first family reported. Later patients showed a wider, variable syndromic phenotype that can include macrocephaly or microcephaly, dysmorphic features, skeletal anomalies, motor dysfunction, and skeletal muscle involvement (Ropers et al., 2011; Assoum et al., 2020; Courtland et al., 2021; Gangfuss et al., 2022). ⚠︎
 
 ### Clinical Features
 
@@ -38,7 +38,7 @@ Autosomal recessive inheritance of MRT43 was supported by the large consanguineo
 
 Ropers et al. (2011) studied a large consanguineous family with autosomal recessive intellectual disability using homozygosity mapping, targeted exon enrichment, and high-throughput sequencing. After SNP filtering, only 2 molecular changes remained. One was a nonsynonymous variant in the SWIP (WASHC4) gene, which encodes a member of the WASH complex. Affected individuals were homozygous for this change, a c.3056C-G transversion causing a pro1019-to-arg (P1019R) substitution (Courtland et al., 2021). Ropers et al. (2011) considered the variant causative because of its high pathogenicity and evolutionary conservation scores and on functional grounds. They found that the mutation significantly reduced SWIP levels and destabilized the entire WASH complex. Courtland et al. (2021) noted that cell lines derived from these patients had reduced amounts of WASH proteins. ⚠︎
 
-Using exome sequencing, Assoum et al. (2020) identified compound heterozygous mutations in the KIAA1033 (WASHC4) gene in 3 patients from 2 unrelated families with syndromic intellectual disability. Two sisters carried a nonsense variant (Q442X) and a missense variant (D1048G), and each variant had been inherited from one parent. The third patient carried 2 missense variants (K1079R and H503R), each also inherited from one parent.
+Using exome sequencing, Assoum et al. (2020) [passage identical to curator text removed] KIAA1033 (WASHC4) gene in 3 patients from 2 unrelated families with syndromic intellectual disability. Two sisters carried a nonsense variant (Q442X) and a missense variant (D1048G), and each variant had been inherited from one parent. The third patient carried 2 missense variants (K1079R and H503R), each also inherited from one parent.
 
 Courtland et al. (2021) studied the function of the P1019R mutation in HEK cells. Compared with wildtype SWIP, the mutant protein co-immunoprecipitated significantly less strumpellin (54.8% of wildtype) and WASH1 (41.4% of wildtype), suggesting that the mutation hinders formation of the WASH complex.
 

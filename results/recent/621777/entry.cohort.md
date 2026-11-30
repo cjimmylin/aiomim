@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that developmental
 
 ### Description
 
-Developmental and epileptic encephalopathy-123 (DEE123) is an autosomal recessive neurodevelopmental disorder. Its main features are developmental delay, hypotonia and seizures, which may be drug-resistant. Some patients also have intellectual disability, microcephaly, failure to thrive, gastroesophageal reflux, and brain MRI anomalies such as cerebral and cerebellar atrophy.
+[passage identical to curator text removed]n autosomal recessive neurodevelopmental disorder. Its main features are developmental delay, hypotonia and seizures, which may be drug-resistant. Some patients also have intellectual disability, microcephaly, failure to thrive, gastroesophageal reflux, and brain MRI anomalies such as cerebral and cerebellar atrophy.
 
 ### Clinical Features
 
@@ -81,7 +81,7 @@ Rodríguez-García et al. (2022) used whole-exome sequencing to identify a homoz
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 123**  
 HECW2, 1-BP INS, 3601T [c.3601_3602inst; p.Y1201Lfs; p.Y1201fs]
 
-Dehghanzad et al. (2025) identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602insT) in a 6-year-old girl of consanguineous Afghan descent with DEE123. The insertion results in a frameshift and premature termination (Tyr1201LeufsTer7). She had severe microcephaly, hypotonia, failure to thrive, recurrent seizures, global neurodevelopmental delay, and cerebral and cerebellar atrophy on brain MRI. The mutation was found by whole-exome sequencing and confirmed by Sanger sequencing. Both unaffected parents were heterozygous carriers. The authors suggested that the mutation probably leads to nonsense-mediated mRNA decay and loss of function.
+Dehghanzad et al. (2025) identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602insT) in a 6-year-old girl of consanguineous Afghan descent with DEE123. The insertion results in a frameshift and premature termination (Tyr1201LeufsTer7). She had severe microcephaly, hypotonia, failure to thrive, recurrent seizures, global neurodevelopmental delay, and cerebral and cerebellar atrophy on brain MRI[passage identical to curator text removed] Both unaffected parents were heterozygous carriers. The authors suggested that the mutation probably leads to nonsense-mediated mRNA decay and loss of function.
 
 ### REFERENCES
 

@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that early-onset d
 
 ### Description
 
-Early-onset dystonia and/or spastic paraplegia (DYTSPG) is an autosomal dominant neurologic disorder that varies in presentation, even within a family. Some affected individuals have progressive dystonia that begins in childhood and can generalize. Others have spastic paraplegia with leg weakness that begins in adulthood and progresses gradually. Focal limb or neck dystonia and spasmodic dysphonia have also been reported. Some patients with de novo mutations have had developmental delay, pyramidal signs, or lower-limb spasticity, and patient fibroblasts have shown reduced mitochondrial ATP synthase (complex V) activity.
+[passage identical to curator text removed] disorder that varies in presentation, even within a family. Some affected individuals have progressive dystonia that begins in childhood and can generalize. Others have spastic paraplegia with leg weakness that begins in adulthood and progresses gradually. Focal limb or neck dystonia and spasmodic dysphonia have also been reported. Some patients with de novo mutations have had developmental delay, pyramidal signs, or lower-limb spasticity, and patient fibroblasts have shown reduced mitochondrial ATP synthase (complex V) activity.
 
 ### Clinical Features
 
@@ -103,19 +103,19 @@ Neilson et al. (2022) expressed the Drosophila homolog ATPsynC (CG1746) with eit
 **.0001 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, ASN106LYS [c.318C>G; g.176043127G>C; p.N106K]
 
-In affected members of a large autosomal dominant family (Family-1) with early-onset dystonia and/or spastic paraplegia, Neilson et al. (2022) identified a heterozygous c.318C-G transversion (NM_001689.4) in the ATP5MC3 gene, predicting an asn106-to-lys (N106K) substitution. The mutation was found by whole-exome sequencing restricted to the region previously linked to chromosome 2q24-q31, and Sanger sequencing showed that only affected family members carried it. Fibroblasts from the proband, who had dystonia, and his father, who had spastic paraplegia, showed a 20% reduction in complex V activity and reduced cellular ATP and oxygen consumption. Drosophila carrying the equivalent mutation (N102K) had reduced mobility and a 53% reduction in complex V activity. In a boy of European descent (Family-2) with upper limb dystonia, Neilson et al. (2022) found the same mutation in the heterozygous state; trio whole-exome sequencing showed that it had arisen de novo.
+In affected members of a large autosomal dominant family (Family-1) with early-onset dystonia and/or spastic paraplegia, Neilson et al. (2022) identified a heterozygous c.318C-G transversion (NM_001689.4) in the ATP5MC3 gene, predicting an asn106-to-lys (N106K[passage identical to curator text removed] restricted to the region previously linked to chromosome 2q24-q31, and Sanger sequencing showed that only affected family members carried it. Fibroblasts from the proband, who had dystonia, and his father, who had spastic paraplegia, showed a 20% reduction in complex V activity and reduced cellular ATP and oxygen consumption. Drosophila carrying the equivalent mutation (N102K) had reduced mobility and a 53% reduction in complex V activity. In a boy of European descent (Family-2) with upper limb dystonia, Neilson et al. (2022) found the same mutation in the heterozygous state; trio whole-exome sequencing showed that it had arisen de novo.
 
 Zech et al. (2022) included the de novo heterozygous N106K mutation in a previously reported 12-year-old boy (patient 8) with isolated upper-limb dystonia. His fibroblasts showed a slight but significant decrease in ATPase activity and a reduced oxygen consumption rate.
 
 **.0002 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, PRO107ALA [c.319C>G; p.P107A]
 
-In a 15-year-old girl (patient 9) with milestone delay, pyramidal signs, and generalized dystonia mainly affecting the upper body, Zech et al. (2022) identified a de novo heterozygous c.319C-G transversion in the ATP5MC3 gene, predicting a pro107-to-ala (P107A) substitution. The mutation affected a strictly conserved residue and was absent from gnomAD. Structural modeling placed P107 at the site where the FO and F1 subcomplexes interact.
+In a 15-year-old girl (patient 9) with milestone delay, pyramidal signs, and generalized dystonia mainly affecting the upper body, Zech et al. (2022) [passage identical to curator text removed] in the ATP5MC3 gene, predicting a pro107-to-ala (P107A) substitution. The mutation affected a strictly conserved residue and was absent from gnomAD. Structural modeling placed P107 at the site where the FO and F1 subcomplexes interact.
 
 **.0003 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, GLY79VAL [c.236G>T; p.G79V]
 
-In a 6-year-old French boy (patient 10) with delayed psychomotor development, lower-extremity spasticity, and elevated blood lactate, Zech et al. (2022) identified a de novo heterozygous c.236G-T transversion in the ATP5MC3 gene, predicting a gly79-to-val (G79V) substitution. The mutation affected a strictly conserved residue and was absent from gnomAD. The patient's fibroblasts had deficient ATPase activity and a moderate decrease in assembled ATPase on BN-PAGE. The enzyme deficit was significantly greater than that caused by N106K. Structural modeling placed G79V at a contact site between helices. ⚠︎
+In a 6-year-old French boy (patient 10) with delayed psychomotor development, lower-extremity spasticity, and elevated blood lactate, Zech et al. (2022) [passage identical to curator text removed] in the ATP5MC3 gene, predicting a gly79-to-val (G79V) substitution. The mutation affected a strictly conserved residue and was absent from gnomAD. The patient's fibroblasts ha[passage identical to curator text removed] on BN-PAGE. The enzyme deficit was significantly greater than that caused by N106K. Structural modeling placed G79V at a contact site between helices. ⚠︎
 
 ### REFERENCES
 

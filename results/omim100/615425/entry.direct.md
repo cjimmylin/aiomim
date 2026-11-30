@@ -66,12 +66,12 @@ In a 38-year-old man with lifelong generalized trauma-induced blisters and erosi
 **.0002 EPIDERMOLYSIS BULLOSA SIMPLEX 3, LOCALIZED OR GENERALIZED INTERMEDIATE, WITH BP230 DEFICIENCY**  
 DST, 1-BP DUP, 7097A [c.7097dupA; p.Tyr2366X]
 
-In patients with EBS, Ganani et al. (2021) identified a previously unreported 1-bp duplication (c.7097dupA) in the DST gene, resulting in a tyr2366-to-ter (Y2366X) substitution. The mutation was found by whole-exome and direct sequencing in a series of 5 patients from 3 families carrying biallelic DST mutations.
+In patients with EBS, Ganani et al. (2021) identified a previously unreported [passage identical to curator text removed] The mutation was found by whole-exome and direct sequencing in a series of 5 patients from 3 families carrying biallelic DST mutations.
 
 **.0003 EPIDERMOLYSIS BULLOSA SIMPLEX 3, LOCALIZED OR GENERALIZED INTERMEDIATE, WITH BP230 DEFICIENCY**  
 DST, 1-BP DEL, 7429C [c.7429delC; p.Leu2477Serfs*13]
 
-In patients with EBS, Ganani et al. (2021) identified a previously unreported 1-bp deletion (c.7429delC) in the DST gene, predicted to result in a frameshift and premature termination (Leu2477SerfsTer13). The mutation was found by whole-exome and direct sequencing in a series of 5 patients from 3 families carrying biallelic DST mutations.
+In patients with EBS, Ganani et al. (2021) identified a previously unreported 1-bp deletion (c.7429delC) in [passage identical to curator text removed]477SerfsTer13). The mutation was found by whole-exome and direct sequencing in a series of 5 patients from 3 families carrying biallelic DST mutations.
 
 ### REFERENCES
 

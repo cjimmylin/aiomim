@@ -85,17 +85,17 @@ Mitchison et al. (2012) knocked down dnaaf3 in zebrafish with morpholinos. Olfac
 **.0001 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, LEU108PRO [c.323T>C; p.Leu108Pro]
 
-In affected members of a consanguineous Arabic-origin family (UCL89) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) identified a homozygous c.323T-C transition in exon 3 of the DNAAF3 gene, resulting in a leu108-to-pro (L108P) substitution at a highly conserved residue. Unaffected parents and sibs were heterozygous. The variant was absent from 148 Arabic control chromosomes and was predicted to be probably damaging. Patient respiratory cilia were immotile and lacked outer and inner dynein arms.
+In affected members of a consanguineous Arabic-origin family (UCL89) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] Unaffected parents and sibs were heterozygous. The variant was absent from 148 Arabic control chromosomes and was predicted to be probably damaging. Patient respiratory cilia were immotile and lacked outer and inner dynein arms.
 
 **.0002 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, ARG136TER [c.406C>T; p.Arg136X]
 
-In affected members of an Arabic-origin family (UCL66/67) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) identified a homozygous c.406C-T transition in exon 4 of the DNAAF3 gene, resulting in an arg136-to-ter (R136X) substitution. Unaffected family members were heterozygous. The mutation was absent from 148 Arabic control chromosomes.
+In affected members of an Arabic-origin family (UCL66/67) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] Unaffected family members were heterozygous. The mutation was absent from 148 Arabic control chromosomes.
 
 **.0003 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, 1-BP INS, 762T [c.762_763insT; p.Val255CysfsX12]
 
-In affected members of a UK-Pakistani first-cousin family (UCL71) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) identified a homozygous 1-bp insertion (c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion was predicted to result in a frameshift and premature termination (Val255CysfsX12). Unaffected family members were heterozygous. The mutation was absent from 172 UK-Pakistani control chromosomes.
+In affected members of a UK-Pakistani first-cousin family (UCL71) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) [passage identical to curator text removed]c.762_763insT) in exon 6 of the DNAAF3 gene. The inser[passage identical to curator text removed]55CysfsX12). Unaffected family members were heterozygous. The mutation was absent from 172 UK-Pakistani control chromosomes.
 
 ### REFERENCES
 

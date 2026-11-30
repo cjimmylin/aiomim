@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that developmental
 
 ### Description
 
-Developmental and epileptic encephalopathy-45 (DEE45) is a neurologic disorder with onset of seizures in infancy. Reported patients have had epileptic encephalopathy presenting as infantile spasms or as epilepsy of infancy with migrating focal seizures (EIMFS), with severe to profound developmental impairment and hypotonia. The disorder has been associated with de novo heterozygous mutations in GABRB1.
+[passage identical to curator text removed] with onset of seizures in infancy. Reported patients have had epileptic encephalopathy presenting as infantile spasms or as epilepsy of infancy with migrating focal seizures (EIMFS), with severe to profound developmental impairment and hypotonia. The disorder has been associated with de novo heterozygous mutations in GABRB1.
 
 ### Clinical Features
 
@@ -26,7 +26,7 @@ The Epi4K Consortium et al. (2013) screened for de novo mutations in patients wi
 
 Lien et al. (2016) reported a second patient with epileptic encephalopathy and a de novo GABRB1 mutation.
 
-Burgess et al. (2019) studied a cohort of 135 patients with epilepsy of infancy with migrating focal seizures (EIMFS), one of whom (patient 63) had a de novo GABRB1 variant. This patient had seizure onset at 4 months of age, with focal seizures showing interhemispheric migration. When last reported at 2 years of age, the patient had severe to profound developmental impairment and hypotonia.
+Burgess et al. (2019) studied a cohort of 135 patient[passage identical to curator text removed], one of whom (patient 63) had a de novo GABRB1 variant. This patient had seizure onset at 4 months of age, with focal seizures showing interhemispheric migration. When last reported at 2 years of age, the patient had severe to profound developmental impairment and hypotonia.
 
 ### Inheritance
 
@@ -71,7 +71,7 @@ Janve et al. (2016) proposed that the faster rise time and slower deactivation c
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, PHE246SER
 
-In a patient with epileptic encephalopathy from a cohort of probands with infantile spasms or Lennox-Gastaut syndrome, the Epi4K Consortium et al. (2013) identified a de novo heterozygous mutation in the GABRB1 gene by exome sequencing of trios; the de novo status was confirmed by Sanger sequencing of the proband and parents. Janve et al. (2016) stated that this patient had infantile spasms and that the mutation is a phe246-to-ser (F246S) substitution in transmembrane domain 1 at a residue invariant across all GABA-A receptor subunits. In HEK293T cells, receptors containing the mutant subunit showed markedly slowed deactivation, prolonged mean open time and burst duration, reduced single-channel conductance, increased holding currents, and increased spontaneous open probability in the absence of GABA, with slightly reduced surface levels of the mutant subunit. ⚠︎
+In a patient with epileptic encephalopathy from a cohort of probands with infantile spasms or Lennox-Gastaut syndrome, the Epi4K Consortium et al. (2013) [passage identical to curator text removed] by exome sequencing of trios; the de novo status was confirmed by Sanger sequencing of the proband and parents. Janve et al. (2016) stated that this patient had infantile spasms and that the mutation is a phe246-to-ser (F246S) substitution in transmembrane domain 1 at a residue invariant across all GABA-A receptor subunits. In HEK293T cells, receptors containing the mutant subunit showed markedly slowed deactivation, prolonged mean open time and burst duration, reduced single-channel conductance, increased holding currents, and increased spontaneous open probability in the absence of GABA, with slightly reduced surface levels of the mutant subunit. ⚠︎
 
 **.0002 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, DE NOVO MUTATION (LIEN ET AL., 2016)
@@ -81,7 +81,7 @@ Lien et al. (2016) reported a de novo GABRB1 mutation in a second patient with e
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, ILE247THR [p.I247T]
 
-In a patient (patient 63) with epilepsy of infancy with migrating focal seizures, onset at 4 months of age, severe to profound developmental impairment, and hypotonia, Burgess et al. (2019) identified a de novo heterozygous chr4:47405633T-C transition in the GABRB1 gene, resulting in an ile247-to-thr (I247T) substitution. The variant was found by whole-exome sequencing and was classified as likely pathogenic.
+In a patient (patient 63) with epilepsy of infancy with migrating focal seizures, onset at 4 months of age, severe to profound developmental impairment, and hypotonia, Burgess et al. (2019) identified a de novo heterozygous chr4:47405633[passage identical to curator text removed] variant was found by whole-exome sequencing and was classified as likely pathogenic.
 
 ### REFERENCES
 

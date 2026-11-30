@@ -23,7 +23,7 @@ Familial hemophagocytic lymphohistiocytosis is an autosomal recessive immune dis
 
 ### Mapping
 
-Ohadi et al. (1999) used homozygosity mapping in consanguineous families of Kurdish origin with familial hemophagocytic lymphohistiocytosis and mapped the disease locus to chromosome 6q24. These families did not show linkage to the 9q or 10q loci reported earlier for FHL. ✗
+Ohadi et al. (1999) used homozygosity mapping in consanguineous [passage identical to curator text removed] and mapped the disease locus to chromosome 6q24. These families did not show linkage to the 9q or 10q loci reported earlier for FHL. ✗
 
 ### Heterogeneity
 

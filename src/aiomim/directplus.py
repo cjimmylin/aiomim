@@ -962,8 +962,10 @@ def final_report(name: str, out_dir: Path | None = None) -> dict[str, Any]:
     if any((run_dir / m / f"eval.{EXTENSION}.json").exists() for m in mims):
         result["extension"] = extension_report(run_dir, mims, audited)
     out_dir.mkdir(parents=True, exist_ok=True)
-    _write(out_dir / "direct_improve.json", result)
-    (out_dir / "direct_improve.md").write_text(report_markdown(result), encoding="utf-8")
+    from .redact import write_redacted, write_result_json   # passages identical to curator text are removed
+
+    write_result_json(out_dir / "direct_improve.json", result)
+    write_redacted(out_dir / "direct_improve.md", report_markdown(result))
     return result
 
 
@@ -1656,8 +1658,10 @@ def main(argv: list[str] | None = None) -> None:
         run_dir = run_dir_of(args.run)
         result = missing_sensitivity(run_dir, entries_of(run_dir))
         out = Path(args.out)
-        _write(out / "sensitivity.json", result)
-        (out / "sensitivity.md").write_text(sensitivity_markdown(result) + "\n", encoding="utf-8")
+        from .redact import write_redacted, write_result_json
+
+        write_result_json(out / "sensitivity.json", result)
+        write_redacted(out / "sensitivity.md", sensitivity_markdown(result) + "\n")
         print((out / "sensitivity.md").read_text())
     elif args.cmd == "project-extension":
         result = project_extension(args.run, args.pilot)

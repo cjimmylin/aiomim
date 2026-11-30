@@ -132,7 +132,7 @@ Marsden et al. (1986) suggested that the condition might be a variant of Leigh d
 **.0001 LEBER OPTIC ATROPHY AND DYSTONIA**  
 MT-ND6, ALA72VAL [m.14459G>A; p.A72V]
 
-In a 5-generation Hispanic family with LHON and/or dystonia, Jun et al. (1994) identified a G-to-A transition at nucleotide 14459 of the MT-ND6 gene, resulting in an ala72-to-val (A72V) substitution at a moderately conserved residue, in a severely affected child whose mtDNA belonged to Native American haplogroup D. The variant was not found in 38 Native American haplogroup D mtDNAs or in 108 Asian, 103 Caucasian, or 99 African mtDNAs. Six maternal relatives in 3 generations carried the mutation; 1 female with LHON was heteroplasmic.
+In a 5-generation Hispanic family with LHON and/or dystonia, Jun et al. (1994) [passage identical to curator text removed] 14459 of the MT-ND6 gene, resulting in an ala72-to-val (A72V) substitution at a moderately conserved residue, in a severely affected child whose mtDNA belonged to Native American haplogroup D. The variant was not found in 38 Native American haplogroup D mtDNAs or in 108 Asian, 103 Caucasian, or 99 African mtDNAs. Six maternal relatives in 3 generations carried the mutation; 1 female with LHON was heteroplasmic.
 
 Shoffner et al. (1995) found the 14459 mutation in 2 additional pedigrees with LHON and/or dystonia, but not in patient groups with Leigh disease, dystonia plus complex neurodegeneration, or LHON.
 

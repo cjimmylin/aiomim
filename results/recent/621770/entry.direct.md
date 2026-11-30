@@ -67,14 +67,14 @@ Ruotsalainen et al. (2024) found that the TBPL2 R299X variant had a minor allele
 **.0001 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, 788+3A-G [c.788+3A>G; p.Arg233Ter]
 
-Yang et al. (2021) studied affected women from 2 unrelated infertile families with oocyte maturation defects. They were homozygous for a splice site mutation in the TBPL2 gene (c.788+3A-G), which was identified by whole-exome sequencing and confirmed by Sanger sequencing. Haplotype analysis indicated that the disease alleles in the 2 families had arisen independently. In a minigene assay, the variant disrupted the integrity of TBPL2 mRNA. Transcriptome sequencing of affected oocytes showed broad downregulation of genes vital for oocyte maturation and fertilization.
+Yang et al. (2021) studied affected women from 2 unrelated infertile families with oocyte maturation defects. They were homozygous for a splice site mutation in the TBPL2 gene (c.788+3A-G)[passage identical to curator text removed] Haplotype analysis indicated that the disease alleles in the 2 families had arisen independently. In a minigene assay, the variant disrupted the integrity of TBPL2 mRNA. Transcriptome sequencing of affected oocytes showed broad downregulation of genes vital for oocyte maturation and fertilization.
 
 Du et al. (2023) reported a 32-year-old infertile woman with impaired ovarian folliculogenesis. She carried the c.788+3A-G mutation, which they designated p.Arg233Ter, in compound heterozygous state with an R268X mutation in the TBPL2 gene.
 
 **.0002 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, CYS299ARG [c.895T>C; p.Cys299Arg]
 
-Wang et al. (2021) studied 2 infertile sisters with oocyte maturation arrest and degeneration from a consanguineous family. Whole-exome sequencing identified a homozygous c.895T-C transition in the TBPL2 gene, resulting in a cys299-to-arg (C299R) substitution. The mutation was rare and impaired the transcription initiation function of the protein.
+Wang et al. (2021) studied 2 infertile sisters with oocyte maturation arrest and degeneration from a consanguineous family. Whole-exome sequencing identified a homozygous c.895T-C transition in [passage identical to curator text removed]. The mutation was rare and impaired the transcription initiation function of the protein.
 
 **.0003 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, ARG268TER [c.802C>T; p.Arg268Ter]

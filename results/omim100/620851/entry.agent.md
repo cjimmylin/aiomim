@@ -140,7 +140,7 @@ RNU4-2, 1-BP INS, n.64_65insT [NR_003137.2:n.64_65insT; GRCh38:chr12:120291839:T
 
 Greene et al. (2024) found that the most common RNU4-2 variant in intellectual disability cases in the 100KGP, n.64_65insT, occurred de novo in 33 families. The variant lies in the region of U4 snRNA that forms the quasi-pseudoknot interaction with U6, and the authors noted that it could disrupt the G64(U4)-A47(U6) interaction.
 
-Schot et al. (2024) identified a de novo heterozygous n.64_65insT variant in a 5-year-old girl with severe global developmental delay, hypotonia, microcephaly, and seizures. ⚠︎
+Schot et al. (2024) [passage identical to curator text removed] variant in a 5-year-old girl with severe global developmental delay, hypotonia, microcephaly, and seizures. ⚠︎
 
 Chen et al. (2024) identified the n.64_65insT variant in 89 of 115 individuals with variants in the RNU4-2 critical region. In Genomics England it arose de novo in 38 probands sequenced with unaffected parents. It was absent from gnomAD v4.0 and All of Us and was seen in 1 individual in the UK Biobank. In all 46 individuals with n.64_65insT in whom the parent of origin could be resolved, the variant was on the maternal allele. RNA sequencing of blood from affected individuals showed increased use of unannotated 5-prime splice sites.
 

@@ -21,7 +21,7 @@ A number sign (#) is used with this entry because of evidence that immunodeficie
 
 ### Description
 
-Immunodeficiency-35 (IMD35) is an autosomal recessive primary immunodeficiency (Kilic et al., 2012) caused by tyrosine kinase-2 (TYK2) deficiency (Minegishi et al., 2006). The first reported patient had unusual susceptibility to mycobacteria and viruses and had features of hyper-IgE syndrome, including atopic dermatitis and elevated serum IgE (Minegishi et al., 2006). TYK2-deficient patients reported later did not have hyper-IgE syndrome (Kreins et al., 2015). The cellular defect includes impaired responses to IL-12 and type I interferons, which require TYK2 for signaling (Minegishi et al., 2006).
+[passage identical to curator text removed] (Kilic et al., 2012) caused by tyrosine kinase-2 (TYK2) deficiency (Minegishi et al., 2006). The first reported patient had unusual susceptibility to mycobacteria and viruses and had features of hyper-IgE syndrome, including atopic dermatitis and elevated serum IgE (Minegishi et al., 2006). TYK2-deficient patients reported later did not have hyper-IgE syndrome (Kreins et al., 2015). The cellular defect includes impaired responses to IL-12 and type I interferons, which require TYK2 for signaling (Minegishi et al., 2006).
 
 ### Nomenclature
 

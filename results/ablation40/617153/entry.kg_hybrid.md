@@ -26,7 +26,7 @@ Epi4K Consortium et al. (2013) performed exome sequencing on 264 probands with e
 
 Lien et al. (2016) reported a second patient with epileptic encephalopathy and a de novo GABRB1 mutation.
 
-Burgess et al. (2019) studied a cohort of 135 patients with epilepsy of infancy with migrating focal seizures (EIMFS). To be included, patients had to have focal seizures that migrated between the cerebral hemispheres, seen clinically and/or on EEG, with onset before age 6 months. One patient (patient 63) carried a de novo GABRB1 variant and was studied at age 2 years. This patient's focal seizures began at 4 months of age. The patient had severe to profound developmental impairment and hypotonia.
+Burgess et al. (2019) studied a cohort of 135 patient[passage identical to curator text removed]. To be included, patients had to have focal seizures that migrated between the cerebral hemispheres, seen clinically and/or on EEG, with onset before age 6 months. One patient (patient 63) carried a de novo GABRB1 variant and was studied at age 2 years. This patient's focal seizures began at 4 months of age. The patient had severe to profound developmental impairment and hypotonia.
 
 ### Inheritance
 
@@ -78,7 +78,7 @@ Epi4K Consortium et al. (2013) found a de novo GABRB1 mutation in a patient from
 **.0002 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, ILE247THR [p.I247T; chr4:47405633T>C (GRCh37)]
 
-In a patient with epilepsy of infancy with migrating focal seizures (patient 63), Burgess et al. (2019) identified a de novo heterozygous chr4:47405633T-C (GRCh37) transition in the GABRB1 gene by whole-exome sequencing, causing an ile247-to-thr (I247T) substitution. The variant was not found in the ExAC or gnomAD databases. It was classified as likely pathogenic under ACMG criteria.
+In a patient with epilepsy of infancy with migrating focal seizures (patient 6[passage identical to curator text removed] Burgess et al. (2019) [passage identical to curator text removed]hr4:47405633T-C (GRCh37) transition in the GABRB1 gene by whole-exome sequencing, causing an ile247-to-thr (I247T) substitution. The variant was not found in the ExAC or gnomAD databases. It was classified as likely pathogenic under ACMG criteria.
 
 ### REFERENCES
 

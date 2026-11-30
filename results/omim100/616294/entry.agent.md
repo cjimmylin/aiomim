@@ -18,7 +18,7 @@ Cole-Carpenter syndrome-2 is a rare skeletal dysplasia with bone fragility, like
 
 ### Clinical Features
 
-Garbes et al. (2015) reported 3 affected individuals from 2 families with a similar skeletal phenotype: a 7-year-old boy whose phenotype most closely resembled Cole-Carpenter syndrome, and 2 fetuses first suspected of having a severe type of osteogenesis imperfecta. All 3 had severely disturbed ossification of the skull and multiple fractures beginning before birth. The boy had short stature and craniofacial malformations, including macrocephaly, midface hypoplasia, micrognathia, frontal bossing and down-slanting palpebral fissures. Garbes et al. (2015) noted that the craniofacial phenotype overlapped largely with that of cranio-lenticulo-sutural dysplasia (CLSD), which is caused by SEC23A mutations. However, CLSD does not feature generalized bone fragility, and the original CLSD family had cataracts.
+Garbes et al. (2015) reported 3 affected individuals from 2 families with a similar skeletal phenotype: a 7-year-old boy whose phenotype most closely resembled Cole-Carpenter syndrome, and 2 fetuses first suspected of having a severe type of osteogenesis imperfecta. All 3 [passage identical to curator text removed] beginning before birth. The boy had short stature and craniofacial malformations, including macrocephaly, midface hypoplasia, micrognathia, frontal bossing and down-slanting palpebral fissures. Garbes et al. (2015) noted that the craniofacial phenotype overlapped largely with that of cranio-lenticulo-sutural dysplasia (CLSD), which is caused by SEC23A mutations. However, CLSD does not feature generalized bone fragility, and the original CLSD family had cataracts.
 
 Zhang et al. (2017) reported 2 probands from Chinese families who had been diagnosed with osteogenesis imperfecta. The proband in family 1, a 23-year-old man, had recurrent fractures, dentinogenesis imperfecta, an anterior fontanel that had not closed, and facial dysmorphism. Three-dimensional CT imaging of his cranium showed skull deformities with a broad ossification defect in the frontoapical area, a widened sagittal suture and wormian bones. The proband in family 2, a 7-year-old boy, also had recurrent fractures, dentinogenesis imperfecta and an anterior fontanel that had not closed, but no obvious facial dysmorphism.
 
@@ -83,7 +83,7 @@ Garbes et al. (2015) found a c.613C-T transition in the SEC24D gene, resulting i
 **.0002 COLE-CARPENTER SYNDROME 2**  
 SEC24D, SER1015PHE [c.3044C>T; p.Ser1015Phe]
 
-Garbes et al. (2015) reported 3 affected individuals from 2 families, including a 7-year-old boy with features of Cole-Carpenter syndrome. Each was compound heterozygous for a c.3044C-T transition in the SEC24D gene, resulting in a ser1015-to-phe (S1015F) substitution in a cargo-binding pocket, and either Q205X or Q978P. The S1015F mutation lay on a 14-Mb founder haplotype shared by all 3 individuals. The boy's fibroblasts showed inefficient ER export of procollagen.
+Garbes et al. (2015) reported 3 affected individuals from 2 families, including a 7-year-old boy with features of Cole-Carpenter syndrome. Each was compound heterozygous for a c.3044C-T transition in [passage identical to curator text removed] in a cargo-binding pocket, and either Q205X or Q978P. The S1015F mutation lay on a 14-Mb founder haplotype shared by all 3 individuals. The boy's fibroblasts showed inefficient ER export of procollagen.
 
 **.0003 COLE-CARPENTER SYNDROME 2**  
 SEC24D, GLN978PRO [c.2933A>C; p.Gln978Pro]
@@ -93,24 +93,24 @@ Garbes et al. (2015) found a c.2933A-C transversion in the SEC24D gene, resultin
 **.0004 COLE-CARPENTER SYNDROME 2**  
 SEC24D, CYS908TYR [c.2723G>A; p.Cys908Tyr]
 
-Zhang et al. (2017) studied a 23-year-old Chinese man (family 1) with recurrent fractures, dentinogenesis imperfecta, an unclosed anterior fontanel and facial dysmorphism. Using whole-exome sequencing, they found compound heterozygous mutations in the SEC24D gene: a c.2723G-A transition, resulting in a cys908-to-tyr (C908Y) substitution, and a c.2842T-C transition, resulting in a ser948-to-pro (S948P) substitution.
+Zhang et al. (2017) studied a 23-year-old Chinese man (family 1) with recurrent fractures, dentinogenesis imperfecta, an unclosed anterior fontanel and facial dysmorphism. Using whole-exome sequencing, they found compound heterozygous mutations in the SEC24D gene: a c.2723G-A transition[passage identical to curator text removed]) substitution.
 
 **.0005 COLE-CARPENTER SYNDROME 2**  
 SEC24D, SER948PRO [c.2842T>C; p.Ser948Pro]
 
-See SEC24D, CYS908TYR: in the proband of Chinese family 1, Zhang et al. (2017) found a c.2842T-C transition in the SEC24D gene, resulting in a ser948-to-pro (S948P) substitution, in compound heterozygous state with C908Y.
+See SEC24D, CYS908TYR: in the proband of Chinese family 1, Zhang et al. (2017) found a c.2842T-C transition in [passage identical to curator text removed] in compound heterozygous state with C908Y.
 
 **.0006 COLE-CARPENTER SYNDROME 2**  
 SEC24D, ARG313HIS [c.938G>A; p.Arg313His]
 
-Zhang et al. (2017) studied a 7-year-old Chinese boy (family 2) with recurrent fractures, dentinogenesis imperfecta and an unclosed anterior fontanel. Using whole-exome sequencing, they found compound heterozygous mutations in the SEC24D gene: a c.938G-A transition, resulting in an arg313-to-his (R313H) substitution, and a c.875C-T transition, resulting in a pro292-to-leu (P292L) substitution.
+Zhang et al. (2017) studied a 7-year-old Chinese boy (family 2) with recurrent fractures, dentinogenesis imperfecta and an unclosed anterior fontanel. Using whole-exome sequencing, they foun[passage identical to curator text removed]) substitution.
 
 Takeyari et al. (2018) studied a 15-year-old Japanese boy with Cole-Carpenter syndrome. Using whole-exome sequencing, they found the R313H variant in SEC24D in compound heterozygous state with R484X.
 
 **.0007 COLE-CARPENTER SYNDROME 2**  
 SEC24D, PRO292LEU [c.875C>T; p.Pro292Leu]
 
-See SEC24D, ARG313HIS: in the proband of Chinese family 2, Zhang et al. (2017) found a c.875C-T transition in the SEC24D gene, resulting in a pro292-to-leu (P292L) substitution, in compound heterozygous state with R313H.
+See SEC24D, ARG313HIS: in the proband of Chinese family 2, Zhang et al. (2017) found a c.875C-T transition in [passage identical to curator text removed] in compound heterozygous state with R313H.
 
 **.0008 COLE-CARPENTER SYNDROME 2**  
 SEC24D, ARG484TER [p.Arg484*]

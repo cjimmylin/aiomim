@@ -179,7 +179,7 @@ In the proband of an Australian family (family B), Seabrook et al. (2021) identi
 **.0004 MULTIPLE ENDOCRINE NEOPLASIA, TYPE V**  
 MAX, ARG75TER [c.223C>T; p.R75*]
 
-In a Chinese man (family A) with metachronous bilateral pheochromocytoma, Lian et al. (2024) identified a heterozygous c.223C-T transition in exon 4 of the MAX gene, resulting in an arg75-to-ter (R75X) substitution. The mutation was found by targeted next-generation sequencing and confirmed by Sanger sequencing. It had a CADD score of 36, and 3D modeling predicted protein truncation. His unaffected 13-year-old son also carried the variant. In the authors' literature review, R75X accounted for 13.8% of MAX germline mutations.
+In a Chinese man (family A) with metachronous bilateral pheochromocytoma, Lian et al. (2024) [passage identical to curator text removed] The mutation [passage identical to curator text removed] It had a CADD score of 36, and 3D modeling predicted protein truncation. His unaffected 13-year-old son also carried the variant. In the authors' literature review, R75X accounted for 13.8% of MAX germline mutations.
 
 **.0005 MULTIPLE ENDOCRINE NEOPLASIA, TYPE V**  
 MAX, 2-BP DUP, 242AC [c.242_243dupac; p.Q82Tfs; p.Q82fs]

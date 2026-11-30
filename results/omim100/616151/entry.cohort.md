@@ -107,12 +107,12 @@ Gupta et al. (2021) identified a heterozygous L154P mutation in the IMPG1 gene i
 **.0004 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, ARG507TER [c.1519C>T; p.R507; p.R507*]
 
-For discussion of the c.1519C-T transition in the IMPG1 gene, resulting in an arg507-to-ter (R507X) substitution, that was found in compound heterozygous state in 2 individuals from a family with autosomal recessive VMD4 by Manes et al. (2013), see the L154P mutation.
+For discussion of the c.1519C-T transition in [passage identical to curator text removed] individuals from a family with autosomal recessive VMD4 by Manes et al. (2013), see the L154P mutation.
 
 **.0005 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, LEU238PRO [c.713T>C; p.L238P]
 
-In a 16-year-old German boy with VMD4, Brandl et al. (2017) identified a heterozygous c.713T-C transition in exon 7 of the IMPG1 gene, resulting in a leu238-to-pro (L238P) substitution. He had reduced visual acuity and central RPE abnormalities with foveal detachment in both eyes, and he was the only affected member of his family. Brandl et al. (2017) noted that this was the second missense mutation affecting residue Leu238 in a VMD patient, after L238R.
+In a 16-year-old German boy with VMD4, Brandl et al. (2017) identified a heterozygous c.713T-C transit[passage identical to curator text removed]. He had reduced visual acuity and central RPE abnormalities with foveal detachment in both eyes, and he was the only affected member of his family. Brandl et al. (2017) noted that this was the second missense mutation affecting residue Leu238 in a VMD patient, after L238R.
 
 **.0006 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, 807+5G-A [c.807+5G>A]

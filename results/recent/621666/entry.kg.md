@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that syndromic congenital fibrosis of extraocular muscles-3A-2 with joint contractures, developmental delay, and peripheral neuropathy (CFEOM3A2) is caused by heterozygous mutation in the TUBB3 gene (602661) on chromosome 16q24.3.
+A number sign (#) is used with this entry because of evidence that syndromic congenital fibrosis of extraocular muscles-3A-[passage identical to curator text removed]aused by heterozygous mutation in the TUBB3 gene (602661) on chromosome 16q24.3.
 
 ### Description
 
@@ -187,7 +187,7 @@ Whitman et al. (2021) observed that substantial physical therapy from infancy wa
 **.0001 CONGENITAL FIBROSIS OF EXTRAOCULAR MUSCLES 3A, SYNDROMIC 2, WITH JOINT CONTRACTURES, DEVELOPMENTAL DELAY, AND PERIPHERAL NEUROPATHY**  
 TUBB3, ARG262HIS [c.785G>A; p.R262H]
 
-In patients from 2 unrelated pedigrees with severe CFEOM3, facial weakness, congenital hand contractures, brain malformations and early-onset axonal sensorimotor polyneuropathy, Tischfield et al. (2010) identified a heterozygous 785G-A transition in the TUBB3 gene, resulting in an arg262-to-his (R262H) substitution. The mutation arose de novo in each case, as sporadic disease or from presumed germline mosaicism; it was absent from the parents of sporadic individuals and was not found on more than 1700 control chromosomes. In yeast, heterozygous R262H microtubules had prolonged growth events, reduced rescue frequency, a decreased polymerization rate and an increased depolymerization rate, and decreased kinesin accumulation on microtubule plus-ends.
+In patients from 2 unrelated pedigrees with severe CFEOM3, facial weakness, congenital hand contractures, brain malformations and early-onset axonal sensorimotor polyneuropathy, Tischfield et al. (2010) identified a heterozygous 785G-A transition in [passage identical to curator text removed] arose de novo in each case, as sporadic disease or from presumed germline mosaicism; it was absent from the parents of sporadic individuals and was not found on more than 1700 control chromosomes. In yeast, heterozygous R262H microtubules had prolonged growth events, reduced rescue frequency, a decreased polymerization rate and an increased depolymerization rate, and decreased kinesin accumulation on microtubule plus-ends.
 
 Whitman et al. (2021) identified the heterozygous c.785G-A (R262H) mutation in TUBB3 in 14 affected individuals from 13 unrelated families of various ethnic backgrounds, including the monozygotic twins and 1 other subject previously reported by Tischfield et al. (2010). In the 11 cases (10 pedigrees) with parental DNA tested, the mutation had arisen de novo; all parents were clinically unaffected.
 

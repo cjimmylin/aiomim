@@ -28,7 +28,7 @@ Patient 3 was an 18-year-old Ukrainian man. He was born at term weighing 2,800 g
 
 Badura-Stronka et al. (2025) also compared their patients with previously reported patients with other TBCE mutations. In their 3 patients, symptoms began later (mean 5.0 years), all achieved independent walking and speech, and thyroid and parathyroid function was normal. None had microcephaly or hypocalcemic seizures, and brain MRI showed no clinically significant changes. Both male patients had cryptorchidism.
 
-Sparber et al. (2025) reported 7 patients with a milder TBCE-related phenotype. They had amyotrophy, testicular failure, and mild intellectual disability, with or without short stature.
+Sparber et al. (2025) reported 7 patients with a milder TBCE-related phenotype. They had [passage identical to curator text removed].
 
 ### Inheritance
 

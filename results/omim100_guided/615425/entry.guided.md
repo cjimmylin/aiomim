@@ -67,7 +67,7 @@ In patients with EBS3, Ganani et al. (2021) identified a previously unreported 1
 **.0003 EPIDERMOLYSIS BULLOSA SIMPLEX 3, LOCALIZED OR GENERALIZED INTERMEDIATE, WITH BP230 DEFICIENCY**  
 DST, 1-BP DEL, 7429C [c.7429delC; p.Leu2477Serfs*13]
 
-In patients with EBS3, Ganani et al. (2021) identified a previously unreported 1-bp deletion (c.7429delC) in the DST gene, predicted to result in a frameshift and premature termination (Leu2477SerfsTer13). The variant was found as one of the biallelic DST mutations identified by whole-exome and direct sequencing in 5 patients from 3 families.
+In patients with EBS3, Ganani et al. (2021) identified a previously unreported 1-bp deletion (c.7429delC) in [passage identical to curator text removed]477SerfsTer13). The variant was found as one of the biallelic DST mutations identified by whole-exome and direct sequencing in 5 patients from 3 families.
 
 ### REFERENCES
 

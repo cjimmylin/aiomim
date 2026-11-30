@@ -42,9 +42,9 @@ El-Shanti et al. (2000) concluded that their results gave further evidence for g
 
 ### Molecular Genetics
 
-Amr et al. (2007) studied 3 consanguineous families of Jordanian descent with Wolfram syndrome-2. In all 3 families they identified a single homozygous missense mutation in a novel, highly conserved zinc-finger gene, ZCD2 (CISD2). The mutation was a G-C transversion at nucleotide 109, predicting a glu37-to-gln (E37Q) substitution. Amr et al. (2007) found that the mutation caused disease through aberrant splicing rather than through the amino acid change: it removed exon 2 from the mRNA and introduced a premature stop codon. They found no mutations in the WFS2 gene when they screened 377 probands with hearing loss.
+Amr et al. (2007) studied [passage identical to curator text removed]. In all 3 families they identified a single homozygous missense mutation in a novel, highly conserved zinc-finger gene, ZCD2 (CISD2). The mutation was a G-C transversion at nucleotide 109, predicting a glu37-to-gln (E37Q) substitution. Amr et al. (2007) found that the mutation caused disease through aberrant splicing rather than through the amino acid change: it removed exon 2 from the mRNA and introduced a premature stop codon. They found no mutations in the WFS2 gene when they screened 377 probands with hearing loss.
 
-In an Italian girl with Wolfram syndrome-2, Mozzillo et al. (2014) identified a homozygous intragenic deletion in the CISD2 gene affecting the whole of exon 2. Her parents and brother were heterozygous for the deletion. Mapping by SNP-array analysis restricted the maximum deletion size to a 2,050-bp region spanning from intron 2 to intron 3, with a minimum size of 739 bp. The deleted region included the codons for amino acids 102 to 106 within the 2Fe-2S domain, which the authors suggested may result in a nonfunctional protein. ⚠︎
+In an Italian girl with Wolfram syndrome-2, Mozzillo et al. (2014) [passage identical to curator text removed] affecting the whole of exon 2. Her parents and brother were heterozygous for the deletion. Mapping by SNP-array analysis restricted the maximum deletion size to a 2,050-bp region spanning from intron 2 to intron 3, with a minimum size of 739 bp. The deleted region included the codons for amino acids 102 to 106 within the 2Fe-2S domain, which the authors suggested may result in a nonfunctional protein. ⚠︎
 
 Rondinelli et al. (2015) identified a novel CISD2 mutation in Italian sibs with Wolfram syndrome-2.
 
@@ -104,12 +104,12 @@ Chen et al. (2009) found that Cisd2 deficiency in mice caused mitochondrial brea
 **.0001 WOLFRAM SYNDROME 2**  
 CISD2, GLU37GLN [c.109G>C; p.E37Q]
 
-In affected members of 3 consanguineous Jordanian families with Wolfram syndrome-2, Amr et al. (2007) identified a homozygous c.109G-C transversion in the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution. The mutation caused aberrant splicing: exon 2 was removed from the mRNA and a premature stop codon was introduced. Lymphoblastoid cells from affected individuals showed a significantly greater rise in intracellular calcium after thapsigargin stimulation than control cells.
+In affected members of 3 consanguineous Jordanian families with Wolfram syndrome-2, Amr et al. (2007) [passage identical to curator text removed] ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution. The mutation caused aberrant splicing: exon 2 was removed from the mRNA and a premature stop codon was introduced. Lymphoblastoid cells from affected individuals showed a significantly greater rise in intracellular calcium after thapsigargin stimulation than control cells.
 
 **.0002 WOLFRAM SYNDROME 2**  
 CISD2, EX2 DEL
 
-In an Italian girl with Wolfram syndrome-2, Mozzillo et al. (2014) identified a homozygous intragenic deletion in the CISD2 gene affecting the whole of exon 2. Her parents and brother were heterozygous for the deletion and had a subclinical platelet aggregation defect in response to ADP. SNP-array analysis restricted the deletion to a maximum of 2,050 bp, spanning from intron 2 to intron 3, with a minimum size of 739 bp. The deleted region included the codons for amino acids 102 to 106 within the 2Fe-2S domain. ⚠︎
+In an Italian girl with Wolfram syndrome-2, Mozzillo et al. (2014) [passage identical to curator text removed] affecting the whole of exon 2. Her parents and brother were heterozygous for the deletion and had a subclinical platelet aggregation defect in response to ADP. SNP-array analysis restricted the deletion to a maximum of 2,050 bp, spanning from intron 2 to intron 3, with a minimum size of 739 bp. The deleted region included the codons for amino acids 102 to 106 within the 2Fe-2S domain. ⚠︎
 
 ### REFERENCES
 

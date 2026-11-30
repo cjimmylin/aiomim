@@ -163,7 +163,7 @@ Le Meur et al. (2004) noted that STK11 germline mutations are detected in only 5
 
 ### Molecular Genetics
 
-Jenne et al. (1998) identified a novel serine threonine kinase gene, STK11, located 190 kb proximal to marker D19S886 in the 19p13.3 Peutz-Jeghers linkage region. In a 3-generation PJS family they found an STK11 allele with a deletion of exons 4 and 5 and an inversion of exons 6 and 7 that segregated with the disease. Sequence analysis of STK11 exons in 4 unrelated PJS patients identified 3 nonsense mutations and 1 acceptor splice site mutation. All 5 germline mutations were predicted to disrupt the kinase domain, and the authors concluded that germline STK11 mutations, probably together with acquired defects of the second allele in somatic cells, cause PJS.
+Jenne et al. (1998) identified a novel serine threonine kinase gene, STK11, located 190 kb proximal to marker D19S886 in the 19p13.3 Peutz-Jeghers linkage region. In a 3-generation PJS family they found an STK11 allele with [passage identical to curator text removed] that segregated with the disease. Sequence analysis of STK11 exons in 4 unrelated PJS patients identified 3 nonsense mutations and 1 acceptor splice site mutation. All 5 germline mutations were predicted to disrupt the kinase domain, and the authors concluded that germline STK11 mutations, probably together with acquired defects of the second allele in somatic cells, cause PJS.
 
 Hemminki et al. (1998) identified truncating germline mutations in multiple individuals with PJS in LKB1, a gene on chromosome 19p that had been identified before but not mapped. LKB1 was strongly homologous to XEEK1, a cytoplasmic serine/threonine protein kinase in Xenopus, and more weakly similar to many other protein kinases. The authors concluded that PJS was the first cancer-susceptibility syndrome found to be caused by inactivating mutations in a protein kinase.
 
@@ -353,7 +353,7 @@ Keller et al. (2001) reviewed the history of the combination of intestinal polyp
 **.0001 PEUTZ-JEGHERS SYNDROME**  
 STK11, EX4-5 DEL AND EX6-7 INV
 
-In a 3-generation family with Peutz-Jeghers syndrome, Jenne et al. (1998) found a heterozygous STK11 allele with a deletion of exons 4 and 5 and an inversion of exons 6 and 7 that segregated with the disease.
+In a 3-generation family with Peutz-Jeghers syndrome, Jenne et al. (1998) found a heterozygous STK11 allele with [passage identical to curator text removed] that segregated with the disease.
 
 **.0002 PEUTZ-JEGHERS SYNDROME**  
 STK11, 3 NONSENSE MUTATIONS
@@ -443,7 +443,7 @@ Amos et al. (2004) detected STK11 point mutations, missense and truncating, in 2
 **.0019 PEUTZ-JEGHERS SYNDROME**  
 STK11, TYR246TER [p.Y246*]
 
-In a simplex patient with PJS and gastrointestinal hamartomatous polyps, Hernan et al. (2004) identified a heterozygous substitution of cytosine for guanine at codon 246 in exon 6 of the LKB1 (STK11) gene, resulting in a tyr246-to-ter (Y246X) mutation. Neither parent carried the mutation, which therefore arose de novo. LOH analysis of the patient's polyps suggested a mechanism other than LOH in polyp formation. ⚠︎
+In a simplex patient with PJS [passage identical to curator text removed] Hernan et al. (2004) [passage identical to curator text removed] heterozygous substitution of cytosine for guanine at codon 246 in exon 6 of the LKB1 (STK11) gene, resulting in a tyr246-to-ter (Y246X) mutation. Neither parent carried the mutation, which therefore arose de novo. LOH analysis of the patient's polyps suggested a mechanism other than LOH in polyp formation. ⚠︎
 
 **.0020 PEUTZ-JEGHERS SYNDROME**  
 STK11, 1-BP DEL, 890G [c.890delg; p.R297fs]

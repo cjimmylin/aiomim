@@ -51,17 +51,17 @@ In 2 sibs from a consanguineous Pakistani family with cerebellar ataxia and dysa
 **.0001 INTELLECTUAL DEVELOPMENTAL DISORDER WITH POOR GROWTH AND WITH OR WITHOUT SEIZURES OR ATAXIA**  
 ABCA2, 1-BP DUP, 740T [NM_212533.2:c.740dupT; p.Gly248Argfs*38]
 
-In affected members of a family with global developmental delay and intellectual disability (IDPOGSA), Maddirevula et al. (2019) identified a homozygous 1-bp duplication (c.740dupT, NM_212533.2) in the ABCA2 gene, predicted to cause a frameshift and premature termination (Gly248ArgfsTer38). The mutation, identified by autozygome and exome analysis, fully segregated with the disorder in the family.
+In affected members of a family with global developmental delay and intellectual disability (IDPOGSA), Maddirevula et al. (2019) [passage identical to curator text removed] identified by autozygome and exome analysis, fully segregated with the disorder in the family.
 
 **.0002 INTELLECTUAL DEVELOPMENTAL DISORDER WITH POOR GROWTH AND WITH OR WITHOUT SEIZURES OR ATAXIA**  
 ABCA2, GLN343TER [NM_212533.2:c.1027C>T; p.Gln343*]
 
-In affected members of a family with global developmental delay and intellectual disability (IDPOGSA), Maddirevula et al. (2019) identified a homozygous c.1027C-T transition (c.1027C-T, NM_212533.2) in the ABCA2 gene, resulting in a gln343-to-ter (Q343X) substitution. The mutation, identified by autozygome and exome analysis, fully segregated with the disorder in the family.
+In affected members of a family with global developmental delay and intellectual disability (IDPOGSA), Maddirevula et al. (2019) [passage identical to curator text removed] identified by autozygome and exome analysis, fully segregated with the disorder in the family.
 
 **.0003 INTELLECTUAL DEVELOPMENTAL DISORDER WITH POOR GROWTH AND WITH OR WITHOUT SEIZURES OR ATAXIA**  
 ABCA2, 1-BP DEL, 4993G [NM_212533.2:c.4993delG; p.(Val1665TyrfsTer36)]
 
-In 2 sibs from a consanguineous Pakistani family with cerebellar ataxia and dysarthria (IDPOGSA), Aslam and Naz (2019) identified a homozygous 1-bp deletion (c.4993delG, NM_212533.2) in the ABCA2 gene, predicted to cause a frameshift and premature termination (Val1665TyrfsTer36). The mutation, found by whole-exome sequencing, segregated with the disorder by Sanger sequencing and was absent from all publicly available databases and from ethnically matched controls. ⚠︎
+In 2 sibs from a consanguineous Pakistani family with cerebellar ataxia and dysarthria (IDPOGSA), Aslam and Naz (2019) [passage identical to curator text removed] the ABCA[passage identical to curator text removed] (Val1665TyrfsTer36). The mutation, [passage identical to curator text removed] by Sanger sequencing and was absent from all publicly available databases and from ethnically matched controls. ⚠︎
 
 ### REFERENCES
 

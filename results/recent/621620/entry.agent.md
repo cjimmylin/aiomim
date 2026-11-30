@@ -18,7 +18,7 @@ Oocyte/zygote/embryo maturation arrest-26 (OZEMA26) is a form of female primary 
 
 ### Clinical Features
 
-Dong et al. (2021) studied 9 women with primary infertility from 7 families. In the first pedigree, 2 sisters had recurrent hydatidiform moles. Screening of patients with embryonic arrest, recurrent implantation failure, and recurrent pregnancy loss identified 7 further patients from 6 families. In these patients, biallelic MEI1 mutations were associated with early embryonic arrest and recurrent implantation failure.
+Dong et al. (2021) studied 9 women with primary infertility from 7 families. In the first pedigree, 2 sisters had recurrent hydatidiform moles. Screening of patients with embryonic arrest, recurrent implantation failure, and recurrent pregnancy loss identified 7 further patients from 6 families. In these patients, biallelic MEI1 mutations were associated [passage identical to curator text removed].
 
 Wu et al. (2024) reported an infertile woman with embryonic arrest and recurrent implantation failure. Two of her day-3 embryos and 2 of her day-6 blastocysts were all aneuploid, with numerous monosomy and trisomy events. In the 2 blastocysts, global methylation levels were 0.344 and 0.168, far outside the optimized window of 0.25 to 0.27.
 
@@ -34,7 +34,7 @@ The transmission pattern of OZEMA26 is autosomal recessive. Wu et al. (2024) fou
 
 ### Molecular Genetics
 
-In a study of 9 women with primary infertility from 7 families, Dong et al. (2021) used whole-exome sequencing with Sanger confirmation to identify 5 novel MEI1 mutations. Some patients had recurrent hydatidiform moles, and others had early embryonic arrest and recurrent implantation failure. In those with embryonic arrest or implantation failure, the mutations were biallelic. Western blotting showed that protein-truncating and missense mutations reduced MEI1 protein levels. Minigene analysis showed that splicing mutations caused abnormal alternative splicing of MEI1.
+In a study of 9 women with primary infertility from 7 families, Dong et al. (2021) used whole-exome sequencing with Sanger confirmation to identify 5 novel MEI1 mutations. Some patients had recurrent hydatidiform moles, and others [passage identical to curator text removed]. In those with embryonic arrest or implantation failure, the mutations were biallelic. Western blotting showed that protein-truncating and missense mutations reduced MEI1 protein levels. Minigene analysis showed that splicing mutations caused abnormal alternative splicing of MEI1.
 
 Wu et al. (2024) studied an infertile woman with embryonic arrest and recurrent implantation failure. Whole-exome sequencing with Sanger validation identified 2 frameshift mutations in the MEI1 gene: c.3002delC and c.2264_2268+11delGTGAGGTATGGACCAC (NM_152513.3). Each was inherited from a heterozygous parent.
 
@@ -88,7 +88,7 @@ In a consanguineous family, Liu et al. (2025) identified a homozygous deletion o
 **.0004 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 26**  
 MEI1, SER208PRO [c.622T>C; p.Ser208Pro]
 
-In a 32-year-old Chinese woman with primary infertility, Jiao et al. (2025) identified compound heterozygous mutations in the MEI1 gene by whole-exome sequencing. One was a c.622T-C transition resulting in a ser208-to-pro (S208P) substitution. The other was a c.2647C-T transition resulting in an arg883-to-ter (R883X) substitution. Her fertilization was abnormal, with 3PN/PPN embryos, and her embryos were triploid with excess maternal chromosomes. Structural modeling predicted that S208P alters hydrophobic interactions. In transfected HEK293T cells, S208P did not change protein expression. ⚠︎
+In a 32-year-old Chinese woman with primary infertility, Jiao et al. (2025) [passage identical to curator text removed] by whole-exome sequencing. One was a c.622T-C transition resulting in a ser208-to-pro (S208P) substitution. The other was a c.2647C-T transition resulting in an arg883-to-ter (R883X) substitution. Her fertilization was abnormal, with 3PN/PPN embryos, and her embryos were triploid with excess maternal chromosomes. Structural modeling predicted that S208P alters hydrophobic interactions. In transfected HEK293T cells, S208P did not change protein expression. ⚠︎
 
 **.0005 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 26**  
 MEI1, ARG883TER [c.2647C>T; p.Arg883Ter; rs1182311137]
@@ -98,7 +98,7 @@ For discussion of the c.2647C-T transition in the MEI1 gene, resulting in an arg
 **.0006 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 26**  
 MEI1, TRP1013GLY [c.3037T>G; p.Trp1013Gly]
 
-In a 35-year-old Chinese woman with primary infertility and embryonic developmental arrest, Jiao et al. (2025) identified compound heterozygous mutations in the MEI1 gene. One was a c.3037T-G transversion resulting in a trp1013-to-gly (W1013G) substitution. The other was a deletion of exons 21 to 31, given as c.2546_3525del in the text and c.2546_3825del in the table. Because the deletion spans c.3037, the patient appeared homozygous for c.3037T-G on sequencing, and qPCR confirmed the deletion. In transfected HEK293T cells, W1013G increased MEI1 protein levels, whereas the exon 21-31 deletion did not change protein expression. ⚠︎
+In a 35-year-old Chinese woman with primary infertility and embryonic developmental arrest, Jiao et al. (2025) [passage identical to curator text removed]. One was a c.3037T-G transversion resulting in a trp1013-to-gly (W1013G) substitution. The other was a deletion of exons 21 to 31, given as c.2546_3525del in the text and c.2546_3825del in the table. Because the deletion spans c.3037, the patient appeared homozygous for c.3037T-G on sequencing, and qPCR confirmed the deletion. In transfected HEK293T cells, W1013G increased MEI1 protein levels, whereas the exon 21-31 deletion did not change protein expression. ⚠︎
 
 **.0007 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 26**  
 MEI1, EX21-31DEL [c.2546_3525del; c.2546_3825del; EX21-31del]

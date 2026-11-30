@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that myopathy with
 
 ### Description
 
-MRSG is a TBCE-related disorder that is milder than other phenotypes associated with TBCE variants. Features include amyotrophy, testicular failure, and mild intellectual disability, with or without short stature (Sparber et al., 2025). Badura-Stronka et al. (2025) described later onset than in other TBCE-related disease, rigid spine, proximal muscle atrophy, scoliosis, cryptorchidism in males, neutropenia, eosinophilia, and nocturnal hypoxemia.
+MRSG is a TBCE-related disorder that is milder than other phenotypes associated with TBCE variants. Features include [passage identical to curator text removed] (Sparber et al., 2025). Badura-Stronka et al. (2025) described later onset than in other TBCE-related disease, rigid spine, proximal muscle atrophy, scoliosis, cryptorchidism in males, neutropenia, eosinophilia, and nocturnal hypoxemia.
 
 ### Clinical Features
 
@@ -24,7 +24,7 @@ Badura-Stronka et al. (2025) also reported a 20-year-old Polish man (P2) with bi
 
 The third patient reported by Badura-Stronka et al. (2025) was an 18-year-old Ukrainian man (P3) with bilateral inguinal cryptorchidism, which was treated by orchidopexy at ages 3 and 4 years. From age 3 he had recurrent respiratory infections, otitis, and bronchitis. He underwent gonadectomy at ages 10 and 15 years. Histology showed atrophic and sclerotic testes with no spermatogenesis. He had intellectual disability, dysmorphic features, and neutropenia, but his motor development was normal.
 
-Sparber et al. (2025) reported 7 patients with a novel, milder TBCE-associated phenotype. The patients had amyotrophy, testicular failure, and mild intellectual disability, with or without short stature. Electron microscopy showed varying levels of acto-myosin degradation.
+Sparber et al. (2025) reported 7 patients with a novel, milder TBCE-associated phenotype. The patients had [passage identical to curator text removed]. Electron microscopy showed varying levels of acto-myosin degradation.
 
 ### Inheritance
 
@@ -34,7 +34,7 @@ The transmission pattern of MRSG is autosomal recessive. In the 3 families repor
 
 Badura-Stronka et al. (2025) used whole-exome sequencing in 3 patients with MRSG (2 Polish and 1 Ukrainian) and identified a homozygous splice site mutation in the TBCE gene (c.100+1G-A) that affects the donor splice site of intron 2. All parents were confirmed to be heterozygous carriers. The variant had conflicting pathogenicity classifications in ClinVar and had not previously been reported in patients.
 
-In 7 patients with a milder TBCE-related phenotype, Sparber et al. (2025) identified homozygosity or compound heterozygosity for the c.100+1G-A splice site mutation in the TBCE gene (NM_003193.5). Deep sequencing of RT-PCR products showed that the mutation altered splicing and caused an early frameshift.
+In 7 patients with a milder TBCE-related phenotype, Sparber et al. (2025) [passage identical to curator text removed] c.100+1G-A splice site mutation in the TBCE gene (NM_003193.5). Deep sequencing of RT-PCR products showed that the mutation altered splicing and caused an early frameshift.
 
 ### Genotype/Phenotype Correlations
 

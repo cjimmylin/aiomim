@@ -15,11 +15,11 @@ CEREBELLAR ATAXIA, MENTAL RETARDATION, AND DYSEQUILIBRIUM SYNDROME 4
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that cerebellar ataxia, impaired intellectual development, and dysequilibrium syndrome-4 (CAMRQ4) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene (605870) on chromosome 13q12.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous or compound heterozygous mutation in the ATP8A2 gene (605870) on chromosome 13q12.
 
 ### Description
 
-Cerebellar ataxia, impaired intellectual development, and dysequilibrium syndrome-4 (CAMRQ4) is an autosomal recessive disorder. It is characterized by cerebellar ataxia, impaired intellectual development, dysequilibrium, and cerebellar atrophy, and some patients walk on all fours (quadrupedal locomotion) (Onat et al., 2013). Onat et al. (2013) described cerebellar ataxia, mental retardation, and dysequilibrium syndrome as rare and genetically heterogeneous. Severity varies. Some patients have severe hypotonia, involuntary movements, and severe developmental delay (Mohamadian et al., 2020; Narishige et al., 2022). Others have congenital ataxia with near normal cognition (Damasio et al., 2021). ⚠︎
+[passage identical to curator text removed]) is an autosomal recessive disorder. It is characterized by cerebellar ataxia, impaired intellectual development, dysequilibrium, and cerebellar atrophy, and some patients walk on all fours (quadrupedal locomotion) (Onat et al., 2013). Onat et al. (2013) described cerebellar ataxia, mental retardation, and dysequilibrium syndrome as rare and genetically heterogeneous. Severity varies. Some patients have severe hypotonia, involuntary movements, and severe developmental delay (Mohamadian et al., 2020; Narishige et al., 2022). Others have congenital ataxia with near normal cognition (Damasio et al., 2021). ⚠︎
 
 ### Clinical Features
 

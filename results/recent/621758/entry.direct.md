@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9) is caused by homozygous mutation in the SENP7 gene.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the SENP7 gene.
 
 ### Description
 
-Arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9) is an autosomal recessive disorder that is lethal in infancy or before birth. Features include congenital arthrogryposis, failure to achieve developmental milestones, early respiratory failure, neutropenia, hypogammaglobulinemia, and recurrent infections (Samra et al., 2023; Kobayashi et al., 2024). Prenatally detected anomalies have included central nervous system malformations, congenital heart disease, and renal anomalies (Saad et al., 2025). ⚠︎
+[passage identical to curator text removed] that is lethal in infancy or before birth. Features include congenital arthrogryposis, failure to achieve developmental milestones, early respiratory failure, neutropenia, hypogammaglobulinemia, and recurrent infections (Samra et al., 2023; Kobayashi et al., 2024). Prenatally detected anomalies have included central nervous system malformations, congenital heart disease, and renal anomalies (Saad et al., 2025). ⚠︎
 
 ### Clinical Features
 
@@ -86,12 +86,12 @@ Pal et al. (2025) identified a novel missense variant in the SENP7 gene in a pat
 **.0001 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, GLN492TER [c.1474C>T; p.(Gln492*)]
 
-In 4 affected infants from a kindred with AMC9, Samra et al. (2023) identified a homozygous c.1474C-T transition in the SENP7 gene that resulted in a gln492-to-ter (Q492X) substitution. The mutation was found by exome sequencing, and segregation studies were performed. Proband fibroblasts showed decreased SENP7 mRNA expression and reduced levels of HP1-alpha, histones, and H3K9me3. All affected infants died within 4 months after birth. ⚠︎
+In 4 affected infants from a kindred with AMC9, Samra et al. (2023) [passage identical to curator text removed] in the SENP7 gene that resulted in a gln492-to-ter (Q492X) substitution. The mutation was found by exome sequencing, and segregation studies were performed. Proband fibroblasts showed decreased SENP7 mRNA expression and reduced levels of HP1-alpha, histones, and H3K9me3. All affected infants died within 4 months after birth. ⚠︎
 
 **.0002 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, ARG249TER [c.745C>T; p.(Arg249*)]
 
-In a fetus from a consanguineous Egyptian family with AMC9, Saad et al. (2025) identified a homozygous c.745C-T transition in the SENP7 gene that resulted in an arg249-to-ter (R249X) substitution. The mutation was found by singleton exome sequencing and was predicted to cause nonsense-mediated decay. The family had a history of 3 fetal deaths with multiple congenital anomalies.
+In a fetus from a consanguineous Egyptian family with AMC9, Saad et al. (2025) [passage identical to curator text removed] in the SENP7 gene that resulted in an arg249-to-ter (R249X) substitution. The mutation was found by singleton exome sequencing and was predicted to cause nonsense-mediated decay. The family had a history of 3 fetal deaths with multiple congenital anomalies.
 
 ### REFERENCES
 

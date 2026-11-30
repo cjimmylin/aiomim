@@ -165,12 +165,12 @@ SLC13A1, ARG12TER [c.34C>T; g.122839967G>A; p.R12; p.R12*]
 
 In a Dutch boy with HSSD, van de Kamp et al. (2023) identified a homozygous c.34C-T transition in exon 1 of the SLC13A1 gene (NM_022444.3), resulting in an arg12-to-ter (R12X) substitution. The boy had a 20-Mb region of homozygosity on chromosome 7q31.32, and his parents were heterozygous for the variant. The authors noted that this variant had previously been shown to cause total loss of function in Xenopus laevis oocytes. Its global allele frequency was 0.20%, with 1 homozygote in gnomAD.
 
-In a 3-year-old European boy with HSSD (proband 1), Tise et al. (2025) identified compound heterozygosity for the R12X mutation, inherited from his father, and a G448D mutation inherited from his mother. The mutations were found by trio exome sequencing. The proband had elevated urinary sulfate excretion, whereas both parents had normal urinary sulfate.
+In a 3-year-old European boy with HSSD (proband 1), Tise et al. (2025) [passage identical to curator text removed], inherited from his father, and a G448D mutation inherited from his mother. The mutations were found by trio exome sequencing. The proband had elevated urinary sulfate excretion, whereas both parents had normal urinary sulfate.
 
 **.0002 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, GLY448ASP [c.1343G>A; p.G448D]
 
-In a boy with HSSD (proband 1), Tise et al. (2025) identified compound heterozygosity for a c.1343G-A transition in the SLC13A1 gene (NM_022444.4), resulting in a gly448-to-asp (G448D) substitution, inherited from his mother, and the R12X mutation inherited from his father. The G448D variant was not found in the homozygous state in gnomAD v4.1.0 and had a heterozygous allele count of 221. In stably transfected MDCK cells, the G448D variant showed no detectable [35S]-sulfate transport, although its plasma membrane localization was similar to wildtype.
+In a boy with HSSD (proband 1), Tise et al. (2025) [passage identical to curator text removed]343G-A transition in the SLC13A1 gene (NM_022444.4), resulting in a gly448-to-asp (G448D) substitution, inherited from his mother, and the R12X mutation inherited from his father. The G448D variant was not found in the homozygous state in gnomAD v4.1.0 and had a heterozygous allele count of 221. In stably transfected MDCK cells, the G448D variant showed no detectable [35S]-sulfate transport, although its plasma membrane localization was similar to wildtype.
 
 **.0003 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, TYR582HIS [c.1744T>C; p.Y582H]
@@ -180,12 +180,12 @@ In an Asian girl with HSSD (proband 2), Tise et al. (2025) identified a homozygo
 **.0004 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, TRP48TER [c.144G>A; p.W48; p.W48*]
 
-In male and female twins with HSSD and spondyloepimetaphyseal dysplasia (probands 3 and 4), Tise et al. (2025) identified compound heterozygosity for a maternally inherited c.144G-A transition in the SLC13A1 gene (NM_022444.4), resulting in a trp48-to-ter (W48X) substitution, and a paternally inherited L516P mutation. The mutations were found by quad exome sequencing. In an unrelated boy with scoliosis, proportionate short stature, and neurodevelopmental features (proband 5), trio genome sequencing found a homozygous W48X mutation with confirmed biparental inheritance. Van de Kamp et al. (2023) had noted a global allele frequency of 0.05% for this variant. ⚠︎
+In male and female twins with HSSD and spondyloepimetaphyseal dysplasia (probands 3 and [passage identical to curator text removed] Tise et al. (2025) [passage identical to curator text removed] maternally inherited c.144G-A transition in the SLC13A1 gene (NM_022444.4), resulting in a trp48-to-ter (W48X) substitution, and a paternally inherited L516P mutation. The mutations were found by quad exome sequencing. In an unrelated boy with scoliosis, proportionate short stature, and neurodevelopmental features (proband 5), trio genome sequencing found a homozygous W48X mutation with confirmed biparental inheritance. Van de Kamp et al. (2023) had noted a global allele frequency of 0.05% for this variant. ⚠︎
 
 **.0005 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, LEU516PRO [c.1547T>C; p.L516P]
 
-In male and female twins with HSSD (probands 3 and 4), Tise et al. (2025) identified compound heterozygosity for a paternally inherited c.1547T-C transition in the SLC13A1 gene (NM_022444.4), resulting in a leu516-to-pro (L516P) substitution, and a maternally inherited W48X mutation. The L516P variant was not found in the homozygous state in gnomAD v4.1.0 and had a heterozygous allele count of 7. In stably transfected MDCK cells, it showed no detectable [35S]-sulfate transport, although its plasma membrane localization was similar to wildtype. ⚠︎
+In male and female twins with HSSD (probands 3 and [passage identical to curator text removed] Tise et al. (2025) [passage identical to curator text removed] c.1547T-C transition in the SLC13A1 gene (NM_022444.4), resulting in a leu516-to-pro (L516P) substitution, and a maternally inherited W48X mutation. The L516P variant was not found in the homozygous state in gnomAD v4.1.0 and had a heterozygous allele count of 7. In stably transfected MDCK cells, it showed no detectable [35S]-sulfate transport, although its plasma membrane localization was similar to wildtype. ⚠︎
 
 ### REFERENCES
 

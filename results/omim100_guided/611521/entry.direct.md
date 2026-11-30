@@ -131,22 +131,22 @@ In a Turkish boy born to first-cousin parents, Kilic et al. (2012) identified a 
 **.0003 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP INS, 3318C [c.3318_3319insC; T1106HfsX4]
 
-In 2 Moroccan sibs born to first-cousin parents, Kreins et al. (2015) identified a homozygous 1-bp insertion (c.3318_3319insC) in exon 23 of the TYK2 gene, found by whole-exome sequencing. The insertion causes a frameshift and premature stop codon (T1106HfsX4). One sib died of disseminated tuberculosis, and the other had meningitis of unknown origin. TYK2 protein was undetectable in patient cells, and the variant was absent from public databases.
+In 2 Moroccan sibs born to first-cousin parents, Kreins et al. (2015) [passage identical to curator text removed] found by whole-exome sequencing. The insertion causes a frameshift and premature stop codon (T1106HfsX4). One sib died of disseminated tuberculosis, and the other had meningitis of unknown origin. TYK2 protein was undetectable in patient cells, and the variant was absent from public databases.
 
 **.0004 IMMUNODEFICIENCY 35**  
 TYK2, GLU154TER [c.462G>T; E154X]
 
-In 2 Iranian sibs born to consanguineous parents, Kreins et al. (2015) identified a homozygous c.462G-T transversion in exon 5 of the TYK2 gene, found by whole-exome sequencing. The change results in a glu154-to-ter (E154X) substitution. Both sibs had BCG disease, and the sister also had a cutaneous viral infection. TYK2 protein was undetectable in patient cells.
+In 2 Iranian sibs born to consanguineous parents, Kreins et al. (2015) [passage identical to curator text removed] found by whole-exome sequencing. The change results in a glu154-to-ter (E154X) substitution. Both sibs had BCG disease, and the sister also had a cutaneous viral infection. TYK2 protein was undetectable in patient cells.
 
 **.0005 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 149C [c.149delC; S50HfsX1]
 
-In a 9-year-old Iranian girl with miliary tuberculosis, born to consanguineous parents, Kreins et al. (2015) identified a homozygous 1-bp deletion (c.149delC) in exon 3 of the TYK2 gene, found by whole-exome sequencing. The deletion leads to a premature stop codon at position 50 (S50HfsX1). TYK2 protein was undetectable in her EBV-B cells.
+In a 9-year-old Iranian girl with miliary tuberculosis, born to consanguineous parents, Kreins et al. (2015) [passage identical to curator text removed] found by whole-exome sequencing. The deletion leads to a premature stop codon at position 50 (S50HfsX1). TYK2 protein was undetectable in her EBV-B cells.
 
 **.0006 IMMUNODEFICIENCY 35**  
 TYK2, ARG638TER [c.1912C>T; R638X]
 
-In an 11-year-old boy from Argentina with disseminated HSV disease, Kreins et al. (2015) identified a homozygous c.1912C-T transition in exon 13 of the TYK2 gene, found by targeted next-generation sequencing. The change results in an arg638-to-ter (R638X) substitution. TYK2 protein was undetectable in his EBV-B cells.
+In an 11-year-old boy from Argentina with disseminated HSV disease, Kreins et al. (2015) [passage identical to curator text removed] found by targeted next-generation sequencing. The change results in an arg638-to-ter (R638X) substitution. TYK2 protein was undetectable in his EBV-B cells.
 
 **.0007 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 647C [c.647delC; P216RfsX14]

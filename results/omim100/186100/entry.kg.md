@@ -21,7 +21,7 @@ Johnston and Kirby (1955) reported syndactyly of the ring and little fingers.
 
 Opjordsmoen and Nyberg-Hansen (1980) reported a family from northern Norway in which 9 of 22 members across 3 generations had spastic paraplegia together with neurogenic bladder disturbance and syndactyly. The main complaint was the bladder disturbance, an incomplete supranuclear bladder paresis (uninhibited neurogenic bladder), which appeared early in the disease. The authors suggested that the family probably represented an unusual form of hereditary spastic paraplegia.
 
-Brueton et al. (1990) described a family with type III syndactyly and a facial appearance resembling the facial phenotype of oculodentodigital dysplasia. The family had none of the other characteristic findings of oculodentodigital dysplasia.
+Brueton et al. (1990) [passage identical to curator text removed] and a facial appearance resembling the facial phenotype of oculodentodigital dysplasia. The family had none of the other characteristic findings of oculodentodigital dysplasia.
 
 Schrander-Stumpel et al. (1993) described a newborn boy with complete cutaneous syndactyly of fingers 3 to 5 on the left hand and fingers 4 and 5 on the right hand. His mother and maternal grandmother had been born with the same hand malformation. The mother had a thin nose and small teeth, and the grandmother's teeth had been very small, with enamel hypoplasia. Both women had normal eyes.
 

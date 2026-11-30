@@ -36,7 +36,7 @@ Manes et al. (2013) used gene mapping in a large family with autosomal dominant 
 
 ### Heterogeneity
 
-Meunier et al. (2014) studied families with VMD in whom no mutation, small deletion, or large rearrangement had been found in BEST1 or PRPH2. IMPG1 and IMPG2 together were the causal genes in 8% of these families. Brandl et al. (2017) found heterozygous IMPG2 mutations in 8 patients with VMD from a cohort that was negative for BEST1 and PRPH2 mutations. They observed that clinical symptoms tended to be more severe in patients with IMPG1 mutations.
+Meunier et al. (2014) studied families with VMD in whom no mutation, small deletion, or large rearrangement had been found in BEST1 or PRPH2. IMPG1 and IMPG2 together were the causal genes in 8% of these families. Brandl et al. (2017) found heterozygous IMPG2 mutations in 8 patients with VMD from a cohort that was negative for BEST1 and PRPH2 mutations. They observed that clinical [passage identical to curator text removed]
 
 ### Molecular Genetics
 
@@ -93,19 +93,19 @@ In 2 affected members of a family with autosomal recessive VMD4, Manes et al. (2
 **.0003 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, LEU154PRO [c.461T>C; p.Leu154Pro]
 
-In 2 affected members of a family with autosomal recessive VMD4, Manes et al. (2013) identified compound heterozygous mutations in the IMPG1 gene. One allele carried a c.461T-C transition, resulting in a leu154-to-pro (L154P) substitution. The other allele carried a c.1519C-T transition, resulting in an arg507-to-ter (R507X) substitution.
+In 2 affected members of a family with autosomal recessive VMD4, Manes et al. (2013) [passage identical to curator text removed] IMPG1 gene. One allele carried a c.461T-C transition, resulting in a leu154-to-pro (L154P) substitution. The other allele carried a c.1519C-T transition, resulting in an arg507-to-ter (R507X) substitution.
 
 In a 25-year-old woman with early-onset vitelliform dystrophy, symptomatic scotoma, and decreased vision, Gupta et al. (2021) identified a heterozygous L154P mutation in the IMPG1 gene. They suggested that the mutation may cause symptomatic outer retinal disturbance in the heterozygous state.
 
 **.0004 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, ARG507TER [c.1519C>T; p.Arg507Ter]
 
-In 2 affected members of a family with autosomal recessive VMD4, Manes et al. (2013) identified compound heterozygosity for a c.1519C-T transition in the IMPG1 gene, resulting in an arg507-to-ter (R507X) substitution, and the L154P mutation.
+In 2 affected members of a family with autosomal recessive VMD4, Manes et al. (2013) [passage identical to curator text removed] the L154P mutation.
 
 **.0005 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, LEU238PRO [c.713T>C; p.Leu238Pro]
 
-In a German boy with simplex VMD4 that began in early childhood, Brandl et al. (2017) identified a heterozygous c.713T-C transition in exon 7 of the IMPG1 gene, resulting in a leu238-to-pro (L238P) substitution in the SEA I domain. All 3 in silico algorithms used predicted the variant to be pathogenic. Data on his parents were not available. Brandl et al. (2017) noted that the L238R mutation affects the same residue.
+In a German boy with simplex VMD4 that began in early childhood, Brandl et al. (2017) identified a heterozygous c.713T-C transit[passage identical to curator text removed] in the SEA I domain. All 3 in silico algorithms used predicted the variant to be pathogenic. Data on his parents were not available. Brandl et al. (2017) noted that the L238R mutation affects the same residue.
 
 **.0006 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, IVS7DS, G-A, +5 [c.807+5G>A]

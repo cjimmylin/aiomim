@@ -26,7 +26,7 @@ Christiansen et al. (2010) reported a severe OI phenotype resulting from an auto
 
 ### Molecular Genetics
 
-In an individual with severe osteogenesis imperfecta, Christiansen et al. (2010) identified a homozygous c.233T-C missense mutation in the SERPINH1 gene, resulting in a leu78-to-pro (L78P) substitution. The mutation resulted in proteasomal degradation of the endoplasmic reticulum-resident HSP47. Type I procollagen accumulated in the Golgi of fibroblasts from the affected individual, and a population of the secreted type I procollagen was protease sensitive. The authors suggested that HSP47 monitors the integrity of the type I procollagen triple helix at the ER/cis-Golgi boundary and that, in its absence, the rate of transit from the ER to the Golgi is increased and helical structure is compromised.
+In an individual with severe osteogenesis imperfecta, Christiansen et al. (2010) identified a homozygous c.233T-C missense muta[passage identical to curator text removed] mutation resulted in proteasomal degradation of the endoplasmic reticulum-resident HSP47. Type I procollagen accumulated in the Golgi of fibroblasts from the affected individual, and a population of the secreted type I procollagen was protease sensitive. The authors suggested that HSP47 monitors the integrity of the type I procollagen triple helix at the ER/cis-Golgi boundary and that, in its absence, the rate of transit from the ER to the Golgi is increased and helical structure is compromised.
 
 Duran et al. (2015) identified a new OI mutation in SERPINH1 that resulted in destabilization and mislocalization of HSP47 and secondarily had similar effects on FKBP65. They found evidence that HSP47 and FKBP65 act cooperatively during posttranslational maturation of type I procollagen and that the 2 proteins fail to interact properly in cells with mutant HSP47, suggesting a common cellular pathway in OI caused by HSP47 and FKBP65 deficiency.
 
@@ -49,7 +49,7 @@ Christiansen et al. (2010) found normal 3-hydroxylation of the prolyl residue at
 **.0001 OSTEOGENESIS IMPERFECTA, TYPE X**  
 SERPINH1, LEU78PRO [c.233T>C; p.Leu78Pro]
 
-In an individual with severe autosomal recessive osteogenesis imperfecta (OI10), Christiansen et al. (2010) identified a homozygous c.233T-C transition in the SERPINH1 gene, resulting in a leu78-to-pro (L78P) substitution. The mutation led to degradation of HSP47 via the proteasome; type I procollagen accumulated in the Golgi of the patient's fibroblasts, and a population of secreted type I procollagen was protease sensitive.
+In an individual with severe autosomal recessive osteogenesis imperfecta (OI10), Christiansen et al. (2010) identified a homozygous c.[passage identical to curator text removed] mutation led to degradation of HSP47 via the proteasome; type I procollagen accumulated in the Golgi of the patient's fibroblasts, and a population of secreted type I procollagen was protease sensitive.
 
 ### REFERENCES
 

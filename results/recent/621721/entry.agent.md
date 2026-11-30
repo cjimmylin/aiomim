@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that recurrent hyd
 
 ### Description
 
-Recurrent hydatidiform moles (RHMs) are defined by the occurrence of at least 2 hydatidiform moles (HMs) in the same patient, and some are familial (Rezaei et al., 2024). HMs are abnormal human pregnancies with impaired embryonic development and excessive trophoblastic proliferation. Saharan et al. (2026) noted the potential for progression to metastatic gestational trophoblastic neoplasia (GTN) in patients with KASH5 variants.
+Recurrent hydatidiform moles (RHMs) are defined by the occurrence of at least 2 hydatidiform moles (HMs) in the same patient, and some are familial (Rezaei et al., 2024). HMs are abnormal human pregnancies with [passage identical to curator text removed]. Saharan et al. (2026) noted the potential for progression to metastatic gestational trophoblastic neoplasia (GTN) in patients with KASH5 variants.
 
 ### Clinical Features
 
@@ -55,12 +55,12 @@ Rezaei et al. (2024) noted that MAJIN and KASH5 mediate the attachment of telome
 **.0001 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, ARG519TER [NM_144688:c.1555C>T; p.(Arg519*)]
 
-In a Jordanian woman with 3 HMs and 2 miscarriages, Rezaei et al. (2024) identified compound heterozygous mutations in the KASH5 gene: a c.1555C-T transition, resulting in an arg519-to-ter (R519X) substitution, and a c.1604T-A transversion, resulting in a leu535-to-gln (L535Q) substitution. They found the mutations by exome sequencing and confirmed them by Sanger sequencing. The R519X variant was inherited from the patient's mother. It had a CADD score of 36. ⚠︎
+In a Jordanian woman with 3 HMs and 2 miscarriages, Rezaei et al. (2024) [passage identical to curator text removed] KASH5 gene: a c.1555C-T transition, resulting in an arg519-to-ter (R519X) substitution, and a c.1604T-A transversion, resulting in a leu535-to-gln (L535Q) substitution. They found the mutations by exome sequencing and confirmed them by Sanger sequencing. The R519X variant was inherited from the patient's mother. It had a CADD score of 36. ⚠︎
 
 **.0002 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, LEU535GLN [NM_144688:c.1604T>A; p.(Leu535Gln)]
 
-For discussion of the leu535-to-gln (L535Q) mutation in the KASH5 gene, which was found in compound heterozygous state in a patient with HYDM6 by Rezaei et al. (2024), see the R519X variant. The L535Q variant had a CADD score of 25.6. Rezaei et al. (2024) noted that it had previously been reported in homozygous state in 2 infertile Qatari brothers with azoospermia. ⚠︎
+For discussion of the leu535-to-gln (L535Q) mutation in the KASH5 gene, which [passage identical to curator text removed]DM6 by Rezaei et al. (2024), see the R519X variant. The L535Q variant had a CADD score of 25.6. Rezaei et al. (2024) noted that it had previously been reported in homozygous state in 2 infertile Qatari brothers with azoospermia. ⚠︎
 
 **.0003 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, ARG196HIS [p.(Arg196His)]

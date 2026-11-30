@@ -52,7 +52,7 @@ Gong et al. (2023) created mice homozygous for a c.131G-A (G44E) Klk11 mutation,
 **.0001 ICHTHYOSIS WITH ERYTHROKERATODERMA**  
 KLK11, GLY50GLU [c.149G>A; p.Gly50Glu]
 
-Gong et al. (2023) used whole-exome sequencing to identify a heterozygous c.149G-A transition in the KLK11 gene, resulting in a gly50-to-glu (G50E) substitution near the signal peptide cleavage site, in patients with IEKD. The study included a familial case and 2 sporadic cases. In cell overexpression studies, the mutation disrupted signal peptide cleavage, causing the protein to be mislocalized within the cell and poorly secreted. The patients' stratum corneum showed reduced trypsin-like and chymotrypsin-like proteolytic activity, reduced desmoglein-1 proteolysis, and delayed degeneration of corneodesmosomes. Mice homozygous for the equivalent Klk11 mutation (G44E) had hyperkeratosis and abnormal desquamation.
+Gong et al. (2023) used whole-exome sequencing to identify a heterozygous c.149G-A transition [passage identical to curator text removed] near the signal peptide cleavage site, in patients with IEKD. The study included a familial case and 2 sporadic cases. In cell overexpression studies, the mutation disrupted signal peptide cleavage, causing the protein to be mislocalized within the cell and poorly secreted. The patients' stratum corneum showed reduced trypsin-like and chymotrypsin-like proteolytic activity, reduced desmoglein-1 proteolysis, and delayed degeneration of corneodesmosomes. Mice homozygous for the equivalent Klk11 mutation (G44E) had hyperkeratosis and abnormal desquamation.
 
 ### REFERENCES
 

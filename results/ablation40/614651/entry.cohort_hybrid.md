@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that primary coenz
 
 ### Description
 
-Primary coenzyme Q10 deficiency-2 (COQ10D2) is an autosomal recessive disorder caused by a defect in PDSS1, which acts in the first step of CoQ10 synthesis. Nardecchia et al. (2021) described the phenotype as clinically heterogeneous. Some patients had sensorineural deafness followed by optic atrophy, together with mild intellectual disability, muscle weakness, and cardiac valvulopathy. Other patients had a severe infantile multisystem disorder that was fatal in early childhood (Bellusci et al., 2021). ⚠︎
+Primary coenzyme [passage identical to curator text removed]aused by a defect in PDSS1, which acts in the first step of CoQ10 synthesis. Nardecchia et al. (2021) described the phenotype as clinically heterogeneous. Some patients had sensorineural deafness followed by optic atrophy, together with mild intellectual disability, muscle weakness, and cardiac valvulopathy. Other patients had a severe infantile multisystem disorder that was fatal in early childhood (Bellusci et al., 2021). ⚠︎
 
 ### Clinical Features
 
@@ -148,12 +148,12 @@ In 2 sisters born to consanguineous Egyptian parents who had sensorineural deafn
 **.0003 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, VAL239GLY [c.716T>G; p.V239G; NM_014317.3:c.716T>G; p.Val239Gly]
 
-In a boy with primary CoQ10 deficiency, Bellusci et al. (2021) reported compound heterozygosity for a c.716T-G transversion in the PDSS1 gene, resulting in a val239-to-gly (V239G) substitution, and a c.1183C-T transition, resulting in an arg395-to-ter (R395X) substitution. His disease began at age 5 months and included hearing impairment, pulmonary hypertension, livedo reticularis, distal phalangeal erythema, lactic acidosis, and 3-methylglutaconic aciduria. He developed a progressive multisystem disorder and died at age 3 years.
+In a boy with primary CoQ10 deficiency, Bellusci et al. (2021) reported compound heterozygosity for a c.716T-G transversion in the PDSS1 gene, resulting in a val239-to-gly (V239G) [passage identical to curator text removed]) substitution. His disease began at age 5 months and included hearing impairment, pulmonary hypertension, livedo reticularis, distal phalangeal erythema, lactic acidosis, and 3-methylglutaconic aciduria. He developed a progressive multisystem disorder and died at age 3 years.
 
 **.0004 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, ARG395TER [c.1183C>T; p.R395*; NM_014317.3:c.1183C>T; p.Arg395*]
 
-For discussion of the c.1183C-T transition in the PDSS1 gene, resulting in an arg395-to-ter (R395X) substitution, that was found in compound heterozygous state in a patient with primary CoQ10 deficiency by Bellusci et al. (2021), see PDSS1, VAL239GLY.
+For discussion of the c.1183C-T transition [passage identical to curator text removed]oQ10 deficiency by Bellusci et al. (2021), see PDSS1, VAL239GLY.
 
 ### REFERENCES
 

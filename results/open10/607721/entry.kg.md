@@ -42,7 +42,7 @@ Patient 2 of Capalbo et al. (2012) was born at term with a head circumference ab
 
 Gargano et al. (2014) reported severe hydrops fetalis in a preterm newborn who was heterozygous for the SHOC2 c.4A-G mutation. They concluded that hydrops is a clinically relevant complication of NSLH, as it is in other RASopathies such as Noonan, CFC, and Costello syndromes.
 
-Choi et al. (2015) reported a girl who was diagnosed with NSLH at age 6 years on the basis of profound short stature and ectodermal anomalies, including sparse, easily pluckable hair. At age 10 years she had recurrent left hemiplegia from transient ischemic attacks. Cerebrovascular imaging showed occlusion or narrowing of both internal carotid arteries and both middle cerebral arteries, with distal moyamoya-like vessels. The authors stated that this was the first reported case of NSLH with moyamoya syndrome.
+Choi et al. (2015) reported a girl who was diagnosed with NSLH at age 6 years on the basis of profound short stature and ectodermal anomalies, including sparse, easily pluckable hair. At age 10 years she had recurrent left hemiplegia from transient ischemic attacks. Cerebrovascular imaging showed occlusion or narrowing of both internal carotid arteries and both middle cerebral arteries, with distal moyamoya-like vessel[passage identical to curator text removed] NSLH with moyamoya syndrome.
 
 Garavelli et al. (2015) reported a child with molecularly confirmed NSLH who developed a neuroblastoma. The tumor was first suspected at 3 months of age on abdominal ultrasound examination. The authors noted that this was the second instance of neuroblastoma in NSLH and suggested that individuals heterozygous for the SHOC2 c.4A-G mutation may be predisposed to this malignancy. ⚠︎
 

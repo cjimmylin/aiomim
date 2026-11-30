@@ -72,7 +72,7 @@ Hoban et al. (2012) used clinical testing of the genes that cause Noonan syndrom
 
 Gripp et al. (2013) identified the recurrent SHOC2 S2G mutation in 5 unrelated boys. It was de novo in patients 1 and 2. Sequencing of other RAS/MAPK pathway genes, including PTPN11, SOS1, RAF1, KRAS, and HRAS, gave normal results. In patient 1, the mutation was found after his death by research testing of stored buccal-cell DNA. ⚠︎
 
-Hannig et al. (2014) used RASopathy gene panel sequencing in a 5-year-old girl of European ancestry with a mild RASopathy. They identified a heterozygous c.519G-A transition in the SHOC2 gene, resulting in a met173-to-ile (M173I) substitution. Her father, who had subtle features, also carried the variant. The variant was not found in 6,500 asymptomatic individuals, and chromosome microarray was negative. When expressed in SHOC2-depleted Cos1 cells, the mutant restored EGF-induced ERK1/2 phosphorylation to only about 10% above basal levels, whereas wildtype SHOC2 fully rescued it. The mutant also failed to precipitate endogenous PP1c effectively.
+Hannig et al. (2014) used RASopathy gene panel sequencing in a 5-year-old girl of European ancestry with a mild RASopathy. They identified a heterozygous c.519G-A transition [passage identical to curator text removed]. Her father, who had subtle features, also carried the variant. The variant was not found in 6,500 asymptomatic individuals, and chromosome microarray was negative. When expressed in SHOC2-depleted Cos1 cells, the mutant restored EGF-induced ERK1/2 phosphorylation to only about 10% above basal levels, whereas wildtype SHOC2 fully rescued it. The mutant also failed to precipitate endogenous PP1c effectively.
 
 Motta et al. (2019) reported a third RASopathy-causing SHOC2 mutation, c.807_808delinsTT (gln269_his270delinsHisTyr), which was associated with prenatal-onset hypertrophic cardiomyopathy. In functional studies, the mutant protein bound MRAS and PPP1CB more strongly and increased signaling through the MAPK cascade, supporting an activating effect.
 
@@ -190,7 +190,7 @@ In C. elegans, Cordeddu et al. (2009) found that wildtype SHOC2 could substitute
 **.0001 NOONAN SYNDROME-LIKE DISORDER WITH LOOSE ANAGEN HAIR 1**  
 SHOC2, SER2GLY [c.4A>G; p.S2G]
 
-Cordeddu et al. (2009) identified a heterozygous 4A-G transition in the SHOC2 gene, resulting in a ser2-to-gly (S2G) substitution, in 25 individuals with Noonan-like syndrome with loose anagen hair: 4 of 96 and 21 of 410 mutation-negative individuals with Noonan syndrome or a related phenotype. The mutation was de novo in all families with parental DNA available. The substitution creates an N-terminal glycine that is myristoylated, which leads to constitutive membrane targeting of SHOC2 and, in Neuro2A cells, increased EGF-dependent ERK phosphorylation. In C. elegans, expressing S2G caused abnormal vulval morphogenesis. ⚠︎
+Cordeddu et al. (2009) identified a heterozygous 4A-G transition in [passage identical to curator text removed], in 25 individuals with Noonan-like syndrome with loose anagen hair: 4 of 96 and 21 of 410 mutation-negative individuals with Noonan syndrome or a related phenotype. The mutation was de novo in all families with parental DNA available. The substitution creates an N-terminal glycine that is myristoylated, which leads to constitutive membrane targeting of SHOC2 and, in Neuro2A cells, increased EGF-dependent ERK phosphorylation. In C. elegans, expressing S2G caused abnormal vulval morphogenesis. ⚠︎
 
 Komatsuzaki et al. (2010) found the S2G mutation in 8 of 92 patients with Noonan syndrome and related disorders who were negative for mutations in other known genes.
 
@@ -201,7 +201,7 @@ Gripp et al. (2013) identified the S2G mutation in 5 unrelated boys, including 1
 **.0002 NOONAN SYNDROME-LIKE DISORDER WITH LOOSE ANAGEN HAIR 1**  
 SHOC2, MET173ILE [c.519G>A; p.M173I]
 
-Hannig et al. (2014) used RASopathy panel sequencing to identify a heterozygous c.519G-A transition in the SHOC2 gene, resulting in a met173-to-ile (M173I) substitution, in a 5-year-old girl of European ancestry with a mild RASopathy without loose anagen hair. Her mildly affected father also carried the variant, and it was not found in 6,500 asymptomatic individuals. In SHOC2-depleted Cos1 cells, the mutant restored EGF-induced ERK1/2 phosphorylation only to about 10% above basal levels. It also failed to precipitate endogenous PP1c effectively, consistent with loss of function.
+Hannig et al. (2014) used RASopathy panel sequencing to identify a heterozygous c.519G-A transition [passage identical to curator text removed], in a 5-year-old girl of European ancestry with a mild RASopathy without loose anagen hair. Her mildly affected father also carried the variant, and it was not found in 6,500 asymptomatic individuals. In SHOC2-depleted Cos1 cells, the mutant restored EGF-induced ERK1/2 phosphorylation only to about 10% above basal levels. It also failed to precipitate endogenous PP1c effectively, consistent with loss of function.
 
 **.0003 NOONAN SYNDROME-LIKE DISORDER WITH LOOSE ANAGEN HAIR 1**  
 SHOC2, 2-BP DELINS, 807TT [c.807_808delinstt; p.Q269_H270delinsHY]

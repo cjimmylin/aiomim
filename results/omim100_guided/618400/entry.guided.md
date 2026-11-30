@@ -14,7 +14,7 @@ CHARCOT-MARIE-TOOTH NEUROPATHY, TYPE 2EE
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive axonal Charcot-Marie-Tooth disease type 2EE (CMT2EE) is caused by homozygous mutation in the MPV17 gene.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]EE (CMT2EE) is caused by homozygous mutation in the MPV17 gene.
 
 ### Description
 
@@ -34,7 +34,7 @@ The transmission pattern of CMT2EE in the families reported by Choi et al. (2015
 
 ### Molecular Genetics
 
-Choi et al. (2015) performed whole-exome sequencing in 2 unrelated Korean patients with CMT2EE. Both carried a homozygous c.122G-A transition in the MPV17 gene, resulting in an arg41-to-gln (R41Q) substitution, which was confirmed by Sanger sequencing. The mutation was absent from 300 controls and from in-house exome data, and it was present at very low frequency in the Exome Sequencing Project and ExAC databases. The R41 residue is conserved across vertebrates. Knockdown of Mpv17 in NSC34 mouse motor neuronal cells reduced cell proliferation and viability against reactive oxygen species. Expression of the R41Q mutant significantly inhibited cell proliferation. The authors suggested that both loss of normal MPV17 function and a detrimental effect of the mutant protein might affect neuronal function.
+Choi et al. (2015) performed whole-exome sequencing in 2 unrelated Korean patients with CMT2EE. Both carr[passage identical to curator text removed], which was [passage identical to curator text removed] 300 controls and from in-house exome data, and it was present at very [passage identical to curator text removed] The R41 residue is conserved across vertebrates. Knockdown of Mpv17 in NSC34 mouse motor neuronal cells reduced cell proliferation and viability against reactive oxygen species. Expression of the R41Q mutant significantly inhibited cell proliferation. The authors suggested that both loss of normal MPV17 function and a detrimental effect of the mutant protein might affect neuronal function.
 
 Baumann et al. (2019) found homozygous MPV17 variants in 5 patients from 2 unrelated families with CMT2EE. The affected members of the first family carried the R41Q variant. The affected members of the second family carried a novel near-splice variant, c.376-9T-G, which was shown to cause an in-frame deletion of 11 amino acids.
 
@@ -85,7 +85,7 @@ In a man with axonal sensorimotor polyneuropathy, leukoencephalopathy, and liver
 **.0001 CHARCOT-MARIE-TOOTH DISEASE, AXONAL, TYPE 2EE**  
 MPV17, ARG41GLN [c.122G>A; p.R41Q; p.Arg41Gln]
 
-Choi et al. (2015) identified a homozygous c.122G-A transition in the MPV17 gene, resulting in an arg41-to-gln (R41Q) substitution, in 2 patients from 2 unrelated Korean families with CMT2EE. The mutation was found by whole-exome sequencing and confirmed by Sanger sequencing. It was absent from 300 controls and from in-house exome data, and it had very low allele frequencies in the Exome Sequencing Project (0.00008) and ExAC (0.00002471) databases. The residue is conserved across vertebrate species. In NSC34 mouse motor neuronal cells, expression of the R41Q mutant significantly inhibited cell proliferation.
+Choi et al. (2015) [passage identical to curator text removed], in 2 patients from 2 unrelated Korean families with CMT2E[passage identical to curator text removed] absent from 300 controls and from in-house exome data, and it had very low allele frequencies [passage identical to curator text removed]he residue is conserved across vertebrate species. In NSC34 mouse motor neuronal cells, expression of the R41Q mutant significantly inhibited cell proliferation.
 
 Baumann et al. (2019) found the R41Q variant in homozygous state in the affected members of a family with sensorimotor axonal neuropathy without hepatocerebral involvement.
 

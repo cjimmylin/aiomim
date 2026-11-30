@@ -17,7 +17,7 @@ MYOPATHY, DISTAL, WITH EARLY RESPIRATORY FAILURE, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that myofibrillar myopathy-9 with early respiratory failure (MFM9), also known as hereditary myopathy with early respiratory failure (HMERF), is caused by heterozygous mutation in the gene encoding titin (TTN) on chromosome 2q. ⚠︎
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]), also known as hereditary myopathy with early respiratory failure (HMERF), is caused by heterozygous mutation in the gene encoding titin (TTN) on chromosome 2q. ⚠︎
 
 ### Description
 
@@ -118,7 +118,7 @@ Pfeffer et al. (2014) found a common core haplotype of 171 kb in probands from 5
 **.0001 MYOPATHY, MYOFIBRILLAR, 9, WITH EARLY RESPIRATORY FAILURE**  
 TTN, CYS30071ARG [g.274375T>C; p.Cys30071Arg; p.C30071R]
 
-Pfeffer et al. (2012) studied a family with hereditary myopathy with early respiratory failure. Using genomewide linkage and whole-exome sequencing, they identified a g.274375T-C transition in the TTN gene, resulting in a cys30071-to-arg (C30071R) substitution. The variant segregated with the phenotype in 21 individuals from the original family, 9 individuals from a second family, and a third familial case.
+Pfeffer et al. (2012) studied a family with hereditary myopathy with early respiratory failure. Using genomewide linkage and whole-exome sequencing, they identified a g.274375T-C transition in [passage identical to curator text removed]. The variant segregated with the phenotype in 21 individuals from the original family, 9 individuals from a second family, and a third familial case.
 
 Pfeffer et al. (2014) identified the heterozygous C30071R mutation, located in the 119th FN3 domain of titin, in 5 of 127 unrelated British probands with undiagnosed myopathy compatible with MFM. The mutation cosegregated with disease in 3 families. Haplotype analysis indicated a founder effect.
 

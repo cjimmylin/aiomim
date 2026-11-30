@@ -142,7 +142,7 @@ Chen et al. (2024) found variants in the 18-bp critical region in 60 of 8,841 (0
 **.0001 RENU SYNDROME**  
 RNU4-2, 1-BP INS, n.64_65T [n.64_65inst; n.64_65insT; NR_003137.2(RNU4-2):n.64_65insT; GRCh38:chr12:120291839:T:TA]
 
-In the 100,000 Genomes Project, Greene et al. (2024) found that the most common RNU4-2 variant in patients with intellectual disability or neurodevelopmental abnormality was a heterozygous 1-bp insertion (n.64_65insT), which occurred de novo in 33 different families. The authors noted that G64 of U4 snRNA is thought to contribute to the stability of the ACAGAGA loop of U6 snRNA and that the insertion could disrupt the G64(U4)-A47(U6) interaction supporting the quasi-pseudoknot. ⚠︎
+In the 100,000 Genomes Project, Greene et al. (2024) found that the most common RNU4-2 variant in patients with intellectual disability or neurodevelopmental abnormality was a heterozygous 1-bp insertion (n.64_65insT), which occurred de novo in 33 different families. The authors noted that G64 of U4 snRNA [passage identical to curator text removed] and that the insertion could disrupt the G64(U4)-A47(U6) interaction supporting the quasi-pseudoknot. ⚠︎
 
 Schot et al. (2024) identified the recurrent n.64_65insT variant de novo by trio whole-genome sequencing reanalysis in a 5-year-old girl with severe global developmental delay, hypotonia, microcephaly, and seizures.
 

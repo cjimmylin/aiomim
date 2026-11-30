@@ -18,13 +18,13 @@ Cole-Carpenter syndrome-2 is a syndromic form of osteogenesis imperfecta. Its ma
 
 ### Clinical Features
 
-Garbes et al. (2015) reported 3 affected individuals from 2 families who had a similar skeletal phenotype. One was a 7-year-old boy whose phenotype most closely resembled Cole-Carpenter syndrome. The other 2 were fetuses who were first suspected to have a severe type of osteogenesis imperfecta. All 3 had severely disturbed ossification of the skull and multiple fractures beginning before birth. The boy also had short stature and craniofacial malformations, including macrocephaly, midface hypoplasia, micrognathia, frontal bossing, and downslanting palpebral fissures.
+Garbes et al. (2015) reported 3 affected individuals from 2 families who had a similar skeletal phenotype. One was a 7-year-old boy whose phenotype most closely resembled Cole-Carpenter syndrome. The other 2 were fetuses who were first suspected to have a severe type of osteogenesis imperfecta. All 3 [passage identical to curator text removed] beginning before birth. The boy also had short stature and craniofacial malformations, including macrocephaly, midface hypoplasia, micrognathia, frontal bossing, and downslanting palpebral fissures.
 
 Zhang et al. (2017) described a 23-year-old Chinese man (family 1) with recurrent fractures, dentinogenesis imperfecta, an open anterior fontanel, and facial dysmorphism. CT 3-dimensional imaging of the cranium showed skull deformities with a broad ossification defect in the frontoapical area, a widened sagittal suture, and wormian bones.
 
 Zhang et al. (2017) also described a 7-year-old Chinese boy (family 2) with recurrent fractures, dentinogenesis imperfecta, and an open anterior fontanel. He had no obvious facial dysmorphism.
 
-Takeyari et al. (2018) described a 15-year-old Japanese boy with Cole-Carpenter syndrome. He had short-trunk short stature and craniofacial abnormalities, including ocular proptosis, marked frontal bossing, midface hypoplasia, and micrognathia. He also had low bone mineral density and basilar impression.
+Takeyari et al. (2018) described a 15-year-old Japanese boy with Cole-Carpenter syndrome. He had short-trunk short stature and craniofacial abnormalities, including ocular proptosis, [passage identical to curator text removed]. He also had low bone mineral density and basilar impression.
 
 ### Inheritance
 
@@ -104,7 +104,7 @@ Zhang et al. (2017) performed whole-exome sequencing in a 23-year-old Chinese ma
 **.0005 COLE-CARPENTER SYNDROME 2**  
 SEC24D, SER948PRO [c.2842T>C; p.S948P]
 
-In a 23-year-old Chinese man (family 1) with Cole-Carpenter syndrome-2 (CLCRP2), Zhang et al. (2017) identified a c.2842T-C transition in the SEC24D gene, resulting in a ser948-to-pro (S948P) substitution. The mutation was found by whole-exome sequencing. He carried it in the compound heterozygous state together with a C908Y mutation. ⚠︎
+In a 23-year-old Chinese man (family 1) with Cole-Carpenter syndrome-2 (CLCRP2), Zhang et al. (2017) identified a c.2842T-C transition in [passage identical to curator text removed] He carried it in the compound heterozygous state together with a C908Y mutation. ⚠︎
 
 **.0006 COLE-CARPENTER SYNDROME 2**  
 SEC24D, ARG313HIS [c.938G>A; p.R313H]
@@ -116,7 +116,7 @@ Takeyari et al. (2018) performed whole-exome sequencing in a 15-year-old Japanes
 **.0007 COLE-CARPENTER SYNDROME 2**  
 SEC24D, PRO292LEU [c.875C>T; p.P292L]
 
-In a 7-year-old Chinese boy (family 2) with Cole-Carpenter syndrome-2 (CLCRP2), Zhang et al. (2017) identified a c.875C-T transition in the SEC24D gene, resulting in a pro292-to-leu (P292L) substitution. The mutation was found by whole-exome sequencing. He carried it in the compound heterozygous state together with the R313H mutation. ⚠︎
+In a 7-year-old Chinese boy (family 2) with Cole-Carpenter syndrome-2 (CLCRP2), Zhang et al. (2017) identified a c.875C-T transition in [passage identical to curator text removed] He carried it in the compound heterozygous state together with the R313H mutation. ⚠︎
 
 **.0008 COLE-CARPENTER SYNDROME 2**  
 SEC24D, ARG484TER [p.R484*]

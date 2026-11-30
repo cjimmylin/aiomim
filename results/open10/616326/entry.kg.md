@@ -49,7 +49,7 @@ Ohno et al. (2002) studied 4 patients with congenital myasthenic syndrome and en
 
 Ohno et al. (2003) identified mutations in the RAPSN promoter region in 8 patients with congenital myasthenic syndrome. Patient 1 carried a -27C-G mutation, which changes an E-box at positions -27 to -22 from CAGCTG to GAGCTG. The allele carrying this mutation was not transcribed in the patient's muscle. Patients 2 through 8 were all of Oriental Jewish stock of Iraqi or Iranian origin and carried a -38A-G mutation. This mutation changes an E-box at positions -40 to -35 from CAACTG to CAGCTG without affecting the consensus CANNTG sequence. Haplotype analysis indicated that the -38A-G mutation arose from a common founder. Both mutations attenuated reporter expression in C2C12 myotubes, and they altered binding to C2C12 myotube nuclear extracts in electrophoretic mobility shift assays.
 
-Dunne and Maselli (2003) found the RAPSN N88K mutation in all 4 patients with congenital myasthenic syndrome from 4 families. One patient was homozygous for N88K. The other 3 were compound heterozygous for N88K and a second RAPSN mutation: L14P, 46insC, or Y269X. N88K lies within the putative leucine zipper motif, which may be important for AChR clustering. The authors predicted that L14P causes a conformational change at the N terminus that may disrupt membrane association, and that 46insC and Y269X truncate the protein.
+Dunne and Maselli (2003) found the RAPSN N88K mutation in all 4 patients with congenital myasthenic syndrome from 4 families. One patient was homozygous for N88K. The other 3 were compound heterozygous for N88K and a second RAPSN mutation: L14P, 46insC, or Y269X. N88K lies within the putative leucine zipper motif, which may be important for AChR clustering. The authors predicted that L14P cause[passage identical to curator text removed], and that 46insC and Y269X truncate the protein.
 
 Muller et al. (2003) screened 120 patients with congenital myasthenic syndrome from 110 unrelated families for the RAPSN N88K mutation, using restriction fragment length polymorphism and sequence analysis. They identified N88K in 12 patients from 10 independent families. The mutation was present either in the homozygous state or in the compound heterozygous state with another missense mutation.
 
@@ -181,7 +181,7 @@ RAPSN, LEU14PRO [p.L14P]
 
 In a patient with congenital myasthenic syndrome and endplate AChR deficiency (CMS11), Ohno et al. (2002) identified compound heterozygosity for a leu14-to-pro (L14P) mutation in TPR1 of rapsyn and the N88K mutation. In HEK cell expression studies, the mutation reduced coclustering of AChR with rapsyn but did not hinder rapsyn self-association.
 
-Dunne and Maselli (2003) found the L14P mutation in compound heterozygosity with N88K in a severely affected patient with CMS11. They predicted that L14P causes a conformational change at the N terminus that may disrupt membrane association.
+Dunne and Maselli (2003) found the L14P mutation in compound heterozygosity with N88K in a severely affected patient with CMS11. They predicted that L14P cause[passage identical to curator text removed]
 
 **.0003 MYASTHENIC SYNDROME, CONGENITAL, 11, ASSOCIATED WITH ACETYLCHOLINE RECEPTOR DEFICIENCY**  
 RAPSN, 5-BP INS, 553 [c.553ins5]

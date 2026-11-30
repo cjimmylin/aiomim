@@ -14,7 +14,7 @@ PHA I, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant pseudohypoaldosteronism type I (PHA1A) is caused by heterozygous mutation in the gene encoding the mineralocorticoid receptor (NR3C2).
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the gene encoding the mineralocorticoid receptor (NR3C2).
 
 ### Description
 
@@ -153,7 +153,7 @@ In a patient with PHA1, Riepe et al. (2006) identified a heterozygous ser818-to-
 **.0010 PSEUDOHYPOALDOSTERONISM, TYPE I, AUTOSOMAL DOMINANT**  
 NR3C2, GLU972GLY [E972G]
 
-In a patient with PHA1, Riepe et al. (2006) identified a novel heterozygous glu972-to-gly (E972G) mutation in the NR3C2 gene. The mutant receptor had markedly lower ligand-binding affinity and only 9% of wildtype transcriptional activity, which the authors attributed to major changes in receptor conformation.
+In a patient with PHA1, Riepe et al. (2006) identified a novel heterozygous glu972-to-gly (E972G) mutation in the NR3C2 gene. The mutant receptor had marked[passage identical to curator text removed], which the authors attributed to major changes in receptor conformation.
 
 ### REFERENCES
 
@@ -177,7 +177,7 @@ In a patient with PHA1, Riepe et al. (2006) identified a novel heterozygous glu9
 
 10. Sartorato P, Lapeyraque AL, Armanini D, Kuhnle U, Khaldi Y, Salomon R, Abadie V, Di Battista E, Naselli A, Racine A, and others. Different inactivating mutations of the mineralocorticoid receptor in fourteen families affected by type I pseudohypoaldosteronism. J Clin Endocrinol Metab 88: 2508-17, 2003. [PubMed: 12788847]
 
-11. Tajima T, Kitagawa H, Yokoya S, Tachibana K, Adachi M, Nakae J, Suwa S, Katoh S, Fujieda K. A novel missense mutation of mineralocorticoid receptor gene in one Japanese family with a renal form of pseudohypoaldosteronism type 1. J Clin Endocrinol Metab 85: 4690-4, 2000. [PubMed: 11134129]
+11. Tajima T, Kitagawa H, Yokoya S, Tachibana K, Adachi M, Nakae J, Suwa S, Katoh S, Fujieda K. A novel missense mutation of mineralocorticoid receptor gene in one [passage identical to curator text removed] 1. J Clin Endocrinol Metab 85: 4690-4, 2000. [PubMed: 11134129]
 
 12. Viemann M, Peter M, López-Siguero JP, Simic-Schleicher G, Sippell WG. Evidence for genetic heterogeneity of pseudohypoaldosteronism type 1: identification of a novel mutation in the human mineralocorticoid receptor in one sporadic case and no mutations in two autosomal dominant kindreds. J Clin Endocrinol Metab 86: 2056-9, 2001. [PubMed: 11344206]
 

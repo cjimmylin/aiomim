@@ -14,7 +14,7 @@ CHARCOT-MARIE-TOOTH NEUROPATHY, TYPE 2EE
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive axonal Charcot-Marie-Tooth disease type 2EE (CMT2EE) is caused by homozygous mutation in the MPV17 gene (137960) on chromosome 2p23.3. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]EE (CMT2EE) is caused by homozygous mutation in the MPV17 gene (137960) on chromosome 2p23.3. ⚠︎
 
 ### Description
 
@@ -36,7 +36,7 @@ The transmission pattern of CMT2EE is autosomal recessive. In the 2 unrelated fa
 
 Blakely et al. (2012) found a homozygous missense variant in the MPV17 gene in a 21-year-old Pakistani man with axonal sensorimotor polyneuropathy and leukoencephalopathy. They reported it as c.2898C-T, resulting in a pro98-to-leu (P98L) substitution, and noted that it had previously been reported as a recessive mutation associated with mtDNA depletion in liver. Parental samples were not available to confirm carrier status. The patient's skeletal muscle had multiple mtDNA deletions with normal mtDNA copy number. Single-fiber real-time PCR of COX-deficient fibers showed high levels of a clonally expanded mtDNA deletion involving MTND4. The authors noted that multiple deletions had not previously been reported in patients with MPV17 mutations.
 
-Choi et al. (2015) used whole-exome sequencing in 2 unrelated Korean families with autosomal recessive axonal sensorimotor polyneuropathy. They identified a homozygous c.122G-A transition in the MPV17 gene, resulting in an arg41-to-gln (R41Q) substitution. A mutant allele was putatively inherited from each parent. The mutation was absent from 300 controls and from in-house exome data, but it was present at very low frequency in the ESP and ExAC databases. Overexpression of the R41Q mutant protein in NSC34 mouse motor neuronal cells significantly inhibited cell proliferation.
+Choi et al. (2015) used whole-exome sequencing in 2 unrelated Korean families with autosomal recessive axonal sensorimotor polyneuropathy. They [passage identical to curator text removed]. A mutant allele was putatively inherited from each parent. The mutation was absent from 300 controls and from in-house exome data, but it was present at very low frequency in the ESP and ExAC databases. Overexpression of the R41Q mutant protein in NSC34 mouse motor neuronal cells significantly inhibited cell proliferation.
 
 In 5 patients from 2 unrelated families with juvenile- or adult-onset sensorimotor axonal neuropathy without hepatocerebral involvement, Baumann et al. (2019) found homozygous MPV17 variants. Affected members of one family carried the previously reported c.122G-A (R41Q) mutation. Affected members of the other family carried a novel near-splice variant, c.376-9T-G, which was shown to result in an in-frame deletion of 11 amino acids.
 
@@ -104,7 +104,7 @@ Blakely et al. (2012) found a homozygous missense variant in the MPV17 gene in a
 **.0002 CHARCOT-MARIE-TOOTH DISEASE, AXONAL, TYPE 2EE**  
 MPV17, ARG41GLN [c.122G>A; p.R41Q]
 
-Choi et al. (2015) used whole-exome sequencing in 2 unrelated Korean families with axonal sensorimotor polyneuropathy without liver or brain abnormalities. In both families they identified a homozygous c.122G-A transition in the MPV17 gene, resulting in an arg41-to-gln (R41Q) substitution. A mutant allele was putatively inherited from each nonconsanguineous parent. The mutation was absent from 300 controls and from in-house exome data, but it was present at very low frequency in the ESP and ExAC databases. Overexpression of the mutant protein in NSC34 motor neuronal cells significantly inhibited cell proliferation.
+Choi et al. (2015) used whole-exome sequencing in 2 unrelated Korean families with axonal sensorimotor polyneuropathy without liver or brain abnormalities. In both families they [passage identical to curator text removed]. A mutant allele was putatively inherited from each nonconsanguineous parent. The mutation was absent from 300 controls and from in-house exome data, but it was present at very low frequency in the ESP and ExAC databases. Overexpression of the mutant protein in NSC34 motor neuronal cells significantly inhibited cell proliferation.
 
 Baumann et al. (2019) found the homozygous c.122G-A (R41Q) mutation in affected members of a family with juvenile- or adult-onset sensorimotor axonal neuropathy without hepatocerebral involvement.
 

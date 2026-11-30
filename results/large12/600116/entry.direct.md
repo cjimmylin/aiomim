@@ -180,7 +180,7 @@ Kitada et al. (1998) found a deletion of exons 3 through 7 of the parkin gene in
 **.0002 PARKINSON DISEASE 2, AUTOSOMAL RECESSIVE JUVENILE**  
 PRKN, EX4DEL
 
-Kitada et al. (1998) found a deletion of exon 4 alone of the parkin gene in 4 patients with autosomal recessive juvenile parkinsonism from 3 unrelated families. The parkin transcript was shorter in brain tissue from one group of these patients.
+Kitada et al. (1998) found a deletion of exon 4 alone of the parkin gene [passage identical to curator text removed] from 3 unrelated families. The parkin transcript was shorter in brain tissue from one group of these patients.
 
 Hayashi et al. (2000) found a homozygous exon 4 deletion in a 70-year-old man with autosomal recessive juvenile parkinsonism and in his sibs. The man's symptoms began at age 32 years. At autopsy there was loss of pigmented neurons in the substantia nigra pars compacta and locus ceruleus without Lewy bodies.
 

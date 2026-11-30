@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that mitochondrial
 
 ### Description
 
-Mitochondrial complex I deficiency nuclear type 7 (MC1DN7) is an autosomal recessive disorder caused by a defect in NDUFV2, which encodes the 24-kD subunit of mitochondrial respiratory chain complex I (NADH dehydrogenase ubiquinone flavoprotein 2). Affected individuals have been reported with early-onset hypertrophic cardiomyopathy, truncal hypotonia, and encephalopathy (Benit et al., 2003), and with Leigh syndrome without cardiac involvement (Cameron et al., 2015). ⚠︎
+Mitochondrial complex I deficiency nuclear type 7 (MC1DN7) is an autosomal recessive disorder caused by a defect in NDUFV2, which encodes the 24-kD subunit of mitochondrial respiratory chain complex I (NADH dehydrogenase ubiquinone flavoprotein 2). Affected individuals have been reported with early-onset [passage identical to curator text removed] (Benit et al., 2003), and with Leigh syndrome without cardiac involvement (Cameron et al., 2015). ⚠︎
 
 ### Clinical Features
 

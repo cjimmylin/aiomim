@@ -86,7 +86,7 @@ Chen et al. (2009) found that Cisd2 deficiency in mice caused mitochondrial brea
 **.0001 WOLFRAM SYNDROME 2**  
 CISD2, GLU37GLN [109G-C; E37Q]
 
-Amr et al. (2007) studied 3 consanguineous families of Jordanian descent with Wolfram syndrome-2 (WFS2). In affected members, they identified a homozygous G-to-C transversion at nucleotide 109 of the ZCD2 (CISD2) gene, which predicts a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing by eliminating exon 2 and introduced a premature stop codon. The authors concluded that this aberrant splicing was the basis of the disease. Lymphoblastoid cells from patients showed a significantly greater rise in intracellular calcium after thapsigargin stimulation than control cells.
+Amr et al. (2007) studied [passage identical to curator text removed]). In affected members, they identified a homozygous G-to-C transversion at nucleotide 109 of the ZCD2 (CISD2) gene, which predicts a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing by eliminating exon 2 and introduced a premature stop codon. The authors concluded that this aberrant splicing was the basis of the disease. Lymphoblastoid cells from patients showed a significantly greater rise in intracellular calcium after thapsigargin stimulation than control cells.
 
 **.0002 WOLFRAM SYNDROME 2**  
 CISD2, EX2 DEL

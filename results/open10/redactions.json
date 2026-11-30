@@ -1,0 +1,170 @@
+{
+ "rule": "Every maximal passage of at least 60 characters identical to a passage of the entry's OMIM curator text (whitespace runs collapsed to one space, case-insensitive) is replaced by `[passage identical to curator text removed]`; overlapping and adjacent passages are merged; citations, PMIDs, Markdown headings, JSON keys and table/TSV cell boundaries are kept. Entry names (OMIM titles and alternative titles) are identifiers, not redacted: a passage counts only if 60 of its characters lie outside them.",
+ "marker": "[passage identical to curator text removed]",
+ "files": {
+  "251950/entry.kg.json": {
+   "spans": 5,
+   "chars": 332
+  },
+  "251950/entry.kg.md": {
+   "spans": 4,
+   "chars": 262
+  },
+  "251950/extractions.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "251950/kg.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "251950/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 62
+  },
+  "251950/papers.json": {
+   "spans": 1,
+   "chars": 143
+  },
+  "500001/entry.kg.json": {
+   "spans": 12,
+   "chars": 1043
+  },
+  "500001/entry.kg.md": {
+   "spans": 1,
+   "chars": 44
+  },
+  "500001/extractions.json": {
+   "spans": 3,
+   "chars": 334
+  },
+  "500001/papers.json": {
+   "spans": 3,
+   "chars": 484
+  },
+  "607721/entry.kg.json": {
+   "spans": 2,
+   "chars": 125
+  },
+  "607721/entry.kg.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "607721/extractions.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "607721/kg.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "607721/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 62
+  },
+  "607721/papers.json": {
+   "spans": 2,
+   "chars": 280
+  },
+  "607876/entry.kg.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "607876/entry.kg.md": {
+   "spans": 1,
+   "chars": 68
+  },
+  "614701/entry.kg.json": {
+   "spans": 9,
+   "chars": 505
+  },
+  "614701/entry.kg.md": {
+   "spans": 5,
+   "chars": 293
+  },
+  "614701/extractions.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "614701/kg.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "614701/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 68
+  },
+  "615710/entry.kg.json": {
+   "spans": 5,
+   "chars": 399
+  },
+  "615710/entry.kg.md": {
+   "spans": 5,
+   "chars": 399
+  },
+  "615710/extractions.json": {
+   "spans": 1,
+   "chars": 60
+  },
+  "616326/entry.kg.json": {
+   "spans": 3,
+   "chars": 245
+  },
+  "616326/entry.kg.md": {
+   "spans": 2,
+   "chars": 163
+  },
+  "616326/extractions.json": {
+   "spans": 1,
+   "chars": 82
+  },
+  "616326/kg.json": {
+   "spans": 1,
+   "chars": 82
+  },
+  "616326/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 82
+  },
+  "618184/papers.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "620022/entry.kg.json": {
+   "spans": 5,
+   "chars": 517
+  },
+  "620022/entry.kg.md": {
+   "spans": 3,
+   "chars": 361
+  },
+  "620022/extractions.json": {
+   "spans": 2,
+   "chars": 141
+  },
+  "620022/kg.json": {
+   "spans": 1,
+   "chars": 63
+  },
+  "620022/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 63
+  },
+  "620022/papers.json": {
+   "spans": 1,
+   "chars": 122
+  },
+  "620249/entry.kg.json": {
+   "spans": 2,
+   "chars": 130
+  },
+  "620249/entry.kg.md": {
+   "spans": 2,
+   "chars": 130
+  }
+ },
+ "total": {
+  "spans": 96,
+  "chars": 7720
+ }
+}

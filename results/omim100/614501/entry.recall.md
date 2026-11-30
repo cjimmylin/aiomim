@@ -52,7 +52,7 @@ In affected Old Order Amish children, Puffenberger et al. (2012) used homozygosi
 **.0001 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, CRANIOFACIAL ABNORMALITIES, AND SEIZURES**  
 SNIP1, GLU366GLY [c.1097A>G; p.Glu366Gly]
 
-In Old Order Amish children with psychomotor retardation, epilepsy, and craniofacial dysmorphism, Puffenberger et al. (2012) identified a homozygous c.1097A-G transition in the SNIP1 gene, resulting in a glu366-to-gly (E366G) substitution. The mutation was identified by exome sequencing combined with homozygosity mapping.
+In Old Order Amish children with psychomotor retardation, epilepsy, and craniofacial dysmorphism, Puffenberger et al. (2012) [passage identical to curator text removed]. The mutation was identified by exome sequencing combined with homozygosity mapping.
 
 ### REFERENCES
 

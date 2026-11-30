@@ -177,7 +177,7 @@ In 12 affected members of a large ADPKD family (NFL10) with bilineal disease, Pe
 
 3. Bear JC, Parfrey PS, Morgan JM, Martin CJ, Cramer BC. Autosomal dominant polycystic kidney disease: new information for genetic counselling. Am J Med Genet 43: 548-53, 1992. [PubMed: 1605247]
 
-4. Bergmann C, Brüchle NO, Frank V, Rehder H, Zerres K. Perinatal deaths in a family with autosomal dominant polycystic kidney disease and a PKD2 mutation. N Engl J Med 359: 318-9, 2008. [PubMed: 18635443]
+4. Bergmann C, Brüchle NO, Frank V, Rehder H, Zerres K. Perinatal deaths [passage identical to curator text removed] and a PKD2 mutation. N Engl J Med 359: 318-9, 2008. [PubMed: 18635443]
 
 5. Coto E, Sanz de Castro S, Aguado S, Alvarez J, Arias M, Menéndez MJ, López-Larrea C. DNA microsatellite analysis of families with autosomal dominant polycystic kidney disease types 1 and 2: evaluation of clinical heterogeneity between both forms of the disease. J Med Genet 32: 442-5, 1995. [PubMed: 7666395]
 

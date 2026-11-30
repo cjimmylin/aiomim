@@ -144,12 +144,12 @@ In 2 affected members of a family with recessive Stickler syndrome, Nixon et al.
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [c.268C>T; p.R90*; p.Arg90Ter]
 
-In a boy with STL6 born to nonconsanguineous parents, Markova et al. (2021) identified compound heterozygous mutations in the COL9A3 gene. One was a c.268C-T transition in exon 5, resulting in an arg90-to-ter (R90X) substitution, and the other was a c.1729C-T transition in exon 30, resulting in an arg577-to-ter (R577X) substitution. Both mutations had not been described before. They were found by targeted sequencing of 166 skeletal disorder genes, and Sanger sequencing of the family showed that they were in trans. The patient's healthy sibs did not carry pathogenic COL9A3 variants.
+In a boy with STL6 born to nonconsanguineous parents, Markova et al. (2021) [passage identical to curator text removed] COL9A3 gene. One was a c.268C-T transition [passage identical to curator text removed] the other was [passage identical to curator text removed]) substitution. Both mutations had not been described before. They were found by targeted sequencing of 166 skeletal disorder genes, and Sanger sequencing of the family showed that they were in trans. The patient's healthy sibs did not carry pathogenic COL9A3 variants.
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [c.1729C>T; p.R577*; p.Arg577Ter]
 
-For discussion of the c.1729C-T transition in the COL9A3 gene, resulting in an arg577-to-ter (R577X) substitution, which was found in compound heterozygous state in a patient with STL6 by Markova et al. (2021), see COL9A3, ARG90TER.
+For discussion of the c.1729C-T transition in [passage identical to curator text removed] which [passage identical to curator text removed]TL6 by Markova et al. (2021), see COL9A3, ARG90TER.
 
 **.0006 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 10-BP DEL, NT107 [c.107_116del; p.P36Rfs; p.P36fs; p.Pro36Argfs*49]
@@ -159,7 +159,7 @@ In a 28-year-old Iranian woman with STL6 whose parents were first cousins (famil
 **.0007 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG402TER [c.1204C>T; p.R402*; p.Arg402Ter]
 
-In 2 affected sibs from a consanguineous Iranian family with STL6 (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition in exon 23 of the COL9A3 gene, resulting in an arg402-to-ter (R402X) substitution. The mutation was found by exome sequencing and was not reported in public databases.
+In 2 affected sibs from a consanguineous Iranian family with STL6 (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition [passage identical to curator text removed] was not reported in public databases.
 
 **.0008 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DEL, 355C [c.355delc; p.L119Sfs; p.L119fs; c.355delC; p.Leu119Serfs*9]

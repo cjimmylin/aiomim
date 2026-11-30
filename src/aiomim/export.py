@@ -1,10 +1,21 @@
-"""Write a shareable copy of a run: everything the pipeline produced, without gold text."""
+"""Write a shareable copy of a run: everything the pipeline produced, without gold text.
+
+Every text file written is redacted (`aiomim.redact`): a passage of 60 or more characters identical to the curator
+text of the run's entries, or to any other curator text available locally (other runs' gold.json, the gold cache),
+is replaced by a marker, in JSON string values only. Per-file counts (never the removed
+text) go to `redactions.json` in the output folder. The run itself is not changed, so scores are not affected.
+"""
 
 from __future__ import annotations
 
 import json
-import shutil
+import logging
 from pathlib import Path
+
+from .redact import (CuratorIndex, Removed, all_curator_index, curator_texts, entry_gold, record, redact_content,
+                     run_curator_index)
+
+log = logging.getLogger(__name__)
 
 # Per-entry files copied as they are. gold.json and gold_facts.json (OMIM-derived) are deliberately absent.
 COPY = ("seed.json", "retrieval.json", "papers.json", "extractions.json", "kg.json", "kg_triples.tsv",
@@ -38,15 +49,41 @@ def _compact(data) -> str:
     return json.dumps(data, ensure_ascii=False, separators=(",", ":"))
 
 
+def _curator_index(run_dir: Path) -> CuratorIndex:
+    """Curator text of the run's entries; an entry folder without gold.json takes its record from elsewhere."""
+    index = run_curator_index(run_dir)
+    extra: list[str] = []
+    for entry_dir in sorted(p for p in run_dir.iterdir() if p.is_dir() and p.name.isdigit()):
+        if (entry_dir / "gold.json").exists():
+            continue
+        gp = entry_gold(None, run_dir.name, entry_dir.name)
+        if gp is None:
+            log.warning("export: no local gold record for %s; its files are checked against the run's entries only",
+                        entry_dir.name)
+            continue
+        extra += curator_texts(json.loads(gp.read_text(encoding="utf-8")))
+    if not extra:
+        return index
+    return CuratorIndex([*index.texts, *extra], names=[n for group in index.names.values() for n in group])
+
+
 def export_run(run_dir: Path, out: str | Path) -> int:
     run_dir, out = Path(run_dir), Path(out)
     out.mkdir(parents=True, exist_ok=True)
+    index = CuratorIndex.union(_curator_index(run_dir), all_curator_index())
+    counts: dict[str, Removed] = {}
+
+    def emit(target: Path, text: str) -> None:
+        text, removed = redact_content(text, target.suffix, index)
+        target.write_text(text, encoding="utf-8")
+        counts[target.relative_to(out).as_posix()] = removed
+
     for name in RUN_FILES:
         if (run_dir / name).exists():
-            shutil.copyfile(run_dir / name, out / name)
+            emit(out / name, (run_dir / name).read_text(encoding="utf-8"))
     for pattern in RUN_GLOBS:
         for path in run_dir.glob(pattern):
-            shutil.copyfile(path, out / path.name)
+            emit(out / path.name, path.read_text(encoding="utf-8"))
 
     rows = []
     for entry_dir in sorted(p for p in run_dir.iterdir() if p.is_dir()):
@@ -60,11 +97,11 @@ def export_run(run_dir: Path, out: str | Path) -> int:
                 continue
             if path.suffix == ".json":
                 # Compact JSON: these are data files, and a hundred entries add up.
-                (target / path.name).write_text(_compact(json.loads(path.read_text())))
+                emit(target / path.name, _compact(json.loads(path.read_text(encoding="utf-8"))))
             else:
-                shutil.copyfile(path, target / path.name)
+                emit(target / path.name, path.read_text(encoding="utf-8"))
         for eval_path in entry_dir.glob("eval.*.json"):
-            (target / eval_path.name).write_text(_compact(_redact(json.loads(eval_path.read_text()))))
+            emit(target / eval_path.name, _compact(_redact(json.loads(eval_path.read_text(encoding="utf-8")))))
         seed = json.loads((entry_dir / "seed.json").read_text()) if (entry_dir / "seed.json").exists() else {}
         rows.append((entry_dir.name, seed.get("title", "")))
 
@@ -81,5 +118,6 @@ def export_run(run_dir: Path, out: str | Path) -> int:
     for name, title in rows:
         links = " · ".join(f"[{s}]({name}/entry.{s}.md)" for s in present if (out / name / f"entry.{s}.md").exists())
         lines.append(f"| {name} | {title.title()} | {links} |")
-    (out / "README.md").write_text("\n".join(lines) + "\n")
+    emit(out / "README.md", "\n".join(lines) + "\n")
+    record(out, counts, accumulate=False)
     return len(rows)

@@ -14,11 +14,11 @@ OSTEOGENESIS IMPERFECTA WITH CONGENITAL JOINT CONTRACTURES
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that Bruck syndrome-2 (BRKS2) is caused by homozygous or compound heterozygous mutation in the PLOD2 gene (601865) on chromosome 3q24.
+A number sign (#) is used with this entry because of evidence that Bruck syndrome-2 (BRKS2) is caused by homozygous or compound heter[passage identical to curator text removed]
 
 ### Description
 
-Bruck syndrome is a connective tissue disorder characterized by osteoporosis, joint contractures, fragile bones, and short stature (Bank et al., 1999). It combines osteogenesis imperfecta (OI)-like bone fragility with congenital contractures of the large joints, which may be accompanied by pterygia (Ha-Vinh et al., 2004; Puig-Hervas et al., 2012). Biochemically, it is characterized by underhydroxylation of telopeptide lysine residues of bone collagen type I and a deficiency of pyridinoline crosslinks in bone collagen (Bank et al., 1999; van der Slot et al., 2003). ⚠︎
+Bruck syndrome is a connective tissu[passage identical to curator text removed], fragile bones, and short stature (Bank et al., 1999). It combines osteogenesis imperfecta (OI)-like bone fragility with congenital contractures of the large joints, which may be accompanied by pterygia (Ha-Vinh et al., 2004; Puig-Hervas et al., 2012). Biochemically, it is characterized by underhydroxylation of telopeptide lysine residues of bone collagen type I and a deficiency of pyridinoline crosslinks in bone collagen (Bank et al., 1999; van der Slot et al., 2003). ⚠︎
 
 ### Clinical Features
 

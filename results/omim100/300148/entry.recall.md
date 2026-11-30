@@ -69,12 +69,12 @@ Moortgat et al. (2016) identified a hemizygous frameshift mutation in the EIF2S3
 **.0001 MEHMO SYNDROME**  
 EIF2S3, ILE222THR [c.665T>C; p.Ile222Thr]
 
-In affected males of a family with X-linked syndromic intellectual disability and microcephaly, Borck et al. (2012) found a hemizygous c.665T-C transition in the EIF2S3 gene, resulting in an ile222-to-thr (I222T) substitution. In human HeLa cells, the I222T mutation impaired the binding of eIF2-beta to eIF2-gamma. In yeast, the analogous V281T mutation substantially impaired eIF2-beta binding. From the yeast Val281 mutations, Borck et al. (2012) inferred by analogy that I222T impairs eIF2 complex integrity and causes defects in translation initiation.
+In affected males of a family with X-linked syndromic intellectual disability and microcephaly, Borck et al. (2012) found a hemizygous c.665T-C transition [passage identical to curator text removed]. In human HeLa cells, the I222T mutation impaired the binding of eIF2-beta to eIF2-gamma. In yeast, the analogous V281T mutation substantially impaired eIF2-beta binding. From the yeast Val281 mutations, Borck et al. (2012) inferred by analogy that I222T impairs eIF2 complex integrity and causes defects in translation initiation.
 
 **.0002 MEHMO SYNDROME**  
 EIF2S3, 4-BP DEL, NT1394 [c.1394_1397del; p.Ile465SerfsTer4]
 
-Moortgat et al. (2016) identified a hemizygous 4-bp deletion (c.1394_1397del) in the EIF2S3 gene in affected patients. The deletion causes a frameshift, Ile465SerfsTer4.
+Moortgat et al. (2016) [passage identical to curator text removed]) in the EIF2S3 gene in affected patients. The deletion causes a frameshift, Ile465SerfsTer4.
 
 ### REFERENCES
 

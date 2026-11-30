@@ -122,7 +122,7 @@ In 2 consanguineous Turkish/Kurdish families with FHL4, zur Stadt et al. (2005) 
 **.0004 HEMOPHAGOCYTIC LYMPHOHISTIOCYTOSIS, FAMILIAL, 4**  
 STX11, LEU58PRO [c.173T>C; p.L58P]
 
-In 3 children with FHL4 from unrelated consanguineous Pakistani families, Muller et al. (2014) identified a homozygous c.173T-C transition in the STX11 gene. It results in a leu58-to-pro (L58P) substitution in the Habc domain. The parents were heterozygous for the mutation and had no recorded history of inflammatory disease. The patients had deficient NK cell activity and degranulation, with greatly reduced syntaxin-11 levels in their cells. In HEK-293T cells, the L58P mutant was expressed at wildtype levels but did not bind Munc18-2. One patient was also heterozygous for an UNC13D P271S variant and homozygous for an UNC13D R928C variant, which the authors suggested might contribute to the severity of his disease. ⚠︎
+In 3 children with FHL4 from unrelated consanguineous Pakistani familie[passage identical to curator text removed] Muller et al. (2014) [passage identical to curator text removed]. It results in a leu58-to-pro (L58P) substitution in the Habc domain. The parents were heterozygous for the mutation and had no recorded history of inflammatory disease. The patients had deficient NK cell activity and degranulation, with greatly reduced syntaxin-11 levels in their cells. In HEK-293T cells, the L58P mutant was expressed at wildtype levels but did not bind Munc18-2. One patient was also heterozygous for an UNC13D P271S variant and homozygous for an UNC13D R928C variant, which the authors suggested might contribute to the severity of his disease. ⚠︎
 
 ### REFERENCES
 

@@ -8,7 +8,7 @@ This entry describes a congenital, nonprogressive movement disorder characterize
 
 ### Description
 
-Congenital nonprogressive movement disorder with ataxia and eye movement abnormalities (CONMAE) is a neurologic disorder with onset in infancy or early childhood. It is characterized by ataxia and abnormal eye movements, and the course is nonprogressive. ⚠︎
+[passage identical to curator text removed] a neurologic disorder with onset in infancy or early childhood. It is characterized by ataxia and abnormal eye movements, and the course is nonprogressive. ⚠︎
 
 ### Clinical Synopsis
 

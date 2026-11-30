@@ -38,7 +38,7 @@ Yum et al. (2009) examined a sural nerve biopsy taken from 1 affected sib at age
 
 ### Inheritance
 
-Both autosomal dominant and autosomal recessive inheritance have been reported for CMT1F. Jordanova et al. (2003) suggested that NEFL mutations should be considered in patients with sporadic or dominantly inherited CMT. Abe et al. (2009) concluded that missense NEFL mutations cause a dominant phenotype and that nonsense mutations probably cause a recessive phenotype. Yum et al. (2009) reported autosomal recessive inheritance in a consanguineous Palestinian family. In that family, affected sibs were homozygous for a nonsense mutation and both parents were asymptomatic heterozygous carriers. ⚠︎
+[passage identical to curator text removed]ve been reported for CMT1F. Jordanova et al. (2003) suggested that NEFL mutations should be considered in patients with sporadic or dominantly inherited CMT. Abe et al. (2009) concluded that missense NEFL mutations cause a dominant phenotype and that nonsense mutations probably cause a recessive phenotype. Yum et al. (2009) reported autosomal recessive inheritance in a consanguineous Palestinian family. In that family, affected sibs were homozygous for a nonsense mutation and both parents were asymptomatic heterozygous carriers. ⚠︎
 
 ### Molecular Genetics
 
@@ -46,7 +46,7 @@ Jordanova et al. (2003) screened 323 patients with CMT or related peripheral neu
 
 Abe et al. (2009) screened the NEFL gene in 223 Japanese CMT patients. Patients with the demyelinating form had tested negative for mutations in PMP22, MPZ, GJB1, LITAF, EGR2, GDAP1, MTMR2, and PRX. Patients with the axonal form had tested negative for mutations in MFN2, MPZ, GJB1, HSP27, HSP22, and GARS. The authors found 4 heterozygous missense mutations in 5 unrelated patients: P8L, E90K, N98S, and E396K. In 1 other patient they found a homozygous nonsense mutation, glu140-to-ter (E140X), which they described as the first homozygous nonsense mutation reported in NEFL.
 
-Yum et al. (2009) sequenced NEFL in a consanguineous Palestinian family with severe, early-onset neuropathy. All 4 affected sibs were homozygous for a c.628G-T transversion, predicted to result in a glu210-to-ter (E210X) substitution. Both parents were heterozygous for the mutation, and the unaffected sib did not carry it. In 2 of the affected sibs, the authors found no mutations in PMP22, GJB1, MPZ, EGR2, PRX, LMNA, GDAP1, or MFN2, and no duplication or deletion of PMP22. The mutation had not been found in more than 11,000 individuals analyzed at Athena Diagnostics. In transfected cells, the mutant protein did not form filaments and did not interfere with filament formation by wildtype NFL. ⚠︎
+Yum et al. (2009) sequenced NEFL in a consanguineous Palestinian family with severe, early-onset neuropathy. All 4 affected sibs were homozygous for a c.628G-T transversion, predicted to result in a glu210-to-ter (E210[passage identical to curator text removed] the unaffected sib did not carry it. In 2 of the affected sibs, the authors found no mutations in PMP22, GJB1, MPZ, EGR2, PRX, LMNA, GDAP1, or MFN2, and no duplication or deletion of PMP22. The mutation had not been found in more than 11,000 individuals analyzed at Athena Diagnostics. In transfected cells, the mutant protein did not form filaments and did not interfere with filament formation by wildtype NFL. ⚠︎
 
 ### Genotype/Phenotype Correlations
 
@@ -118,7 +118,7 @@ Abe et al. (2009) identified a heterozygous glu396-to-lys (E396K) mutation in th
 **.0006 CHARCOT-MARIE-TOOTH DISEASE, TYPE 1F**  
 NEFL, GLU210TER [c.628G>T; p.E210*; p.Glu210Ter]
 
-Yum et al. (2009) studied 4 affected sibs from a consanguineous Palestinian family with a severe, early-onset neuropathy. All 4 were homozygous for a c.628G-T transversion in the NEFL gene, predicted to result in a glu210-to-ter (E210X) substitution. Both parents were heterozygous for the mutation, and the unaffected sib did not carry it. The mutation was not found in more than 11,000 individuals analyzed at Athena Diagnostics. In a sural nerve biopsy from 1 patient, axons were labeled by an antiserum against the N terminus of NFL but not the C terminus, and myelinated axons lacked intermediate filaments. In transfected SW-13 vim- cells, the mutant protein did not form filaments and accumulated poorly. It did not interfere with filament formation by coexpressed wildtype NFL, which the authors interpreted as a simple loss of function.
+Yum et al. (2009) studied 4 affected sibs from a consanguineous Palestinian family with a severe, early-onset neuropathy. All 4 were homozygous for a c.628G-T transversion in the NEFL gene, predicted to result in a glu210-to-ter (E210[passage identical to curator text removed] the unaffected sib did not carry it. The mutation was not found in more than 11,000 individuals analyzed at Athena Diagnostics. In a sural nerve biopsy from 1 patient, axons were labeled by an antiserum against the N terminus of NFL but not the C terminus, and myelinated axons lacked intermediate filaments. In transfected SW-13 vim- cells, the mutant protein did not form filaments and accumulated poorly. It did not interfere with filament formation by coexpressed wildtype NFL, which the authors interpreted as a simple loss of function.
 
 ### REFERENCES
 

@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that developmental
 
 ### Description
 
-Developmental and epileptic encephalopathy-123 (DEE123) is an autosomal recessive severe neurodevelopmental disorder. Features reported in affected individuals include global developmental delay, intellectual disability, hypotonia, and seizures, which may be drug-resistant. Some patients have had microcephaly, failure to thrive, and brain MRI abnormalities, including cerebral and cerebellar atrophy (Krami et al., 2022; Rodriguez-Garcia et al., 2022; Dehghanzad et al., 2025).
+[passage identical to curator text removed]n autosomal recessive severe neurodevelopmental disorder. Features reported in affected individuals include global developmental delay, intellectual disability, hypotonia, and seizures, which may be drug-resistant. Some patients have had microcephaly, failure to thrive, and brain MRI abnormalities, including cerebral and cerebellar atrophy (Krami et al., 2022; Rodriguez-Garcia et al., 2022; Dehghanzad et al., 2025).
 
 ### Clinical Features
 
@@ -26,7 +26,7 @@ Dehghanzad et al. (2025) reported a 6-year-old girl of consanguineous Afghan des
 
 ### Inheritance
 
-The transmission pattern of DEE123 in the families reported by Krami et al. (2022), Rodriguez-Garcia et al. (2022), and Dehghanzad et al. (2025) was consistent with autosomal recessive inheritance. In the family reported by Dehghanzad et al. (2025), both clinically unaffected parents were heterozygous carriers of the mutation.
+The transmission pattern of DEE123 in the families reported by Krami et al. (2022), Rodriguez-Garcia et al. (2022), and Dehghanzad et al. (2025) was consistent with autosomal recessive inheritance. In the family reported by Dehghanzad et al. (2025), both clinically [passage identical to curator text removed].
 
 ### Molecular Genetics
 
@@ -34,7 +34,7 @@ In a proband from a consanguineous Moroccan family with DEE123, Krami et al. (20
 
 In a Caucasian girl with DEE123, Rodriguez-Garcia et al. (2022) identified a homozygous deletion-insertion in the HECW2 gene (g.197092814_197092824delinsC) by whole-exome sequencing. The mutation disrupted the splice donor site of intron 22 and caused skipping of exon 22 (r.3766_3917+1del), resulting in an in-frame deletion (p.Leu1256_Trp1306del). Functional studies showed a twofold increase in RNA expression, but protein expression was reduced by 60%. The authors suggested a partial loss-of-function mechanism.
 
-In a 6-year-old girl of consanguineous Afghan descent with DEE123, Dehghanzad et al. (2025) identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602insT), predicted to cause a frameshift and premature termination (Tyr1201LeufsTer7). The mutation was found by whole-exome sequencing and confirmed by Sanger sequencing. Both clinically unaffected parents were heterozygous carriers. The authors predicted that the variant would result in nonsense-mediated mRNA decay. They suggested a loss-of-function mechanism that differs from the mechanism of the missense variants associated with autosomal dominant disease.
+In a 6-year-old girl of consanguineous Afghan descent with DEE123, Dehghanzad et al. (2025) identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602insT), predicted to cause a frameshift and premature termination (Tyr1201LeufsTer7[passage identical to curator text removed] Both clinically unaffected parents were heterozygous carriers. The authors predicted that the variant would result in nonsense-mediated mRNA decay. They suggested a loss-of-function mechanism that differs from the mechanism of the missense variants associated with autosomal dominant disease.
 
 ### Genotype/Phenotype Correlations
 
@@ -69,7 +69,7 @@ Rodriguez-Garcia et al. (2022) and Dehghanzad et al. (2025) noted that de novo h
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 123**  
 HECW2, ARG246TER [c.736C>T; p.Arg246*]
 
-In a proband from a consanguineous Moroccan family with DEE123, Krami et al. (2022) identified a homozygous c.736C-T transition in the HECW2 gene, resulting in an arg246-to-ter (R246X) substitution. The mutation was found by whole-exome sequencing.
+In a proband from a consanguineous Moroccan family with DEE123, Krami et al. (2022) identified a homozygous c.736C-T transition in the HECW2 gene, resulting in an arg246-to-ter (R246[passage identical to curator text removed]
 
 **.0002 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 123**  
 HECW2, 11-BP DEL/1-BP INS [g.197092814_197092824delinsC; r.3766_3917+1del; p.Leu1256_Trp1306del]
@@ -79,7 +79,7 @@ In a Caucasian girl with DEE123, Rodriguez-Garcia et al. (2022) identified a hom
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 123**  
 HECW2, 1-BP INS, 3601T [c.3601_3602insT; p.Y1201Lfs*7]
 
-In a 6-year-old girl of consanguineous Afghan descent with DEE123, Dehghanzad et al. (2025) identified a homozygous 1-bp insertion (c.3601_3602insT) in the HECW2 gene, resulting in a frameshift and premature termination (Tyr1201LeufsTer7). The mutation was found by whole-exome sequencing and confirmed by Sanger sequencing. Both clinically unaffected parents were heterozygous carriers.
+In a 6-year-old girl of consanguineous Afghan descent with DEE123, Dehghanzad et al. (2025) identified a homozygous 1-bp insertion (c.3601_3602insT) in the HECW[passage identical to curator text removed]1201LeufsTer7[passage identical to curator text removed] Both clinically unaffected parents were heterozygous carriers.
 
 ### REFERENCES
 

@@ -20,7 +20,7 @@ Monilethrix is a rare dominant hair disorder. The hair is beaded (moniliform) be
 
 Winter et al. (1997) described monilethrix as a rare dominant hair disorder. The hair is beaded (moniliform) because the hair shaft thins at regular intervals, and it is highly prone to excess weathering and breakage.
 
-Winter et al. (1998) described a French family with monilethrix that showed a particularly variable phenotype. One infant had pronounced dystrophic alopecia, follicular keratosis, and clear-cut moniliform hair. A second infant had no hair loss, and the moniliform hair could be detected only by electron microscopy. An adult family member had no symptoms detectable clinically or by electron microscopy but had clear historical proof of the disease.
+Winter et al. (1998) described a French family with monilethrix that showed a particularly variable phenotype. One infant had [passage identical to curator text removed]-cut moniliform hair. A second infant had no hair loss, and the moniliform hair could be detected only by electron microscopy. An adult family member had no symptoms detectable clinically or by electron microscopy but had clear historical proof of the disease.
 
 ### Inheritance
 
@@ -64,7 +64,7 @@ In affected members of a family with monilethrix, Winter et al. (1997) identifie
 **.0002 MONILETHRIX 2**  
 KRT81, GLU402LYS [p.E402K]
 
-In a French family with a variable monilethrix phenotype, Winter et al. (1998) identified a glu402-to-lys (E402K) mutation in the type II hair keratin hHb1 (KRT81). The mutation affected a highly conserved glutamic acid residue (Glu106 of the 2B subdomain) in the EIATYRRLLEGEE helix termination motif. One infant carrying the mutation had pronounced dystrophic alopecia, follicular keratosis, and clear-cut moniliform hair. In a second infant, moniliform hair could be detected only by electron microscopy. An adult had no clinical or electron microscopic signs but had clear historical proof of the disease.
+In a French family with a variable monilethrix phenotype, Winter et al. (1998) identified a glu402-to-lys (E402K) mutation in the type II hair keratin hHb1 (KRT81). The mutation affected a highly conserved glutamic acid residue (Glu106 of the 2B subdomain) in the EIATYRRLLEGEE helix termination motif. One infant carrying the mutation had [passage identical to curator text removed]-cut moniliform hair. In a second infant, moniliform hair could be detected only by electron microscopy. An adult had no clinical or electron microscopic signs but had clear historical proof of the disease.
 
 ### REFERENCES
 

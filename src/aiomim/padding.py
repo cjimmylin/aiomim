@@ -852,8 +852,10 @@ def summarise(n_entries: int | None = None) -> dict[str, Any]:
     result["new_calls_total"] = sum(totals)
     out = results_dir()
     out.mkdir(parents=True, exist_ok=True)
-    _write(out / "padding.json", result)
-    (out / "padding.md").write_text(markdown(result), encoding="utf-8")
+    from .redact import write_redacted, write_result_json   # passages identical to curator text are removed
+
+    write_result_json(out / "padding.json", result)
+    write_redacted(out / "padding.md", markdown(result))
     return result
 
 

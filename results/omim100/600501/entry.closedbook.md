@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that ABCD syndrome
 
 ### Description
 
-ABCD syndrome is an autosomal recessive neurocristopathy. Its name is an acronym for its cardinal features: albinism, a black lock of hair, a cell migration disorder of the neurocytes of the gut (Hirschsprung disease, or intestinal aganglionosis), and sensorineural deafness. The disorder is now thought to belong to the Waardenburg-Shah (Waardenburg syndrome type 4) spectrum caused by EDNRB mutations. ⚠︎
+ABCD syndrome is an autosomal recessive neurocristopathy. Its name is an acronym for its cardinal features: albinism, a black lock of hair, a [passage identical to curator text removed], or intestinal aganglionosis), and sensorineural deafness. The disorder is now thought to belong to the Waardenburg-Shah (Waardenburg syndrome type 4) spectrum caused by EDNRB mutations. ⚠︎
 
 ### Clinical Features
 
@@ -30,7 +30,7 @@ The family reported by Gross et al. (1995) suggested autosomal recessive inherit
 
 ### Molecular Genetics
 
-In the patient originally reported by Gross et al. (1995), Verheij et al. (2002) identified a homozygous nonsense mutation in the EDNRB gene (arg201-to-ter; R201X). They concluded that ABCD syndrome is not a separate entity but part of the spectrum of Waardenburg syndrome type 4 (Shah-Waardenburg syndrome) caused by EDNRB mutation. ⚠︎
+In the patient originally report[passage identical to curator text removed] Gross et al. (1995), Verheij et al. (2002) [passage identical to curator text removed] nonsense mutation in the EDNRB gene (arg201-to-ter; R201X). They concluded that ABCD syndrome is not a separate entity but part of the spectrum of Waardenburg syndrome type 4 (Shah-Waardenburg syndrome) caused by EDNRB mutation. ⚠︎
 
 ### Clinical Synopsis
 
@@ -53,7 +53,7 @@ In the patient originally reported by Gross et al. (1995), Verheij et al. (2002)
 **.0001 ABCD SYNDROME**  
 EDNRB, ARG201TER [p.Arg201Ter]
 
-In the patient with ABCD syndrome originally reported by Gross et al. (1995), Verheij et al. (2002) identified a homozygous arg201-to-ter (R201X) nonsense mutation in the EDNRB gene. ⚠︎
+In the patient with ABCD syndrome originally report[passage identical to curator text removed] Gross et al. (1995), Verheij et al. (2002) [passage identical to curator text removed] arg201-to-ter (R201X) nonsense mutation in the EDNRB gene. ⚠︎
 
 ### REFERENCES
 

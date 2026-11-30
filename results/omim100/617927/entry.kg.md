@@ -49,7 +49,7 @@ Thevenon et al. (2016) studied 3 sibs from a consanguineous Indian family with a
 
 ### Pathogenesis
 
-Thevenon et al. (2016) found that fibroblasts from the patients had a normal number and length of primary cilia but reduced anterograde ciliary transport. IFT57 staining at the ciliary tip was significantly decreased (90% vs 35%), and staining at the basal body was increased. Stimulation with SAG produced poor induction of GLI1 mRNA in patient fibroblasts. siRNA knockdown of IFT57 in control fibroblasts abolished GLI1 induction. These results indicated defective sonic hedgehog signaling, and the authors suggested that this defect underlies many of the phenotypes.
+Thevenon et al. (2016) found that fibroblasts from the patients had a normal number and length of primary cilia but reduced anterograde ciliary transport. [passage identical to curator text removed] (90% vs 35%), and staining at the basal body was increased. Stimulation with SAG produced poor induction of GLI1 mRNA in patient fibroblasts. siRNA knockdown of IFT57 in control fibroblasts abolished GLI1 induction. These results indicated defective sonic hedgehog signaling, and the authors suggested that this defect underlies many of the phenotypes.
 
 ### Clinical Synopsis
 

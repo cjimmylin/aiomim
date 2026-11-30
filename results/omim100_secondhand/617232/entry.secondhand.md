@@ -14,11 +14,11 @@ MUSCULAR DYSTROPHY, LIMB-GIRDLE, TYPE 2Z
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive limb-girdle muscular dystrophy-21 (LGMDR21) is caused by homozygous or compound heterozygous mutation in the POGLUT1 gene on chromosome 3q.
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]aused by homozygous or compound heterozygous mutation in the POGLUT1 gene on chromosome 3q.
 
 ### Description
 
-Autosomal recessive limb-girdle muscular dystrophy-21 (LGMDR21) is a progressive muscle disorder. Weakness is mainly proximal and predominantly affects the lower limbs. Age at onset ranges from congenital and infantile to adult, and many patients eventually use a wheelchair. Scapular winging is common. Serum creatine kinase is usually normal or only mildly elevated. Muscle imaging shows a distinctive 'inside-to-outside' pattern of fatty degeneration of the thigh muscles. Muscle biopsy shows reduced alpha-dystroglycan glycosylation, reduced activated NOTCH1, and a reduced number of satellite cells (Servian-Morilla et al., 2016; Servian-Morilla et al., 2020).
+[passage identical to curator text removed] a progressive muscle disorder. Weakness is mainly proximal and predominantly affects the lower limbs. Age at onset ranges from congenital and infantile to adult, and many patients eventually use a wheelchair. Scapular winging is common. Serum creatine kinase is usually normal or only mildly elevated. Muscle imaging shows a distinctive 'inside-to-outside' pattern of fatty degeneration of the thigh muscles. Muscle biopsy shows reduced alpha-dystroglycan glycosylation, reduced activated NOTCH1, and a reduced number of satellite cells (Servian-Morilla et al., 2016; Servian-Morilla et al., 2020).
 
 ### Nomenclature
 
@@ -104,7 +104,7 @@ Servian-Morilla et al. (2020) proposed muscle MRI as a useful screening tool for
 **.0001 MUSCULAR DYSTROPHY, LIMB-GIRDLE, AUTOSOMAL RECESSIVE 21**  
 POGLUT1, ASP233GLU [c.699T>G; p.D233E]
 
-Servian-Morilla et al. (2016) studied 4 sibs from a consanguineous Spanish family with LGMDR21. They were homozygous for a c.699T-G transversion in the POGLUT1 gene, resulting in an asp233-to-glu (D233E) substitution in the CAP10 domain. The mutation was found by homozygosity mapping and exome sequencing and segregated with the disease. It was absent from ExAC and from 919 samples from 57 populations. The mutant protein was expressed normally but had markedly reduced O-glucosyltransferase and O-xylosyltransferase activity, with some residual activity. It only weakly rescued muscle development in Drosophila rumi mutants. Patient muscle showed decreased Notch signaling and fewer satellite cells.
+Servian-Morilla et al. (2016) studied 4 sibs from a consanguineous Spanish family with LGMDR21. They were homozygous for a [passage identical to curator text removed] in the CAP10 domain. The mutation was found by homozygosity mapping and exome sequencing and segregated with the disease. It was absent from ExAC and from 919 samples from 57 populations. The mutant protein was expressed normally but had markedly reduced O-glucosyltransferase and O-xylosyltransferase activity, with some residual activity. It only weakly rescued muscle development in Drosophila rumi mutants. Patient muscle showed decreased Notch signaling and fewer satellite cells.
 
 Servian-Morilla et al. (2020) found D233E in compound heterozygosity with R279Q in a 24-year-old man with congenital-onset LGMDR21. Primary myoblasts from this patient showed decreased proliferation and facilitated differentiation.
 
@@ -116,12 +116,12 @@ Servian-Morilla et al. (2020) studied a 24-year-old man with congenital-onset LG
 **.0003 MUSCULAR DYSTROPHY, LIMB-GIRDLE, AUTOSOMAL RECESSIVE 21**  
 POGLUT1, ILE129THR [p.I129T]
 
-Servian-Morilla et al. (2020) studied a 46-year-old man with infantile-onset LGMDR21 (family 3) who was homozygous for an ile129-to-thr (I129T) mutation in the POGLUT1 gene. The variant was absent from ExAC. In HEK293T cells, the mutant protein was poorly secreted and was not detected in cell lysates. It gave little or no rescue of Notch1 EGF1-18 secretion in POGLUT1-knockout cells. In Drosophila, it only partially rescued muscle development.
+Servian-Morilla et al. (2020) studied a 46-year-old man with infantile-onset LGMDR21 (family 3) who was homozygous [passage identical to curator text removed] variant was absent from ExAC. In HEK293T cells, the mutant protein was poorly secreted and was not detected in cell lysates. It gave little or no rescue of Notch1 EGF1-18 secretion in POGLUT1-knockout cells. In Drosophila, it only partially rescued muscle development.
 
 **.0004 MUSCULAR DYSTROPHY, LIMB-GIRDLE, AUTOSOMAL RECESSIVE 21**  
 POGLUT1, ARG98TRP [p.R98W]
 
-Servian-Morilla et al. (2020) studied 3 sisters with adult-onset LGMDR21 (family 4) who were homozygous for an arg98-to-trp (R98W) mutation in the POGLUT1 gene. The mutant protein was poorly secreted from HEK293T cells and gave little or no rescue of Notch1 EGF1-18 secretion in POGLUT1-knockout cells. Its expression was decreased in transgenic flies.
+Servian-Morilla et al. (2020) studied 3 sisters with adult-onset LGMDR21 (family 4) who were homozygous [passage identical to curator text removed]nt protein was poorly secreted from HEK293T cells and gave little or no rescue of Notch1 EGF1-18 secretion in POGLUT1-knockout cells. Its expression was decreased in transgenic flies.
 
 **.0005 MUSCULAR DYSTROPHY, LIMB-GIRDLE, AUTOSOMAL RECESSIVE 21**  
 POGLUT1, TYR57CYS [p.Y57C]

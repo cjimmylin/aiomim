@@ -115,7 +115,7 @@ In 33 Old Order Amish patients with GGM, Xin and Wang (2011) found a homozygous 
 **.0004 GLUCOSE/GALACTOSE MALABSORPTION**  
 SLC5A1, ARG558HIS [c.1673G>A; p.R558H]
 
-In 33 Old Order Amish patients with GGM, Xin and Wang (2011) found a homozygous c.1673G-A mutation in the SLC5A1 gene, resulting in an arg558-to-his (R558H) substitution. It was 1 of 4 homozygous missense mutations that cosegregated with the phenotype in all affected individuals.
+In 33 Old Order Amish patients with GGM, Xin and Wang (2011) found a homozygous c.1673G-A mutation in [passage identical to curator text removed]. It was 1 of 4 homozygous missense mutations that cosegregated with the phenotype in all affected individuals.
 
 **.0005 GLUCOSE/GALACTOSE MALABSORPTION**  
 SLC5A1, HIS615GLN [c.1845C>G; p.H615Q]

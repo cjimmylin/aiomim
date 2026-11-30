@@ -40,7 +40,7 @@ The transmission pattern of HSSD in the families reported by van de Kamp et al. 
 
 ### Molecular Genetics
 
-By exome sequencing in a Dutch boy with HSSD, van de Kamp et al. (2023) identified a homozygous c.34C-T transition in exon 1 of the SLC13A1 gene, resulting in an arg12-to-ter (R12X) substitution. This variant had previously been shown to cause total loss of function in Xenopus oocytes. Both parents were heterozygous. The patient also carried a homozygous ala455-to-glu (A455E) mutation in the CFTR gene. Both genes lay within a 20-Mb region of homozygosity on chromosome 7q31.32, suggesting a common ancestor, although the parents were unaware of consanguinity.
+By exome sequencing in a Dutch boy with HSSD, van de Kamp et al. (2023) identified a homozygous c.34C-T transition [passage identical to curator text removed] This variant had previously been shown to cause total loss of function in Xenopus oocytes. Both parents were heterozygous. The patient also carried a homozygous ala455-to-glu (A455E) mutation in the CFTR gene. Both genes lay within a 20-Mb region of homozygosity on chromosome 7q31.32, suggesting a common ancestor, although the parents were unaware of consanguinity.
 
 In 5 children from 4 families with HSSD, Tise et al. (2025) identified homozygous or compound heterozygous mutations in the SLC13A1 gene by exome or genome sequencing; some patients were identified through GeneMatcher. Proband 1 was compound heterozygous for the R12X mutation, inherited from his father, and a gly448-to-asp (G448D) mutation, inherited from his mother. Proband 2 was homozygous for a tyr582-to-his (Y582H) mutation, found by a targeted search after trio genome sequencing was unrevealing. Affected twins were compound heterozygous for a trp48-to-ter (W48X) mutation and a leu516-to-pro (L516P) mutation. The text stated that L516P was paternal and W48X maternal, whereas the table listed the opposite. Proband 5 was homozygous for the W48X mutation. In stably transfected MDCK cells, the G448D, L516P, and Y582H variants, as well as an R237C variant, showed no detectable [35S]-sulfate uptake but were expressed at the plasma membrane at levels similar to wildtype.
 
@@ -100,29 +100,29 @@ van de Kamp et al. (2023) noted that the SLC13A1 loss-of-function variants R12X 
 **.0001 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, ARG12TER [c.34C>T; p.Arg12Ter; p.(Arg12*)]
 
-In a Dutch boy with HSSD, van de Kamp et al. (2023) identified a homozygous c.34C-T transition in exon 1 of the SLC13A1 gene, resulting in an arg12-to-ter (R12X) substitution. The mutation was found by exome sequencing, and both parents were heterozygous. The variant had previously been shown to cause total loss of function in Xenopus oocytes. The patient had profound hyposulfatemia, with fractional sulfate excretion close to 100%.
+In a Dutch boy with HSSD, van de Kamp et al. (2023) identified a homozygous c.34C-T transition [passage identical to curator text removed] The mutation was found by exome sequencing, and both parents were heterozygous. The variant had previously been shown to cause total loss of function in Xenopus oocytes. The patient had profound hyposulfatemia, with fractional sulfate excretion close to 100%.
 
-In a 3-year-old boy of European ancestry with HSSD (proband 1), Tise et al. (2025) identified compound heterozygous mutations in the SLC13A1 gene by trio exome sequencing: the paternally inherited R12X mutation and a maternally inherited c.1343G-A transition resulting in a gly448-to-asp (G448D) substitution. The proband had increased urinary sulfate excretion.
+In a 3-year-old boy of European ancestry with HSSD (proband 1), Tise et al. (2025) [passage identical to curator text removed] SLC13A1 gene by trio exome sequencing: the paternally inherited R12X mutation and a maternally inherited c.1343G-A transition resulting in a gly448-to-asp (G448D) substitution. The proband had increased urinary sulfate excretion.
 
 **.0002 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, GLY448ASP [c.1343G>A; p.Gly448Asp]
 
-In a boy with HSSD (proband 1), Tise et al. (2025) identified compound heterozygous mutations in the SLC13A1 gene: a maternally inherited c.1343G-A transition resulting in a gly448-to-asp (G448D) substitution, and the paternally inherited R12X mutation. The variant was present in the heterozygous state 221 times in gnomAD v4.1.0 and was absent in the homozygous state. In stably transfected MDCK cells, G448D showed no detectable [35S]-sulfate transport but was expressed at the plasma membrane.
+In a boy with HSSD (proband 1), Tise et al. (2025) [passage identical to curator text removed] SLC13A1 gene: a maternally inherited c.1343G-A transition resulting in a gly448-to-asp (G448D) substitution, and the paternally inherited R12X mutation. The variant was present in the heterozygous state 221 times in gnomAD v4.1.0 and was absent in the homozygous state. In stably transfected MDCK cells, G448D showed no detectable [35S]-sulfate transport but was expressed at the plasma membrane.
 
 **.0003 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, TYR582HIS [c.1744T>C; p.Tyr582His]
 
-In a girl of Asian ancestry with HSSD (proband 2), born to nonconsanguineous parents, Tise et al. (2025) identified a homozygous c.1744T-C transition in the SLC13A1 gene, resulting in a tyr582-to-his (Y582H) substitution, with biparental inheritance. The mutation was found by a targeted search of trio genome sequencing data. The proband had a plasma sulfate of 0.107 mM (reference, 0.3-0.5 mM). In stably transfected MDCK cells, Y582H showed no detectable [35S]-sulfate transport but was expressed at the plasma membrane.
+In a girl of Asian ancestry with HSSD (proband 2), born to nonconsanguineous parents, Tise et al. (2025) identified a homozygous c.1744T-C transition [passage identical to curator text removed], with biparental inheritance. The mutation was found by a targeted search of trio genome sequencing data. The proband had a plasma sulfate of 0.107 mM (reference, 0.3-0.5 mM). In stably transfected MDCK cells, Y582H showed no detectable [35S]-sulfate transport but was expressed at the plasma membrane.
 
 **.0004 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, TRP48TER [c.144G>A; p.Trp48Ter; p.(Trp48*)]
 
-In fraternal twins with HSSD (probands 3 and 4), Tise et al. (2025) identified compound heterozygous mutations in the SLC13A1 gene by quad exome sequencing: a c.144G-A transition resulting in a trp48-to-ter (W48X) substitution, and a c.1547T-C transition resulting in a leu516-to-pro (L516P) substitution. The parental origin of each variant was reported inconsistently between the text and the table. In an unrelated boy with HSSD (proband 5), found by trio genome sequencing, the W48X mutation was present in the homozygous state with biparental inheritance.
+In fraternal twins with HSSD (probands 3 and 4), Tise et al. (2025) [passage identical to curator text removed] SLC13A1 gene by quad exome sequencing: a c.144G-A transition [passage identical to curator text removed] resulting in a leu516-to-pro (L516P) substitution. The parental origin of each variant was reported inconsistently between the text and the table. In an unrelated boy with HSSD (proband 5), found by trio genome sequencing, the W48X mutation was present in the homozygous state with biparental inheritance.
 
 **.0005 HYPOSULFATEMIA WITH SKELETAL DYSPLASIA**  
 SLC13A1, LEU516PRO [c.1547T>C; p.Leu516Pro]
 
-In fraternal twins with HSSD, Tise et al. (2025) identified a c.1547T-C transition in the SLC13A1 gene, resulting in a leu516-to-pro (L516P) substitution, in compound heterozygosity with the W48X mutation. Molecular modeling predicted that the substitution would remove most contacts of the residue within transmembrane domain 10. In stably transfected MDCK cells, L516P showed no detectable [35S]-sulfate transport but was expressed at the plasma membrane.
+In fraternal twins with HSSD, Tise et al. (2025) identified a c.1547T-C transition [passage identical to curator text removed] in compound heterozygosity with the W48X mutation. Molecular modeling predicted that the substitution would remove most contacts of the residue within transmembrane domain 10. In stably transfected MDCK cells, L516P showed no detectable [35S]-sulfate transport but was expressed at the plasma membrane.
 
 ### REFERENCES
 

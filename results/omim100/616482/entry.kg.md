@@ -30,7 +30,7 @@ Zankl et al. (2008) described the prenatal and postnatal features of a patient w
 
 ### Molecular Genetics
 
-In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified the same missense mutation in the FGFR3 gene, A1949T, resulting in a lys650-to-met (K650M) substitution. The change lies at the nucleotide next to the thanatophoric dysplasia type II mutation (A1948G; Lys650Glu) and produces a different amino acid substitution at a highly conserved codon in the activation loop of the kinase domain. In transient transfection studies, the Lys650Met mutation caused a dramatic increase in constitutive receptor kinase activity, about 3 times higher than that of the thanatophoric dysplasia type II mutation Lys650Glu. Bellus et al. (1999) referred to this identification of the Lys650Met mutation in the tyrosine kinase domain of FGFR3 in the 4 unrelated individuals.
+In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified the same missense mutation in the FGFR3 gene, A1949T, resulting in a lys650-to-met (K650M) substitution. The change lies at the nucleotide next to the thanatophoric dysplasia type II mutation (A1948G; Lys650Glu) and produces a different amino acid substitution at a highly conserved codon in the activation loop of the kinase domain. In transient transfection studies, the Lys650[passage identical to curator text removed]bout 3 times higher than that of the thanatophoric dysplasia type II mutation Lys650Glu. Bellus et al. (1999) referred to this identification of the Lys650Met mutation in the tyrosine kinase domain of FGFR3 in the 4 unrelated individuals.
 
 In a patient with SADDAN, Zankl et al. (2008) confirmed the clinical diagnosis by identifying the FGFR3 Lys650Met mutation on mutation analysis. They noted that this was one of only 6 cases of SADDAN with molecular analysis reported in the literature.
 
@@ -75,7 +75,7 @@ To determine whether the FGFR3 K650M mutation causes the SADDAN phenotype, Iwata
 **.0001 SEVERE ACHONDROPLASIA WITH DEVELOPMENTAL DELAY AND ACANTHOSIS NIGRICANS (SADDAN)**  
 FGFR3, LYS650MET [c.1949A>T; p.A1949T; p.K650M]
 
-In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified an A1949T transversion in the FGFR3 gene, resulting in a lys650-to-met (K650M) substitution at a highly conserved codon in the activation loop of the kinase domain. The mutation lies at the nucleotide next to the thanatophoric dysplasia type II mutation (A1948G; Lys650Glu). In transient transfection studies, the K650M mutation caused a dramatic increase in constitutive receptor kinase activity, about 3 times higher than that of the Lys650Glu mutation.
+In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified an A1949T transversion in the FGFR3 gene, resulting in a lys650-to-met (K650M) substitution at a highly conserved codon in the activation loop of the kinase domain. The mutation lies at the nucleotide next to the thanatophoric dysplasia type II mutation (A1948G; Lys650Glu). In transient transfection studies, the K650M [passage identical to curator text removed]bout 3 times higher than that of the Lys650Glu mutation.
 
 Bellus et al. (1999) described the phenotype associated with the K650M mutation in detail. They noted that although it lies in the same codon as the thanatophoric dysplasia type II mutation and has a similar effect on constitutive activation of the FGFR3 tyrosine kinase, it is not associated with cloverleaf skull or craniosynostosis.
 

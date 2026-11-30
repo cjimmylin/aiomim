@@ -100,7 +100,7 @@ Hutton and Chilcote (1974) found that splenectomy generally abolished the requir
 
 ### Animal Model
 
-Merkle and Pretsch (1993) described 2 mouse mutations causing hereditary GPI deficiency associated with chronic nonspherocytic hemolytic anemia. The hemolytic syndrome, characterized by decreased erythrocyte number, hematocrit, and hemoglobin, increased reticulocytes and plasma bilirubin, and increased liver- and spleen-somatic indices, was manifested only in homozygous mutants; heterozygotes showed no hematologic differences from wildtype. Homozygous mutant erythrocytes had increased glucose-6-phosphate concentration and apparently reduced ATP concentration and glycolytic rate. Homozygous anemic mice showed hepatosplenomegaly, adaptations to hypoxia, marked reduction of body weight, and increased lethality, the latter 2 correlated with the degree of enzyme deficiency in tissues. The authors concluded that these mutants are excellent animal models for the human disease.
+Merkle and Pretsch (1993) described 2 mouse mutations causing hereditary GPI [passage identical to curator text removed]. The hemolytic syndrome, characterized by decreased erythrocyte number, hematocrit, and hemoglobin, increased reticulocytes and plasma bilirubin, and increased liver- and spleen-somatic indices, was manifested only in homozygous mutants; heterozygotes showed no hematologic differences from wildtype. Homozygous mutant erythrocytes had increased glucose-6-phosphate concentration and apparently reduced ATP concentration and glycolytic rate. Homozygous anemic mice showed hepatosplenomegaly, adaptations to hypoxia, marked reduction of body weight, and increased lethality, the latter 2 correlated with the degree of enzyme deficiency in tissues. The authors concluded that these mutants are excellent animal models for the human disease.
 
 ### Clinical Synopsis
 
@@ -135,12 +135,12 @@ Merkle and Pretsch (1993) described 2 mouse mutations causing hereditary GPI def
 **.0001 HEMOLYTIC ANEMIA, NONSPHEROCYTIC, DUE TO GLUCOSE PHOSPHATE ISOMERASE DEFICIENCY, WITH NEUROLOGIC DYSFUNCTION (GPI HOMBURG)**  
 GPI, HIS20PRO [59A-C; H20P]
 
-In a patient with severe GPI deficiency and neurologic deficits (GPI Homburg), Kugler et al. (1998) identified compound heterozygosity for a 59A-C transversion in the GPI gene, resulting in a his20-to-pro (H20P) substitution, and a 1016T-C transition resulting in a leu339-to-pro (L339P) substitution. The authors suggested that, owing to the insertion of proline, both mutations were likely to affect folding and activity of the enzyme.
+[passage identical to curator text removed] Kugler et al. (1998) [passage identical to curator text removed]sity for a 59A-C transversion in the GPI gene, resulting in a his20-to-pro (H20P) substitution, and a 1016T-C transition resulting in a leu339-to-pro (L339P) substitution. The authors suggested that, owing to the insertion of proline, both mutations were likely to affect folding and activity of the enzyme.
 
 **.0002 HEMOLYTIC ANEMIA, NONSPHEROCYTIC, DUE TO GLUCOSE PHOSPHATE ISOMERASE DEFICIENCY, WITH NEUROLOGIC DYSFUNCTION (GPI HOMBURG)**  
 GPI, LEU339PRO [1016T-C; L339P]
 
-For discussion of the leu339-to-pro (L339P) mutation in the GPI gene, resulting from a 1016T-C transition, that was found in compound heterozygous state in a patient with GPI deficiency and neurologic deficits (GPI Homburg) by Kugler et al. (1998), see GPI, HIS20PRO.
+[passage identical to curator text removed], resulting from a 1016T-C transi[passage identical to curator text removed]PI deficiency and neurologic deficits (GPI Homburg) by Kugler et al. (1998), see GPI, HIS20PRO.
 
 **.0003 HEMOLYTIC ANEMIA, NONSPHEROCYTIC, DUE TO GLUCOSE PHOSPHATE ISOMERASE DEFICIENCY (GPI CALDEN)**  
 GPI, HIS389ARG [1166A-G; H389R]

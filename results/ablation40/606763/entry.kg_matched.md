@@ -46,7 +46,7 @@ In affected members of a consanguineous Arabic-origin family (UCL89) with CILD2,
 
 In affected members of an Arabic-origin family (UCL66/67) with CILD2, originally linked to the CILD2 locus, Mitchison et al. (2012) identified a homozygous nonsense mutation in exon 4 of the DNAAF3 gene (R136X). The variant was absent from 148 population-matched Arabic control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases.
 
-By sequencing DNAAF3 in 112 additional PCD families, Mitchison et al. (2012) identified a homozygous 1-bp insertion in exon 6 (c.762_763insT) in a first-cousin UK-Pakistani family (UCL71) showing evidence of linkage to chromosome 19; the insertion was predicted to cause a frameshift and premature termination. The variant was absent from 172 UK-Pakistani control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases. In all 3 families, affected individuals were homozygous and unaffected parents and sibs were heterozygous for the mutations.
+By sequencing DNAAF3 in 112 additional PCD families, Mitchison et al. (2012) [passage identical to curator text removed] in exon 6 (c.762_763insT) in a first-cousin UK-Pakistani family (UCL71) showing evidence of linkage to chromosome 19; the inser[passage identical to curator text removed]. The variant was absent from 172 UK-Pakistani control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases. In all 3 families, affected individuals were homozygous and [passage identical to curator text removed]s.
 
 Mitchison et al. (2012) also found a homozygous c.973G-A variant in DNAAF3, resulting in an ala325-to-thr (A325T) substitution, in a Belgian PCD patient (OP-549). However, this variant was carried by 1 of 192 Caucasian control chromosomes, was predicted to be benign, affected a nonconserved residue, and was considered likely to be a Caucasian polymorphism.
 
@@ -101,17 +101,17 @@ Mitchison et al. (2012) found that morpholino knockdown of dnaaf3 in zebrafish c
 **.0001 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, LEU108PRO [c.323T>C; p.L108P]
 
-In affected members of a consanguineous Arabic-origin family (UCL89) with CILD2, including affected monozygotic twins, Mitchison et al. (2012) identified a homozygous c.323T-C transition in exon 3 of the DNAAF3 gene, resulting in a leu108-to-pro (L108P) substitution at a residue highly conserved across ciliated species. The family had originally been linked to the CILD2 locus. Unaffected parents and sibs were heterozygous. The variant was not found in 148 population-matched Arabic control chromosomes or in the dbSNP, 1000 Genomes, or NHLBI-ESP databases, and was predicted to be probably damaging.
+In affected members of a consanguineous Arabic-origin family (UCL89) with CILD2, including affected monozygotic twins, Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] residue highly conserved across ciliated species. The family had originally been linked to the CILD2 locus. Unaffected parents and sibs were heterozygous. The variant was not found in 148 population-matched Arabic control chromosomes or in the dbSNP, 1000 Genomes, or NHLBI-ESP databases, and was predicted to be probably damaging.
 
 **.0002 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, ARG136TER [c.406C>T; p.R136*]
 
-In affected members of an Arabic-origin family (UCL66/67) with CILD2, originally linked to the CILD2 locus, Mitchison et al. (2012) identified a homozygous c.406C-T transition in exon 4 of the DNAAF3 gene, resulting in an arg136-to-ter (R136X) substitution. Unaffected parents and sibs were heterozygous. The variant was absent from 148 population-matched Arabic control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases.
+In affected members of an Arabic-origin family (UCL66/67) with CILD2, originally linked to the CILD2 locus, Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] Unaffected parents and sibs were heterozygous. The variant was absent from 148 population-matched Arabic control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases.
 
 **.0003 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, 1-BP INS, 762T [c.762_763inst; p.V255Cfs; p.V255fs]
 
-In affected members of a first-cousin UK-Pakistani family (UCL71) with CILD2 showing evidence of linkage to chromosome 19, Mitchison et al. (2012) identified a homozygous 1-bp insertion (c.762_763insT) in exon 6 of the DNAAF3 gene, predicted to cause a frameshift and premature termination (Val255CysfsTer12). Unaffected parents and sibs were heterozygous. The variant was absent from 172 UK-Pakistani control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases.
+In affected members of a first-cousin UK-Pakistani family (UCL71) with CILD2 showing evidence of linkage to chromosome 19, Mitchison et al. (2012) [passage identical to curator text removed]c.762_763insT) in exon 6 of the DNAAF3 [passage identical to curator text removed] (Val255CysfsTer12). Unaffected parents and sibs were heterozygous. The variant was absent from 172 UK-Pakistani control chromosomes and from the dbSNP, 1000 Genomes, and NHLBI-ESP databases.
 
 ### REFERENCES
 

@@ -48,7 +48,7 @@ Boyden et al. (2012) performed a genomewide linkage scan in family 1030 and foun
 
 In the 3 affected sibs of family 1030 with a myopathy resembling multiminicore disease, Boyden et al. (2012) used linkage-filtered whole genome sequencing to identify compound heterozygous missense mutations in the MEGF10 gene. The mutations were C326R and C774R. Sanger sequencing confirmed that the mutations were in trans and segregated with the disease. Both mutations were absent from public databases and from genotyped controls. Boyden et al. (2012) also sequenced MEGF10 in 190 patients with unexplained myopathies. One patient (subject 105-1) was heterozygous for an R71W mutation inherited from an unaffected parent. No second mutation was found by cDNA sequencing, and the patient had no SEPN1 or RYR1 mutations. The authors suggested that she may carry a second MEGF10 mutation they were unable to detect. In zebrafish, knockdown of megf10 produced a myopathic phenotype, which the authors took as support for the pathogenicity of the human mutations.
 
-In a Japanese patient with the milder MEGF10 myopathy phenotype, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene: a splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
+In a Japanese patient with the milder MEGF10 myopathy phenotype, Takayama et al. (2016) [passage identical to curator text removed] splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
 
 In a 66-year-old man with adult-onset myopathy and respiratory failure, Harris et al. (2018) used exome sequencing to identify compound heterozygous mutations in the MEGF10 gene. One was a novel essential splice site mutation (c.1426+1G-T) and the other was a novel missense variant (C118R). ⚠︎
 
@@ -141,7 +141,7 @@ Boyden et al. (2012) knocked down megf10 in zebrafish using 4 splice-blocking mo
 **.0001 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS326ARG [c.976T>C; p.C326R]
 
-In 3 affected sibs of a non-consanguineous Caucasian family of mixed European ancestry (family 1030) with a myopathy resembling multiminicore disease, Boyden et al. (2012) identified compound heterozygous mutations in the MEGF10 gene. One was a c.976T-C transition in exon 10, resulting in a cys326-to-arg (C326R) substitution at the fourth cysteine of EGF-like domain 6; this residue is conserved in 43 of 43 species. The other was C774R. The mutations were found by linkage-filtered whole genome sequencing. Sanger sequencing confirmed that they were in trans and segregated with the disease. The C326R mutation was absent from dbSNP, 1000 Genomes, the Exome Sequencing Project, and 715 genotyped controls.
+In 3 affected sibs of a non-consanguineous Caucasian family of mixed European ancestry (family 1030) with a myopathy resembling multiminicore disease, Boyden et al. (2012) [passage identical to curator text removed]. One was a c.976T-C transition in exon 10, resulting in a cys326-to-arg (C326R) substitution at the fourth cysteine of EGF-like domain 6; this residue is conserved in 43 of 43 species. The other was C774R. The mutations were found by linkage-filtered whole genome sequencing. Sanger sequencing confirmed that they were in trans and segregated with the disease. The C326R mutation was absent from dbSNP, 1000 Genomes, the Exome Sequencing Project, and 715 genotyped controls.
 
 **.0002 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS774ARG [c.2320T>C; p.C774R]
@@ -156,7 +156,7 @@ Boyden et al. (2012) sequenced MEGF10 in 190 patients with unexplained myopathie
 **.0004 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, 2981-2A-G [c.2981-2A>G]
 
-In a Japanese patient with the milder MEGF10 myopathy phenotype, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene: a splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
+In a Japanese patient with the milder MEGF10 myopathy phenotype, Takayama et al. (2016) [passage identical to curator text removed] splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
 
 **.0005 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS810TYR [p.C810Y]

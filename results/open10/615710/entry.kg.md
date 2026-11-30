@@ -245,17 +245,17 @@ Chandra et al. (2014) identified a previously unreported homozygous val506-to-gl
 **.0010 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG726TER [c.2176C>T; p.R726*]
 
-In 2 Turkish double first cousins with Mitchell-Riley syndrome and childhood-onset diabetes, Sansbury et al. (2015) identified compound heterozygosity for 2 nonsense mutations in the RFX6 gene. One was a c.2176C-T transition in exon 17, resulting in an arg726-to-ter (R726X) substitution. The other was R866X. The mutations were found by targeted next-generation sequencing and confirmed by Sanger sequencing. The authors predicted that the R726X mutation would be subject to nonsense-mediated decay. The fathers were heterozygous for R726X, and the mutation was traced back to a grandmother.
+In 2 Turkish double first cousins with Mitchell-Riley syndrome and childhood-onset diabetes, Sansbury et al. (2015) [passage identical to curator text removed] RFX6 gene. One was [passage identical to curator text removed]. The other was R866X. The mutations were [passage identical to curator text removed] The authors predicted that the R726X mutation would be subject to nonsense-mediated decay. The fathers were heterozygous for R726X, and the mutation was traced back to a grandmother.
 
 **.0011 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG866TER [c.2596C>T; p.R866*]
 
-In 2 Turkish double first cousins with Mitchell-Riley syndrome and childhood-onset diabetes, Sansbury et al. (2015) found compound heterozygosity for the R726X mutation and a c.2596C-T transition in exon 18 of the RFX6 gene, resulting in an arg866-to-ter (R866X) substitution. The R866X mutation was inherited from the mothers. Because it lies within 50 nucleotides of the last exon-exon boundary, the authors predicted that it escapes nonsense-mediated decay and yields a partially truncated protein that keeps the entire DNA-binding domain and may retain some function. They suggested that this residual function might explain the later onset of diabetes and the otherwise milder phenotype.
+In 2 Turkish double first cousins with Mitchell-Riley syndrome and childhood-onset diabetes, Sansbury et al. (2015) found compound heterozygosity for the R726X mutation and a [passage identical to curator text removed]. The R866X mutation was inherited from the mothers. Because it lies within 50 nucleotides of the last exon-exon boundary, the authors predicted that it escapes nonsense-mediated decay and yields a partially truncated protein that keeps the entire DNA-binding domain and may retain some function. They suggested that this residual function might explain the later onset of diabetes and the otherwise milder phenotype.
 
 **.0012 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG181TRP [c.541C>T; p.R181W]
 
-In a girl with Mitchell-Riley syndrome born to consanguineous Gipsy parents, Zegre Amorim et al. (2015) used Sanger sequencing to identify a homozygous c.541C-T transition in exon 4 of the RFX6 gene, resulting in an arg181-to-trp (R181W) substitution. Both parents were heterozygous for the mutation. The arginine at codon 181 lies in the DNA-binding domain and is highly conserved across species. The authors noted that a different mutation at the same residue (R181Q) had been reported previously.
+In a girl with Mitchell-Riley syndrome born to consanguineous Gipsy parents, Zegre Amorim et al. (2015) used Sanger sequencing to identify a homozygous c.541C-T transition in exon 4 of the RFX6 gene, resulting in an arg181-to-trp (R181W[passage identical to curator text removed] arginine at codon 181 lies in the DNA-binding domain and is highly conserved across species. The authors noted that a different mutation at the same residue (R181Q) had been reported previously.
 
 ### REFERENCES
 

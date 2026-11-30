@@ -61,13 +61,13 @@ Wang et al. (2009) stated that LDYT was already known to be caused by mutations 
 
 Jun et al. (1994) studied a 5-generation Hispanic family with LHON and/or early-onset dystonia. They identified a G-to-A transition at nucleotide 14459 of the MT-ND6 gene, which changed a moderately conserved alanine to valine at residue 72 (A72V). All 6 maternal relatives tested, from 3 generations, carried the mutation. One woman with LHON was heteroplasmic. The authors gave 4 reasons for concluding that this was likely the disease-causing mutation: it was specific to the family, it altered a moderately conserved amino acid in a complex I gene, it was unique among haplogroup D mtDNAs, and it was heteroplasmic.
 
-De Vries et al. (1996) studied a large Dutch family with LHON and hereditary spastic dystonia. The family had none of the mtDNA mutations previously reported in LHON. Sequencing of the protein-coding mitochondrial genes found 2 changes: - a heteroplasmic A-to-G transition at nucleotide 11696 in the MT-ND4 gene, causing a val312-to-ile (V312I) substitution - a homoplasmic T-to-A change at nucleotide 14596 in the MT-ND6 gene, causing an ile26-to-met (I26M) substitution A muscle biopsy showed severe complex I deficiency. The authors suggested that this deficiency linked the mtDNA mutations to the phenotype.
+De Vries et al. (1996) studied a large Dutch family with LHON and hereditary spastic dystonia. The family had none of the mtDNA mutations previously reported in LHON. Sequencing of the protein-coding mitochondrial genes found 2 changes: - [passage identical to curator text removed] MT-ND4 gene, causing a val312-to-ile (V312I) substitution - a homoplasmic T-to-A change at nucleotide 14596 in the MT-ND6 gene, causing an ile26-to-met (I26M) substitution A muscle biopsy showed severe complex I deficiency. The authors suggested that this deficiency linked the mtDNA mutations to the phenotype.
 
 Watanabe et al. (2006) sequenced the entire mtDNA of the proband from a Japanese family with childhood-onset generalized dystonia and late-onset optic neuropathy. They found 42 nucleotide changes compared with the revised Cambridge reference sequence. Two of these, A3203G and G14459A (in MT-ND6), were absent from 200 healthy Japanese controls. The significance of A3203G remained unknown.
 
 Spruijt et al. (2007) studied a patient with LHON who lacked the 3 primary LHON mutations. Screening of the complete mtDNA found a pathogenic 3697G-A mutation in the MT-ND1 gene, which seemed to be associated with isolated complex I deficiency. The authors concluded that this mutation caused both LHON and spastic dystonia in the same family.
 
-Wang et al. (2009) studied a Chinese family with 18 LDYT patients. Resequencing microarray analysis of the entire mitochondrial genome found a m.10197G-A mutation in the MT-ND3 gene, causing an ala47-to-thr (A47T) substitution at a highly conserved residue. The mutation was on a haplogroup D4b background. It was homoplasmic in the leukocytes of all affected individuals on the maternal side. This was the first description of an ND3 mutation causing LDYT.
+Wang et al. (2009) studied a Chinese family with 18 LDYT patients. Resequencing microarray analysis of the entire mitochondrial genome found a m.10197G-A mutation in the MT-ND3 gene, causing an ala47-to-thr (A4[passage identical to curator text removed] on a haplogroup D4b background. It was homoplasmic in the leukocytes of all affected individuals on the maternal side. This was the first description of an ND3 mutation causing LDYT.
 
 ### Genotype/Phenotype Correlations
 
@@ -118,7 +118,7 @@ Watanabe et al. (2006) identified the G14459A mutation in a Japanese family with
 **.0002 LEBER OPTIC ATROPHY AND DYSTONIA**  
 MT-ND4, VAL312ILE, 11696A-G [m.11696G>A; p.V312I]
 
-De Vries et al. (1996) studied a large Dutch family with LHON and hereditary spastic dystonia. Sequencing of the protein-coding mitochondrial genes found a heteroplasmic A-to-G transition at nucleotide 11696 in the MT-ND4 gene, causing a val312-to-ile (V312I) substitution. It occurred together with a homoplasmic 14596T-A mutation in MT-ND6. A muscle biopsy showed severe complex I deficiency, which the authors suggested linked the mtDNA mutations to the phenotype.
+De Vries et al. (1996) studied a large Dutch family with LHON and hereditary spastic dystonia. Sequencing of the protein-coding mitochondrial genes found [passage identical to curator text removed] MT-ND4 gene, causing a val312-to-ile (V312I) substitution. It occurred together with a homoplasmic 14596T-A mutation in MT-ND6. A muscle biopsy showed severe complex I deficiency, which the authors suggested linked the mtDNA mutations to the phenotype.
 
 **.0003 LEBER OPTIC ATROPHY AND DYSTONIA**  
 MT-ND6, ILE26MET, 14596T-A [m.14596T>A; p.I26M]
@@ -133,7 +133,7 @@ Spruijt et al. (2007) studied a family with both LHON and spastic dystonia. The 
 **.0005 LEBER OPTIC ATROPHY AND DYSTONIA**  
 MT-ND3, ALA47THR, 10197G-A [m.10197G>A; p.A47T]
 
-Wang et al. (2009) studied a Chinese family with 18 LDYT patients. Resequencing microarray analysis of the entire mitochondrial genome found a m.10197G-A mutation in the MT-ND3 gene, causing an ala47-to-thr (A47T) substitution at a highly conserved residue. The mutation was on a haplogroup D4b background. It was homoplasmic in the leukocytes of all affected individuals on the maternal side. The authors noted that the same mutation had been reported in French and Korean patients with Leigh syndrome.
+Wang et al. (2009) studied a Chinese family with 18 LDYT patients. Resequencing microarray analysis of the entire mitochondrial genome found a m.10197G-A mutation in the MT-ND3 gene, causing an ala47-to-thr (A4[passage identical to curator text removed] on a haplogroup D4b background. It was homoplasmic in the leukocytes of all affected individuals on the maternal side. The authors noted that the same mutation had been reported in French and Korean patients with Leigh syndrome.
 
 ### REFERENCES
 

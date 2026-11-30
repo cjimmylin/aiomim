@@ -30,7 +30,7 @@ The transmission pattern of OFD20 is consistent with autosomal recessive inherit
 
 Using exome sequencing, Bruel et al. (2023) identified biallelic missense mutations in the RAB34 gene in 4 individuals with OFD20 from 3 unrelated families. The mutations clustered near the C terminus of RAB34. In functional studies, the mutant proteins showed a strong loss of function. Some mutant proteins could still be recruited to the mother centriole, but cells expressing mutant RAB34 had a significant defect in cilium assembly. Bruel et al. (2023) noted that RAB34 acts selectively in cell types that use the intracellular ciliogenesis pathway.
 
-Using genome sequencing, Batkovskyte et al. (2024) identified compound heterozygous mutations in the RAB34 gene in a fetus with OFD20. The maternally inherited mutation was c.254T-C (ile85-to-thr, I85T) and the paternally inherited mutation was c.691C-T (arg231-to-ter, R231X). An unaffected sib carried only the paternal variant. Batkovskyte et al. (2024) noted that Rab34-null mice have previously been reported with a ciliopathy phenotype that includes cleft palate and polydactyly. They considered this consistent with the malformations seen in the fetus.
+Using genome sequencing, Batkovskyte et al. (2024) [passage identical to curator text removed] RAB34 gene in a fetus with OFD20. The maternally inherited mutation was c.254T-C (ile85-to-thr, I85T) and the paternally inherited mutation was c.691C-T (arg231-to-ter, R231X). An unaffected sib carried only the paternal variant. Batkovskyte et al. (2024) noted that Rab34-null mice have previously been reported with a ciliopathy phenotype that includes cleft palate and polydactyly. They considered this consistent with the malformations seen in the fetus.
 
 ### Clinical Synopsis
 
@@ -71,12 +71,12 @@ Using genome sequencing, Batkovskyte et al. (2024) identified compound heterozyg
 **.0001 OROFACIODIGITAL SYNDROME XX**  
 RAB34, ILE85THR [c.254T>C; p.Ile85Thr]
 
-Batkovskyte et al. (2024) identified compound heterozygous mutations in the RAB34 gene, found by genome sequencing, in a fetus with orofaciodigital syndrome XX (OFD20). One was a c.254T-C transition, resulting in an ile85-to-thr (I85T) substitution, inherited from the mother. The other was a c.691C-T transition, resulting in an arg231-to-ter (R231X) substitution, inherited from the father. An unaffected sib carried only the paternal variant.
+Batkovskyte et al. (2024) [passage identical to curator text removed] RAB34 gene, found by genome sequencing, in a fetus with orofaciodigital syndrome XX (OFD20). One was a c.254T-C transition, resulting in an ile85-to-thr (I85T) substitution, inherited from the mother. The other was a c.691C-T transition, resulting in an arg231-to-ter (R231X) substitution, inherited from the father. An unaffected sib carried only the paternal variant.
 
 **.0002 OROFACIODIGITAL SYNDROME XX**  
 RAB34, ARG231TER [c.691C>T; p.Arg231Ter]
 
-In a fetus with orofaciodigital syndrome XX (OFD20), Batkovskyte et al. (2024) used genome sequencing to identify a paternally inherited c.691C-T transition in the RAB34 gene, resulting in an arg231-to-ter (R231X) substitution. It was compound heterozygous with a maternally inherited I85T mutation. An unaffected sib carried only the R231X variant.
+In a fetus with orofaciodigital syndrome XX (OFD20), Batkovskyte et al. (2024) used genome sequencing to identify a paternally inherited c.691C-T transition [passage identical to curator text removed]. It was compound heterozygous with a maternally inherited I85T mutation. An unaffected sib carried only the R231X variant.
 
 ### REFERENCES
 

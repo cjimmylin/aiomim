@@ -32,7 +32,7 @@ The transmission pattern of BSVD4 is autosomal recessive. In the family reported
 
 ### Molecular Genetics
 
-Rendu et al. (2019) performed exome sequencing on 2 of the affected brothers (II.5 and II.7) from the family with a familial deep cavitating state. Both were compound heterozygous for 2 rare variants in the NIT1 gene: a c.457G-A transition predicting a gly153-to-arg (G153R) substitution, and a 1-bp duplication (c.670dupA) predicting a frameshift (Thr224AsnfsTer41). The c.670dupA variant was inherited from the asymptomatic mother, and molecular cloning showed that the 2 variants were on different alleles. Asymptomatic sibs carried neither variant. The c.457G-A variant affects the last nucleotide of exon 4, and it disrupted splicing in transcripts from patient skin. NIT1 protein could not be detected by Western blot in patient fibroblasts. ⚠︎
+Rendu et al. (2019) performed exome sequencing on 2 of the affected brothers (II.5 and II.7) from the family with a familial deep cavitating state. Both were compound heterozygous for 2 rare variants in the NIT1 gene: a c.457G-A transition predicting [passage identical to curator text removed]) predicting a frameshift (Thr224AsnfsTer41). The c.670dupA variant was inherited from the asymptomatic mother, and molecular cloning showed that the 2 variants were on different alleles. Asymptomatic sibs carried neither variant. The c.457G-A variant affects the last nucleotide of exon 4, and it disrupted splicing in transcripts from patient skin. NIT1 protein could not be detected by Western blot in patient fibroblasts. ⚠︎
 
 In 7 patients with brain small vessel disease, Rutten et al. (2024) identified biallelic mutations in the NIT1 gene. Three sibs were compound heterozygous for a c.727C-T transition, predicting an arg243-to-trp (R243W) substitution, and a 2-bp deletion (c.198_199del), predicting a premature stop (Ala68Ter). Four single cases from 4 unrelated pedigrees were homozygous for the R243W mutation. Western blot showed no NIT1 protein in patient fibroblasts, and metabolic analysis of urine confirmed loss of NIT1 enzymatic function. These results were consistent with loss-of-function variants.
 
@@ -84,7 +84,7 @@ In 2 brothers with BSVD4, Rendu et al. (2019) found a 1-bp duplication (c.670dup
 **.0003 BRAIN SMALL VESSEL DISEASE 4**  
 NIT1, ARG243TRP [c.727C>T; p.R243W]
 
-Rutten et al. (2024) found a c.727C-T transition in the NIT1 gene, which predicts an arg243-to-trp (R243W) substitution, in patients with BSVD4. Three affected sibs were compound heterozygous for R243W and a 2-bp deletion (c.198_199del). Four single cases from 4 unrelated pedigrees were homozygous for R243W. The patients presented in mid-adulthood with movement disorders and had massively dilated basal ganglia perivascular spaces. Patient fibroblasts lacked NIT1 protein, and urine metabolic analysis confirmed loss of NIT1 enzymatic function.
+Rutten et al. (2024) found a c.727C-T transition in the NIT1 gene, which predicts an arg243-to-trp (R243W) substitution, in patients with BSVD4. Three affected sibs [passage identical to curator text removed]). Four single cases from 4 unrelated pedigrees were homozygous for R243W. The patients presented in mid-adulthood with movement disorders and had massively dilated basal ganglia perivascular spaces. Patient fibroblasts lacked NIT1 protein, and urine metabolic analysis confirmed loss of NIT1 enzymatic function.
 
 **.0004 BRAIN SMALL VESSEL DISEASE 4**  
 NIT1, 2-BP DEL, 198_199 [c.198_199del; p.A68; p.A68*]

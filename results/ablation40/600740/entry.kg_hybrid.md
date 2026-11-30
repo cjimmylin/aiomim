@@ -48,7 +48,7 @@ Nesbit et al. (2013) tabulated biochemical findings in 13 families or patients w
 
 ### Inheritance
 
-Hannan et al. (2010) stated that familial benign hypocalciuric hypercalcemia is transmitted as an autosomal dominant trait with a high degree of penetrance. In the Oklahoma kindred, the disorder segregated with a single chromosome 19q13 haplotype. Nesbit et al. (2013) found heterozygous AP2S1 missense mutations in patients with FHH3, which they considered consistent with autosomal dominant inheritance. Fujisawa et al. (2013) identified a presumably de novo heterozygous AP2S1 mutation in an affected infant.
+Hannan et al. (2010) stated that familial benign hypocalciuric hypercalcemia [passage identical to curator text removed] In the Oklahoma kindred, the disorder segregated with a single chromosome 19q13 haplotype. Nesbit et al. (2013) found heterozygous AP2S1 missense mutations in patients with FHH3, which they considered consistent with autosomal dominant inheritance. Fujisawa et al. (2013) identified a presumably de novo heterozygous AP2S1 mutation in an affected infant.
 
 ### Mapping
 
@@ -136,14 +136,14 @@ Howles et al. (2016) found that cinacalcet at 10 nM corrected the abnormal intra
 **.0001 HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III**  
 AP2S1, ARG15CYS [p.C15; p.R15C; p.Arg15Cys]
 
-Nesbit et al. (2013) performed exome sequencing on affected members of 2 unrelated FHH3 kindreds, from Oklahoma and from Northern Ireland. Both carried a heterozygous C-T transition in exon 2 of the AP2S1 gene, resulting in an arg15-to-cys (R15C) substitution. The mutation cosegregated with the disorder in 32 affected and 23 unaffected members of the 2 kindreds. The authors also found the R15C mutation in 4 of 50 unrelated FHH patients in whom CASR mutations had been excluded. In HEK293 cells stably expressing CaSR, the mutant raised the EC50 for extracellular calcium to 2.90 mM, compared with 2.53 mM for wildtype. This EC50 was also significantly higher than with vector alone, suggesting a possible dominant-negative effect. The mutant also reduced calcium-stimulated CaSR endocytosis.
+Nesbit et al. (2013) performed exome sequencing on affected members of 2 unrelated FHH3 kindreds, from Oklahoma and from Northern Ireland. Both carried a heterozygous [passage identical to curator text removed]. The mutation cosegregated with the disorder in 32 affected and 23 unaffected members of the 2 kindreds. The authors also found the R15C mutation in 4 of 50 unrelated FHH patients in whom CASR mutations had been excluded. In HEK293 cells stably expressing CaSR, the mutant raised the EC50 for extracellular calcium to 2.90 mM, compared with 2.53 mM for wildtype. This EC50 was also significantly higher than with vector alone, suggesting a possible dominant-negative effect. The mutant also reduced calcium-stimulated CaSR endocytosis.
 
 Howles et al. (2016) identified a heterozygous R15C mutation in 1 of 3 unrelated probands with symptomatic FHH3. In vitro, cinacalcet corrected the abnormal signaling in cells expressing the Cys15 mutant.
 
 **.0002 HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III**  
 AP2S1, ARG15LEU [p.L15; p.R15L; p.Arg15Leu]
 
-Nesbit et al. (2013) identified a heterozygous CGC-to-CTC change in the AP2S1 gene, resulting in an arg15-to-leu (R15L) substitution, in 4 of 50 unrelated FHH patients without CASR mutations. Age at diagnosis ranged from 0.02 to 52 years, and serum calcium was 3.03 to 3.3 mmol/l. In HEK293 cells stably expressing CaSR, the mutant raised the EC50 for extracellular calcium to 2.86 mM, compared with 2.53 mM for wildtype.
+Nesbit et al. (2013) identified a heterozygous CGC-to-CTC change in [passage identical to curator text removed], in 4 of 50 unrelated FHH patients without CASR mutations. Age at diagnosis ranged from 0.02 to 52 years, and serum calcium was 3.03 to 3.3 mmol/l. In HEK293 cells stably expressing CaSR, the mutant raised the EC50 for extracellular calcium to 2.86 mM, compared with 2.53 mM for wildtype.
 
 Fujisawa et al. (2013) identified a presumably de novo heterozygous R15L mutation in a Japanese female infant with hypercalcemia and hypercalciuria. She had no pathologic mutation in CASR or GNA11.
 
@@ -152,7 +152,7 @@ Howles et al. (2016) identified a heterozygous R15L mutation in 1 of 3 unrelated
 **.0003 HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III**  
 AP2S1, ARG15HIS [p.H15; p.R15H; p.Arg15His]
 
-Nesbit et al. (2013) identified a heterozygous CGC-to-CAC change in the AP2S1 gene, resulting in an arg15-to-his (R15H) substitution, in 3 of 50 unrelated FHH patients without CASR mutations. The carriers were a woman diagnosed at age 19 years, a man diagnosed at 73 years, and a woman diagnosed at 49 years. Their serum calcium ranged from 2.62 to 2.85 mmol/l. In HEK293 cells stably expressing CaSR, the mutant raised the EC50 for extracellular calcium to 2.73 mM, compared with 2.53 mM for wildtype.
+Nesbit et al. (2013) identified a heterozygous CGC-to-CAC change in [passage identical to curator text removed], in 3 of 50 unrelated FHH patients without CASR mutations. The carriers were a woman diagnosed at age 19 years, a man diagnosed at 73 years, and a woman diagnosed at 49 years. Their serum calcium ranged from 2.62 to 2.85 mmol/l. In HEK293 cells stably expressing CaSR, the mutant raised the EC50 for extracellular calcium to 2.73 mM, compared with 2.53 mM for wildtype.
 
 Howles et al. (2016) identified a heterozygous R15H mutation in 1 of 3 unrelated probands with symptomatic FHH3.
 

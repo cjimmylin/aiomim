@@ -36,7 +36,7 @@ Sensory responses were absent in nearly all of these children (Yum et al., 2009)
 
 ### Inheritance
 
-Both autosomal dominant and autosomal recessive inheritance have been reported. Jordanova et al. (2003) found NEFL mutations in patients with sporadic or dominantly inherited CMT, including 1 de novo missense mutation. Abe et al. (2009) found heterozygous missense mutations in some patients and a homozygous nonsense mutation in another. They concluded that nonsense NEFL mutations probably cause a recessive phenotype. In the family reported by Yum et al. (2009), the neuropathy segregated as an autosomal recessive trait. ⚠︎
+[passage identical to curator text removed]ve been reported. Jordanova et al. (2003) found NEFL mutations in patients with sporadic or dominantly inherited CMT, including 1 de novo missense mutation. Abe et al. (2009) found heterozygous missense mutations in some patients and a homozygous nonsense mutation in another. They concluded that nonsense NEFL mutations probably cause a recessive phenotype. In the family reported by Yum et al. (2009), the neuropathy segregated as an autosomal recessive trait. ⚠︎
 
 ### Molecular Genetics
 

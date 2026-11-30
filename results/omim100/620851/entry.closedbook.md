@@ -71,7 +71,7 @@ Chen et al. (2024) proposed that variants in the critical region of U4 snRNA dis
 **.0001 RENU SYNDROME**  
 RNU4-2, 1-BP INS, 64T [n.64_65insT]
 
-In many unrelated patients with ReNU syndrome, Chen et al. (2024) and Greene et al. (2024) identified a de novo heterozygous 1-bp insertion (n.64_65insT) in the RNU4-2 gene. It was the most frequent variant in the critical region of the gene.
+In many unrelated patients with ReNU syndrome, Chen et al. (2024) and Greene et al. (2024) [passage identical to curator text removed]) in the RNU4-2 gene. It was the most frequent variant in the critical region of the gene.
 
 ### REFERENCES
 

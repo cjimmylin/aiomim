@@ -79,32 +79,32 @@ Fuchs et al. (2013) noted that GNAL encodes G-alpha-olf, a stimulatory G-protein
 **.0001 DYSTONIA 25**  
 GNAL, SER293TER [c.878C>A; p.Ser293Ter; p.S293X]
 
-Fuchs et al. (2013) used exome sequencing to identify a heterozygous c.878C-A transversion in the GNAL gene, resulting in a ser293-to-ter (S293X) substitution, in affected members of a family (family P) with primary torsion dystonia. The family had mixed Russian and Swiss Mennonite heritage. The mutation cosegregated with dystonia in the family. It was not found in about 3,500 European exomes in the NHLBI Exome Sequencing Project database. In a BRET assay, the S293X mutant failed to support any dopamine D1 receptor-driven response.
+Fuchs et al. (2013) used exome sequencing to identify a heterozygous c.[passage identical to curator text removed], in affected members of a family (family P) with primary torsion dystonia. The family had mixed Russian and Swiss Mennonite heritage. The mutation cosegregated with dystonia in the family. It was not found in about 3,500 European exomes in the NHLBI Exome Sequencing Project database. In a BRET assay, the S293X mutant failed to support any dopamine D1 receptor-driven response.
 
 **.0002 DYSTONIA 25**  
 GNAL, VAL137MET [c.409G>A; p.Val137Met; p.V137M]
 
-Fuchs et al. (2013) used exome sequencing to identify a heterozygous c.409G-A transition in the GNAL gene, resulting in a val137-to-met (V137M) substitution, in affected members of a family (family D1) with primary torsion dystonia. The mutation segregated with the disease. It was not found in 572 control chromosomes or in about 3,500 European exomes. The V137 residue was completely conserved in GNAL orthologs. In a BRET assay, the V137M mutant showed an intermediate phenotype, largely consistent with impaired association with G-beta-gamma subunits.
+Fuchs et al. (2013) used exome sequencing to identify a heterozygous c.[passage identical to curator text removed], in affected members of a family (family D1) with primary torsion dystonia. The mutation segregated with the disease. It was not found in 572 control chromosomes or in about 3,500 European exomes. The V137 residue was completely conserved in GNAL orthologs. In a BRET assay, the V137M mutant showed an intermediate phenotype, largely consistent with impaired association with G-beta-gamma subunits.
 
 **.0003 DYSTONIA 25**  
 GNAL, ARG21TER [c.61C>T; p.Arg21Ter; p.R21X]
 
-Fuchs et al. (2013) identified a heterozygous c.61C-T transition in the GNAL gene, resulting in an arg21-to-ter (R21X) substitution, in affected members of a family (family T) with primary torsion dystonia. The mutation was found by Sanger sequencing and was not present in control chromosomes or databases. The authors predicted that the mutant transcript is likely degraded by nonsense-mediated decay, so that no protein would be produced.
+Fuchs et al. (2013) identified a heterozygous c.[passage identical to curator text removed], in affected members of a family (family T) with primary torsion dystonia. The mutation was found by Sanger sequencing and was not present in control chromosomes or databases. The authors predicted that the mutant transcript is likely degraded by nonsense-mediated decay, so that no protein would be produced.
 
 **.0004 DYSTONIA 25**  
 GNAL, 1-BP INS, 283T [c.283-284insT; p.S95fsX110]
 
-Fuchs et al. (2013) identified a heterozygous 1-bp insertion (c.283-284insT) in the GNAL gene, predicted to cause a frameshift and premature termination (S95fsX110), in affected members of a family (family D2) with primary torsion dystonia. The mutation was found by Sanger sequencing and was not present in control chromosomes or databases. The authors predicted that this early truncating mutation would remove essential functional regions of G-alpha-olf, resulting in loss of function.
+Fuchs et al. (2013) [passage identical to curator text removed]c.283-284insT) in the GNAL [passage identical to curator text removed] (S95fsX110), in affected members of a family (family D2) with primary torsion dystonia. The mutation was found by Sanger sequencing and was not present in control chromosomes or databases. The authors predicted that this early truncating mutation would remove essential functional regions of G-alpha-olf, resulting in loss of function.
 
 **.0005 DYSTONIA 25**  
 GNAL, 1-BP INS, 591A [c.591-592insA; p.R198fsX210]
 
-Fuchs et al. (2013) identified a heterozygous 1-bp insertion (c.591-592insA) in the GNAL gene, predicted to cause a frameshift and premature termination (R198fsX210), in affected members of a family (family H) with primary torsion dystonia. The mutation was found by Sanger sequencing and was not present in control chromosomes or databases.
+Fuchs et al. (2013) [passage identical to curator text removed]c.591-592insA) in the GNAL [passage identical to curator text removed] (R198fsX210), in affected members of a family (family H) with primary torsion dystonia. The mutation was found by Sanger sequencing and was not present in control chromosomes or databases.
 
 **.0006 DYSTONIA 25**  
 GNAL, GLU155LYS [c.463G>A; p.Glu155Lys; p.E155K]
 
-Fuchs et al. (2013) identified a heterozygous c.463G-A transition in the GNAL gene, resulting in a glu155-to-lys (E155K) substitution, in 2 affected members of a family (family S) with primary torsion dystonia. The E155 residue was completely conserved in GNAL orthologs. In a BRET assay, the E155K mutant showed an intermediate phenotype, largely consistent with impaired association with G-beta-gamma subunits.
+Fuchs et al. (2013) identified a heterozygous c.[passage identical to curator text removed], in 2 affected members of a family (family S) with primary torsion dystonia. The E155 residue was completely conserved in GNAL orthologs. In a BRET assay, the E155K mutant showed an intermediate phenotype, largely consistent with impaired association with G-beta-gamma subunits.
 
 **.0007 DYSTONIA 25**  
 GNAL, 9-BP DEL, NT304 [c.304-312delCCTCCAGTT; p.P102-V104del]

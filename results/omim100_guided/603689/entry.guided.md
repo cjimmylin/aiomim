@@ -17,11 +17,11 @@ MYOPATHY, DISTAL, WITH EARLY RESPIRATORY FAILURE, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that myofibrillar myopathy-9 with early respiratory failure (MFM9) is caused by heterozygous mutation in the gene encoding titin (TTN) on chromosome 2q.
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]) is caused by heterozygous mutation in the gene encoding titin (TTN) on chromosome 2q.
 
 ### Description
 
-Myofibrillar myopathy-9 with early respiratory failure (MFM9) is an autosomal dominant myopathy with onset in adulthood. Patients have proximal and/or distal limb weakness, and respiratory muscle weakness develops early, often while they can still walk. Neck flexor and ankle dorsiflexor weakness are common, and muscle biopsy shows myofibrillar lesions, including eosinophilic inclusions, cytoplasmic bodies, and rimmed vacuoles (Edström et al., 1990; Pfeffer et al., 2012; Pfeffer et al., 2014). ⚠︎
+[passage identical to curator text removed]) is an autosomal dominant myopathy with onset in adulthood. Patients have proximal and/or distal limb weakness, and respiratory muscle weakness develops early, often while they can still walk. Neck flexor and ankle dorsiflexor weakness are common, and muscle biopsy shows myofibrillar lesions, including eosinophilic inclusions, cytoplasmic bodies, and rimmed vacuoles (Edström et al., 1990; Pfeffer et al., 2012; Pfeffer et al., 2014). ⚠︎
 
 ### Nomenclature
 
@@ -123,7 +123,7 @@ Pfeffer et al. (2014) found the p.C30071R mutation in 3.9% of 127 undiagnosed UK
 **.0001 MYOPATHY, MYOFIBRILLAR, 9, WITH EARLY RESPIRATORY FAILURE**  
 TTN, CYS30071ARG [g.274375T>C; p.Cys30071Arg; p.C30071R]
 
-In affected members of the 3-generation family with hereditary myopathy with early respiratory failure originally reported by Chinnery et al. (2001), Pfeffer et al. (2012) used genome-wide linkage analysis and whole-exome sequencing to identify a g.274375T-C transition in the TTN gene, resulting in a cys30071-to-arg (C30071R) substitution. The mutation lay within a shared 2.93-Mbp haplotype on chromosome 2. It segregated with the phenotype in 21 members of the original family, in 9 members of a second family, and in a third familial case. ⚠︎
+In affected members of the 3-generation family with hereditary myopathy with early respiratory failure originally reported by Chinnery et al. (2001), Pfeffer et al. (2012) used genome-wide linkage analysis and whole-exome sequencing to identify a g.274375T-C transition in [passage identical to curator text removed]. The mutation lay within a shared 2.93-Mbp haplotype on chromosome 2. It segregated with the phenotype in 21 members of the original family, in 9 members of a second family, and in a third familial case. ⚠︎
 
 Pfeffer et al. (2014) identified the heterozygous C30071R mutation, which lies in the 119th FN3 domain of titin, in 5 unrelated British probands with myofibrillar myopathy and early respiratory involvement (MFM9). In the families that could be tested, the mutation segregated with the disease. These 5 families and 3 previously reported families shared a 171-kbp core haplotype, consistent with a founder effect.
 

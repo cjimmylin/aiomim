@@ -51,7 +51,7 @@ Novotny et al. (1986) found that the pattern of inheritance in their kindred was
 
 Jun et al. (1994) amplified by PCR and sequenced more than 90% of the buffy coat mtDNA from a severely affected child in a Hispanic family with LDYT. The mtDNA belonged to Native American haplogroup D and differed from the Cambridge sequence at 40 positions. One of these differences was a G-to-A transition at nucleotide 14459 in the MTND6 gene, which caused an ala72-to-val substitution at a moderately conserved residue. The variant was not found in 38 Native American haplogroup D mtDNAs, 108 Asian, 103 Caucasian, or 99 African mtDNAs. Six maternal relatives across 3 generations carried the mutation. One of them, a female with LHON, was heteroplasmic.
 
-In a large Dutch family with LHON and hereditary spastic dystonia, De Vries et al. (1996) found none of the mtDNA mutations previously reported in LHON. Sequencing of the mitochondrial protein-coding genes identified 2 previously unreported mutations. The first was a heteroplasmic A-to-G transition at nucleotide 11696 in the MTND4 gene, causing a val312-to-ile substitution. The second was a homoplasmic T-to-A change at nucleotide 14596 in the MTND6 gene, causing an ile26-to-met substitution. A muscle biopsy showed severe complex I deficiency, which the authors proposed as the link between these mutations and the phenotype.
+In a large Dutch family with LHON and hereditary spastic dystonia, De Vries et al. (1996) found none of the mtDNA mutations previously reported in LHON. Sequencing of the mitochondrial protein-coding genes identified 2 previously unreported mutations. The first [passage identical to curator text removed] MTND4 gene, causing a val312-to-ile substitution. The second was a homoplasmic T-to-A change at nucleotide 14596 in the MTND6 gene, causing an ile26-to-met substitution. A muscle biopsy showed severe complex I deficiency, which the authors proposed as the link between these mutations and the phenotype.
 
 Watanabe et al. (2006) sequenced the entire mtDNA of the proband from a Japanese family with LDYT and found 42 nucleotide changes compared with the revised Cambridge Reference Sequence. Two of these, the G14459A mutation in MTND6 and an A3203G change, were absent from 200 healthy Japanese individuals. The significance of the A3203G change was unknown. ⚠︎
 
@@ -96,14 +96,14 @@ Marsden et al. (1986) stated that this condition must be excluded in all patient
 **.0001 LEBER OPTIC ATROPHY AND DYSTONIA**  
 MTND6, 14459G-A [m.14459G>A; A72V]
 
-In affected members of a 5-generation Hispanic family with LDYT, Jun et al. (1994) identified a G-to-A transition at nucleotide 14459 in the MTND6 gene, resulting in an ala72-to-val (A72V) substitution at a moderately conserved residue. The mutation was absent from 38 Native American haplogroup D mtDNAs and from 108 Asian, 103 Caucasian, and 99 African mtDNAs. It was present in 6 maternal relatives across 3 generations, one of whom, a female with LHON, was heteroplasmic. ⚠︎
+In affected members of a 5-generation Hispanic family with LDYT, Jun et al. (1994) [passage identical to curator text removed] 14459 in the MTND6 gene, resulting in an ala72-to-val (A72V) substitution at a moderately conserved residue. The mutation was absent from 38 Native American haplogroup D mtDNAs and from 108 Asian, 103 Caucasian, and 99 African mtDNAs. It was present in 6 maternal relatives across 3 generations, one of whom, a female with LHON, was heteroplasmic. ⚠︎
 
 Watanabe et al. (2006) identified the G14459A mutation in the proband of a Japanese family with childhood-onset generalized dystonia and late-onset optic neuropathy. The mutation was absent from 200 healthy Japanese individuals.
 
 **.0002 LEBER OPTIC ATROPHY AND DYSTONIA**  
 MTND4, 11696A-G [m.11696A>G; V312I]
 
-In a large Dutch family with LHON and hereditary spastic dystonia, De Vries et al. (1996) identified a heteroplasmic A-to-G transition at nucleotide 11696 in the MTND4 gene, resulting in a val312-to-ile (V312I) substitution. The same family also carried a homoplasmic 14596T-A mutation in MTND6. A muscle biopsy showed severe complex I deficiency.
+In a large Dutch family with LHON and hereditary spastic dystonia, De Vries et al. (1996) identified [passage identical to curator text removed] MTND4 gene, resulting in a val312-to-ile (V312I) substitution. The same family also carried a homoplasmic 14596T-A mutation in MTND6. A muscle biopsy showed severe complex I deficiency.
 
 **.0003 LEBER OPTIC ATROPHY AND DYSTONIA**  
 MTND6, 14596T-A [m.14596T>A; I26M]

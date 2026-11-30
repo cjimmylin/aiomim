@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that syndromic congenital fibrosis of extraocular muscles-3A-2 with joint contractures, developmental delay, and peripheral neuropathy (CFEOM3A2) is caused by heterozygous mutation in the TUBB3 gene (602661) on chromosome 16q24.
+A number sign (#) is used with this entry because of evidence that syndromic congenital fibrosis of extraocular muscles-3A-[passage identical to curator text removed]aused by heterozygous mutation in the TUBB3 gene (602661) on chromosome 16q24.
 
 ### Description
 
@@ -34,7 +34,7 @@ Inheritance is autosomal dominant, and the reported cases arose de novo. Tischfi
 
 ### Molecular Genetics
 
-Tischfield et al. (2010) studied patients with CFEOM and additional neurologic symptoms. In 2 pedigrees they found a heterozygous 785G-A transition in the TUBB3 gene, resulting in an arg262-to-his (R262H) substitution, which arose de novo or from presumed germline mosaicism. The R262H mutation was one of 5 further heterozygous TUBB3 missense mutations found in 13 unrelated pedigrees. None of the 8 TUBB3 mutations reported in the study was found in more than 1,700 control chromosomes. Functional studies showed that R262H permitted much more efficient heterodimer formation and microtubule incorporation than R262C. When modeled in yeast, R262H reduced the accumulation of kinesins at microtubule plus-ends and altered microtubule dynamics.
+Tischfield et al. (2010) studied patients with CFEOM and additional neurologic symptoms. In 2 pedigrees they found a heterozygous 785G-A transition in [passage identical to curator text removed], which arose de novo or from presumed germline mosaicism. The R262H mutation was one of 5 further heterozygous TUBB3 missense mutations found in 13 unrelated pedigrees. None of the 8 TUBB3 mutations reported in the study was found in more than 1,700 control chromosomes. Functional studies showed that R262H permitted much more efficient heterodimer formation and microtubule incorporation than R262C. When modeled in yeast, R262H reduced the accumulation of kinesins at microtubule plus-ends and altered microtubule dynamics.
 
 In 14 individuals from 13 families with the disorder, Whitman et al. (2021) identified a heterozygous c.785G-A transition in the TUBB3 gene, resulting in an R262H substitution. In the 11 cases (10 pedigrees) with parental DNA available, the mutation had arisen de novo. In the monozygotic twins, the de novo mutation was shared by both twins.
 
@@ -191,7 +191,7 @@ Tischfield et al. (2010) found that mice homozygous for a Tubb3 R262C knockin, a
 **.0001 CONGENITAL FIBROSIS OF EXTRAOCULAR MUSCLES 3A, SYNDROMIC 2, WITH JOINT CONTRACTURES, DEVELOPMENTAL DELAY, AND PERIPHERAL NEUROPATHY**  
 TUBB3, ARG262HIS [c.785G>A; p.R262H]
 
-Tischfield et al. (2010) studied 2 pedigrees with severe CFEOM3, congenital facial weakness, congenital wrist and finger contractures, and lower extremity weakness and sensory loss in the first decade. In these pedigrees they found a heterozygous 785G-A transition in the TUBB3 gene, resulting in an arg262-to-his (R262H) substitution. The mutation arose de novo or from presumed germline mosaicism. None of the TUBB3 mutations in the study was found in more than 1,700 control chromosomes. R262H permitted much more efficient heterodimer formation and microtubule incorporation than R262C. In yeast, it reduced the accumulation of kinesins at microtubule plus-ends and altered microtubule dynamics.
+Tischfield et al. (2010) studied 2 pedigrees with severe CFEOM3, congenital facial weakness, congenital wrist and finger contractures, and lower extremity weakness and sensory loss in the first decade. In these pedigrees they found a heterozygous 785G-A transition in [passage identical to curator text removed] arose de novo or from presumed germline mosaicism. None of the TUBB3 mutations in the study was found in more than 1,700 control chromosomes. R262H permitted much more efficient heterodimer formation and microtubule incorporation than R262C. In yeast, it reduced the accumulation of kinesins at microtubule plus-ends and altered microtubule dynamics.
 
 Whitman et al. (2021) identified a heterozygous c.785G-A transition in the TUBB3 gene, resulting in an R262H substitution, in all 14 affected individuals from 13 families. These patients had CFEOM3, facial weakness, joint contractures, intellectual disability, Kallmann syndrome, and early-onset peripheral neuropathy. In the 11 cases (10 pedigrees) with parental DNA available, the mutation had arisen de novo. The cases included monozygotic twins originally reported by Tischfield et al. (2010). ⚠︎
 

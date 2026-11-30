@@ -105,7 +105,7 @@ Kong et al. (2018) later restudied the same Moroccan twins, who had both heredit
 **.0001 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, 192-KB DEL [chr15:48835480-49028171 del (hg18)]
 
-Moreno-De-Luca et al. (2011) found a homozygous 192-kb deletion on chromosome 15q21.2 (chr15:48835480-49028171, hg18) in 2 sibs from a consanguineous Palestinian-Jordanian family. The sibs had spastic tetraplegia, profound intellectual disability, microcephaly, epilepsy, and white matter loss. The deletion removed the 5-prime ends of the AP4E1 and SPPL2A genes. It was identified by chromosomal microarray analysis and confirmed by FISH. The mother was a heterozygous carrier, and the father was inferred to be a carrier.
+Moreno-De-Luca et al. (2011) foun[passage identical to curator text removed]48835480-49028171, hg18) in 2 sibs from a consanguineous Palestinian-Jordanian family. The sibs had spastic tetraplegia, profound intellectual disability, microcephaly, epilepsy, and white matter loss. The deletion removed the 5-prime ends of the AP4E1 and SPPL2A genes. It was identified by chromosomal microarray analysis and confirmed by FISH. The mother was a heterozygous carrier, and the father was inferred to be a carrier.
 
 **.0002 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, 4-BP DEL, NT542+1 [NM_007347.3:c.542+1_542+4delGTAA; r.421_542del; p.Glu181GlyfsTer20]
@@ -115,7 +115,7 @@ Abou Jamra et al. (2011) studied a consanguineous family with severe intellectua
 **.0003 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, ARG1105TER [NP_001239056.1:p.Arg1105Ter; p.R1105X]
 
-Kong et al. (2013) found a homozygous arg1105-to-ter (R1105X) mutation in the AP4E1 gene in identical twin girls born to first-cousin Moroccan parents. The twins had intellectual disability, spastic paraplegia, microcephaly, and short stature. The mutation was identified by whole-exome sequencing and confirmed by Sanger sequencing. It segregated with the disorder in the family and was not found in 1,050 CEPH controls or in 69 Moroccan controls. In patient cells, mRNA levels were normal, but AP-4-epsilon protein was barely detectable and assembled AP-4 complex was reduced by more than 95%. The twins also had BCG disease. Kong et al. (2018) later found that they were also homozygous for a splice site mutation in SPPL2A and attributed the mycobacterial disease to SPPL2A deficiency.
+Kong et al. (2013) found a homozygous arg1105-to-ter (R1105X) mutation in the AP4E1 gene in identical twin girls born to first-cousin Moroccan parents. The twins had intellectual disability, spastic paraplegia, microcephaly, and short statur[passage identical to curator text removed]050 CEPH controls or in 69 Moroccan controls. In patient cells, mRNA levels were normal, but AP-4-epsilon protein was barely detectable and assembled AP-4 complex was reduced by more than 95%. The twins also had BCG disease. Kong et al. (2018) later found that they were also homozygous for a splice site mutation in SPPL2A and attributed the mycobacterial disease to SPPL2A deficiency.
 
 ### REFERENCES
 

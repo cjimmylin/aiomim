@@ -56,7 +56,7 @@ Suzuki et al. (1998) used an affected-only DNA-pooling strategy and mapped the E
 
 Suzuki et al. (2000) used positional cloning to identify PVRL1 (NECTIN1), which encodes nectin-1, as the gene responsible for autosomal recessive cleft lip/palate-ectodermal dysplasia syndrome (CLPED1, previously ED4).
 
-Sözen et al. (2001) stated that homozygosity for a NECTIN1 nonsense mutation, W185X, results in the autosomal recessive CL/P syndrome CLPED1 on Margarita Island. They found a highly significant association between heterozygosity for this mutation and sporadic, nonsyndromic cleft lip with or without cleft palate in northern Venezuela.
+Sözen et al. (2001) stated that homozygosity for a NECTIN1 nonsense mutation, W185X, results in the autosomal recessive CL/P syndrome CLPED1 on Margarita Island. They foun[passage identical to curator text removed]is mutation and sporadic, nonsyndromic cleft lip with or without cleft palate in northern Venezuela.
 
 Yoshida et al. (2015) analyzed exon 2 of NECTIN1 in a 7-year-old Japanese boy with CLPED1 born to consanguineous parents. They found a homozygous nonsense mutation, c.400C-T (R134X), for which both parents were heterozygous. The authors noted that all 4 NECTIN1 mutations identified in this syndrome to that date, including theirs, produced truncated proteins lacking the transmembrane and intracellular domains of nectin-1. These domains are needed to start the cell-cell adhesion process.
 
@@ -110,12 +110,12 @@ Suzuki et al. (2000) noted that CLPED1 is common on Margarita Island in the Cari
 **.0001 CLEFT LIP/PALATE-ECTODERMAL DYSPLASIA SYNDROME; OROFACIAL CLEFT 7, SUSCEPTIBILITY TO**  
 NECTIN1, TRP185TER [p.W185*]
 
-Sözen et al. (2001) stated that homozygosity for a trp185-to-ter (W185X) nonsense mutation in the NECTIN1 gene results in the autosomal recessive cleft lip/palate syndrome CLPED1 on Margarita Island. They found a highly significant association between heterozygosity for W185X and sporadic, nonsyndromic cleft lip with or without cleft palate in northern Venezuela.
+Sözen et al. (2001) stated that homozygosity for a trp185-to-ter (W185X) nonsense mutation in the NECTIN1 gene results in the autosomal recessive cleft lip/palate syndrome CLPED1 on Margarita Island. They foun[passage identical to curator text removed] W185X and sporadic, nonsyndromic cleft lip with or without cleft palate in northern Venezuela.
 
 **.0002 CLEFT LIP/PALATE-ECTODERMAL DYSPLASIA SYNDROME**  
 NECTIN1, ARG134TER [c.400C>T; p.R134*]
 
-Yoshida et al. (2015) studied a 7-year-old Japanese boy with cleft lip/palate-ectodermal dysplasia syndrome who was born to consanguineous parents. His features included hypohidrotic ectodermal dysplasia, hypodontia, cleft lip/palate, cutaneous syndactyly of the fingers, mild mental retardation, and pili torti. They found a homozygous c.400C-T transition in exon 2 of the NECTIN1 gene, resulting in an arg134-to-ter (R134X) substitution. Both parents were heterozygous for the mutation. The authors noted that the mutation is predicted to produce a truncated nectin-1 lacking the transmembrane and intracellular domains.
+Yoshida et al. (2015) studied a 7-year-old Japanese boy with cleft lip/palate-ectodermal dysplasia syndrome who was born to consanguineous parents. His features included hypohidrotic ectodermal dysplasia, hypodontia, cleft lip/palate, cutaneous syndactyly of the fingers, mild mental retardation, and pili torti. They foun[passage identical to curator text removed] authors noted that the mutation is predicted to produce a truncated nectin-1 lacking the transmembrane and intracellular domains.
 
 ### REFERENCES
 

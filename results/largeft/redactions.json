@@ -1,0 +1,134 @@
+{
+ "rule": "Every maximal passage of at least 60 characters identical to a passage of the entry's OMIM curator text (whitespace runs collapsed to one space, case-insensitive) is replaced by `[passage identical to curator text removed]`; overlapping and adjacent passages are merged; citations, PMIDs, Markdown headings, JSON keys and table/TSV cell boundaries are kept. Entry names (OMIM titles and alternative titles) are identifiers, not redacted: a passage counts only if 60 of its characters lie outside them.",
+ "marker": "[passage identical to curator text removed]",
+ "files": {
+  "114500/extractions.json": {
+   "spans": 8,
+   "chars": 950
+  },
+  "114500/papers.json": {
+   "spans": 9,
+   "chars": 1326
+  },
+  "152700/cohort.json": {
+   "spans": 23,
+   "chars": 1821
+  },
+  "152700/entry.cohort.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "152700/entry.cohort.md": {
+   "spans": 1,
+   "chars": 66
+  },
+  "152700/entry.direct.json": {
+   "spans": 1,
+   "chars": 77
+  },
+  "152700/entry.direct.md": {
+   "spans": 1,
+   "chars": 77
+  },
+  "152700/entry.kg.json": {
+   "spans": 1,
+   "chars": 58
+  },
+  "152700/entry.kg.md": {
+   "spans": 1,
+   "chars": 58
+  },
+  "152700/extractions.json": {
+   "spans": 20,
+   "chars": 1699
+  },
+  "152700/kg.json": {
+   "spans": 11,
+   "chars": 838
+  },
+  "152700/kg_triples.tsv": {
+   "spans": 6,
+   "chars": 468
+  },
+  "152700/papers.json": {
+   "spans": 21,
+   "chars": 1820
+  },
+  "155600/cohort.json": {
+   "spans": 16,
+   "chars": 1729
+  },
+  "155600/entry.cohort.json": {
+   "spans": 3,
+   "chars": 260
+  },
+  "155600/entry.cohort.md": {
+   "spans": 3,
+   "chars": 260
+  },
+  "155600/entry.kg.json": {
+   "spans": 2,
+   "chars": 119
+  },
+  "155600/entry.kg.md": {
+   "spans": 2,
+   "chars": 119
+  },
+  "155600/extractions.json": {
+   "spans": 10,
+   "chars": 1011
+  },
+  "155600/kg.json": {
+   "spans": 2,
+   "chars": 189
+  },
+  "155600/kg_triples.tsv": {
+   "spans": 2,
+   "chars": 189
+  },
+  "155600/papers.json": {
+   "spans": 17,
+   "chars": 2127
+  },
+  "168600/cohort.json": {
+   "spans": 7,
+   "chars": 674
+  },
+  "168600/entry.cohort.json": {
+   "spans": 4,
+   "chars": 302
+  },
+  "168600/entry.cohort.md": {
+   "spans": 4,
+   "chars": 302
+  },
+  "168600/entry.kg.json": {
+   "spans": 1,
+   "chars": 69
+  },
+  "168600/entry.kg.md": {
+   "spans": 1,
+   "chars": 69
+  },
+  "168600/extractions.json": {
+   "spans": 8,
+   "chars": 749
+  },
+  "168600/kg.json": {
+   "spans": 3,
+   "chars": 205
+  },
+  "168600/kg_triples.tsv": {
+   "spans": 3,
+   "chars": 205
+  },
+  "168600/papers.json": {
+   "spans": 5,
+   "chars": 572
+  }
+ },
+ "total": {
+  "spans": 197,
+  "chars": 18474
+ }
+}

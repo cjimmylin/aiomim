@@ -41,7 +41,7 @@ Bawazir et al. (2012) found that the proband's red cells were extremely leaky to
 
 ### Molecular Genetics
 
-In the 2 previously reported patients with stomatin-deficient cryohydrocytosis, Flatt et al. (2011) found that the disorder was associated with mutations in the SLC2A1 gene. Expression studies in Xenopus oocytes showed that the mutations caused both loss of glucose transport and a cation leak. Using a 3-dimensional model of GLUT1, the authors proposed possible mechanisms for the phenotypes of the 2 mutations.
+In the 2 previously reported patients with stomatin-deficient cryohydrocytosis, Flatt et al. (2011) found that the disorder was associated with mutations in the SLC2A1 gene. [passage identical to curator text removed]s caused both loss of glucose transport and a cation leak. Using a 3-dimensional model of GLUT1, the authors proposed possible mechanisms for the phenotypes of the 2 mutations.
 
 In an infant with SDCHCN, Bawazir et al. (2012) identified a trinucleotide deletion in the SLC2A1 gene that deletes isoleucine-435 or isoleucine-436 of GLUT1.
 
@@ -87,7 +87,7 @@ Bawazir et al. (2012) suggested that the multisystem pathology probably reflects
 **.0001 STOMATIN-DEFICIENT CRYOHYDROCYTOSIS WITH NEUROLOGIC DEFECTS**  
 SLC2A1, 2 MUTATIONS (NOT SPECIFIED IN EVIDENCE)
 
-In 2 previously reported patients with stomatin-deficient cryohydrocytosis, Flatt et al. (2011) found 2 mutations in the SLC2A1 gene. The patients had stomatocytosis with a cold-induced cation leak, hemolytic anemia, hepatosplenomegaly, cataracts, seizures, mental retardation and movement disorder. Expression studies in Xenopus oocytes showed that the mutations caused both loss of glucose transport and a cation leak. ⚠︎
+In 2 previously reported patients with stomatin-deficient cryohydrocytosis, Flatt et al. (2011) found 2 mutations in the SLC2A1 gene. The patients had stomatocytosis with a cold-induced cation leak, hemolytic anemia, hepatosplenomegaly, cataracts, seizures, mental retardation and movement disorder. [passage identical to curator text removed]s caused both loss of glucose transport and a cation leak. ⚠︎
 
 **.0002 STOMATIN-DEFICIENT CRYOHYDROCYTOSIS WITH NEUROLOGIC DEFECTS**  
 SLC2A1, 3-BP DEL, ILE435DEL OR ILE436DEL

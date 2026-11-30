@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that developmental
 
 ### Description
 
-Developmental and epileptic encephalopathy-46 (DEE46) is a severe neurodevelopmental disorder characterized by developmental delay and intractable epilepsy, caused by heterozygous missense variants in GRIN2D, which encodes the GluN2D subunit of the N-methyl-D-aspartate (NMDA) receptor (Li et al., 2016; Tsuchida et al., 2018). ⚠︎
+Developmental and epileptic encephalopathy-46 (DEE46[passage identical to curator text removed]evelopmental delay and intractable epilepsy, caused by heterozygous missense variants in GRIN2D, which encodes the GluN2D subunit of the N-methyl-D-aspartate (NMDA) receptor (Li et al., 2016; Tsuchida et al., 2018). ⚠︎
 
 ### Clinical Features
 
@@ -56,7 +56,7 @@ Li et al. (2016) evaluated the sensitivity of the mutant NMDA receptors to FDA-a
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 46**  
 GRIN2D, VAL667ILE [c.1999G>A; p.Val667Ile]
 
-In 2 unrelated children with epileptic encephalopathy (DEE46), Li et al. (2016) identified a recurrent de novo heterozygous c.1999G-A transition in the GRIN2D gene, resulting in a val667-to-ile (V667I) substitution in the M3 transmembrane domain. Functional studies showed that the mutation caused a gain of function, increasing glutamate and glycine potency 2-fold and channel open probability 6-fold, reducing sensitivity to extracellular protons, and prolonging deactivation; expression in cultured neurons led to dendritic swelling and neuronal cell death.
+In 2 unrelated children with epileptic encephalopathy (DEE46), Li et al. (2016) identified a recurrent de novo heterozygous c.1999G-A transition [passage identical to curator text removed] in the M3 transmembrane domain. Functional studies showed that the mutation caused a gain of function, increasing glutamate and glycine potency 2-fold and channel open probability 6-fold, reducing sensitivity to extracellular protons, and prolonging deactivation; expression in cultured neurons led to dendritic swelling and neuronal cell death.
 
 ### REFERENCES
 

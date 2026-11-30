@@ -55,12 +55,12 @@ Aslam and Naz (2019) studied 2 affected sibs from a consanguineous Pakistani fam
 **.0001 INTELLECTUAL DEVELOPMENTAL DISORDER WITH POOR GROWTH AND WITH OR WITHOUT SEIZURES OR ATAXIA**  
 ABCA2, 1-BP DUP, 740T [NM_212533.2:c.740dupT; p.Gly248Argfs*38]
 
-In a family with global developmental delay and intellectual disability, Maddirevula et al. (2019) identified a homozygous 1-bp duplication (c.740dupT, NM_212533.2) in the ABCA2 gene, predicted to cause a frameshift and premature termination (Gly248ArgfsTer38). The variant was found through autozygome and exome analysis and fully segregated with the disorder in the family.
+In a family with global developmental delay and intellectual disability, Maddirevula et al. (2019) [passage identical to curator text removed] variant was found through autozygome and exome analysis and fully segregated with the disorder in the family.
 
 **.0002 INTELLECTUAL DEVELOPMENTAL DISORDER WITH POOR GROWTH AND WITH OR WITHOUT SEIZURES OR ATAXIA**  
 ABCA2, GLN343TER [NM_212533.2:c.1027C>T; p.Gln343*]
 
-In a family with global developmental delay and intellectual disability, Maddirevula et al. (2019) identified a homozygous c.1027C-T transition (NM_212533.2) in the ABCA2 gene, resulting in a gln343-to-ter (Q343X) substitution. The variant was found through autozygome and exome analysis and fully segregated with the disorder in the family.
+In a family with global developmental delay and intellectual disability, Maddirevula et al. (2019) [passage identical to curator text removed] variant was found through autozygome and exome analysis and fully segregated with the disorder in the family.
 
 **.0003 INTELLECTUAL DEVELOPMENTAL DISORDER WITH POOR GROWTH AND WITH OR WITHOUT SEIZURES OR ATAXIA**  
 ABCA2, 1-BP DEL, 4993G [NM_212533.2:c.4993delG; p.Val1665TyrfsTer36]

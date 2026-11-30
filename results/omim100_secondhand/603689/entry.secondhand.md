@@ -17,11 +17,11 @@ MYOPATHY, DISTAL, WITH EARLY RESPIRATORY FAILURE, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that myofibrillar myopathy-9 with early respiratory failure (MFM9) is caused by heterozygous mutation in the gene encoding titin (TTN) on chromosome 2q31.
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]) is caused by heterozygous mutation in the gene encoding titin (TTN) on chromosome 2q31.
 
 ### Description
 
-Myofibrillar myopathy-9 with early respiratory failure (MFM9), also called hereditary myopathy with early respiratory failure (HMERF), is an autosomal dominant muscle disease with onset in adulthood. Muscle weakness may be predominantly proximal, distal, or axial, and early respiratory muscle weakness is a key feature. It can lead to ventilatory failure while patients can still walk. Muscle biopsy shows myofibrillar abnormalities, including eosinophilic inclusions or cytoplasmic bodies, rimmed vacuoles, and accumulation of myofibrillar proteins (Edstrom et al., 1990; Chinnery et al., 2001; Pfeffer et al., 2012; Pfeffer et al., 2014).
+[passage identical to curator text removed]), also called hereditary myopathy with early respiratory failure (HMERF), is an autosomal dominant muscle disease with onset in adulthood. Muscle weakness may be predominantly proximal, distal, or axial, and early respiratory muscle weakness is a key feature. It can lead to ventilatory failure while patients can still walk. Muscle biopsy shows myofibrillar abnormalities, including eosinophilic inclusions or cytoplasmic bodies, rimmed vacuoles, and accumulation of myofibrillar proteins (Edstrom et al., 1990; Chinnery et al., 2001; Pfeffer et al., 2012; Pfeffer et al., 2014).
 
 ### Nomenclature
 
@@ -63,7 +63,7 @@ Chinnery et al. (2001) found that the disorder in their family was not linked to
 
 Lange et al. (2005) reported that a human mutation in the protein kinase domain of titin (TTN) causes hereditary muscle disease by disrupting a signaling pathway involving nbr1, p62/SQSTM1, and MuRF2 (see PATHOGENESIS). Pfeffer et al. (2014) referred to this kinase domain mutation as p.R32450W and noted that it had been found in 2 families previously designated as having HMERF. ⚠︎
 
-In the family originally reported by Chinnery et al. (2001), Pfeffer et al. (2012) combined genomewide linkage analysis with whole-exome sequencing. They identified a heterozygous g.274375T-C mutation in the TTN gene, resulting in a cys30071-to-arg (C30071R) substitution. The mutation segregated with the phenotype in 21 members of the original family, in 9 members of a second family with the same selective pattern of muscle involvement on MRI, and in a third familial case with a similar phenotype. ⚠︎
+In the family originally reported by Chinnery et al. (2001), Pfeffer et al. (2012) combined genomewide linkage analysis with whole-exome sequencing. They identified a heterozygous g.274375T-C mutation in [passage identical to curator text removed] 21 members of the original family, in 9 members of a second family with the same selective pattern of muscle involvement on MRI, and in a third familial case with a similar phenotype. ⚠︎
 
 Pfeffer et al. (2014) studied 127 undiagnosed probands whose clinical presentation was compatible with myofibrillar myopathy. They used Sanger sequencing of the 119th fibronectin-3 (FN3) domain of TTN and of the kinase domain region around position p.32450. The heterozygous p.C30071R mutation was found in 5 unrelated probands (3.9%), 4 of whom had a clinical diagnosis of MFM. In 3 families, the mutation segregated with disease. Two other probands carried novel heterozygous variants in the same FN3 domain: p.P30091L (g.274436C-T) and p.N30145K (g.274599C-G). Both variants affected highly conserved residues and were absent from 400 ethnically matched control chromosomes. The p.P30091L variant was also present in the healthy 61-year-old brother of the proband. The authors therefore considered it possibly neutral, although they could not exclude a pathogenic variant with variable penetrance. Segregation of p.N30145K could not be tested. No patient had a mutation at position p.32450.
 
@@ -131,7 +131,7 @@ Lange et al. (2005) reported that a human mutation in the titin kinase domain ca
 **.0002 MYOPATHY, MYOFIBRILLAR, 9, WITH EARLY RESPIRATORY FAILURE**  
 TTN, CYS30071ARG [g.274375T>C; p.Cys30071Arg; p.C30071R]
 
-In the autosomal dominant myopathy with early respiratory failure originally reported by Chinnery et al. (2001), Pfeffer et al. (2012) used genomewide linkage analysis and whole-exome sequencing. They identified a heterozygous g.274375T-C mutation in the TTN gene, resulting in a cys30071-to-arg (C30071R) substitution, within a shared 2.93-Mb haplotype on chromosome 2. The mutation segregated with the phenotype in 21 members of the original family, 9 members of a second family, and a third familial case. ⚠︎
+In the autosomal dominant myopathy with early respiratory failure originally reported by Chinnery et al. (2001), Pfeffer et al. (2012) used genomewide linkage analysis and whole-exome sequencing. They identified a heterozygous g.274375T-C mutation in [passage identical to curator text removed], within a shared 2.93-Mb haplotype on chromosome 2. The mutation segregated with the phenotype in 21 members of the original family, 9 members of a second family, and a third familial case. ⚠︎
 
 Pfeffer et al. (2014) identified the heterozygous p.C30071R mutation, located in the 119th fibronectin-3 domain of titin, in 5 of 127 unrelated UK probands with suspected myofibrillar myopathy. In 3 families, the mutation segregated with disease. These 5 families and 3 previously reported families shared a core haplotype of 171 kb, consistent with a British founder effect.
 

@@ -23,7 +23,7 @@ Intermediate junctional epidermolysis bullosa-5A (JEB5A) is a milder, nonlethal 
 
 ### Nomenclature
 
-Has et al. (2020) published a consensus reclassification of inherited epidermolysis bullosa and other disorders with skin fragility. It reviewed clinical and genetic aspects, genotype-phenotype correlations, disease-modifying factors, and the natural history of EB.
+Has et al. (2020) published a consensus reclassification of inherited epidermolysis bullosa and other disorders with skin fragility. It reviewed [passage identical to curator text removed] the natural history of EB.
 
 ### Clinical Features
 
@@ -31,7 +31,7 @@ Mellerio et al. (1998) reported 2 unrelated patients with junctional epidermolys
 
 Inoue et al. (2000) reported non-Herlitz junctional epidermolysis bullosa without pyloric atresia in a patient with a homozygous ITGB4 mutation.
 
-Jonkman et al. (2002) reported a 49-year-old woman whose disease mainly resembled epidermolysis bullosa simplex. She had mild blistering of the hands and feet from birth, nail dystrophy with onychogryposis, and enamel hypoplasia. She had no alopecia and no history of pyloric atresia. On electron microscopy and antigen mapping of a skin blister, the separation was intraepidermal, low in the basal keratinocytes, through the attachment plaque of the hemidesmosome. On immunofluorescence microscopy, monoclonal antibody 450-11A, which recognizes the third fibronectin type III repeat in the intracellular domain of integrin beta-4, did not bind. Antibodies against amino-terminal and carboxy-terminal epitopes bound at reduced levels.
+Jonkman et al. (2002) reported a 49-year-old woman whose disease mainly resembled epidermolysis bullosa simplex. She had mild blistering of the hands and feet from birth, nail dystrophy with onychogryposis, and enamel hypoplasia. She had no alopecia and no history of pyloric atresia. On electron microscopy and antigen mapping of a skin blister, the [passage identical to curator text removed], through the attachment plaque of the hemidesmosome. On immunofluorescence microscopy, monoclonal antibody 450-11A, which recognizes the third fibronectin type III repeat in the intracellular domain of integrin beta-4, did not bind. Antibodies against amino-terminal and carboxy-terminal epitopes bound at reduced levels.
 
 ### Inheritance
 
@@ -47,7 +47,7 @@ In a 49-year-old woman with mild epidermolysis bullosa that mainly resembled the
 
 ### Genotype/Phenotype Correlations
 
-Pulkkinen et al. (1998) studied 3 patients with the lethal form of epidermolysis bullosa with pyloric atresia and identified ITGB4 mutations on 5 alleles. Three of the 4 distinct mutations predicted truncated polypeptides. In contrast, each of the mildly affected surviving patients reported by Mellerio et al. (1998) carried a missense or splice site mutation on 1 allele, which the authors suggested might allow some functional beta-4 polypeptide to be made. Jonkman et al. (2002) concluded that an in-frame deletion of the third fibronectin type III repeat in the cytoplasmic domain of integrin beta-4, which is thought to interact with BP180/type XVII collagen, is pathogenic and causes a mild phenotype that mainly resembles epidermolysis bullosa simplex.
+Pulkkinen et al. (1998) studied 3 patients with the lethal form of epidermolysis bullosa with pyloric atresia and identified ITGB4 mutations on 5 alleles. Three of the 4 distinct mutations predicted truncated polypeptides. In contrast, each of the mildly affected surviving patients reported by Mellerio et al. (1998) carried a missense or splice site mutation on 1 allele, which the authors suggested might allow some functional beta-4 polypeptide to be made. Jonkman et al. (2002) concluded that an in-frame [passage identical to curator text removed], is pathogenic and causes a mild phenotype that mainly resembles epidermolysis bullosa simplex.
 
 ### Clinical Synopsis
 

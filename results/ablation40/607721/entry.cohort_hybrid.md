@@ -177,7 +177,7 @@ In C. elegans, Cordeddu et al. (2009) found that wildtype SHOC2, but not SHOC2 S
 **.0001 NOONAN SYNDROME-LIKE DISORDER WITH LOOSE ANAGEN HAIR 1**  
 SHOC2, SER2GLY [c.4A>G; p.S2G; p.Ser2Gly]
 
-Cordeddu et al. (2009) found a heterozygous c.4A-G transition in the SHOC2 gene, predicting a ser2-to-gly (S2G) substitution, in 25 individuals with Noonan syndrome-like disorder with loose anagen hair (NSLH1). Where parental DNA was available, the mutation was de novo: in 3 of 4 individuals in the first cohort and in 12 families in the second. No other disease-associated SHOC2 variant was found. The substitution creates an N-myristoylation site. The mutant protein took up [3H]-myristic acid, was targeted to the plasma membrane, did not translocate to the nucleus after EGF stimulation, and increased EGF-dependent ERK phosphorylation in Neuro2A cells. ⚠︎
+Cordeddu et al. (2009) found a heterozygous c.4A-G transition in the SHOC2 gene, predicting a ser2-to-gly (S2G) substitution, in 25 individuals [passage identical to curator text removed]). Where parental DNA was available, the mutation was de novo: in 3 of 4 individuals in the first cohort and in 12 families in the second. No other disease-associated SHOC2 variant was found. The substitution creates an N-myristoylation site. The mutant protein took up [3H]-myristic acid, was targeted to the plasma membrane, did not translocate to the nucleus after EGF stimulation, and increased EGF-dependent ERK phosphorylation in Neuro2A cells. ⚠︎
 
 Komatsuzaki et al. (2010) found the S2G mutation in 8 of 92 patients with Noonan syndrome and related disorders who had no mutation in other known genes.
 

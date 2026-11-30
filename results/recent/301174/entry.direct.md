@@ -22,7 +22,7 @@ Mirzaa et al. (2025) referred to this disorder as SMARCA1-related neurodevelopme
 
 ### Clinical Features
 
-Karaca et al. (2015) reported a male patient (BAB4453) with microcephaly, spasticity, and intellectual disability. He also had dysmorphic features very similar to those of Coffin-Siris syndrome: a coarse face, bushy eyebrows, facial hypertrichosis, and long eyelashes. Brain imaging showed severe cortical atrophy. His family history was negative.
+Karaca et al. (2015) reported a male patient (BAB4453) with microcephaly, spasticity, and intellectual disability. He also had dysmorphic features very similar to those of Coffin-Siris syndrome: a [passage identical to curator text removed]. Brain imaging showed severe cortical atrophy. His family history was negative.
 
 Lopes et al. (2016) studied 19 Portuguese patients (16 girls and 3 boys) whose clinical presentation overlapped substantially with Rett syndrome. One of these patients had a de novo SMARCA1 variant.
 
@@ -132,7 +132,7 @@ Mirzaa et al. (2025) found that Smarca1 knockout mice lacked detectable Smarca1 
 **.0001 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, GLN3TER [NM_003069:c.7C>T; p.Gln3Ter]
 
-Karaca et al. (2015) identified a hemizygous c.7C-T transition in the SMARCA1 gene, resulting in a gln3-to-ter (Q3X) substitution, in a male patient (BAB4453). He had microcephaly, spasticity, intellectual disability, severe cortical atrophy, and dysmorphic features resembling those of Coffin-Siris syndrome. The variant was found by whole-exome sequencing. Mirzaa et al. (2025) noted that this variant had previously been reported in an isolated case with a neurodevelopmental disorder but was not present in their cohort.
+Karaca et al. (2015) [passage identical to curator text removed] in the SMARCA1 gene, resulting in a gln3-to-ter (Q3X) substitution, in a male patient (BAB4453). He had microcephaly, spasticity, intellectual disability, severe cortical atrophy, and dysmorphic features resembling those of Coffin-Siris syndrome. The variant was found by whole-exome sequencing. Mirzaa et al. (2025) noted that this variant had previously been reported in an isolated case with a neurodevelopmental disorder but was not present in their cohort.
 
 **.0002 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, GLU27LYS [NM_139035.2:c.79G>A; p.Glu27Lys]
@@ -147,7 +147,7 @@ Using exome sequencing, Nishimura et al. (2025) identified a hemizygous c.1795C-
 **.0004 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ARG448LEU [NM_003069.5:c.1343G>T; p.Arg448Leu]
 
-Using exome sequencing, Nishimura et al. (2025) identified a hemizygous c.1343G-T transversion in the SMARCA1 gene (NM_003069.5), resulting in an arg448-to-leu (R448L) substitution, in a male patient with ataxia and speech delay. The variant was inherited from his unaffected mother. Structural modeling suggested that the substitution might destabilize interactions between SMARCA1 and nucleosomal DNA.
+Using exome sequencing, Nishimura et al. (2025) [passage identical to curator text removed] in the SMARCA1 gene (NM_003069.5), resulting in an arg448-to-leu (R448L) substitution, in a male patient with ataxia and speech delay. The variant was inherited from his unaffected mother. Structural modeling suggested that the substitution might destabilize interactions between SMARCA1 and nucleosomal DNA.
 
 **.0005 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ARG91TER [NM_003069.4:c.271C>T; p.Arg91Ter]

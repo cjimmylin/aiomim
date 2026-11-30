@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is caused by homozygous mutation in the NRROS gene (615322) on chromosome 3q29.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the NRROS gene (615322) on chromosome 3q29.
 
 ### Description
 
-Early-onset seizures with neurodegeneration and brain calcifications is an autosomal recessive neurodegenerative disorder. After normal or mildly delayed early development, affected children develop refractory seizures in infancy or the second year of life, followed by developmental regression. Neuroimaging shows intracranial calcification, reduced white matter volume or white matter signal change, and progressive cerebral atrophy. Smith et al. (2020) reported death between 27 and 36 months of age and characterized the disorder as a microgliopathy. ⚠︎
+[passage identical to curator text removed] is an autosomal recessive neurodegenerative disorder. After normal or mildly delayed early development, affected children develop refractory seizures in infancy or the second year of life, followed by developmental regression. Neuroimaging shows intracranial calcification, reduced white matter volume or white matter signal change, and progressive cerebral atrophy. Smith et al. (2020) reported death between 27 and 36 months of age and characterized the disorder as a microgliopathy. ⚠︎
 
 ### Clinical Features
 
@@ -78,7 +78,7 @@ Smith et al. (2020) noted that the features of their patients resembled those of
 **.0001 SEIZURES, EARLY-ONSET, WITH NEURODEGENERATION AND BRAIN CALCIFICATIONS**  
 NRROS, GLN593TER [c.1777C>T; p.Q593*]
 
-In 2 sisters of Maori descent (family F1442) with SENEBAC, born to nonconsanguineous parents, Smith et al. (2020) used exome sequencing to identify a homozygous c.1777C-T transition in the NRROS gene, resulting in a gln593-to-ter (Q593X) substitution. The mutation is predicted to truncate the protein and had not been reported previously. No patient cells were available for functional studies.
+In 2 sisters of Maori descent (family F1442) with SENEBAC, born to nonconsanguineous parents, Smith et al. (2020) used exome sequencing to identify [passage identical to curator text removed] is predicted to truncate the protein and had not been reported previously. No patient cells were available for functional studies.
 
 **.0002 SEIZURES, EARLY-ONSET, WITH NEURODEGENERATION AND BRAIN CALCIFICATIONS**  
 NRROS, 1-BP DEL, NT1257 [c.1257del; p.G420A]

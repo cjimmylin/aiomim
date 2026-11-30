@@ -34,7 +34,7 @@ Bertoli-Avella et al. (2015) studied a large Dutch family (family 1) whose featu
 
 Bertoli-Avella et al. (2015) summarized the features of 43 patients (23 male, 20 female; median age 34 years) from 11 families with TGFB3 mutations. Vascular involvement ranged from no cardiovascular abnormality at age 64 to type A aortic dissection (median age 51 years, range 40 to 80) or type B aortic dissection (median age 44.5 years, range 30 to 57). It also included abdominal aortic dissection and, in one patient, death from cerebral aneurysm dissection at age 55. The authors observed no early arterial dissection, no dissection at small aortic dimensions, and no striking arterial tortuosity. Other cardiovascular findings were mitral valve disease, persistent foramen ovale, and atrial or ventricular septal defects. Skeletal findings included tall stature (12 patients), arachnodactyly (16), kyphoscoliosis (11), joint hypermobility (9), and pectus deformity (8). Loeys-Dietz features included hypertelorism (14), bifid uvula (11), cleft palate (5), cervical spine instability, and clubfoot. Other recurrent features were dolichocephaly, high-arched palate, retrognathia, and inguinal hernia. Medical records showed no evidence of ectopia lentis, and early-onset osteoarthritis was reported in only 2 individuals. Clinical variability within and between families was striking.
 
-Kuechler et al. (2015) described a family in which a father and his 2 children were affected. All 3 had tall stature, arachnodactyly, hyperextensible joints, hypertelorism, and bifid uvula. None had cardiac involvement, aortic dilation, or eye involvement.
+Kuechler et al. (2015) described a family in which a father and his 2 children were affected. All 3 had [passage identical to curator text removed]. None had cardiac involvement, aortic dilation, or eye involvement.
 
 ### Inheritance
 
@@ -46,7 +46,7 @@ Bertoli-Avella et al. (2015) performed genomewide SNP linkage analysis on 6 memb
 
 ### Molecular Genetics
 
-Rienhoff et al. (2013) performed exome sequencing on a girl with LDS5, her parents, and her 2 unaffected sibs. Analysis of TGFB2, TGFBR1, TGFBR2, SMAD3, FBN1, and FBN2 had found no mutation. Exome sequencing identified a de novo heterozygous c.1226G-A transition in the last exon of the TGFB3 gene, resulting in a cys409-to-tyr (C409Y) substitution; Sanger sequencing confirmed that it was de novo. The mutant ligand did not activate a TGF-beta reporter in transfected cells. In Xenopus embryos, the mutant had a dominant-negative effect on TGF-beta signaling. The patient also carried a de novo heterozygous nonsense variant in the CDH2 gene (Q70X). N-cadherin levels in her fibroblasts did not differ significantly from those of controls, and the authors concluded that the CDH2 variant was unlikely to drive the phenotype, although they could not exclude a modifying effect.
+Rienhoff et al. (2013) performed exome sequencing on a girl with LDS5, her parents, and her 2 unaffected sibs. Analysis of TGFB2, TGFBR1, TGFBR2, SMAD3, FBN1, and FBN2 had found no mutation. Exome sequencing identified a de novo heterozygous c.1226G-A transition in the last exon of [passage identical to curator text removed]; Sanger sequencing confirmed that it was de novo. The mutant ligand did not activate a TGF-beta reporter in transfected cells. In Xenopus embryos, the mutant had a dominant-negative effect on TGF-beta signaling. The patient also carried a de novo heterozygous nonsense variant in the CDH2 gene (Q70X). N-cadherin levels in her fibroblasts did not differ significantly from those of controls, and the authors concluded that the CDH2 variant was unlikely to drive the phenotype, although they could not exclude a modifying effect.
 
 Matyas et al. (2014) identified a de novo mutation in the latency-associated peptide domain of TGFB3 in a patient with overgrowth and features of Loeys-Dietz syndrome. Kuechler et al. (2015) reported this mutation as c.899G-A, resulting in an arg300-to-gln (R300Q) substitution.
 
@@ -160,7 +160,7 @@ Bertoli-Avella et al. (2015) recommended yearly echocardiographic evaluation of 
 **.0001 LOEYS-DIETZ SYNDROME 5**  
 TGFB3, CYS409TYR [c.1226G>A; p.C409Y; p.Cys409Tyr]
 
-Rienhoff et al. (2013) used exome sequencing to study a European American girl with distal arthrogryposis, hypotonia, low muscle mass, growth retardation, hypertelorism, and bifid uvula. They identified a de novo heterozygous c.1226G-A transition in the last exon of the TGFB3 gene, resulting in a cys409-to-tyr (C409Y) substitution at a cysteine that is conserved across TGF-beta family ligands and forms part of the 'cysteine knot.' Sanger sequencing confirmed that the change was de novo. It was not found in dbSNP130, the EVS database, or the 1000 Genomes dataset. Ligand from the mutant construct did not activate a TGF-beta reporter. In Xenopus embryos, coinjecting mutant and wildtype RNA at a 1:1 ratio reduced pSMAD2 and pERK1/2 signals to approximately 40% and 60%, respectively, of the levels produced by wildtype RNA alone, with no effect on SMAD1 phosphorylation.
+Rienhoff et al. (2013) used exome sequencing to study a European American girl with distal arthrogryposis, hypotonia, low muscle mass, growth retardation, hypertelorism, and bifid uvula. They identified a de novo heterozygous c.1226G-A transition in the last exon of [passage identical to curator text removed] at a cysteine that is conserved across TGF-beta family ligands and forms part of the 'cysteine knot.' Sanger sequencing confirmed that the change was de novo. It was not found in dbSNP130, the EVS database, or the 1000 Genomes dataset. Ligand from the mutant construct did not activate a TGF-beta reporter. In Xenopus embryos, coinjecting mutant and wildtype RNA at a 1:1 ratio reduced pSMAD2 and pERK1/2 signals to approximately 40% and 60%, respectively, of the levels produced by wildtype RNA alone, with no effect on SMAD1 phosphorylation.
 
 **.0002 LOEYS-DIETZ SYNDROME 5**  
 TGFB3, ARG300GLN [c.899G>A; p.Arg300Gln]
@@ -190,7 +190,7 @@ In family 6 with LDS5, Bertoli-Avella et al. (2015) identified a de novo heteroz
 **.0007 LOEYS-DIETZ SYNDROME 5**  
 TGFB3, 1-BP DEL, LEU386ARGFSTER21 [p.L386Rfs; p.L386fs; p.Leu386Argfs*21]
 
-In family 7 with LDS5, Bertoli-Avella et al. (2015) identified a heterozygous single-base deletion in the TGFB3 gene, resulting in a frameshift and premature termination (Leu386ArgfsTer21).
+In family 7 with LDS5, Bertoli-Avella et al. (2015) identified a heterozygous single-base deletion in the TGFB[passage identical to curator text removed]386ArgfsTer21).
 
 **.0008 LOEYS-DIETZ SYNDROME 5**  
 TGFB3, LEU401PRO [p.L401P; p.Leu401Pro]
@@ -200,7 +200,7 @@ In family 8 with LDS5, Bertoli-Avella et al. (2015) identified a heterozygous le
 **.0009 LOEYS-DIETZ SYNDROME 5**  
 TGFB3, 1-BP DEL, ASN235METFSTER11 [p.N235Mfs; p.N235fs; p.Asn235Metfs*11]
 
-In family 9 with LDS5, Bertoli-Avella et al. (2015) identified a heterozygous single-base deletion in the TGFB3 gene, resulting in a frameshift and premature termination (Asn235MetfsTer11).
+In family 9 with LDS5, Bertoli-Avella et al. (2015) identified a heterozygous single-base deletion in the TGFB[passage identical to curator text removed]235MetfsTer11).
 
 **.0010 LOEYS-DIETZ SYNDROME 5**  
 TGFB3, ILE322THR [p.I322T; p.Ile322Thr]
@@ -210,7 +210,7 @@ In family 10 with LDS5, Bertoli-Avella et al. (2015) identified a heterozygous i
 **.0011 LOEYS-DIETZ SYNDROME 5**  
 TGFB3, ARG300GLY [c.898C>G; p.R300G; p.Arg300Gly]
 
-In a father and his 2 children with tall stature, arachnodactyly, hyperextensible joints, hypertelorism, and bifid uvula, Kuechler et al. (2015) identified a heterozygous c.898C-G mutation in the TGFB3 gene, predicting an arg300-to-gly (R300G) substitution. The mutation was found by whole-exome sequencing, confirmed by Sanger sequencing, and segregated with the phenotype.
+In a father and his 2 children with [passage identical to curator text removed] Kuechler et al. (2015) identified a heterozygous c.898C-G mutation in the TGFB3 gene, predicting an arg300-to-gly (R300G[passage identical to curator text removed] phenotype.
 
 ### REFERENCES
 

@@ -14,7 +14,7 @@ PHA I, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant pseudohypoaldosteronism type I (PHA1A) is caused by heterozygous mutation in the gene encoding the mineralocorticoid receptor (NR3C2; 600983) on chromosome 4q31.23.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the gene encoding the mineralocorticoid receptor (NR3C2; 600983) on chromosome 4q31.23.
 
 ### Description
 
@@ -135,7 +135,7 @@ In families with PHA1, Sartorato et al. (2003) found a heterozygous C-to-A chang
 **.0006 PSEUDOHYPOALDOSTERONISM, TYPE I, AUTOSOMAL DOMINANT**  
 NR3C2, GLY633ARG [p.G633R]
 
-In PHA1, Sartorato et al. (2003) found a heterozygous gly633-to-arg (G633R) mutation in the DNA-binding domain of the NR3C2 gene. The R633 mutant had reduced maximal transactivation, but its binding characteristics and ED50 of transactivation were similar to wildtype. The authors suggested that the mutation probably causes haploinsufficiency.
+In PHA1, Sartorato et al. (2003) found a heterozygous gly633-to-arg (G633R) mutation in the DNA-binding domain of the NR3C2 gene. The R633 mutant had reduced maximal transactivation, but [passage identical to curator text removed] similar to wildtype. The authors suggested that the mutation probably causes haploinsufficiency.
 
 **.0007 PSEUDOHYPOALDOSTERONISM, TYPE I, AUTOSOMAL DOMINANT**  
 NR3C2, GLN776ARG [p.Q776R]
@@ -165,7 +165,7 @@ Riepe et al. (2006) identified a heterozygous ser818-to-leu (S818L) mutation in 
 **.0012 PSEUDOHYPOALDOSTERONISM, TYPE I, AUTOSOMAL DOMINANT**  
 NR3C2, GLU972GLY [p.E972G]
 
-Riepe et al. (2006) identified a novel heterozygous glu972-to-gly (E972G) mutation in the NR3C2 gene in a patient with PHA1. Because of major changes in receptor conformation, the mutant had significantly lower ligand-binding affinity and only 9% of wildtype transcriptional activity.
+Riepe et al. (2006) identified a novel heterozygous glu972-to-gly (E972G) mutation in the NR3C2 gene in a patient with PHA1. Because of major changes in receptor conformation, the mutant had [passage identical to curator text removed].
 
 ### REFERENCES
 
@@ -189,7 +189,7 @@ Riepe et al. (2006) identified a novel heterozygous glu972-to-gly (E972G) mutati
 
 10. Sartorato P, Lapeyraque AL, Armanini D, Kuhnle U, Khaldi Y, Salomon R, Abadie V, Di Battista E, Naselli A, Racine A, and others. Different inactivating mutations of the mineralocorticoid receptor in fourteen families affected by type I pseudohypoaldosteronism. J Clin Endocrinol Metab 88: 2508-17, 2003. [PubMed: 12788847]
 
-11. Tajima T, Kitagawa H, Yokoya S, Tachibana K, Adachi M, Nakae J, Suwa S, Katoh S, Fujieda K. A novel missense mutation of mineralocorticoid receptor gene in one Japanese family with a renal form of pseudohypoaldosteronism type 1. J Clin Endocrinol Metab 85: 4690-4, 2000. [PubMed: 11134129]
+11. Tajima T, Kitagawa H, Yokoya S, Tachibana K, Adachi M, Nakae J, Suwa S, Katoh S, Fujieda K. A novel missense mutation of mineralocorticoid receptor gene in one [passage identical to curator text removed] 1. J Clin Endocrinol Metab 85: 4690-4, 2000. [PubMed: 11134129]
 
 12. Viemann M, Peter M, López-Siguero JP, Simic-Schleicher G, Sippell WG. Evidence for genetic heterogeneity of pseudohypoaldosteronism type 1: identification of a novel mutation in the human mineralocorticoid receptor in one sporadic case and no mutations in two autosomal dominant kindreds. J Clin Endocrinol Metab 86: 2056-9, 2001. [PubMed: 11344206]
 

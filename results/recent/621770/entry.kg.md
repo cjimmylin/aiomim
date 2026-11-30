@@ -73,17 +73,17 @@ TBPL2, 788+3A-G [c.3A>G; c.788+3A>G; p.R233*]
 
 Yang et al. (2021) studied affected women from 2 unrelated families with oocyte maturation defects and infertility. Using whole-exome sequencing with Sanger confirmation, they identified a homozygous splice site mutation in the TBPL2 gene (c.788+3A-G). Haplotype analysis showed that the disease alleles in the 2 families had arisen independently. In a minigene assay, the mutation disrupted the integrity of TBPL2 mRNA. Transcriptome sequencing of affected oocytes showed widespread, marked downregulation of genes vital for oocyte maturation and fertilization.
 
-Du et al. (2023) found the c.788+3A-G mutation, which they reported as resulting in an arg233-to-ter (R233X) substitution, in compound heterozygous state with a nonsense mutation (R268X) in a woman with primary infertility, impaired ovarian folliculogenesis, and failed superovulation. The mutations were identified by whole-exome sequencing and confirmed in the family by Sanger sequencing.
+Du et al. (2023) found the c.788+3A-G mutation, which they reported as resulting in an arg233-to-ter (R233X) substitution, in compound heterozygous state with a nonsense mutation (R268X) in a woman with primary infertility, impaired ovarian folliculogenesis, and failed superovul[passage identical to curator text removed] in the family by Sanger sequencing.
 
 **.0002 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, CYS299ARG [c.895T>C; p.C299R]
 
-Wang et al. (2021) studied 2 infertile sisters from a consanguineous family who had oocyte maturation arrest and degeneration. Using whole-exome sequencing, they identified a homozygous c.895T-C transition in the TBPL2 gene, resulting in a cys299-to-arg (C299R) substitution. In functional studies, the mutation impaired the transcription initiation function of the protein.
+Wang et al. (2021) studied 2 infertile sisters from a consanguineous family who had oocyte maturation arrest and degeneration. Using whole-exome sequencing, they identified a homozygous c.895T-C transition in [passage identical to curator text removed]. In functional studies, the mutation impaired the transcription initiation function of the protein.
 
 **.0003 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, ARG268TER [c.802C>T; p.R268*]
 
-Du et al. (2023) studied a 32-year-old woman with 10 years of primary infertility, elevated basal FSH, and 2 failed attempts at oocyte collection. They identified compound heterozygous mutations in the TBPL2 gene: a novel c.802C-T transition, resulting in an arg268-to-ter (R268X) substitution, and the c.788+3A-G mutation. The mutations were found by whole-exome sequencing and confirmed in the family by Sanger sequencing. Pathogenicity was assessed using allele frequencies in ExAC and gnomAD and predictions from SIFT, MutationTaster, and CADD.
+Du et al. (2023) studied a 32-year-old woman with 10 years of primary infertility, elevated basal FSH, and 2 failed attempts at oocyte collection. They identified compound heterozygous mutations in the TBPL2 gene: a novel c.802C-T transition, resulting in an arg268-to-ter (R268X) substitution, and the c.788+3A-G muta[passage identical to curator text removed] in the family by Sanger sequencing. Pathogenicity was assessed using allele frequencies in ExAC and gnomAD and predictions from SIFT, MutationTaster, and CADD.
 
 **.0004 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, ARG299TER [c.895A>T; p.R299*]

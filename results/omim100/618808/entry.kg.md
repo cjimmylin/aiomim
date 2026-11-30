@@ -60,7 +60,7 @@ In affected members of a family with global developmental delay and intellectual
 **.0002 INTELLECTUAL DEVELOPMENTAL DISORDER WITH POOR GROWTH AND WITH OR WITHOUT SEIZURES OR ATAXIA**  
 ABCA2, GLN343TER [c.1027C>T; p.Q343*]
 
-In affected members of a family with global developmental delay and intellectual disability (IDPOGSA), Maddirevula et al. (2019) identified a homozygous c.1027C-T transition (NM_212533.2) in the ABCA2 gene. The transition results in a gln343-to-ter (Q343X) substitution. The mutation fully segregated with the phenotype in the family.
+In affected members of a family with global developmental delay and intellectual disability (IDPOGSA), Maddirevula et al. (2019) [passage identical to curator text removed]NM_212533.2) in the ABCA2 gene. The transition results in a gln343-to-ter (Q343X) substitution. The mutation fully segregated with the phenotype in the family.
 
 **.0003 INTELLECTUAL DEVELOPMENTAL DISORDER WITH POOR GROWTH AND WITH OR WITHOUT SEIZURES OR ATAXIA**  
 ABCA2, 1-BP DEL, 4993G [c.4993delg; p.V1665Y]

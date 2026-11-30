@@ -364,7 +364,7 @@
         "12244547"
       ],
       "content_level": "abstract",
-      "omim_states": "Finger joints, ankles, and elbows became symptomatic during early adult life",
+      "omim_states": "[passage identical to curator text removed]",
       "difference": "Draft says ankles, elbows, and finger joints were affected from childhood, not early adult life.",
       "ruling": "draft",
       "model_ruling": "draft",
@@ -755,7 +755,7 @@
         "31334757"
       ],
       "content_level": "abstract",
-      "omim_states": "Inheritance could not be determined because parental DNA was unavailable",
+      "omim_states": "Inheritance [passage identical to curator text removed]",
       "difference": "Draft calls the deletion de novo.",
       "ruling": "cannot_tell",
       "model_ruling": "cannot_tell",
@@ -859,7 +859,7 @@
       "difference": "Draft gives c.694_721del (with sequence), not c.694_712del",
       "ruling": "draft",
       "model_ruling": "draft",
-      "quote": "spans the last 28 bp of exon 4 and the first 6 bp of intron 4 (c.694_721delAGAATGAAGACTGGATCGAAGATGCCTCgtaagg)",
+      "quote": "spans [passage identical to curator text removed]21delAGAATGAAGACTGGATCGAAGATGCCTCgtaagg)",
       "explanation": "The paper names the 34-bp deletion c.694_721delAGAATGAAGACTGGATCGAAGATGCCTCgtaagg in both the Results and the Discussion, which matches the draft. Nowhere does it give c.694_712del, the designation in the reference.",
       "quote_verified": true
     },
@@ -875,7 +875,7 @@
       "difference": "Draft gives c.694_721del instead of c.694_712del",
       "ruling": "draft",
       "model_ruling": "draft",
-      "quote": "A novel 34 bp heterozygous deletion was detected in all affected family members that spans the last 28 bp of exon 4 and the first 6 bp of intron 4 (c.694_721delAGAATGAAGACTGGATCGAAGATGCCTCgtaagg).",
+      "quote": "A novel 34 bp heterozygous deletion was detected in all affected family members that spans [passage identical to curator text removed]21delAGAATGAAGACTGGATCGAAGATGCCTCgtaagg).",
       "explanation": "The paper names the 34-bp TMEM98 deletion as c.694_721del, in both the Results and the Discussion. This matches the draft, not the reference's c.694_712del.",
       "quote_verified": true
     },

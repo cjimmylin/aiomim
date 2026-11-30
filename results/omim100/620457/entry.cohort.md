@@ -34,7 +34,7 @@ Masotti et al. (2008) performed genome-wide linkage analysis in 2 large families
 
 ### Molecular Genetics
 
-Romanelli Tavares et al. (2022) performed targeted resequencing in the Brazilian family with auriculocondylar syndrome. They identified a 430-kb tandem duplication (NC_000007.14:g.18437239_18867540dup) that began about 280 kb telomeric of TWIST1 and covered most of the HDAC9 gene. Several shorter HDAC9 isoforms were duplicated in full, whereas the full-length, catalytically active isoforms were predicted to be disrupted. Breakpoint amplification and Sanger sequencing showed that the duplication segregated with the phenotype in the family. All unaffected individuals were negative for it.
+Romanelli Tavares et al. (2022) performed targeted resequencing in the Brazilian family with auriculocondylar syndrome. They identified a 430-kb tandem duplication (NC_000007.14:g.18437239_18867540dup) that began about 280 kb telomeric of TWIST1 and covered most of the HDAC9 gene. Several shorter HDAC9 isoforms were duplicated in full, whereas the full-length, catalytically active isoforms were predicted to be disrupted. Breakpoint amplification and Sanger sequencing showed that [passage identical to curator text removed] All unaffected individuals were negative for it.
 
 Romanelli Tavares et al. (2022) also found 19 patients in DECIPHER with copy-number gains in this region. Seven had ear malformations and 7 had micrognathia, and most of these duplications included the TWIST1 enhancer eTW6. One patient without features of auriculocondylar syndrome carried a 179-kb duplication that lay entirely within the family's duplication but did not include the TWIST1 regulatory elements.
 

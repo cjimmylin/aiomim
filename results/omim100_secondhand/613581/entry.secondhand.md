@@ -18,7 +18,7 @@ Retinitis pigmentosa-56 is an autosomal recessive retinal disease caused by prog
 
 ### Clinical Features
 
-Bandah-Rozenfeld et al. (2010) studied 2 families that each had 3 affected sibs with retinitis pigmentosa. One family was of Iraqi Jewish ancestry and the other was Dutch. They also studied 10 more index cases of Dutch, Israeli, Italian, and Pakistani origin. Most patients with IMPG2 mutations had early-onset RP with progressive visual-field loss and deterioration of visual acuity. One patient, who carried a missense mutation, was instead diagnosed with maculopathy.
+Bandah-Rozenfeld et al. (2010) studied 2 families that each had 3 affected sibs with retinitis pigmentosa. One family was of Iraqi Jewish ancestry and the other was Dutch. They also studied 10 more index cases of Dutch, Israeli, Italian, and Pakistani origin. Most patients with IMPG2 mutations had early-onset [passage identical to curator text removed]. One patient, who carried a missense mutation, was instead diagnosed with maculopathy.
 
 ### Inheritance
 
@@ -30,7 +30,7 @@ Bandah-Rozenfeld et al. (2010) used autozygosity mapping to identify 2 families,
 
 ### Molecular Genetics
 
-Bandah-Rozenfeld et al. (2010) sequenced IMPG2 in the index cases of 2 families with autosomal recessive RP. They found homozygous mutations that cosegregated with the disease in each family. The 3 affected sibs of Iraqi Jewish ancestry carried a nonsense mutation. The Dutch family carried a 1.8-kb genomic deletion that removes exon 9, which results in the loss of 7 amino acids from a conserved SEA domain of the IMPG2 protein. In transiently transfected COS-1 cells, a construct expressing the wildtype SEA domain was properly targeted to the plasma membrane. The mutant lacking the 7 amino acids appeared to be retained in the endoplasmic reticulum. The authors then analyzed IMPG2 in 10 additional index cases of Dutch, Israeli, Italian, and Pakistani origin who had homozygous regions encompassing the gene. They found 5 more mutations: 4 nonsense mutations and 1 missense mutation that affected a highly conserved phenylalanine residue. The patient with the missense mutation had maculopathy.
+Bandah-Rozenfeld et al. (2010) sequenced IMPG2 in the index cases of 2 families with autosomal recessive RP. They found homozygous mutations that cosegregated with the disease in each family. The 3 affected sibs of Iraqi Jewish ancestry carried a nonsense mutation. The Dutch family carried a 1.8-kb genomic deletion that removes exon 9, which results in the loss of 7 amino acids from a conserved SEA domain of the IMPG2 protein. In transiently transfected COS-1 cells, [passage identical to curator text removed] authors then analyzed IMPG2 in 10 additional index cases of Dutch, Israeli, Italian, and Pakistani origin who had homozygous regions encompassing the gene. They found 5 more mutations: 4 nonsense mutations and 1 missense mutation that affected a highly conserved phenylalanine residue. The patient with the missense mutation had maculopathy.
 
 ### Clinical Synopsis
 
@@ -49,7 +49,7 @@ Bandah-Rozenfeld et al. (2010) sequenced IMPG2 in the index cases of 2 families 
 **.0001 RETINITIS PIGMENTOSA 56**  
 IMPG2, 1.8-KB DEL, EX9
 
-In a Dutch family with 3 sibs affected by autosomal recessive retinitis pigmentosa, Bandah-Rozenfeld et al. (2010) identified a homozygous 1.8-kb genomic deletion in the IMPG2 gene that removes exon 9. The deletion cosegregated with the disease and results in the loss of 7 amino acids from a conserved SEA domain. In transfected COS-1 cells, the mutant SEA domain appeared to be retained in the endoplasmic reticulum, whereas the wildtype SEA domain was properly targeted to the plasma membrane.
+In a Dutch family with 3 sibs affected by autosomal recessive retinitis pigmentosa, Bandah-Rozenfeld et al. (2010) identified a homozygous 1.8-kb genomic deletion in the IMPG2 gene that removes exon 9. The deletion cosegregated with the disease and results in the loss of 7 amino acids from a conserved SEA domain. In transfected COS-1 cells, the mutant SEA domain appeared to be retained in the endoplasmic reticulum, whereas [passage identical to curator text removed].
 
 ### REFERENCES
 

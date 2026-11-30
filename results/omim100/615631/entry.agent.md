@@ -71,12 +71,12 @@ Babbs et al. (2013) found that the haplotype surrounding the C15ORF41 c.281A-G m
 **.0001 CONGENITAL DYSERYTHROPOIETIC ANEMIA, TYPE IB**  
 C15ORF41, LEU178GLN [c.533T>A; p.L178Q]
 
-In affected members of a consanguineous pedigree of Middle Eastern origin with congenital dyserythropoietic anemia type I (CDAN1B), Babbs et al. (2013) identified a homozygous c.533T-A transversion in the C15ORF41 gene. The change was predicted to cause a leu178-to-gln (L178Q) substitution. The mutation was found by whole-genome sequencing and segregation analysis.
+In affected members of a consanguineous pedigree of Middle Eastern origin with congenital dyserythropoietic anemia type I (CDAN1B), Babbs et al. (2013) [passage identical to curator text removed] the C15ORF41 gene. The change was predicted to cause a leu178-to-gln (L178Q) substitution. The mutation was found by whole-genome sequencing and segregation analysis.
 
 **.0002 CONGENITAL DYSERYTHROPOIETIC ANEMIA, TYPE IB**  
 C15ORF41, TYR94CYS [c.281A>G; p.Y94C]
 
-In affected members of 2 pedigrees of Southeast Asian origin with congenital dyserythropoietic anemia type I (CDAN1B) and no CDAN1 mutation, Babbs et al. (2013) identified a homozygous c.281A-G transition in the C15ORF41 gene. The change was predicted to cause a tyr94-to-cys (Y94C) substitution. The surrounding haplotype suggested a founder effect for this mutation in Pakistan.
+In affected members of 2 pedigrees of Southeast Asian origin with congenital dyserythropoietic anemia type I (CDAN1B) and no CDAN1 mutation, Babbs et al. (2013) [passage identical to curator text removed] the C15ORF41 gene. The change was predicted to cause a tyr94-to-cys (Y94C) substitution. The surrounding haplotype suggested a founder effect for this mutation in Pakistan.
 
 ### REFERENCES
 

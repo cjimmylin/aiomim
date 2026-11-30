@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that congenital nonprogressive movement disorder with ataxia and eye movement abnormalities (CONMAE) is caused by heterozygous mutation in the ESRRG gene (602969) on chromosome 1q41.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the ESRRG gene (602969) on chromosome 1q41.
 
 ### Description
 
-Congenital nonprogressive movement disorder with ataxia and eye movement abnormalities (CONMAE) is an autosomal dominant disorder. Its features include motor developmental delay, muscular hypotonia, eye movement disorders, and congenital ataxia or gait imbalance. Some patients also have joint hyperflexibility, dysarthria, myopia, and growth delay (Bresack et al., 2025).
+[passage identical to curator text removed] an autosomal dominant disorder. Its features include motor developmental delay, muscular hypotonia, eye movement disorders, and congenital ataxia or gait imbalance. Some patients also have joint hyperflexibility, dysarthria, myopia, and growth delay (Bresack et al., 2025).
 
 ### Clinical Features
 
@@ -58,7 +58,7 @@ Knocking out ESRRG in HEK293T cells significantly increased cell proliferation. 
 **.0001 MOVEMENT DISORDER, CONGENITAL NONPROGRESSIVE, WITH ATAXIA AND EYE MOVEMENT ABNORMALITIES**  
 ESRRG, GLY137GLU [c.410G>A; p.G137E]
 
-Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated families. Among them, they identified a heterozygous c.410G-A transition in the ESRRG gene, resulting in a gly137-to-glu (G137E) substitution. The variant was absent from gnomAD (v4.1) and was predicted to be deleterious. In a reporter assay, it localized to the nucleus but significantly reduced transcriptional activity. It also failed to restore normal proliferation in ESRRG-knockout HEK293T cells. ⚠︎
+Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated families. Among them, they identified a heterozygous c.410G-A transition [passage identical to curator text removed]. The variant was absent from gnomAD (v4.1) and was predicted to be deleterious. In a reporter assay, it localized to the nucleus but significantly reduced transcriptional activity. It also failed to restore normal proliferation in ESRRG-knockout HEK293T cells. ⚠︎
 
 **.0002 MOVEMENT DISORDER, CONGENITAL NONPROGRESSIVE, WITH ATAXIA AND EYE MOVEMENT ABNORMALITIES**  
 ESRRG, LYS149ARG [c.446A>G; p.K149R]
@@ -68,12 +68,12 @@ Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated familie
 **.0003 MOVEMENT DISORDER, CONGENITAL NONPROGRESSIVE, WITH ATAXIA AND EYE MOVEMENT ABNORMALITIES**  
 ESRRG, CYS180TYR [c.539G>A; p.C180Y]
 
-Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated families. Among them, they identified a heterozygous c.539G-A transition in the ESRRG gene, resulting in a cys180-to-tyr (C180Y) substitution. The variant was absent from gnomAD (v4.1) and was predicted to be deleterious. In a reporter assay, it localized to the nucleus but significantly reduced transcriptional activity. It also failed to restore normal proliferation in ESRRG-knockout HEK293T cells. ⚠︎
+Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated families. Among them, they identified a heterozygous c.539G-A transition [passage identical to curator text removed]. The variant was absent from gnomAD (v4.1) and was predicted to be deleterious. In a reporter assay, it localized to the nucleus but significantly reduced transcriptional activity. It also failed to restore normal proliferation in ESRRG-knockout HEK293T cells. ⚠︎
 
 **.0004 MOVEMENT DISORDER, CONGENITAL NONPROGRESSIVE, WITH ATAXIA AND EYE MOVEMENT ABNORMALITIES**  
 ESRRG, ARG184CYS [c.550C>T; p.R184C]
 
-Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated families. Among them, they identified a heterozygous c.550C-T transition in the ESRRG gene, resulting in an arg184-to-cys (R184C) substitution. The variant was absent from gnomAD (v4.1) and was predicted to be deleterious. In a reporter assay, it localized to the nucleus but significantly reduced transcriptional activity. It also failed to restore normal proliferation in ESRRG-knockout HEK293T cells. ⚠︎
+Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated families. Among them, they identified a heterozygous c.550C-T transition [passage identical to curator text removed]. The variant was absent from gnomAD (v4.1) and was predicted to be deleterious. In a reporter assay, it localized to the nucleus but significantly reduced transcriptional activity. It also failed to restore normal proliferation in ESRRG-knockout HEK293T cells. ⚠︎
 
 **.0005 MOVEMENT DISORDER, CONGENITAL NONPROGRESSIVE, WITH ATAXIA AND EYE MOVEMENT ABNORMALITIES**  
 ESRRG, LEU449ARG [c.1346T>G; p.L449R]
@@ -83,7 +83,7 @@ Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated familie
 **.0006 MOVEMENT DISORDER, CONGENITAL NONPROGRESSIVE, WITH ATAXIA AND EYE MOVEMENT ABNORMALITIES**  
 ESRRG, 1-BP DUP, 1352 [c.1352dup; p.L451Ffs; p.L451fs]
 
-Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated families. Among them, they identified a heterozygous 1-bp duplication (c.1352dup) in the ESRRG gene, resulting in a frameshift and premature termination (Leu451PhefsTer38). The variant was absent from gnomAD (v4.1) and was predicted to be deleterious. In a reporter assay, it localized to the nucleus but significantly reduced transcriptional activity. It also failed to restore normal proliferation in ESRRG-knockout HEK293T cells. ⚠︎
+Bresack et al. (2025) studied 8 individuals with CONMAE from 7 unrelated families. Among them, they identified a heterozygous 1-bp duplication (c.1352dup) in the ESRRG [passage identical to curator text removed]451PhefsTer38). The variant was absent from gnomAD (v4.1) and was predicted to be deleterious. In a reporter assay, it localized to the nucleus but significantly reduced transcriptional activity. It also failed to restore normal proliferation in ESRRG-knockout HEK293T cells. ⚠︎
 
 ### REFERENCES
 

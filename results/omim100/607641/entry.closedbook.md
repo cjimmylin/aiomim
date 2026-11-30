@@ -82,7 +82,7 @@ Laird et al. (2008) made knockin mice carrying the G59S mutation. Homozygous mic
 **.0001 NEURONOPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL DOMINANT 14**  
 DCTN1, GLY59SER [p.Gly59Ser]
 
-In affected members of a large North American kindred with autosomal dominant distal hereditary motor neuronopathy and vocal fold paralysis (HMN7B), Puls et al. (2003) found a heterozygous gly59-to-ser (G59S) mutation in the CAP-Gly domain of the DCTN1 gene. The mutation segregated with the disease. Functional studies showed that the mutant protein bound microtubules less well than normal and formed aggregates in cultured cells. ✗
+In affected members of a large North American kindred [passage identical to curator text removed] and vocal fold paralysis (HMN7B), Puls et al. (2003) found a heterozygous gly59-to-ser (G59S) mutation in the CAP-Gly domain of the DCTN1 gene. The mutation segregated with the disease. Functional studies showed that the mutant protein bound microtubules less well than normal and formed aggregates in cultured cells. ✗
 
 ### REFERENCES
 

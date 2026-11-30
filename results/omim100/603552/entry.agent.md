@@ -47,7 +47,7 @@ Zur Stadt et al. (2006) identified STX11 mutations in 6 of 63 unrelated patients
 
 Rudd et al. (2006) performed direct sequencing of STX11 in 28 FHL families without PRF1 mutations and identified 2 different, previously reported STX11 mutations, a nonsense mutation and a deletion, affecting 6 of 34 children in 4 of the 28 families (14%).
 
-In 3 children from unrelated consanguineous Pakistani families with HLH, Müller et al. (2014) sequenced UNC13D, STX11, and STXBP2 and identified a homozygous c.173T-C mutation in the STX11 gene, resulting in a leu58-to-pro (L58P) substitution in the N-terminal Habc domain. The parents were heterozygous. Syntaxin-11 expression was greatly reduced in PBMCs and LAK cells from 1 patient, whereas Munc18-2 levels were similar to controls. In transfected HEK-293T cells, the L58P mutant was expressed at levels comparable to wildtype but did not bind Munc18-2; an engineered N-terminal R4A mutant also failed to bind Munc18-2, whereas the C-terminal Q268X mutation previously associated with FHL4 did not impair Munc18-2 binding. One patient was also heterozygous for a rare UNC13D variant (P271S) and homozygous for an uncommon UNC13D variant (R928C); this patient presented at an earlier age and showed less restoration of NK cell degranulation upon IL-2 stimulation, and the authors suggested that the UNC13D variants might contribute to disease severity.
+In 3 children from unrelated consanguineous Pakistani families with HLH, Müller et al. (2014) sequenced UNC13D, STX11, and STXBP2 and identified a homozygous c.173T-C muta[passage identical to curator text removed] N-terminal Habc domain. The parents were heterozygous. Syntaxin-11 expression was greatly reduced in PBMCs and LAK cells from 1 patient, whereas Munc18-2 levels were similar to controls. In transfected HEK-293T cells, the L58P mutant was expressed at levels comparable to wildtype but did not bind Munc18-2; an engineered N-terminal R4A mutant also failed to bind Munc18-2, whereas the C-terminal Q268X mutation previously associated with FHL4 did not impair Munc18-2 binding. One patient was also heterozygous for a rare UNC13D variant (P271S) and homozygous for an uncommon UNC13D variant (R928C); this patient presented at an earlier age and showed less restoration of NK cell degranulation upon IL-2 stimulation, and the authors suggested that the UNC13D variants might contribute to disease severity.
 
 ### Pathogenesis
 
@@ -103,7 +103,7 @@ In a consanguineous Turkish/Kurdish kindred with FHL4, zur Stadt et al. (2005) i
 **.0003 HEMOPHAGOCYTIC LYMPHOHISTIOCYTOSIS, FAMILIAL, 4**  
 STX11, LEU58PRO [c.173T>C; p.L58P]
 
-In 3 children from unrelated consanguineous Pakistani families with FHL4, Müller et al. (2014) identified a homozygous c.173T-C transition in the STX11 gene, resulting in a leu58-to-pro (L58P) substitution in the N-terminal Habc domain. The parents were heterozygous. Syntaxin-11 expression was greatly reduced in patient lymphocytes, and NK cell degranulation was defective. In transfected HEK-293T cells, the mutant protein was expressed at wildtype levels but did not bind Munc18-2. ⚠︎
+In 3 children from unrelated consanguineous Pakistani families with FHL4, Müller et al. (2014) [passage identical to curator text removed] N-terminal Habc domain. The parents were heterozygous. Syntaxin-11 expression was greatly reduced in patient lymphocytes, and NK cell degranulation was defective. In transfected HEK-293T cells, the mutant protein was expressed at wildtype levels but did not bind Munc18-2. ⚠︎
 
 ### REFERENCES
 

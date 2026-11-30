@@ -19,7 +19,7 @@ A number sign (#) is used with this entry because of evidence that spondylometap
 
 ### Description
 
-Sedaghatian-type spondylometaphyseal dysplasia is a neonatally lethal skeletal dysplasia. Smith et al. (2014) described its features as severe metaphyseal chondrodysplasia with mild limb shortening, platyspondyly, cardiac conduction defects, and central nervous system abnormalities.
+Sedaghatian-type spondylometaphyseal dysplasia is a neonatally lethal skeletal dysplasia. Smith et al. (2014) described its features as [passage identical to curator text removed] cardiac conduction defects, and central nervous system abnormalities.
 
 ### Clinical Features
 
@@ -112,7 +112,7 @@ Opitz et al. (1987) noted the apparent confinement of the disorder to Iranians a
 **.0001 SPONDYLOMETAPHYSEAL DYSPLASIA, SEDAGHATIAN TYPE**  
 GPX4, 587+5G-A [NM_001039848.1:c.587+5G>A]
 
-In a girl with Sedaghatian-type spondylometaphyseal dysplasia, Smith et al. (2014) identified compound heterozygous mutations in the GPX4 gene by whole-exome sequencing of the child and her unaffected parents: a c.587+5G-A splice site mutation inherited from the mother, and a de novo 5-bp deletion (c.588-8_588-4del). In vitro studies showed that the c.587+5G-A mutation spliced out part of exon 4, resulting in a frameshift and premature truncation of GPX4. ⚠︎
+In a girl with Sedaghatian-type spondylometaphyseal dysplasia, Smith et al. (2014) [passage identical to curator text removed] GPX4 gene by whole-exome sequencing of the child and her unaffected parents: a c.587+5G-A splice site mutation inherited from the mother, and a de novo 5-bp deletion (c.588-8_588-4del). In vitro studies showed that the c.587+5G-A mutation spliced out part of exon 4, resulting in a frameshift and premature truncation of GPX4. ⚠︎
 
 **.0002 SPONDYLOMETAPHYSEAL DYSPLASIA, SEDAGHATIAN TYPE**  
 GPX4, 5-BP DEL, 588-8 [NM_001039848.1:c.588-8_588-4del]
@@ -122,7 +122,7 @@ In a girl with Sedaghatian-type spondylometaphyseal dysplasia, Smith et al. (201
 **.0003 SPONDYLOMETAPHYSEAL DYSPLASIA, SEDAGHATIAN TYPE**  
 GPX4, TYR127TER [NM_001039848.1:c.381C>A; p.Tyr127*]
 
-In a family with a child with Sedaghatian-type spondylometaphyseal dysplasia whose DNA was not available, Smith et al. (2014) found by Sanger sequencing that both unaffected parents carried the same heterozygous c.381C-A transversion in exon 3 of the GPX4 gene, resulting in a tyr127-to-ter (Y127X) substitution.
+In a family with a child with Sedaghatian-type spondylometaphyseal dysplasia whose DNA was not available, Smith et al. (2014) found by Sanger sequencing that both unaffected parents carried the same heterozygous [passage identical to curator text removed]
 
 ### REFERENCES
 

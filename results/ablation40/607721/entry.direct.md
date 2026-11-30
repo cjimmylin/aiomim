@@ -160,7 +160,7 @@ Cordeddu et al. (2009) found that wildtype human SHOC2 could replace the functio
 **.0001 NOONAN SYNDROME-LIKE DISORDER WITH LOOSE ANAGEN HAIR 1**  
 SHOC2, SER2GLY [c.4A>G; p.Ser2Gly; p.S2G]
 
-In 25 patients with Noonan-like syndrome with loose anagen hair, Cordeddu et al. (2009) found a heterozygous c.4A-G transition in the SHOC2 gene, resulting in a ser2-to-gly (S2G) substitution. In 15 families with available parental DNA, the mutation had arisen de novo. The substitution creates an N-myristoylation site. As a result, the mutant protein was myristoylated, targeted to the plasma membrane, and failed to move into the nucleus after growth factor stimulation. In Neuro2A cells it increased EGF-dependent ERK phosphorylation. ⚠︎
+In 25 patients with Noonan-like syndrome with loose anagen hair, Cordeddu et al. (2009) found a heterozygous c.4A-G transition in [passage identical to curator text removed] In 15 families with available parental DNA, the mutation had arisen de novo. The substitution creates an N-myristoylation site. As a result, the mutant protein was myristoylated, targeted to the plasma membrane, and failed to move into the nucleus after growth factor stimulation. In Neuro2A cells it increased EGF-dependent ERK phosphorylation. ⚠︎
 
 Komatsuzaki et al. (2010) found the S2G mutation in 8 of 92 patients with Noonan syndrome or related disorders who had no mutations in other known genes.
 
@@ -171,7 +171,7 @@ Gripp et al. (2013) found the S2G mutation in 5 patients. One of them developed 
 **.0002 RASOPATHY WITH FEATURES OVERLAPPING NOONAN, CARDIOFACIOCUTANEOUS, AND NOONAN-LIKE WITH LOOSE ANAGEN HAIR SYNDROMES**  
 SHOC2, MET173ILE [c.519G>A; p.Met173Ile; p.M173I]
 
-In a 5-year-old girl and her father, Hannig et al. (2014) found a heterozygous c.519G-A transition in the SHOC2 gene, resulting in a met173-to-ile (M173I) substitution. Both had mild RASopathy features. The variant was not found in 6,500 asymptomatic individuals. In functional studies, the mutant protein bound PP1c poorly and was unable to fully restore EGF-induced ERK1/2 activation in cells depleted of SHOC2.
+In a 5-year-old girl and her father, Hannig et al. (2014) found a heterozygous c.519G-A transition [passage identical to curator text removed]. Both had mild RASopathy features. The variant was not found in 6,500 asymptomatic individuals. In functional studies, the mutant protein bound PP1c poorly and was unable to fully restore EGF-induced ERK1/2 activation in cells depleted of SHOC2.
 
 **.0003 RASOPATHY WITH PRENATAL-ONSET HYPERTROPHIC CARDIOMYOPATHY**  
 SHOC2, 2-BP DELINS, 807TT [c.807_808delinsTT; p.Gln269_His270delinsHisTyr]

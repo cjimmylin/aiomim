@@ -68,7 +68,7 @@ Romanelli Tavares et al. (2022) found that neural crest cells derived from patie
 **.0001 AURICULOCONDYLAR SYNDROME 4**  
 HDAC9, 430-KB DUP [g.18437239_18867540dup]
 
-Romanelli Tavares et al. (2022) studied a nonconsanguineous Brazilian family (F1) with 11 members affected by auriculocondylar syndrome-4 (ARCND4). In affected members they identified a 430,302-bp tandem duplication (NC_000007.14:g.18437239_18867540dup) telomeric to TWIST1 that covered most of the HDAC9 gene. The duplication segregated with the phenotype, and all unaffected family members were negative for it (LOD score 2.88). Neural crest cells derived from patient iPSCs showed increased HDAC9 and TWIST1 expression and reduced migration. Capture-C showed that the duplicated region interacted with the TWIST1 promoter.
+Romanelli Tavares et al. (2022) studied a nonconsanguineous Brazilian family (F1) with 11 members affected by auriculocondylar syndrome-4 (ARCND4). In affected members they identified a 430,302-bp tandem duplication (NC_000007.14:g.18437239_18867540dup) telomeric to TWIST1 that covered most of [passage identical to curator text removed], and all unaffected family members were negative for it (LOD score 2.88). Neural crest cells derived from patient iPSCs showed increased HDAC9 and TWIST1 expression and reduced migration. Capture-C showed that the duplicated region interacted with the TWIST1 promoter.
 
 ### REFERENCES
 

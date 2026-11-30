@@ -46,7 +46,7 @@ Sacksteder et al. (1999) found that a patient with malonyl-CoA decarboxylase def
 
 Gao et al. (1999) determined the genetic mutation underlying malonyl-CoA decarboxylase deficiency in a patient with clinical features of the defect, malonic aciduria, and markedly reduced enzyme activity.
 
-By genomic sequencing of the MLYCD gene in 9 unrelated patients with MLYCD deficiency, Wightman et al. (2003) identified 16 of 18 pathogenic alleles. Western blot analysis of patient fibroblasts (from 8 of these patients and 2 previously reported patients with homozygous mutations) using C-terminal antisera showed that the 66-kDa band was absent in 6 patients and substantially reduced in 3; 1 patient showed increased protein with a smeary 68- to 83-kDa band. Mutations studied for subcellular localization included an extreme N-terminal mutation (c.8G-A; G3D), a 25-base deletion between the putative mitochondrial and peroxisomal initiating codons (M1 and M40), and a point mutation ablating the second of these (c.119T-C; M40T).
+By genomic sequencing of the MLYCD gene in 9 unrelated patients with MLYCD deficiency, Wightman et al. (2003) identified 16 of 18 pathogenic alleles. Western blot analysis of patient fibroblasts (from 8 of these patients and 2 previously reported patients with homozygous mutations) using C-terminal antisera showed that the 66-kDa band was absent in 6 patients and substantially reduced in 3; 1 patient showed increased protein with a smeary 68- to 83-kDa band. Mutations studied for subcellular localization included an extreme N-terminal mutation (c.8G-A; G3D), a 25-base deletion [passage identical to curator text removed], and a point mutation ablating the second of these (c.119T-C; M40T).
 
 In a girl with malonyl-CoA decarboxylase deficiency, de Wit et al. (2006) found normal genomic MLYCD sequence but no MLYCD messenger product, suggesting an abnormality of transcription regulation.
 
@@ -135,7 +135,7 @@ In a study of 9 unrelated patients with MLYCD deficiency, Wightman et al. (2003)
 **.0006 MALONYL-COA DECARBOXYLASE DEFICIENCY**  
 MLYCD, 25-BP DEL
 
-In a study of 9 unrelated patients with MLYCD deficiency, Wightman et al. (2003) identified a 25-base deletion in the MLYCD gene between the putative mitochondrial and peroxisomal initiating codons (M1 and M40). The mutant protein showed punctate perinuclear staining; the mutation was not predicted to alter catalytic function.
+In a study of 9 unrelated patients with MLYCD deficiency, Wightman et al. (2003) identified a 25-base deletion in the MLYCD gene [passage identical to curator text removed] mutant protein showed punctate perinuclear staining; the mutation was not predicted to alter catalytic function.
 
 ### REFERENCES
 

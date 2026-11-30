@@ -47,7 +47,7 @@ In a patient with EBS, Groves et al. (2010) found a homozygous nonsense mutation
 **.0001 EPIDERMOLYSIS BULLOSA SIMPLEX 3, LOCALIZED OR GENERALIZED INTERMEDIATE, WITH BP230 DEFICIENCY**  
 DST, GLN1124TER [p.Gln1124Ter]
 
-In a patient with autosomal recessive EBS, Groves et al. (2010) identified a homozygous nonsense mutation in the DST gene, resulting in a gln1124-to-ter (Q1124X) substitution in the coiled-coil domain of BPAG1-e. Skin immunostaining for BPAG1-e was completely absent in the patient.
+In a patient with autosomal recessive EBS, Groves et al. (2010) identified a homozygous nonsense mutation in [passage identical to curator text removed] of BPAG1-e. Skin immunostaining for BPAG1-e was completely absent in the patient.
 
 ### REFERENCES
 

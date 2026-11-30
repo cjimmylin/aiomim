@@ -38,7 +38,7 @@ Bertola et al. (2017) described a similar phenotype, PPP1CB-related Noonan syndr
 
 ### Molecular Genetics
 
-In patients with Noonan-like syndrome with loose anagen hair, Cordeddu et al. (2009) identified a recurrent c.4A-G transition in the SHOC2 gene, resulting in a ser2-to-gly (S2G) substitution. The mutation had arisen de novo in the families from which parental DNA was available. In functional studies, the substitution introduced an N-myristoylation site, which led to aberrant myristoylation of SHOC2. The mutant protein was constitutively targeted to the plasma membrane, and its translocation to the nucleus upon growth factor stimulation was impaired. Expression of SHOC2 S2G in vitro enhanced MAPK activation in a cell type-specific manner.
+In patients with Noonan-like syndrome with loose anagen hair, Cordeddu et al. (2009) identified a recurrent c.4A-G transition in [passage identical to curator text removed] had arisen de novo in the families from which parental DNA was available. In functional studies, the substitution introduced an N-myristoylation site, which led to aberrant myristoylation of SHOC2. The mutant protein was constitutively targeted to the plasma membrane, and its translocation to the nucleus upon growth factor stimulation was impaired. Expression of SHOC2 S2G in vitro enhanced MAPK activation in a cell type-specific manner.
 
 Komatsuzaki et al. (2010) identified the SHOC2 S2G mutation in patients with a phenotype in the Noonan syndrome spectrum that included loose anagen hair.
 
@@ -76,7 +76,7 @@ Komatsuzaki et al. (2010) identified the SHOC2 S2G mutation in patients with a p
 **.0001 NOONAN SYNDROME-LIKE DISORDER WITH LOOSE ANAGEN HAIR 1**  
 SHOC2, SER2GLY [c.4A>G; p.Ser2Gly]
 
-In patients with Noonan-like syndrome with loose anagen hair, Cordeddu et al. (2009) identified a de novo c.4A-G transition in the SHOC2 gene, resulting in a ser2-to-gly (S2G) substitution. The mutation created an N-myristoylation site, which caused aberrant myristoylation of SHOC2 and constitutive targeting of the protein to the plasma membrane. In vitro, the mutation enhanced MAPK activation in a cell type-specific fashion.
+In patients with Noonan-like syndrome with loose anagen hair, Cordeddu et al. (2009) identified a de novo c.4A-G transition in [passage identical to curator text removed] created an N-myristoylation site, which caused aberrant myristoylation of SHOC2 and constitutive targeting of the protein to the plasma membrane. In vitro, the mutation enhanced MAPK activation in a cell type-specific fashion.
 
 ### REFERENCES
 

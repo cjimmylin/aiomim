@@ -26,7 +26,7 @@ Patient 3 of Badura-Stronka et al. (2025) was an 18-year-old Ukrainian man with 
 
 Across the 3 patients, Badura-Stronka et al. (2025) found that symptoms began at a mean age of 5.0 years. All 3 patients learned to walk and to speak. Thyroid and parathyroid function was normal in all of them, and brain MRI showed no clinically significant changes. Compared with patients carrying other TBCE variants identified in a systematic review of 98 patients, these patients were distinguished by later onset, normal motor development, eventual normal speech, cryptorchidism in males, and predominantly proximal muscle atrophy. ⚠︎
 
-Sparber et al. (2025) reported 7 patients with a novel, milder TBCE-related phenotype. The patients had amyotrophy, testicular failure, and mild intellectual disability, with or without short stature.
+Sparber et al. (2025) reported 7 patients with a novel, milder TBCE-related phenotype. The patients had [passage identical to curator text removed].
 
 ### Inheritance
 
@@ -95,7 +95,7 @@ Sparber et al. (2025) found that the TBCE c.100+1G-A variant was 10 times more f
 **.0001 MYOPATHY WITH RIGID SPINE, SCOLIOSIS, AND MALE-LIMITED HYPERGONADOTROPIC HYPOGONADISM**  
 TBCE, IVS2DS, G-A, +1 [NM_003193.5:c.100+1G>A]
 
-Badura-Stronka et al. (2025) identified a homozygous G-to-A transition in intron 2 of the TBCE gene (c.100+1G-A) in 3 patients with MRSG: 2 of Polish and 1 of Ukrainian descent. The mutation was found by whole-exome sequencing, and the parents were confirmed to be heterozygous carriers. The variant affects the donor splice site of intron 2. ClinVar listed conflicting interpretations: pathogenic (2), likely pathogenic (3), and uncertain significance (1).
+Badura-Stronka et al. (2025) [passage identical to curator text removed] 2 of the TBCE gene (c.100+1G-A) in 3 patients with MRSG: 2 of Polish and 1 of Ukrainian descent. The mutation was found by whole-exome sequencing, and the parents were confirmed to be heterozygous carriers. The variant affects the donor splice site of intron 2. ClinVar listed conflicting interpretations: pathogenic (2), likely pathogenic (3), and uncertain significance (1).
 
 Sparber et al. (2025) found the c.100+1G-A mutation in the homozygous or compound heterozygous state in 7 patients with MRSG. The variant caused a splicing alteration and an early frameshift, but translation from an alternative open reading frame produced a partially functional protein. The variant was 10 times more frequent in Slavic samples than in gnomAD.
 

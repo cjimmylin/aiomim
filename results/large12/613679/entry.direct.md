@@ -60,9 +60,9 @@ Valls-de-Ruiz et al. (1987) found prothrombin Mexico City, a functionally normal
 
 Lutze et al. (1989) described prothrombin Magdeburg in 7 members of 3 generations of a family. In each, the ratio of factor II clotting activity to factor II concentration was reduced to about 0.5. Two abnormal prothrombins with higher molecular weights and lower isoelectric points were present in addition to normal prothrombin. Five of the 7 had a slightly increased bleeding tendency, seen especially as more marked or prolonged bleeding after trauma or surgery.
 
-Poort et al. (1994) studied a patient with a severe bleeding tendency and hypoprothrombinemia (factor II activity 2%, factor II antigen 5%). Only the 5 homozygous brothers and sisters of the propositus were clinically affected. All had severe hemorrhages, including epistaxis and soft tissue, muscle, and joint bleeding, and the 2 women had severe hemorrhages.
+Poort et al. (1994) studied a patient with a severe bleeding tendency and hypoprothrombinemia (factor II activity 2%, factor II antigen 5%). Only the 5 [passage identical to curator text removed]. All had severe hemorrhages, including epistaxis and soft tissue, muscle, and joint bleeding, and the 2 women had severe hemorrhages.
 
-Lefkowitz et al. (2000) studied the original patient with prothrombin Denver, who had a severe hemophilia-like bleeding disorder treated with weekly prophylactic factor replacement. Factor II activity was 5 units/dl and factor II antigen was 21 units/dl. Plasma assays suggested that the functional defect lay in the activation of zymogen to enzyme.
+Lefkowitz et al. (2000) studied the original patient with prothrombin Denver, who had a severe hemophilia-like bleeding disorder treated with weekly prophylactic factor replacement[passage identical to curator text removed] Plasma assays suggested that the functional defect lay in the activation of zymogen to enzyme.
 
 In a review, Girolami et al. (1998) noted that bleeding may be severe in homozygous true deficiency and is more variable in dysprothrombinemias, whereas heterozygotes are usually asymptomatic. Hemarthroses and intracranial bleeding had been described in homozygous true deficiency, and prognosis generally matched the prothrombin activity level. Meeks and Abshire (2008) reported that bleeding was mainly mucosal or associated with surgery or trauma, although joint bleeding and intracranial hemorrhages had been reported.
 
@@ -92,9 +92,9 @@ In a proband with prothrombin Tokushima, Iwahana et al. (1992) used PCR-SSCP and
 
 Iwahana et al. (1992) showed that the proband with prothrombin Tokushima was a compound heterozygote for dysprothrombinemia and hypoprothrombinemia. Screening by PCR-SSCP with endonuclease digestion, followed by sequencing, identified a 1-bp insertion of T at position 4177 in exon 6. This insertion caused a frameshift, altering the amino acid sequence from codon 114 and creating a premature termination codon at codon 174 in exon 7, which was predicted to lead to a null prothrombin phenotype. The insertion was inherited from the father.
 
-In a proband with prothrombin Himi, Morishita et al. (1992) used PCR-SSCP analysis of exons 8 through 14 followed by sequencing. They identified compound heterozygosity for 2 mutations in exon 10: a T-to-C transition at position 8751 causing a met337-to-thr (M337T) substitution (thrombin Himi I), and a G-to-A transition at position 8904 causing an arg388-to-his (R388H) substitution (thrombin Himi II). The M337T mutation was inherited from the father and the R388H mutation from the mother. A sister of the proband had inherited both alleles.
+In a proband with prothrombin Himi, Morishita et al. (1992) used PCR-SSCP analysis of exons 8 through 14 followed by sequencing. They [passage identical to curator text removed]0: a T-to-C transition at position 8751 causing a met337-to-thr (M337T) substitution (thrombin Himi I), and a G-to-A transition at position 8904 causing an arg388-to-his (R388H) substitution (thrombin Himi II). The M337T mutation was inherited from the father and the R388H mutation from the mother. A sister of the proband had inherited both alleles.
 
-Poort et al. (1994) sequenced the prothrombin gene in a patient with severe hypoprothrombinemia. They found a homozygous A-to-G substitution in exon 3 that predicted a tyr44-to-cys (Y44C) substitution. Both parents were heterozygous for the mutation. The mutation cosegregated completely with prothrombin deficiency in the family.
+Poort et al. (1994) sequenced the prothrombin gene in a patient with severe hypoprothrombinemia. They found a homozygous A-to-G substitution in exon 3 that predicted a tyr44-to-cys (Y44[passage identical to curator text removed] mutation cosegregated completely with prothrombin deficiency in the family.
 
 In the patient with prothrombin Denver, Lefkowitz et al. (2000) found compound heterozygosity for 2 glu-to-lys point mutations in the prothrombin gene, at amino acid positions 300 (E300K) and 309 (E309K). The mother and brother of the patient were also studied.
 
@@ -187,7 +187,7 @@ In a patient with a severe bleeding tendency and hypoprothrombinemia (factor II 
 **.0006 DYSPROTHROMBINEMIA (PROTHROMBIN DENVER)**  
 F2, GLU300LYS [Glu300Lys]
 
-In the original patient with prothrombin Denver, who had a severe hemophilia-like bleeding disorder, Lefkowitz et al. (2000) identified compound heterozygosity for 2 mutations in the prothrombin gene: a glu300-to-lys (E300K) substitution and E309K.
+In the original patient with prothrombin Denver, who had a severe hemophilia-like bleeding disorder, Lefkowitz et al. (2000) [passage identical to curator text removed]rothrombin gene: a glu300-to-lys (E300K) substitution and E309K.
 
 **.0007 DYSPROTHROMBINEMIA (PROTHROMBIN DENVER)**  
 F2, GLU309LYS [Glu309Lys]

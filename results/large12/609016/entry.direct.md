@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that long-chain 3-
 
 ### Description
 
-Long-chain 3-hydroxyacyl-CoA dehydrogenase (LCHAD) deficiency is an autosomal recessive disorder of mitochondrial fatty acid beta-oxidation (den Boer et al., 2002; Baskin et al., 2010). It usually presents in infancy or early childhood with hypoketotic hypoglycemia, hepatic dysfunction, cardiomyopathy, and hypotonia or myopathy. It may lead to sudden death (Rocchiccioli et al., 1990; Tyni et al., 1997; den Boer et al., 2002). Pigmentary retinopathy and peripheral neuropathy are also features (Bertini et al., 1992; Tyni et al., 1997). Pregnancies with an affected fetus may be complicated by maternal acute fatty liver of pregnancy or HELLP syndrome (Wilcken et al., 1993; Ibdah et al., 1999). ⚠︎
+[passage identical to curator text removed] is an autosomal recessive disorder of mitochondrial fatty acid beta-oxidation (den Boer et al., 2002; Baskin et al., 2010). It usually presents in infancy or early childhood with hypoketotic hypoglycemia, hepatic dysfunction, cardiomyopathy, and hypotonia or myopathy. It may lead to sudden death (Rocchiccioli et al., 1990; Tyni et al., 1997; den Boer et al., 2002). Pigmentary retinopathy and peripheral neuropathy are also features (Bertini et al., 1992; Tyni et al., 1997). Pregnancies with an affected fetus may be complicated by maternal acute fatty liver of pregnancy or HELLP syndrome (Wilcken et al., 1993; Ibdah et al., 1999). ⚠︎
 
 ### Clinical Features
 
@@ -42,11 +42,11 @@ Fryburg et al. (1994) described a black boy with findings of Bannayan-Riley-Ruva
 
 Treem et al. (1994) reported a woman with acute fatty liver of pregnancy who gave birth to an apparently normal full-term infant. At 4 months of age the infant presented with hypoglycemia, coma, and profound hepatic steatosis and was found to have LCHAD deficiency. The mother was shown to be heterozygous for the defect.
 
-Tyni et al. (1997) reported 13 patients with LCHAD deficiency, all homozygous for the G1528C mutation. At presentation the patients had had hypoglycemia, cardiomyopathy, muscle hypotonia, and hepatomegaly during the first 2 years of life. Seven patients had recurrent metabolic crises and 6 had a steadily progressive course. Two patients had cholestatic liver disease, 1 had peripheral neuropathy, and 6 had retinopathy with focal pigmentary aggregations or retinal hypopigmentation. Dicarboxylic aciduria was found in 9 of 10 patients. Most patients had lactic acidosis, increased serum creatine kinase, and low serum carnitine. Three patients had bilateral periventricular or focal cortical lesions on neuroimaging, and 1 had brain atrophy. Only 1 patient, who had received dietary treatment for 9 years, was alive (at age 14 years); all the others died before 2 years of age.
+Tyni et al. (1997) reported 13 patients with LCHAD deficiency, all homozygous for the G1528C mutation. At presentation the patients had [passage identical to curator text removed] Seven patients had recurrent metabolic crises and 6 had a steadily progressive course. Two patients had cholestatic liver disease, 1 [passage identical to curator text removed] Dicarboxylic aciduria was found in 9 of 10 patients. Most patients had lactic acidosis, increased serum creatine kinase, and low serum carnitine. Three patients had bilateral periventricular or focal cortical lesions on neuroimaging, and 1 had brain atrophy. Only 1 patient, who had received dietary treatment for 9 years, was alive (at age 14 years); all the others died before 2 years of age.
 
 Schrijver-Wieling et al. (1997) reported 2 girls with LCHAD deficiency, aged 8 and 15 years. Both had extensive macular pigmentary deposits and 'salt and pepper' scattering of pigment in the retina, with decreasing visual acuity. Uusimaa et al. (1997) reported 2 further cases of LCHAD deficiency with pigmentary retinopathy.
 
-Ibdah et al. (1999) reported a patient with LCHAD deficiency who presented at 2 months of age with acute infantile hypocalcemia and vitamin D deficiency associated with occult cholestatic liver disease. The patient died suddenly and unexpectedly at 8 months. The patient was homozygous for the E474Q mutation. The mother had preeclampsia during the third trimester of that pregnancy. In a later pregnancy she developed severe acute fatty liver of pregnancy, with intrauterine fetal death at 33 weeks' gestation.
+Ibdah et al. (1999) reported a patient with LCHAD deficiency who presented at 2 months of age with acute infantile hypocalcemia and vitamin D deficiency associated with occult cholestatic liver disease. The patient died suddenly and unexpectedly at 8 months. The patient was homozygous [passage identical to curator text removed] that pregnancy. In a later pregnancy she developed severe acute fatty liver of pregnancy, with intrauterine fetal death at 33 weeks' gestation.
 
 Thiel et al. (1999) reported LCHAD deficiency that manifested on the first day of life with tachypnea.
 
@@ -82,11 +82,11 @@ Among 24 children with 3-hydroxyacyl-CoA dehydrogenase deficiency, Ibdah et al. 
 
 ### Molecular Genetics
 
-IJlst et al. (1994) sequenced the cDNAs encoding the alpha and beta subunits of the mitochondrial trifunctional protein in patients with LCHAD deficiency. They identified a G-to-C mutation at nucleotide 1528 in the 3-hydroxyacyl-CoA dehydrogenase coding region of the alpha subunit (HADHA), resulting in a glu510-to-gln substitution. The change creates a PstI restriction site. RFLP analysis showed that 24 of 26 unrelated patients expressed only the C1528 allele and the other 2 were heterozygous for the mutation. The mutation was not found in 55 controls. ⚠︎
+IJlst et al. (1994) sequenced the cDNAs encoding the alpha and beta subunits of the mitochondrial trifunctional protein in patients with LCHAD deficiency. They identified a G-to-C mutation at nucleotide 1528 in the 3-hydroxyacyl-CoA dehydrogenase coding region of the alpha subunit (HADHA), resulting in a glu510-to-gln substitution. The change creates a PstI restriction site. RFLP analysis showed that 24 of 26 unrelated patients expressed only the C1528 allele and the other 2 were [passage identical to curator text removed] 55 controls. ⚠︎
 
-Sims et al. (1995) used SSCP analysis of the exons of the HADHA gene to study 3 families in which children presented with sudden unexplained death or with hypoglycemia and abnormal liver enzymes (Reye-like syndrome). In all 3 families the mothers had had acute fatty liver of pregnancy with severe complications while carrying the affected infants. Two affected children were homozygous for the G1528C mutation, which substitutes glutamine for glutamic acid at position 474 of the mature alpha subunit (E474Q). The third child was compound heterozygous for G1528C and a C1132T mutation that creates a premature termination codon at residue 342.
+Sims et al. (1995) used SSCP analysis of the exons of the HADHA gene to study [passage identical to curator text removed] with [passage identical to curator text removed] 3 families the mothers had had acute fatty liver of pregnancy with severe complications while carrying the affected infants. Two affected children were homozygous for the G1528C mutation, which substitutes glutamine for glutamic acid at position 474 of the mature alpha subunit (E474Q). The third child was compound heterozygous for G1528C and a C1132T mutation that creates a premature termination codon at residue 342.
 
-IJlst et al. (1996) expressed wildtype and mutant HADHA in S. cerevisiae and showed that the G1528C mutation is directly responsible for the loss of LCHAD activity. They developed a method to detect the mutation in genomic DNA and found an allele frequency of 87% for G1528C among 34 patients with LCHAD deficiency.
+IJlst et al. (1996) expressed wildtype and mutant HADHA in S. cerevisiae and showed that the G1528C [passage identical to curator text removed] They developed a method to detect the mutation in genomic DNA and found an allele frequency of 87% for G1528C among 34 patients with LCHAD deficiency.
 
 Tyni et al. (1997) found that all 13 of their patients with LCHAD deficiency were homozygous for the G1528C mutation.
 
@@ -193,7 +193,7 @@ IJlst et al. (1994) identified a G-to-C change at nucleotide 1528 in the 3-hydro
 
 Sims et al. (1995) found the G1528C mutation in the homozygous state in 2 children with LCHAD deficiency, whose mothers had acute fatty liver of pregnancy. A third such child was compound heterozygous for G1528C and a C1132T nonsense mutation. Sims et al. (1995) numbered the substitution as glu474-to-gln (E474Q) in the mature alpha subunit.
 
-IJlst et al. (1996) showed by expression in S. cerevisiae that the G1528C mutation is directly responsible for the loss of LCHAD activity. They found an allele frequency of 87% among 34 patients with LCHAD deficiency.
+IJlst et al. (1996) showed by expression in S. cerevisiae that the G1528C [passage identical to curator text removed] They found an allele frequency of 87% among 34 patients with LCHAD deficiency.
 
 Tyni et al. (1997) found homozygosity for G1528C in all 13 of their patients with LCHAD deficiency.
 

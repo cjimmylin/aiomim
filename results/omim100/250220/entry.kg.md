@@ -19,7 +19,7 @@ A number sign (#) is used with this entry because of evidence that spondylometap
 
 ### Description
 
-Sedaghatian-type spondylometaphyseal dysplasia is a neonatal lethal form of spondylometaphyseal dysplasia. Smith et al. (2014) described its features as severe metaphyseal chondrodysplasia with mild limb shortening, platyspondyly, cardiac conduction defects, and central nervous system abnormalities.
+Sedaghatian-type spondylometaphyseal dysplasia is a neonatal lethal form of spondylometaphyseal dysplasia. Smith et al. (2014) described its features as [passage identical to curator text removed] cardiac conduction defects, and central nervous system abnormalities.
 
 ### Clinical Features
 
@@ -149,7 +149,7 @@ In a girl with SMDS, Smith et al. (2014) identified a de novo c.588-8_588-4del m
 **.0003 SPONDYLOMETAPHYSEAL DYSPLASIA, SEDAGHATIAN TYPE**  
 GPX4, TYR127TER [c.381C>A; p.Y127*]
 
-Smith et al. (2014) studied a child with SMDS whose DNA was not available. Sanger sequencing showed that both unaffected parents carried the same heterozygous c.381C-A nonsense mutation in exon 3 of the GPX4 gene, resulting in a tyr127-to-ter (Y127X) substitution.
+Smith et al. (2014) studied a child with SMDS whose DNA was not available. Sanger sequencing showed that both unaffected parents carried the same heterozygous c.381C-A nonsense mutat[passage identical to curator text removed]
 
 ### REFERENCES
 

@@ -53,7 +53,7 @@ Thevenon et al. (2016) suggested that the relatively mild phenotype in their pat
 
 ### Pathogenesis
 
-Thevenon et al. (2016) found that cilia in fibroblasts from patients with OFD18 were normal in number and length, but anterograde ciliary transport was impaired. IFT57 staining at the ciliary tip was significantly decreased (90% vs 35%), and staining at the basal body was increased. SAG-induced GLI1 expression was poor in patient fibroblasts. In control fibroblasts, siRNA knockdown of IFT57 abolished SAG-induced GLI1 expression, pointing to defective SHH signaling.
+Thevenon et al. (2016) found that cilia in fibroblasts from patients with OFD18 were normal in number and length, but anterograde ciliary transport was impaired. [passage identical to curator text removed] (90% vs 35%), and staining at the basal body was increased. SAG-induced GLI1 expression was poor in patient fibroblasts. In control fibroblasts, siRNA knockdown of IFT57 abolished SAG-induced GLI1 expression, pointing to defective SHH signaling.
 
 ### Clinical Synopsis
 

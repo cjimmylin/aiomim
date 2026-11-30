@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that congenital am
 
 ### Description
 
-Congenital amegakaryocytic thrombocytopenia-2 (CAMT2) is an autosomal recessive bone marrow failure disorder. It begins with thrombocytopenia and a lack of megakaryocytes and can progress to pancytopenia and aplastic anemia (Pecci et al., 2018). Dasouki et al. (2013) attributed the disorder to loss of function of thrombopoietin, the ligand of the MPL receptor. Pecci et al. (2018) noted that thrombopoietin is mainly made in the liver, so hematopoietic stem cell transplantation is not expected to correct the defect, and patients have responded to the thrombopoietin receptor agonist romiplostim. ⚠︎
+[passage identical to curator text removed] bone marrow failure disorder. It begins with thrombocytopenia and a lack of megakaryocytes and can progress to pancytopenia and aplastic anemia (Pecci et al., 2018). Dasouki et al. (2013) attributed the disorder to loss of function of thrombopoietin, the ligand of the MPL receptor. Pecci et al. (2018) noted that thrombopoietin is mainly made in the liver, so hematopoietic stem cell transplantation is not expected to correct the defect, and patients have responded to the thrombopoietin receptor agonist romiplostim. ⚠︎
 
 ### Clinical Features
 
@@ -38,7 +38,7 @@ In 2 sibs from a Micronesian family with aplastic anemia, Dasouki et al. (2013) 
 
 Seo et al. (2017) identified homozygous THPO mutations, including R99W, in patients with bone marrow failure.
 
-In patients with CAMT, Pecci et al. (2018) identified a homozygous c.355C-T missense mutation in the THPO gene, resulting in an arg119-to-cys (R119C) substitution. The patients responded to romiplostim.
+In patients with CAMT, Pecci et al. (2018) identified a homozygous c.355C-T missense mutation [passage identical to curator text removed]. The patients responded to romiplostim.
 
 ### Clinical Management
 
@@ -61,7 +61,7 @@ Pecci et al. (2018) found that the thrombopoietin receptor agonist romiplostim i
 **.0001 AMEGAKARYOCYTIC THROMBOCYTOPENIA, CONGENITAL, 2**  
 THPO, ARG38CYS [c.112C>T; p.Arg38Cys]
 
-In 2 sibs from a Micronesian family with autosomal recessive aplastic anemia, Dasouki et al. (2013) used whole-exome sequencing to identify a homozygous c.112C-T transition in the THPO gene, resulting in an arg38-to-cys (R38C) substitution (R17C when the 21-amino acid signal peptide is excluded).
+In 2 sibs from a Micronesian family with autosomal recessive aplastic anemia, Dasouki et al. (2013) used whole-exome sequencing to identify [passage identical to curator text removed]38-to-cys (R38C) substitution (R17C when the 21-amino acid signal peptide is excluded).
 
 **.0002 AMEGAKARYOCYTIC THROMBOCYTOPENIA, CONGENITAL, 2**  
 THPO, ARG99TRP [p.Arg99Trp]

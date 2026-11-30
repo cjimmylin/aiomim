@@ -14,11 +14,11 @@ MUSCULAR DYSTROPHY, LIMB-GIRDLE, TYPE 2Z
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive limb-girdle muscular dystrophy-21 (LGMDR21) is caused by homozygous or compound heterozygous mutation in the POGLUT1 gene on chromosome 3q.
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]aused by homozygous or compound heterozygous mutation in the POGLUT1 gene on chromosome 3q.
 
 ### Description
 
-Autosomal recessive limb-girdle muscular dystrophy-21 (LGMDR21) is a slowly progressive muscular dystrophy. Weakness is proximal and mainly affects the lower limbs, and scapular winging is common. Onset is usually in adulthood but can be congenital or infantile. Serum creatine kinase is usually normal or only mildly raised. On muscle MRI, fatty degeneration of the thigh muscles follows a distinctive 'inside-to-outside' pattern, and muscle biopsies show reduced glycosylation of alpha-dystroglycan, reduced NOTCH1 signaling, and fewer satellite cells (Servián-Morilla et al., 2016; Servián-Morilla et al., 2020).
+[passage identical to curator text removed] a slowly progressive muscular dystrophy. Weakness is proximal and mainly affects the lower limbs, and scapular winging is common. Onset is usually in adulthood but can be congenital or infantile. Serum creatine kinase is usually normal or only mildly raised. On muscle MRI, fatty degeneration of the thigh muscles follows a distinctive 'inside-to-outside' pattern, and muscle biopsies show reduced glycosylation of alpha-dystroglycan, reduced NOTCH1 signaling, and fewer satellite cells (Servián-Morilla et al., 2016; Servián-Morilla et al., 2020).
 
 ### Nomenclature
 
@@ -42,7 +42,7 @@ Servián-Morilla et al. (2016) performed homozygosity mapping with genomewide SN
 
 ### Molecular Genetics
 
-In 4 sibs with LGMDR21 from a consanguineous Spanish family, Servián-Morilla et al. (2016) identified a homozygous missense mutation in the POGLUT1 gene (D233E). The mutation was found by homozygosity mapping followed by whole-exome sequencing and segregated with the disease. Patient muscle showed normal POGLUT1 protein and mRNA levels, and the mutant protein localized normally to the endoplasmic reticulum. However, the mutant enzyme had reduced O-glucosyltransferase activity toward Notch1 EGF repeats and reduced O-xylosyltransferase activity, while keeping some residual activity. Patient muscle showed reduced NOTCH1 intracellular domain, HES1 mRNA, and PAX7 mRNA, and fewer PAX7-positive cells. Wildtype human POGLUT1 rescued the muscle defects of Drosophila rumi mutants, but the D233E mutant gave only weak and variable rescue.
+In 4 sibs with LGMDR21 from a consanguineous Spanish family, Servián-Morilla et al. (2016) identified a homozygous missense mutation in the POGLUT1 gene (D233E[passage identical to curator text removed] whole-exome sequencing and segregated with the disease. Patient muscle showed normal POGLUT1 protein and mRNA levels, and the mutant protein localized normally to the endoplasmic reticulum. However, the mutant enzyme had reduced O-glucosyltransferase activity toward Notch1 EGF repeats and reduced O-xylosyltransferase activity, while keeping some residual activity. Patient muscle showed reduced NOTCH1 intracellular domain, HES1 mRNA, and PAX7 mRNA, and fewer PAX7-positive cells. Wildtype human POGLUT1 rescued the muscle defects of Drosophila rumi mutants, but the D233E mutant gave only weak and variable rescue.
 
 Servián-Morilla et al. (2020) used gene panels or exome sequencing, with Sanger confirmation, in 15 patients with LGMDR21 from 9 families. They identified 9 missense mutations and 1 nonsense mutation in the POGLUT1 gene, present in the homozygous or compound heterozygous state. Patients from 6 families were homozygous for missense mutations (I129T, R98W, Y57C, W308L, C102F, and R183W). The text described the patient with congenital onset as homozygous for R279Q, whereas the clinical table and figures described him as compound heterozygous for D233E and R279Q. Two affected sibs were compound heterozygous for Y156N and a c.552G-A transition causing a trp184-to-ter (W184X) substitution. Segregation was confirmed in all families. In functional studies, the R183W and Y57C mutant proteins were secreted normally but had much lower enzymatic activity. The I129T, R98W, C102F, and W308L mutant proteins were poorly secreted and gave little or no rescue of Notch1 EGF1-18 secretion in POGLUT1-knockout HEK293T cells. In Drosophila rumi mutants, the R183W, I129T, and Y57C mutants gave only partial rescue of myogenesis, and the C102F mutant gave no rescue.
 
@@ -107,7 +107,7 @@ Servián-Morilla et al. (2020) proposed that LGMDR21 be considered in a patient 
 **.0001 MUSCULAR DYSTROPHY, LIMB-GIRDLE, AUTOSOMAL RECESSIVE 21**  
 POGLUT1, ASP233GLU [c.699T>G; p.D233E]
 
-In 4 sibs from a consanguineous Spanish family with LGMDR21, Servián-Morilla et al. (2016) identified a homozygous c.699T-G transversion in the POGLUT1 gene, resulting in an asp233-to-glu (D233E) substitution. The mutation was found by homozygosity mapping and exome sequencing and segregated with the disease. It was not present in the ExAC database or in 919 DNA samples from 57 populations. The residue lies in the CAP10 domain, 14 amino acids from the putative ERD catalytic motif, and is highly conserved in vertebrates. The mutant protein was expressed and localized normally but had reduced O-glucosyltransferase activity with residual function. It gave only weak and variable rescue of muscle defects in Drosophila rumi mutants.
+In 4 sibs from a consanguineous Spanish family with LGMDR21, Servián-Morilla et al. (2016) [passage identical to curator text removed]. The mutation was found by homozygosity mapping and exome sequencing and segregated with the disease. It was not present in the ExAC database or in 919 DNA samples from 57 populations. The residue lies in the CAP10 domain, 14 amino acids from the putative ERD catalytic motif, and is highly conserved in vertebrates. The mutant protein was expressed and localized normally but had reduced O-glucosyltransferase activity with residual function. It gave only weak and variable rescue of muscle defects in Drosophila rumi mutants.
 
 Servián-Morilla et al. (2020) found D233E together with R279Q in a patient with congenital-onset LGMDR21. The clinical table and figures described him as compound heterozygous for the 2 mutations.
 
@@ -149,7 +149,7 @@ In a patient (family 9) with infantile-onset LGMDR21, Servián-Morilla et al. (2
 **.0009 MUSCULAR DYSTROPHY, LIMB-GIRDLE, AUTOSOMAL RECESSIVE 21**  
 POGLUT1, TYR156ASN [p.Y156N]
 
-In 2 sibs (family 8) with adult-onset LGMDR21, Servián-Morilla et al. (2020) identified compound heterozygous mutations in the POGLUT1 gene: a tyr156-to-asn (Y156N) substitution and a c.552G-A transition resulting in a trp184-to-ter (W184X) substitution. The Y156N variant was found in the heterozygous state in 2 individuals in the ExAC database. The muscle MRI pattern in these patients was the same as in the other patients. ⚠︎
+In 2 sibs (family 8) with adult-onset LGMDR21, Servián-Morilla et al. (2020) [passage identical to curator text removed] a tyr156-to-asn (Y156N) substitution and a c.552G-A transition resulting in a trp184-to-ter (W184X) substitution. The Y156N variant was found in the heterozygous state in 2 individuals in the ExAC database. The muscle MRI pattern in these patients was the same as in the other patients. ⚠︎
 
 **.0010 MUSCULAR DYSTROPHY, LIMB-GIRDLE, AUTOSOMAL RECESSIVE 21**  
 POGLUT1, TRP184TER [c.552G>A; p.W184*]

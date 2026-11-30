@@ -50,13 +50,13 @@ The transmission pattern of MMLA is consistent with autosomal recessive inherita
 
 ### Molecular Genetics
 
-Saunders et al. (2015) performed trio exome sequencing in a girl with mitochondrial myopathy and lactic acidosis. They found that she was compound heterozygous for 2 frameshift mutations in the PNPLA8 gene: c.334_337delAATT (p.Asn112HisfsX29) and c.1975_1976delAG (p.Leu659AlafsX4). Both mutations were confirmed by Sanger sequencing. Each was inherited from a carrier parent, and 2 healthy sibs carried neither. Neither mutation was present in the Exome Sequencing Project database or in an internal database of 1,913 samples. On Western blot analysis of the patient's muscle, the 88-, 63-, and 52-kD PNPLA8 (iPLA2-gamma) protein bands were markedly decreased compared with 3 control muscles. A 110-kD band seen in controls was also absent. Mass spectrometry identified this band as HSPA4, which the authors concluded had reacted nonspecifically with the antibody.
+Saunders et al. (2015) performed trio exome sequencing in a girl with mitochondrial myopathy and lactic acidosis. They found that she was compound heterozygous for 2 frameshift mutations in the PNPLA8 gene: c.334_337delAATT (p.Asn112HisfsX29) and c.1975_1976delAG (p.Leu659AlafsX4). Both mutations were confirmed by Sanger sequencing. Each was inherited from a carrier parent, and 2 healthy sibs carried neither. Neither mutation was [passage identical to curator text removed] On Western blot analysis of the patient's muscle, the 88-, 63-, and 52-kD PNPLA8 (iPLA2-gamma) protein bands were markedly decreased compared with 3 control muscles. A 110-kD band seen in controls was also absent. Mass spectrometry identified this band as HSPA4, which the authors concluded had reacted nonspecifically with the antibody.
 
 Using whole-exome sequencing, Shukla et al. (2018) identified a homozygous nonsense mutation in PNPLA8, c.517G-T (p.Glu173Ter; NM_001256007.1), in patient 1, the daughter of consanguineous Indian parents. Sanger sequencing confirmed that both parents were heterozygous for the mutation. Using trio whole-exome sequencing in patient 2, they identified compound heterozygous PNPLA8 mutations: a frameshift, c.2275_2276delCT (p.Leu759AlafsTer4), and a nonsense mutation, c.419C-A (p.Ser140Ter). Both mutations were confirmed by Sanger sequencing, and each was inherited from a carrier parent. ⚠︎
 
 In a patient with severe neurodegeneration that began before birth, Masih et al. (2021) used whole-exome sequencing to identify a novel homozygous missense mutation, c.1874A-G, in the patatin domain of the PNPLA8 gene.
 
-In 2 Lithuanian sibs with adolescent-onset cerebellar ataxia and peripheral neuropathy, Burnyte et al. (2023) used whole-exome sequencing to identify compound heterozygous frameshift mutations in exon 11 of the PNPLA8 gene. One was a novel c.2269del (p.Thr757GlnfsTer10), and the other was the previously reported c.2275_2276del (p.Leu759AlafsTer4). The c.2269del mutation was not found in the ExAC, 1000 Genomes, or gnomAD databases. The c.2275_2276del mutation was inherited from the mother. Paternal DNA was not available, but sequencing showed that the 2 mutations were on different alleles (in trans). Sanger sequencing confirmed both mutations in the affected sister. ⚠︎
+In 2 Lithuanian sibs with adolescent-onset cerebellar ataxia and peripheral neuropathy, Burnyte et al. (2023) used whole-exome sequencing to identify [passage identical to curator text removed] PNPLA8 gene. One was a novel c.2269del (p.Thr757GlnfsTer10), and the other was the previously reported c.2275_2276del (p.Leu759AlafsTer4). The c.2269del mutation was not found in the ExAC, 1000 Genomes, or gnomAD databases. The c.2275_2276del mutation was inherited from the mother. Paternal DNA was not available, but sequencing showed that the 2 mutations were on different alleles (in trans). Sanger sequencing confirmed both mutations in the affected sister. ⚠︎
 
 Abdel-Hamid et al. (2024) used exome sequencing in 2 families. In patient 1 (family I), who had the congenital form of the disease, they identified a loss-of-function mutation in the PNPLA8 gene, c.1231C-T (p.Arg411Ter). In patients 2 and 3 (family II), who had infantile-onset disease, they identified a missense mutation, c.1559T-A (p.Val520Asp).
 
@@ -206,7 +206,7 @@ Saunders et al. (2015) noted that their patient's phenotype and mitochondrial ul
 **.0001 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, 4-BP DEL, 334AATT [c.334_337delaatt; p.N112Hfs; p.N112fs]
 
-In a 7-year-old girl with mitochondrial myopathy and lactic acidosis, Saunders et al. (2015) identified compound heterozygous mutations in the PNPLA8 gene by trio exome sequencing. One was a 4-bp deletion (c.334_337delAATT) causing a frameshift (p.Asn112HisfsX29); the other was a 2-bp deletion (c.1975_1976delAG; p.Leu659AlafsX4). Both mutations were confirmed by Sanger sequencing. Each was inherited from a carrier parent, and 2 healthy sibs carried neither. Neither was present in the Exome Sequencing Project database or in an internal database of 1,913 samples. On Western blot analysis of the patient's muscle, the 88-, 63-, and 52-kD PNPLA8 protein bands were markedly decreased.
+In a 7-year-old girl with mitochondrial myopathy and lactic acidosis, Saunders et al. (2015) [passage identical to curator text removed]NPLA8 gene by trio exome sequencing. One was a 4-bp deletion (c.334_337delAATT) causing a frameshift (p.Asn112HisfsX29); the other was a 2-bp deletion (c.1975_1976delAG; p.Leu659AlafsX4). Both mutations were confirmed by Sanger sequencing. Each was inherited from a carrier parent, and 2 healthy sibs carried neither. Neither was [passage identical to curator text removed] On Western blot analysis of the patient's muscle, the 88-, 63-, and 52-kD PNPLA8 protein bands were markedly decreased.
 
 **.0002 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, 2-BP DEL, 1975AG [c.1975_1976delag; p.L659Afs; p.L659fs]
@@ -216,7 +216,7 @@ For discussion of the 2-bp deletion (c.1975_1976delAG) in the PNPLA8 gene, which
 **.0003 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, GLU173TER [c.517G>T; p.E173*]
 
-In an Indian girl (patient 1) born to consanguineous parents, Shukla et al. (2018) used whole-exome sequencing to identify a homozygous c.517G-T transversion (NM_001256007.1) in the PNPLA8 gene, resulting in a glu173-to-ter (E173X) substitution. The girl had congenital microcephaly, neonatal-onset seizures, spasticity, and an elevated lipid-lactate peak on MR spectroscopy. Sanger sequencing confirmed that both parents were heterozygous for the mutation.
+In an Indian girl (patient 1) born to consanguineous parents, Shukla et al. (2018) used whole-exome sequencing to identify a homozygous c.517G-T transversion ([passage identical to curator text removed] girl had congenital microcephaly, neonatal-onset seizures, spasticity, and an elevated lipid-lactate peak on MR spectroscopy. Sanger sequencing confirmed that both parents were heterozygous for the mutation.
 
 **.0004 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, 2-BP DEL, 2275CT [c.2275_2276del; c.2275_2276delct; p.L759Afs; p.L759fs]
@@ -230,7 +230,7 @@ Nakamura et al. (2024) found that patients with a relatively mild neurodegenerat
 **.0005 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, SER140TER [c.419C>A; p.S140*]
 
-For discussion of the c.419C-A transversion in the PNPLA8 gene, resulting in a ser140-to-ter (S140X) substitution, see the 2-bp deletion (c.2275_2276delCT). Shukla et al. (2018) found the 2 mutations in compound heterozygous state in a girl of Indian/Fijian origin (patient 2), and each was inherited from a carrier parent.
+For discussion of the c.419C-A transversion [passage identical to curator text removed] see the 2-bp deletion (c.2275_2276delCT). Shukla et al. (2018) found the 2 mutations in compound heterozygous state in a girl of Indian/Fijian origin (patient 2), and each was inherited from a carrier parent.
 
 **.0006 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, 1874A-G [c.1874A>G]
@@ -247,7 +247,7 @@ Nakamura et al. (2024) noted that patients with a relatively mild neurodegenerat
 **.0008 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, ARG411TER [c.1231C>T; p.R411*]
 
-In a patient (patient 1, family I) with the congenital form of PNPLA8-related mitochondriopathy, Abdel-Hamid et al. (2024) used exome sequencing to identify a c.1231C-T transition in the PNPLA8 gene, resulting in an arg411-to-ter (R411X) substitution.
+In a patient (patient 1, family I) with the congenital form of PNPLA8-related mitochondriopathy, Abdel-Hamid et al. (2024) used exome sequencing to identify a c.1231C-T transition [passage identical to curator text removed]
 
 **.0009 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, VAL520ASP [c.1559T>A; p.V520D]

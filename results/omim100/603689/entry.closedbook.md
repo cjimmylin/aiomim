@@ -17,11 +17,11 @@ MYOPATHY, DISTAL, WITH EARLY RESPIRATORY FAILURE, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that myofibrillar myopathy-9 with early respiratory failure (MFM9), also known as hereditary myopathy with early respiratory failure (HMERF), is caused by heterozygous mutation in the gene encoding titin (TTN; 188840) on chromosome 2q31. ⚠︎
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]), also known as hereditary myopathy with early respiratory failure (HMERF), is caused by heterozygous mutation in the gene encoding titin (TTN; 188840) on chromosome 2q31. ⚠︎
 
 ### Description
 
-Myofibrillar myopathy-9 with early respiratory failure (MFM9), or hereditary myopathy with early respiratory failure (HMERF), is an autosomal dominant myopathy that usually begins in adulthood. Patients develop weakness that may be proximal or distal and involves the respiratory muscles early in the disease, so that respiratory failure may develop while the person can still walk. Muscle biopsies show myofibrillar changes with cytoplasmic bodies, eosinophilic inclusions, and rimmed vacuoles.
+[passage identical to curator text removed]), or hereditary myopathy with early respiratory failure (HMERF), is an autosomal dominant myopathy that usually begins in adulthood. Patients develop weakness that may be proximal or distal and involves the respiratory muscles early in the disease, so that respiratory failure may develop while the person can still walk. Muscle biopsies show myofibrillar changes with cytoplasmic bodies, eosinophilic inclusions, and rimmed vacuoles.
 
 ### Clinical Features
 

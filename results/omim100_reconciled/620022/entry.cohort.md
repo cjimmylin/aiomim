@@ -50,7 +50,7 @@ Hanson-Kahn et al. (2018) studied a boy with STL6 from a consanguineous family (
 
 Nixon et al. (2019) studied 6 patients from 4 families with recessive Stickler syndrome. In 2 patients from 1 family, they identified a homozygous variant in the COL9A3 gene. The other families carried homozygous variants in COL9A1 (120210) or COL9A2 (120260).
 
-Markova et al. (2021) studied a Russian boy with STL6. Using targeted sequencing of 166 genes associated with congenital skeletal disorders, they identified compound heterozygous nonsense mutations in the COL9A3 gene: R90X in exon 5 and R577X in exon 30. Sanger sequencing in the family showed that the mutations were in trans. The healthy sibs did not carry pathogenic COL9A3 variants.
+Markova et al. (2021) studied a Russian boy with STL6. Using [passage identical to curator text removed], they identified compound heterozygous nonsense mutations in the COL9A3 gene: R90X in exon 5 and R577X in exon 30. Sanger sequencing in the family showed that the mutations were in trans. The healthy sibs did not carry pathogenic COL9A3 variants.
 
 Rad et al. (2022) studied 5 patients from 3 unrelated consanguineous Iranian families with STL6. Using exome sequencing, they identified 3 different novel homozygous loss-of-function variants in the COL9A3 gene. The variants were a 10-bp deletion causing a frameshift in exon 2 (c.107_116del; p.Pro36ArgfsTer49), a nonsense mutation in exon 23 (R402X), and a 1-bp deletion in exon 7 (c.355delC; p.Leu119SerfsTer9). With these families, the total number of reported families reached 7.
 
@@ -154,17 +154,17 @@ In a family with autosomal recessive Stickler syndrome (STL6), Faletra et al. (2
 **.0002 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DUP, 650C [c.650dupc]
 
-Hanson-Kahn et al. (2018) studied a boy of Indian ancestry with STL6 from a consanguineous family. Using exome sequencing, they identified a homozygous 1-bp duplication (c.650dupC, NM_001853.3) in exon 13 of the COL9A3 gene. His parents (third cousins) and an unaffected sister were heterozygous for the duplication. The frameshift was predicted to cause premature termination of translation and absence of the gene product, and the change was not found in public SNP databases.
+Hanson-Kahn et al. (2018) studied a boy of Indian ancestry with STL6 from a consanguineous family. Using exome sequencing, they identified a homozygous [passage identical to curator text removed]. His parents (third cousins) and an unaffected sister were heterozygous for the duplication. The frameshift was predicted to cause premature termination of translation and absence of the gene product, and the change was not found in public SNP databases.
 
 **.0003 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [c.268C>T; p.R90*]
 
-Markova et al. (2021) reported a Russian boy with STL6 who was compound heterozygous for 2 mutations in the COL9A3 gene, found by targeted sequencing of 166 skeletal disorder genes. One was a c.268C-T transition in exon 5, resulting in an arg90-to-ter (R90X) substitution. The other was a c.1729C-T transition in exon 30, resulting in an arg577-to-ter (R577X; see V8) substitution. Sanger sequencing of the family showed that the mutations were in trans. The healthy sibs did not carry pathogenic COL9A3 variants.
+Markova et al. (2021) reported a Russian boy with STL6 who was compound heterozygous for 2 mutations in the COL9A3 gene, found by targeted sequencing of 166 skeletal disorder genes. One was a c.268C-T transition in exon 5, resulting in an arg90-to-ter (R90X) substitution. The other was [passage identical to curator text removed] see V8) substitution. Sanger sequencing of the family showed that the mutations were in trans. The healthy sibs did not carry pathogenic COL9A3 variants.
 
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [c.1729C>T; p.R577*]
 
-In a Russian boy with STL6, Markova et al. (2021) identified a c.1729C-T transition in exon 30 of the COL9A3 gene, resulting in an arg577-to-ter (R577X) substitution. The mutation was in compound heterozygosity with R90X, and Sanger sequencing in the family showed the 2 mutations to be in trans.
+In a Russian boy with STL6, Markova et al. (2021) identified a c.1729C-T transition [passage identical to curator text removed]. The mutation was in compound heterozygosity with R90X, and Sanger sequencing in the family showed the 2 mutations to be in trans.
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 10-BP DEL, NT107 [c.107_116del; p.P36R]

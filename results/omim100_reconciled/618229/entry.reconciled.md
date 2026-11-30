@@ -71,14 +71,14 @@ NDUFV2, 4-BP DEL, IVS2DS, GTAA, +5 [c.1delgtaa]
 
 In 3 sibs from a consanguineous family with complex I deficiency and early-onset hypertrophic cardiomyopathy with trunk hypotonia and encephalopathy, Bénit et al. (2003) identified a homozygous 4-bp deletion (IVS2+5_+8delGTAA) in intron 2 of the NDUFV2 gene. The deletion altered the consensus splice-donor site of exon 2 and resulted in a 70% decrease in NDUFV2 protein and complex I deficiency.
 
-In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) identified compound heterozygosity for this intronic mutation, which they designated c.IVS2+1delGTAA, and a 1-bp insertion in the NDUFV2 gene (c.669_670insG). The mutations were found by whole-exome sequencing.
+In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) [passage identical to curator text removed]is intronic mutation, which they designated c.IVS2+1delGTAA, and a 1-bp insertion in the NDUFV2 gene (c.669_670insG). The mutations were found by whole-exome sequencing.
 
 In 3 affected sibs from a consanguineous family, Cameron et al. (2015) identified homozygosity for the c.IVS2+1delGTAA mutation. The sibs had complex I deficiency and Leigh syndrome without cardiac involvement. The family was found by screening 10 probands with complex I deficiency.
 
 **.0002 MITOCHONDRIAL COMPLEX I DEFICIENCY, NUCLEAR TYPE 7**  
 NDUFV2, 1-BP INS, 669G [c.669_670insg; p.S224V]
 
-In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) identified compound heterozygosity for a novel 1-bp insertion (c.669_670insG) in the NDUFV2 gene and the intronic c.IVS2+1delGTAA mutation. The insertion was predicted to cause a pathogenic frameshift (Ser224ValfsTer3). The mutations were found by whole-exome sequencing of fibroblast DNA from one sib.
+In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) [passage identical to curator text removed] a novel 1-bp insertion (c.669_670insG) in the NDUFV2 gene and the intronic c.IVS2+1delGTAA mutation. The insertion was predicted to cause a pathogenic frameshift (Ser224ValfsTer3). The mutations were found by whole-exome sequencing of fibroblast DNA from one sib.
 
 ### REFERENCES
 

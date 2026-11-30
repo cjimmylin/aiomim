@@ -21,7 +21,7 @@ A number sign (#) is used with this entry because of evidence that immunodeficie
 
 ### Description
 
-Immunodeficiency-35 (IMD35) is an autosomal recessive primary immunodeficiency caused by TYK2 deficiency. Patients are susceptible to intracellular bacteria, such as mycobacteria (including BCG and Mycobacterium tuberculosis), Salmonella and Brucella, and/or to viral infections, mainly herpesviruses. Kreins et al. (2015) attributed these infections to impaired responses to IL-12 and IFN-alpha/beta. The first patient reported had features of hyper-IgE syndrome (HIES), including atopic dermatitis, high serum IgE, and staphylococcal infections (Minegishi et al., 2006). Most later patients had none of these features, and Kreins et al. (2015) concluded that HIES is not an intrinsic part of TYK2 deficiency. ⚠︎
+[passage identical to curator text removed]aused by TYK2 deficiency. Patients are susceptible to intracellular bacteria, such as mycobacteria (including BCG and Mycobacterium tuberculosis), Salmonella and Brucella, and/or to viral infections, mainly herpesviruses. Kreins et al. (2015) attributed these infections to impaired responses to IL-12 and IFN-alpha/beta. The first patient reported had features of hyper-IgE syndrome (HIES), including atopic dermatitis, high serum IgE, and staphylococcal infections (Minegishi et al., 2006). Most later patients had none of these features, and Kreins et al. (2015) concluded that HIES is not an intrinsic part of TYK2 deficiency. ⚠︎
 
 ### Nomenclature
 
@@ -35,7 +35,7 @@ Kilic et al. (2012) reported a Turkish boy, born in 1992 to healthy first-cousin
 
 Kreins et al. (2015) reported 7 TYK2-deficient patients from 5 unrelated families, all with consanguineous parents. The patients came from Turkey, Morocco, Iran and Argentina. P2 was the Turkish patient reported by Kilic et al. (2012). P3, a Moroccan girl, had disseminated extrapulmonary tuberculosis from age 13 years and died of it. Her younger brother (P4) had meningitis of unknown cause at 8 months of age, recurrent otitis and urinary tract infections, asthma, and eczema of the ear canal. P5, an Iranian boy, had BCG lymphadenitis and later paravertebral and psoas abscesses with fistulization and pulmonary involvement. His younger sister (P6) had BCG lymphadenopathy and an unknown viral skin infection. P7, a 9-year-old Iranian girl, had M. tuberculosis disease with micronodular lung infiltrates and adenopathies. P8, an 11-year-old boy from Argentina, had recurrent herpes gingivostomatitis, aseptic herpes meningitis, disseminated cutaneous herpetic lesions and mild mental disability. None of the 7 had atopy, high serum IgE, staphylococcal or other pyogenic infections, or fungal infections. Infections with weakly virulent intracellular bacteria responded to antibiotics and did not recur. ⚠︎
 
-Fuchs et al. (2016) studied a TYK2-deficient patient with eczema, skin abscesses, respiratory infections and IgE levels above 1,000 U/mL. He had no viral or mycobacterial infections.
+Fuchs et al. (2016) studied a TYK2-deficient patient [passage identical to curator text removed] above 1,000 U/mL. He had no viral or mycobacterial infections.
 
 Wu et al. (2020) reported a Chinese boy born to nonconsanguineous parents. After BCG vaccination on the third day of life he had recurrent abscess and ulceration at the injection site. At 14 months of age he developed BCG lymphadenitis of the left axillary nodes. From 6 months of age he had recurrent respiratory tract infections and diarrhea. Pathogens identified included Salmonella, Mycoplasma pneumoniae, M. bovis BCG and influenza viruses. He had no high serum IgE, atopy, staphylococcal illness or lymphopenia. He had a small head circumference and began to say simple words at 3 years and 4 months. In a review of 12 reported patients, Wu et al. (2020) found intracellular bacterial infections in 7 (58%) and recurrent viral infections in 7 (58%). None had the facial features, bone abnormalities, delayed shedding of primary teeth or aneurysms seen in STAT3-related HIES. ⚠︎
 
@@ -126,7 +126,7 @@ In 2 Moroccan sibs born to first-cousin parents, Kreins et al. (2015) found a ho
 **.0004 IMMUNODEFICIENCY 35**  
 TYK2, GLU154TER [c.462G>T; E154X]
 
-In 2 Iranian sibs with BCG disease, born to consanguineous parents, Kreins et al. (2015) found a homozygous c.462G-T transversion in exon 5 of the TYK2 gene, resulting in a glu154-to-ter (E154X) substitution. TYK2 protein was undetectable in the patients' cells.
+In 2 Iranian sibs with BCG disease, born to consanguineous parents, Kreins et al. (2015) foun[passage identical to curator text removed]YK2 protein was undetectable in the patients' cells.
 
 **.0005 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 149C [c.149delC; S50HfsX1]
@@ -136,7 +136,7 @@ In a 9-year-old Iranian girl with M. tuberculosis disease, born to consanguineou
 **.0006 IMMUNODEFICIENCY 35**  
 TYK2, ARG638TER [c.1912C>T; R638X]
 
-In an 11-year-old boy from Argentina with disseminated HSV disease, Kreins et al. (2015) found a homozygous c.1912C-T transition in exon 13 of the TYK2 gene, resulting in an arg638-to-ter (R638X) substitution.
+In an 11-year-old boy from Argentina with disseminated HSV disease, Kreins et al. (2015) foun[passage identical to curator text removed]
 
 **.0007 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 647C [c.647delC; P216RfsX14; P216Rfs*14]

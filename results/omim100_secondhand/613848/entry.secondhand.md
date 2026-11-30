@@ -38,7 +38,7 @@ Christiansen et al. (2010) found a homozygous SERPINH1 mutation in a patient wit
 
 ### Molecular Genetics
 
-In a young child with severe OI, Christiansen et al. (2010) identified a homozygous c.233T-C transition in the SERPINH1 gene, resulting in a leu78-to-pro (L78P) substitution in HSP47. The mutant protein was degraded by the proteasome, and the patient's fibroblasts handled type I procollagen abnormally. ⚠︎
+In a young child with severe OI, Christiansen et al. (2010) identified a homozygous c.[passage identical to curator text removed] in HSP47. The mutant protein was degraded by the proteasome, and the patient's fibroblasts handled type I procollagen abnormally. ⚠︎
 
 Duran et al. (2015) identified a new mutation in SERPINH1 in a patient with OI. The mutation destabilized and mislocalized HSP47 and disrupted its interaction with FKBP65. ⚠︎
 
@@ -64,7 +64,7 @@ Duran et al. (2015) identified a new mutation in SERPINH1 in a patient with OI. 
 **.0001 OSTEOGENESIS IMPERFECTA, TYPE X**  
 SERPINH1, LEU78PRO [c.233T>C; p.Leu78Pro]
 
-In a young child with severe OI type X, Christiansen et al. (2010) identified a homozygous c.233T-C transition in the SERPINH1 gene, resulting in a leu78-to-pro (L78P) substitution. The mutant HSP47 was degraded by the proteasome. Type I procollagen accumulated in the Golgi of the patient's fibroblasts, and part of the secreted type I procollagen was sensitive to protease. ⚠︎
+In a young child with severe OI type X, Christiansen et al. (2010) identified a homozygous c.[passage identical to curator text removed] mutant HSP47 was degraded by the proteasome. Type I procollagen accumulated in the Golgi of the patient's fibroblasts, and part of the secreted type I procollagen was sensitive to protease. ⚠︎
 
 **.0002 OSTEOGENESIS IMPERFECTA, TYPE X**  
 SERPINH1, MET237THR [p.Met237Thr]

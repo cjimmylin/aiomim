@@ -20,7 +20,7 @@ A number sign (#) is used with this entry because of evidence that brachyolmia t
 
 ### Description
 
-Brachyolmia type 4 with mild epiphyseal and metaphyseal changes is an autosomal recessive skeletal dysplasia that mainly affects the spine. Affected individuals have short-trunk short stature with normal intelligence and facies. Radiographic features include rectangular or flattened vertebral bodies with irregular endplates and narrow intervertebral discs. Involvement of the epiphyses and metaphyses of the tubular bones is mild and variable (Ahmad et al., 1998; Miyake et al., 2012). Miyake et al. (2012) concluded that PAPSS2 mutations cause a family of skeletal dysplasias, with phenotypes ranging from brachyolmia to spondyloepimetaphyseal dysplasia (SEMD). Noordam et al. (2009) found PAPSS2 deficiency in a girl with premature pubarche and androgen excess. ⚠︎
+Brachyolmia type 4 with mild epiphyseal and metaphyseal changes is an autosomal recessive skeletal dysplasia that mainly affects the spine. Affected individuals have short-trunk short stature with normal intelligence and facies. Radiographic features include rectangular or flattened [passage identical to curator text removed]. Involvement of the epiphyses and metaphyses of the tubular bones is mild and variable (Ahmad et al., 1998; Miyake et al., 2012). Miyake et al. (2012) concluded that PAPSS2 mutations cause a family of skeletal dysplasias, with phenotypes ranging from brachyolmia to spondyloepimetaphyseal dysplasia (SEMD). Noordam et al. (2009) found PAPSS2 deficiency in a girl with premature pubarche and androgen excess. ⚠︎
 
 ### Clinical Features
 
@@ -28,7 +28,7 @@ Ahmad et al. (1998) described a large inbred kindred from a remote area of Pakis
 
 Noordam et al. (2009) reported a girl with premature pubarche, hyperandrogenic anovulation, very low dehydroepiandrosterone sulfate (DHEAS) levels, and increased androgen levels.
 
-Miyake et al. (2012) studied 3 affected members of a Turkish family with autosomal recessive brachyolmia, plus 3 other patients with a similar phenotype (2 Japanese and 1 Korean). All 6 patients had short-trunk short stature that became conspicuous during childhood, with normal intelligence and facies. Radiographic features included rectangular vertebral bodies with irregular endplates and narrow intervertebral discs. Other features were precocious calcification of the rib cartilages, short femoral neck, and mildly shortened metacarpals. The spinal changes were very similar in all 6 patients, but epiphyseal and metaphyseal changes of the tubular bones varied.
+Miyake et al. (2012) studied 3 affected members of a Turkish family with autosomal recessive brachyolmia, plus 3 other patients with a similar phenotype (2 Japanese and 1 Korean). All 6 patients had short-trunk short stature that became conspicuous during childhood, with normal intelligence and facies. Radiographic features included [passage identical to curator text removed]. Other features were precocious calcification of the rib cartilages, short femoral neck, and mildly shortened metacarpals. The spinal changes were very similar in all 6 patients, but epiphyseal and metaphyseal changes of the tubular bones varied.
 
 ### Biochemical Features
 
@@ -44,7 +44,7 @@ In a large inbred Pakistani family with recessively inherited SEMD, Faiyaz ul Ha
 
 ### Molecular Genetics
 
-In the inbred Pakistani SEMD family originally described by Ahmad et al. (1998), Faiyaz ul Haque et al. (1998) found a nonsense mutation in the ATPSK2 gene. This gene encodes an ATP sulfurylase/APS kinase, which activates inorganic sulfate to form PAPS, the universal donor for posttranslational protein sulfation. ⚠︎
+In the inbred Pakistani SEMD family originally [passage identical to curator text removed] Ahmad et al. (1998)[passage identical to curator text removed] Haque et al. (1998) found a nonsense mutation in the ATPSK2 gene. This gene encodes an ATP sulfurylase/APS kinase, which activates inorganic sulfate to form PAPS, the universal donor for posttranslational protein sulfation. ⚠︎
 
 In a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, and increased androgen levels, Noordam et al. (2009) found compound heterozygous mutations in the PAPSS2 gene. In vitro, the authors coincubated human SULT2A1 with wildtype or mutant PAPSS2 protein, and the results confirmed that the mutations were inactivating.
 

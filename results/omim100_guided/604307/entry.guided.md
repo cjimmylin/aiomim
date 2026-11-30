@@ -56,7 +56,7 @@ In a family with primary congenital nuclear cataract, Gonzalez-Huerta et al. (20
 
 In a 4-generation Chinese family with congenital nuclear cataracts and microcornea, Zhang et al. (2009) identified a heterozygous c.470G-A change in exon 3 of CRYGC, predicted to produce a trp157-to-ter (W157X) substitution at a phylogenetically conserved residue. The mutation cosegregated with the disease and was not found in 100 normal controls. It was predicted to truncate 17 C-terminal amino acids and to disrupt the fourth Greek key motif. ⚠︎
 
-In a 3-generation Chinese family with autosomal dominant congenital nuclear cataract, Li et al. (2012) sequenced candidate genes and identified a heterozygous c.385G-T mutation in CRYGC, resulting in a gly129-to-cys (G129C) substitution at a highly conserved residue. In molecular modeling and spectroscopic studies, the mutation impaired the protein's tertiary structure by altering the hydrogen-bonding network in the C-terminal domain. The mutant protein had greatly reduced thermal stability. It was also much more prone to aggregate at high concentrations and under heat and UV-irradiation stress.
+In a 3-generation Chinese family with autosomal dominant congenital nuclear cataract, Li et al. (2012) sequenced candidate genes and identified a heterozygous c.385G-T mutation in CRYGC[passage identical to curator text removed] In molecular modeling and spectroscopic studies, the mutation impaired the protein's tertiary structure by altering the hydrogen-bonding network in the C-terminal domain. The mutant protein had greatly reduced thermal stability. It was also much more prone to aggregate at high concentrations and under heat and UV-irradiation stress.
 
 In a 4-generation Chinese family with congenital nuclear cataracts and microcornea, Guo et al. (2012) screened 9 candidate genes. They identified a heterozygous c.471G-A transition (TGG-to-TGA) in exon 3 of CRYGC, predicted to cause a trp157-to-ter (W157X) substitution. The mutation cosegregated with the disease and was not found in 100 ethnically matched controls. This was the same protein change reported by Zhang et al. (2009), but caused by a different nucleotide substitution. Guo et al. (2012) noted that the phenotypes of the 2 families were similar. ⚠︎
 
@@ -106,17 +106,17 @@ In a family with primary congenital nuclear cataract, Gonzalez-Huerta et al. (20
 **.0004 CATARACT 2, NUCLEAR, WITH MICROCORNEA**  
 CRYGC, TRP157TER, 470G-A [c.470G>A; p.Trp157Ter; W157X]
 
-In a 4-generation Chinese family with autosomal dominant congenital nuclear cataracts and microcornea, Zhang et al. (2009) identified a heterozygous c.470G-A change in exon 3 of the CRYGC gene, resulting in a trp157-to-ter (W157X) substitution at a phylogenetically conserved residue. The mutation cosegregated with the disease and was not found in 100 normal controls. It was predicted to truncate 17 amino acids from the C terminus and to disrupt the fourth Greek key motif. ⚠︎
+In a 4-generation Chinese family with autosomal dominant congenital nuclear cataracts and microcornea, Zhang et al. (2009) identified a heterozygous c.470G-A change [passage identical to curator text removed] phylogenetically conserved residue. The mutation cosegregated with the disease and was not found in 100 normal controls. It was predicted to truncate 17 amino acids from the C terminus and to disrupt the fourth Greek key motif. ⚠︎
 
 **.0005 CATARACT 2, NUCLEAR**  
 CRYGC, GLY129CYS [c.385G>T; p.Gly129Cys; G129C]
 
-In a 3-generation Chinese family with autosomal dominant congenital nuclear cataract, Li et al. (2012) identified a heterozygous c.385G-T mutation in the CRYGC gene, resulting in a gly129-to-cys (G129C) substitution at a highly conserved residue. The mutation impaired the protein's tertiary structure by altering the hydrogen-bonding network in the C-terminal domain. It also markedly reduced thermal stability and increased the tendency to aggregate under stress. In zebrafish, the mutant caused lens vacuoles and incomplete lens denucleation.
+In a 3-generation Chinese family with autosomal dominant congenital nuclear cataract, Li et al. (2012) identified a heterozygous c.385G-T mutation in [passage identical to curator text removed] impaired the protein's tertiary structure by altering the hydrogen-bonding network in the C-terminal domain. It also markedly reduced thermal stability and increased the tendency to aggregate under stress. In zebrafish, the mutant caused lens vacuoles and incomplete lens denucleation.
 
 **.0006 CATARACT 2, NUCLEAR, WITH MICROCORNEA**  
 CRYGC, TRP157TER, 471G-A [c.471G>A; p.Trp157Ter; W157X]
 
-In a 4-generation Chinese family with autosomal dominant congenital nuclear cataracts and microcornea, Guo et al. (2012) identified a heterozygous c.471G-A transition (TGG-to-TGA) in exon 3 of the CRYGC gene, resulting in a trp157-to-ter (W157X) substitution. The mutation cosegregated with the disease and was not found in 100 ethnically matched controls. Zhang et al. (2009) had reported the same protein change resulting from a c.470G-A substitution. ⚠︎
+In a 4-generation Chinese family with autosomal dominant congenital nuclear cataracts and microcornea, Guo et al. (2012) identified a heterozygous c.471G-A transition (TGG-to-TGA) [passage identical to curator text removed]. The mutation cosegregated with the disease and was not found in 100 ethnically matched controls. Zhang et al. (2009) had reported the same protein change resulting from a c.470G-A substitution. ⚠︎
 
 ### REFERENCES
 
@@ -132,7 +132,7 @@ In a 4-generation Chinese family with autosomal dominant congenital nuclear cata
 
 6. Lubsen NH, Renwick JH, Tsui LC, Breitman ML, Schoenmakers JG. A locus for a human hereditary cataract is closely linked to the gamma-crystallin gene family. Proc Natl Acad Sci U S A 84: 489-92, 1987. [PubMed: 3025877]
 
-7. Ren Z, Li A, Shastry BS, Padma T, Ayyagari R, Scott MH, Parks MM, Kaiser-Kupfer MI, Hejtmancik JF. A 5-base insertion in the gammaC-crystallin gene is associated with autosomal dominant variable zonular pulverulent cataract. Hum Genet 106: 531-7, 2000. [PubMed: 10914683]
+7. Ren Z, Li A, Shastry BS, Padma T, Ayyagari R, Scott MH, Parks MM, Kaiser-Kupfer MI, Hejtmancik JF. A 5-base insertion in the gammaC-crystallin gene is associated [passage identical to curator text removed]. Hum Genet 106: 531-7, 2000. [PubMed: 10914683]
 
 8. Scott MH, Hejtmancik JF, Wozencraft LA, Reuter LM, Parks MM, Kaiser-Kupfer MI. Autosomal dominant congenital cataract. Interocular phenotypic variability. Ophthalmology 101: 866-71, 1994. [PubMed: 8190472]
 

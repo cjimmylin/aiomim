@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that ABCD syndrome
 
 ### Description
 
-ABCD syndrome is an autosomal recessive neural crest disorder characterized by albinism, a black lock of hair, cell migration disorder of the neurocytes of the gut (Hirschsprung disease), and deafness (Gross et al., 1995; Verheij et al., 2002). Verheij et al. (2002) noted that the phenotype overlaps with Shah-Waardenburg syndrome and suggested that ABCD syndrome is not a separate entity but an expression of Shah-Waardenburg syndrome.
+ABCD syndrome is an autosomal recessive neural crest disorder characterized by albinism, a black lock of hair[passage identical to curator text removed] (Gross et al., 1995; Verheij et al., 2002). Verheij et al. (2002) noted that the phenotype overlaps with Shah-Waardenburg syndrome and suggested that ABCD syndrome is not a separate entity but an expression of Shah-Waardenburg syndrome.
 
 ### Nomenclature
 
@@ -34,7 +34,7 @@ The occurrence of the disorder in 5 sibs born to consanguineous parents in the f
 
 ### Molecular Genetics
 
-Because the ABCD syndrome phenotype overlaps with Shah-Waardenburg syndrome (sensorineural deafness; hypopigmentation of skin, hair, and irides; and Hirschsprung disease), Verheij et al. (2002) screened DNA of the index patient of the family reported by Gross et al. (1995) for mutations in the endothelin B receptor gene (EDNRB), which is known to be involved in Shah-Waardenburg syndrome. They identified a homozygous nonsense mutation in exon 3 (R201X) of the EDNRB gene. Verheij et al. (2002) suggested that ABCD syndrome is not a separate entity but an expression of Shah-Waardenburg syndrome. ⚠︎
+Because the ABCD syndrome phenotype overlaps with Shah-Waardenburg syndrome (sensorineural deafness; hypopigmentation of skin, hair, and irides; and Hirschsprung disease), Verheij et al. (2002) screened DNA of the index patient of the family reported by Gross et al. (1995) for mutations in the endothelin B receptor gene (EDNRB), which is known to be involved in Shah-Waardenburg syndrome. They identified a homozygous nonsense mutation in exon 3 (R201X) of the EDNRB gen[passage identical to curator text removed] Verheij et al. (2002) [passage identical to curator text removed] ABCD syndrome [passage identical to curator text removed] but an expression of Shah-Waardenburg syndrome. ⚠︎
 
 ### Clinical Synopsis
 
@@ -63,7 +63,7 @@ Because the ABCD syndrome phenotype overlaps with Shah-Waardenburg syndrome (sen
 **.0001 ABCD SYNDROME**  
 EDNRB, ARG201TER [R201X]
 
-In the index patient of the consanguineous Kurdish family with ABCD syndrome reported by Gross et al. (1995), Verheij et al. (2002) identified a homozygous nonsense mutation in exon 3 of the EDNRB gene, resulting in an arg201-to-ter (R201X) substitution. The mutation was found by screening the EDNRB gene because of the phenotypic overlap with Shah-Waardenburg syndrome. ⚠︎
+In the index patient of the consanguineous Kurdish family with ABCD syndrome report[passage identical to curator text removed] Gross et al. (1995), Verheij et al. (2002) [passage identical to curator text removed] nonsense mutation in exon 3 of the EDNRB gene, resulting in an arg201-to-ter (R201X) substitution. The mutation was found by screening the EDNRB gene because of the phenotypic overlap with Shah-Waardenburg syndrome. ⚠︎
 
 ### REFERENCES
 

@@ -42,7 +42,7 @@ Arteche-López et al. (2021) reported the first patients carrying a homozygous l
 
 In a girl with DEE42B, Wong-Spracklen et al. (2022) identified compound heterozygous variants in the CACNA1A gene (NM_001127221.2). One was a 2-bp deletion (c.2042_2043delAG) predicted to cause a frameshift (Gln681ArgfsTer100), and the other was a c.1693G-A transition resulting in a glu565-to-lys (E565K) substitution. Parental testing by fluorescent sequencing showed that the truncating variant was inherited from the mother, who was asymptomatic. The missense variant was inherited from the father, who had infrequent migraines and suspected mild learning difficulties. The sibs were not tested.
 
-In 2 affected brothers (II-4 and II-2) with DEE42B, Mammadova et al. (2024) identified compound heterozygous frameshift variants in the CACNA1A gene (NM_001127222.1): c.2602delG (Ala868ProfsTer24) and c.5476delC (His1826ThrfsTer30). The variants were found by exome sequencing in the index patient (II-4) and confirmed in material from his deceased brother (II-2). The c.2602delG variant was inherited from the mother and c.5476delC from the father. The mother and a maternal uncle, who both carried c.2602delG, had episodic ataxia type 2. The father, who carried c.5476delC, was asymptomatic. Material from the eldest affected brother (II-1) was not available for testing. A fourth brother (II-3) was reported in the text to be heterozygous for the maternal c.2602delG variant, although Table 1 of the report lists him as heterozygous for the paternal c.5476delC variant. He had a milder phenotype: primary generalized epilepsy beginning at 5 years with atypical absences, mild intellectual impairment, episodic unsteady gait, dizziness, attention deficit-hyperactivity disorder, and mild muscular hypotonia, with normal cranial MRI.
+In 2 affected brothers (II-4 and II-2) with DEE42B, Mammadova et al. (2024) [passage identical to curator text removed] variants in the CACNA1A gene (NM_001127222.1): c.2602delG (Ala868ProfsTer24) and c.5476delC (His1826ThrfsTer30). The variants were found by exome sequencing in the index patient (II-4) and confirmed in material from his deceased brother (II-2). The c.2602delG variant was inherited from the mother and c.5476delC from the father. The mother and a maternal uncle, who both carried c.2602delG, had episodic ataxia type 2. The father, who carried c.5476delC, was asymptomatic. Material from the eldest affected brother (II-1) was not available for testing. A fourth brother (II-3) was reported in the text to be heterozygous for the maternal c.2602delG variant, although Table 1 of the report lists him as heterozygous for the paternal c.5476delC variant. He had a milder phenotype: primary generalized epilepsy beginning at 5 years with atypical absences, mild intellectual impairment, episodic unsteady gait, dizziness, attention deficit-hyperactivity disorder, and mild muscular hypotonia, with normal cranial MRI.
 
 ### Genotype/Phenotype Correlations
 
@@ -118,12 +118,12 @@ Mammadova et al. (2024) suggested that biallelic truncating CACNA1A variants are
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, TRP1439ARG [c.4315T>A; p.W1439R]
 
-In a sister and brother with DEE42B, Reinson et al. (2016) identified compound heterozygous mutations in the CACNA1A gene. One was a c.4315T-A transversion in exon 27 resulting in a trp1439-to-arg (W1439R) substitution. The other was a 7-bp deletion (c.472_478delGCCTTCC). The mutations were found by exome sequencing. The parents and 2 sibs were each heterozygous for one of the mutations and had a milder phenotype.
+In a sister and brother with DEE42B, Reinson et al. (2016) [passage identical to curator text removed]. One was a c.4315T-A transversion in exon 27 resulting in a trp1439-to-arg (W1439R) substitution. The other was a 7-bp deletion (c.472_478delGCCTTCC). The mutations were found by exome sequencing. The parents and 2 sibs were each heterozygous for one of the mutations and had a milder phenotype.
 
 **.0002 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, 7-BP DEL, NT472 [c.472_478delgccttcc; p.A158Tfs; p.A158fs]
 
-In a sister and brother with DEE42B, Reinson et al. (2016) identified compound heterozygous mutations in the CACNA1A gene. One was a 7-bp deletion in exon 3 (c.472_478delGCCTTCC) predicted to cause a frameshift and premature termination (Ala158ThrfsTer6). The other was a missense mutation (W1439R). The mutations were found by exome sequencing. The parents and 2 sibs were each heterozygous for one of the mutations and had a milder phenotype.
+In a sister and brother with DEE42B, Reinson et al. (2016) [passage identical to curator text removed]. One was a 7-bp deletion in exon 3 (c.472_478delGCCTTCC) predicted to cause a frameshift and premature termination (Ala158ThrfsTer6). The other was a missense mutation (W1439R). The mutations were found by exome sequencing. The parents and 2 sibs were each heterozygous for one of the mutations and had a milder phenotype.
 
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, LOSS-OF-FUNCTION VARIANT
@@ -143,12 +143,12 @@ In a White British girl with DEE42B, Wong-Spracklen et al. (2022) identified com
 **.0006 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, 1-BP DEL, 2602G [c.2602delg; p.A868Pfs; p.A868fs]
 
-In 2 brothers with DEE42B who died at 2.5 years and 14 months of age, Mammadova et al. (2024) identified compound heterozygous frameshift variants in the CACNA1A gene (NM_001127222.1). One was a 1-bp deletion (c.2602delG) predicted to result in a frameshift (Ala868ProfsTer24), and the other was a 1-bp deletion (c.5476delC). The variants were found by exome sequencing. The c.2602delG variant was inherited from the mother, who, like a maternal uncle carrying it, had episodic ataxia type 2. A heterozygous brother had a milder phenotype that included generalized epilepsy, mild intellectual impairment, and ataxia.
+In 2 brothers with DEE42B who died at 2.5 years and 14 months of age, Mammadova et al. (2024) [passage identical to curator text removed] variants in the CACNA1A gene (NM_001127222.1). One was a 1-bp deletion (c.2602delG) predicted to result in a frameshift (Ala868ProfsTer24), and the other was a 1-bp deletion (c.5476delC). The variants were found by exome sequencing. The c.2602delG variant was inherited from the mother, who, like a maternal uncle carrying it, had episodic ataxia type 2. A heterozygous brother had a milder phenotype that included generalized epilepsy, mild intellectual impairment, and ataxia.
 
 **.0007 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, 1-BP DEL, 5476C [c.5476delc; p.H1826Tfs; p.H1826fs]
 
-In 2 brothers with DEE42B, Mammadova et al. (2024) identified compound heterozygous frameshift variants in the CACNA1A gene (NM_001127222.1). One was a 1-bp deletion (c.5476delC) predicted to result in a frameshift (His1826ThrfsTer30), and the other was c.2602delG. The variants were found by exome sequencing. The c.5476delC variant was inherited from the father, who was asymptomatic.
+In 2 brothers with DEE42B, Mammadova et al. (2024) [passage identical to curator text removed] variants in the CACNA1A gene (NM_001127222.1). One was a 1-bp deletion (c.5476delC) predicted to result in a frameshift (His1826ThrfsTer30), and the other was c.2602delG. The variants were found by exome sequencing. The c.5476delC variant was inherited from the father, who was asymptomatic.
 
 ### REFERENCES
 

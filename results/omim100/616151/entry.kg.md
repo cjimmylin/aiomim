@@ -56,7 +56,7 @@ Brandl et al. (2017) screened IMPG1 and IMPG2 in 106 unrelated patients with Bes
 
 In a 25-year-old woman with early-onset symptomatic outer retinal disruption, Gupta et al. (2021) found a heterozygous L154P mutation in the IMPG1 gene by genetic testing. The authors concluded that the mutation may cause symptomatic outer retinal disturbance in the heterozygous state and stated that further studies were needed.
 
-Olivier et al. (2021) performed exome sequencing in a family with autosomal dominant retinitis pigmentosa (RP) and identified a splice variant in the IMPG1 gene. The same variant was then found in individuals from 2 more families, who had either RP or VMD. Screening of 596 families with RP or VMD by gene panel testing and exome sequencing identified 8 more families carrying different missense or nonsense variants in IMPG1. The authors concluded that monoallelic or biallelic IMPG1 variants are associated with RP. They also revised the clinical diagnosis for an IMPG1 retinopathy-associated variant that had originally been described as benign concentric annular macular dystrophy, reclassifying it as RP with early macular involvement.
+Olivier et al. (2021) performed exome sequencing [passage identical to curator text removed]) and identified a splice variant in the IMPG1 gene. The same variant was then found in individuals from 2 more families, who had either RP or VMD. Screening of 596 families with RP or VMD by gene panel testing and exome sequencing identified 8 more families carrying different missense or nonsense variants in IMPG1. The authors concluded that monoallelic or biallelic IMPG1 variants are associated with RP. They also revised the clinical diagnosis for an IMPG1 retinopathy-associated variant that had originally been described as benign concentric annular macular dystrophy, reclassifying it as RP with early macular involvement.
 
 ### Genotype/Phenotype Correlations
 
@@ -117,12 +117,12 @@ In a 25-year-old woman with early-onset symptomatic outer retinal disruption, sc
 **.0004 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, ARG507TER [c.1519C>T; p.R507; p.R507*]
 
-For discussion of the c.1519C-T transition in the IMPG1 gene, resulting in an arg507-to-ter (R507X) substitution, that was found in compound heterozygous state in 2 individuals with VMD4 by Manes et al. (2013), see IMPG1, LEU154PRO.
+For discussion of the c.1519C-T transition in [passage identical to curator text removed] individuals with VMD4 by Manes et al. (2013), see IMPG1, LEU154PRO.
 
 **.0005 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, LEU238PRO [c.713T>C; p.L238P]
 
-In a German boy (patient 1, family 13-501) with VMD4, Brandl et al. (2017) identified a heterozygous c.713T-C transition in exon 7 of the IMPG1 gene, resulting in a leu238-to-pro (L238P) substitution in the SEA I domain. The variant was predicted pathogenic by all 3 in silico algorithms used and was absent from the ExAC database. He was the only affected family member; parental data were unavailable. The authors noted that a different substitution at the same residue (L238R) had previously been reported in autosomal dominant VMD and suggested a dominant-negative effect or haploinsufficiency. The patient was initially diagnosed at age 12 and at age 13 had reduced visual acuity, with central RPE abnormalities and foveal detachment in both fundi.
+In a German boy (patient 1, family 13-501) with VMD4, Brandl et al. (2017) identified a heterozygous c.713T-C transit[passage identical to curator text removed] in the SEA I domain. The variant was predicted pathogenic by all 3 in silico algorithms used and was absent from the ExAC database. He was the only affected family member; parental data were unavailable. The authors noted that a different substitution at the same residue (L238R) had previously been reported in autosomal dominant VMD and suggested a dominant-negative effect or haploinsufficiency. The patient was initially diagnosed at age 12 and at age 13 had reduced visual acuity, with central RPE abnormalities and foveal detachment in both fundi.
 
 **.0006 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, IVS7DS, G-A, +5 [c.807+5G>A]

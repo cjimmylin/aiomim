@@ -50,9 +50,9 @@ In a family with CoQ10 deficiency, Mollet et al. (2007) found a region of homozy
 
 Vasta et al. (2012) performed targeted next-generation sequencing of the exons of 908 known and candidate nuclear genes in 26 patients with known or suspected mitochondrial disorders. They identified variants in several known pathogenic genes, including PDSS1. Nardecchia et al. (2021) stated that the PDSS1-deficient patient described by Vasta et al. (2012) was compound heterozygous for a missense and a truncating variant.
 
-In 2 Egyptian sisters with sensorineural deafness followed by optic atrophy, Nardecchia et al. (2021) used whole-exome sequencing to identify a homozygous c.735G-T transversion in the PDSS1 gene, resulting in a gln245-to-his (Q245H) substitution. The variant lay within a 12-Mb region of homozygosity and segregated with the disorder in the family. Sanger sequencing of OPA1, OPA3, and WFS1 had found no pathogenic variants. ⚠︎
+In 2 Egyptian sisters with sensorineural deafness followed by optic atrophy, Nardecchia et al. (2021) used whole-exome sequencing to identify a homozygous c.735G-T transversion [passage identical to curator text removed]. The variant lay within a 12-Mb region of homozygosity and segregated with the disorder in the family. Sanger sequencing of OPA1, OPA3, and WFS1 had found no pathogenic variants. ⚠︎
 
-In a boy with primary CoQ10 deficiency, Bellusci et al. (2021) identified compound heterozygous mutations in the PDSS1 gene: c.716T-G (V239G) and c.1183C-T (R395X).
+In a boy with primary CoQ10 deficiency, Bellusci et al. (2021) [passage identical to curator text removed] c.716T-G (V239G) and c.1183C-T (R395X).
 
 ### Genotype/Phenotype Correlations
 
@@ -146,17 +146,17 @@ In a family with CoQ10 deficiency and OXPHOS deficiency, Mollet et al. (2007) id
 **.0002 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, GLN245HIS [c.735G>T; p.Q245H; p.Gln245His]
 
-In 2 sisters, born to consanguineous Egyptian parents, with sensorineural hearing loss followed by optic atrophy, Nardecchia et al. (2021) identified a homozygous c.735G-T transversion in the PDSS1 gene, resulting in a gln245-to-his (Q245H) substitution at a highly conserved residue. The variant was found by whole-exome sequencing and was not present in the gnomAD database. It lay within a 12-Mb region of homozygosity and segregated with the disorder in the family: both parents were heterozygous, and the unaffected sibs were heterozygous or homozygous wildtype.
+In 2 sisters, born to consanguineous Egyptian parents, with sensorineural hearing loss followed by optic atrophy, Nardecchia et al. (2021) identified a homozygous c.735G-T transversion [passage identical to curator text removed] found by whole-exome sequencing and was not present in the gnomAD database. It lay within a 12-Mb region of homozygosity and segregated with the disorder in the family: both parents were heterozygous, and the unaffected sibs were heterozygous or homozygous wildtype.
 
 **.0003 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, VAL239GLY [c.716T>G; p.V239G; NM_014317.3:c.716T>G; p.Val239Gly]
 
-Bellusci et al. (2021) reported a boy with primary CoQ10 deficiency who had mitochondrial encephalopathy, pulmonary hypertension, livedo reticularis, distal phalangeal erythema, and 3-methylglutaconic aciduria, and who died at age 3 years. In this patient they identified compound heterozygous mutations in the PDSS1 gene: a c.716T-G transversion, resulting in a val239-to-gly (V239G) substitution, and a c.1183C-T transition, resulting in an arg395-to-ter (R395X) substitution.
+Bellusci et al. (2021) reported a boy with primary CoQ10 deficiency who had mitochondrial encephalopathy, pulmonary hypertension, livedo reticularis, distal phalangeal erythema, and 3-methylglutaconic aciduria, and who died at age 3 years. In this patient they [passage identical to curator text removed], resulting in a val239-to-gly (V239G) [passage identical to curator text removed]) substitution.
 
 **.0004 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, ARG395TER [c.1183C>T; p.R395*; NM_014317.3:c.1183C>T; p.Arg395Ter]
 
-For a discussion of the c.1183C-T transition in the PDSS1 gene, resulting in an arg395-to-ter (R395X) substitution, that was found in compound heterozygous state in a patient with primary CoQ10 deficiency by Bellusci et al. (2021), see PDSS1, VAL239GLY.
+For a discussion of the c.1183C-T transition [passage identical to curator text removed]oQ10 deficiency by Bellusci et al. (2021), see PDSS1, VAL239GLY.
 
 ### REFERENCES
 

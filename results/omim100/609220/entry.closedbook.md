@@ -14,7 +14,7 @@ OSTEOGENESIS IMPERFECTA WITH CONGENITAL JOINT CONTRACTURES
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that Bruck syndrome-2 (BRKS2) is caused by homozygous mutation in the PLOD2 gene (601865) on chromosome 3q24.
+A number sign (#) is used with this entry because of evidence that Bruck syndrome-2 (BRKS2[passage identical to curator text removed]
 
 ### Description
 

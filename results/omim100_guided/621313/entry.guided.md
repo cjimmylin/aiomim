@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that brain small v
 
 ### Description
 
-Brain small vessel disease-4 (BSVD4) is an autosomal recessive cerebral small vessel disease that begins in mid-adulthood. Rutten et al. (2024) described a triad of movement disorders, numerous and massively dilated perivascular spaces in the basal ganglia, and non-lobar intracerebral hemorrhage. Other reported features include neuropsychological deterioration and psychiatric illness. Rendu et al. (2019) reported a positive urine sulfite test, which they linked to urinary excretion of deaminated glutathione (dGSH). ⚠︎
+[passage identical to curator text removed] cerebral small vessel disease that begins in mid-adulthood. Rutten et al. (2024) described a triad of movement disorders, numerous and massively dilated perivascular spaces in the basal ganglia, and non-lobar intracerebral hemorrhage. Other reported features include neuropsychological deterioration and psychiatric illness. Rendu et al. (2019) reported a positive urine sulfite test, which they linked to urinary excretion of deaminated glutathione (dGSH). ⚠︎
 
 ### Clinical Features
 

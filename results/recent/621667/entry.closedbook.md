@@ -4,7 +4,7 @@
 
 ### TEXT
 
-This entry describes complex cortical dysplasia with other brain malformations-17 (CDCBM17). I cannot reliably recall the specific causative gene, the inheritance pattern, or the primary reports for this subtype, so they are not stated here. ✗
+This entry describes [passage identical to curator text removed]. I cannot reliably recall the specific causative gene, the inheritance pattern, or the primary reports for this subtype, so they are not stated here. ✗
 
 ### Description
 

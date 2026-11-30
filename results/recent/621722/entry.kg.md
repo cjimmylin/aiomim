@@ -177,7 +177,7 @@ In a child (patient 3) with CIDFS, Ufartes et al. (2020) used single exome seque
 **.0004 CAMPTODACTYLY, IMPAIRED INTELLECTUAL DEVELOPMENT, AND FACIAL DYSMORPHISM SYNDROME**  
 FBRSL1, 1-BP DUP, 371C [c.371dupc; p.C125Lfs; p.C125fs]
 
-In an Italian girl with CIDFS, Bukvic et al. (2024) used trio clinical exome sequencing to identify a de novo heterozygous 1-bp duplication (c.371dupC, NM_001142641.2) in exon 2 of the FBRSL1 gene. The duplication results in a frameshift and premature termination (Cys125LeufsTer7) and is predicted to yield a 131-amino acid protein instead of 1,045 residues. The mutation was confirmed by Sanger sequencing and was absent from the parents. In silico modeling of the truncated protein predicted a self-binding domain (residues 81 to 93) and 2 nuclear localization signals. On this basis, the authors hypothesized a possible dominant-negative effect on wildtype FBRSL1. ⚠︎
+In an Italian girl with CIDFS, Bukvic et al. (2024) used trio clinical exome sequencing to identify a de novo heterozygous 1-bp [passage identical to curator text removed]. The duplication results in a frameshift and premature termination (Cys125LeufsTer7) and is predicted to yield a 131-amino acid protein instead of 1,045 residues. The mutation was confirmed by Sanger sequencing and was absent from the parents. In silico modeling of the truncated protein predicted a self-binding domain (residues 81 to 93) and 2 nuclear localization signals. On this basis, the authors hypothesized a possible dominant-negative effect on wildtype FBRSL1. ⚠︎
 
 **.0005 CAMPTODACTYLY, IMPAIRED INTELLECTUAL DEVELOPMENT, AND FACIAL DYSMORPHISM SYNDROME**  
 FBRSL1, ALA128CYSFS [p.A128Cfs; p.A128fs]

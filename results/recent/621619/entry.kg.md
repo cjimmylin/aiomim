@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that spermatogenic
 
 ### Description
 
-Spermatogenic failure-103 (SPGF103) is an autosomal recessive form of male infertility. Affected men have nonobstructive azoospermia, with spermatogenesis arrested at the spermatocyte stage (Zhang et al., 2023; Liu et al., 2025), or cryptozoospermia (Chen et al., 2023). In one consanguineous family, an affected female relative was infertile because her embryos arrested (Liu et al., 2025).
+[passage identical to curator text removed] form of male infertility. Affected men have nonobstructive azoospermia, with spermatogenesis arrested at the spermatocyte stage (Zhang et al., 2023; Liu et al., 2025), or cryptozoospermia (Chen et al., 2023). In one consanguineous family, an affected female relative was infertile because her embryos arrested (Liu et al., 2025).
 
 ### Clinical Features
 
@@ -66,12 +66,12 @@ In oocytes from Mei1-deficient female mice, Nguyen et al. (2018) found that 8% l
 **.0001 SPERMATOGENIC FAILURE-103**  
 MEI1, IVS5DS, G-A, +5 [c.529+5G>A]
 
-Chen et al. (2023) studied 2 Chinese brothers with cryptozoospermia (SPGF103). Both brothers were compound heterozygous for 2 MEI1 variants: a c.529+5G-A splice site variant downstream of exon 5, predicted to affect splicing, and a c.2071C-G transversion resulting in Q691E. The variants were found by whole-exome sequencing, confirmed by Sanger sequencing, and were absent from ExAC and gnomAD. The mother was heterozygous for the splice variant. No functional studies were performed.
+Chen et al. (2023) studied 2 Chinese brothers with cryptozoospermia (SPGF103). Both brothers were compound heterozygous for 2 MEI1 variants: a c.529+5G-A splice site variant downstream of exon 5, predicted to affect splicing, and a c.2071C-G transversion resulting in Q691E. The variant[passage identical to curator text removed] were absent from ExAC and gnomAD. The mother was heterozygous for the splice variant. No functional studies were performed.
 
 **.0002 SPERMATOGENIC FAILURE-103**  
 MEI1, GLN691GLU [c.2071C>G; p.Q691E]
 
-Chen et al. (2023) studied 2 Chinese brothers with cryptozoospermia (SPGF103). Both brothers were compound heterozygous for a c.2071C-G transversion in exon 18 of the MEI1 gene, resulting in a gln691-to-glu (Q691E) substitution, and a c.529+5G-A splice site variant. The variants were found by whole-exome sequencing, confirmed by Sanger sequencing, and were absent from ExAC and gnomAD. The father, who had normal fertility, was heterozygous for the missense variant.
+Chen et al. (2023) studied 2 Chinese brothers with cryptozoospermia (SPGF103). Both brothers were compound heterozygous [passage identical to curator text removed] c.529+5G-A splice site variant. The variant[passage identical to curator text removed] were absent from ExAC and gnomAD. The father, who had normal fertility, was heterozygous for the missense variant.
 
 **.0003 SPERMATOGENIC FAILURE-103**  
 MEI1, 186G-C [c.186G>C]
@@ -91,7 +91,7 @@ Zhang et al. (2023) used whole-exome sequencing to study Chinese men with nonobs
 **.0006 SPERMATOGENIC FAILURE-103**  
 MEI1, EX19DEL
 
-Liu et al. (2025) studied a consanguineous family in which a man had azoospermia (SPGF103) and a woman had embryonic arrest. Both were homozygous for a deletion of the whole of exon 19 of the MEI1 gene, identified by whole-exome sequencing and confirmed by Sanger sequencing. Amplification and sequencing of cDNA confirmed that the exon was missing, and exon 19 expression was almost undetectable in the patients. The mother was a heterozygous carrier. In transfected HEK293T cells, the deletion produced a truncated MEI1 protein, consistent with the predicted premature termination in exon 20.
+Liu et al. (2025) studied a consanguineous family in which a man had azoospermia (SPGF103) and a woman had embryonic arrest. Both were homozygous for a deletion of the whole of exon 19 of the MEI1 gene, [passage identical to curator text removed] Amplification and sequencing of cDNA confirmed that the exon was missing, and exon 19 expression was almost undetectable in the patients. The mother was a heterozygous carrier. In transfected HEK293T cells, the deletion produced a truncated MEI1 protein, consistent with the predicted premature termination in exon 20.
 
 ### REFERENCES
 

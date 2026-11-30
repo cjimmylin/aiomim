@@ -112,7 +112,7 @@ zur Stadt et al. (2005) identified a homozygous 19.2-kb genomic deletion spannin
 **.0003 HEMOPHAGOCYTIC LYMPHOHISTIOCYTOSIS, FAMILIAL, 4**  
 STX11, LEU58PRO [c.173T>C; p.Leu58Pro]
 
-Muller et al. (2014) found a homozygous c.173T-C transition in the STX11 gene, resulting in a leu58-to-pro (L58P) substitution in the predicted Habc domain, in 3 children with FHL4 from unrelated consanguineous Pakistani families. The parents were heterozygous for the mutation. Patient NK cells showed defective cytotoxicity and degranulation, and syntaxin-11 expression was greatly reduced in patient PBMCs and LAK cells. When expressed in HEK293T cells, the L58P mutant was present at levels comparable to wildtype but did not bind Munc18-2. ⚠︎
+Muller et al. (2014) foun[passage identical to curator text removed] predicted Habc domain, in 3 children with FHL4 from unrelated consanguineous Pakistani families. The parents were heterozygous for the mutation. Patient NK cells showed defective cytotoxicity and degranulation, and syntaxin-11 expression was greatly reduced in patient PBMCs and LAK cells. When expressed in HEK293T cells, the L58P mutant was present at levels comparable to wildtype but did not bind Munc18-2. ⚠︎
 
 ### REFERENCES
 

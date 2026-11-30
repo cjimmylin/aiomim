@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that Kruer syndrom
 
 ### Description
 
-Kruer syndrome is an autosomal dominant neurodevelopmental disorder with prominent motor dysfunction. It is caused by a recurrent de novo missense mutation in FBXO31. Dzinovic et al. (2021) suggested that its emerging hallmarks were delayed psychomotor development, dysfunction of both the pyramidal and extrapyramidal systems (spasticity and dystonia), impaired expressive and receptive language, and intellectual disability. Galaz-Montoya et al. (2026) described a core phenotype of cerebral palsy, global developmental delay/intellectual disability, and speech impairment, with neuropsychiatric features and a subtle facial gestalt.
+Kruer syndrome is an autosomal dominant neurodevelopmental disorder with prominent motor dysfunction. It is caused by a recurrent de novo missense mutation in FBXO31. Dzinovic et al. (2021) suggested that its emerging hallmarks were delayed psychomotor development, dysfunction of both the pyramidal and extrapyramidal systems (spasticity and dystonia), impaired expressive and receptive language, and intellectual disability. Galaz-Montoya et al. (2026) described a core phenotype of cerebral palsy[passage identical to curator text removed], with neuropsychiatric features and a subtle facial gestalt.
 
 ### Nomenclature
 
@@ -26,7 +26,7 @@ Jin et al. (2020) described 2 unrelated patients (F218 and F699) from a cohort o
 
 Dzinovic et al. (2021) reported a 9-year-old Slovakian boy, the first child of unrelated healthy parents, who had a complex, non-progressive movement disorder dominated by spasticity and dystonia. In infancy he had hypotonia and delayed development. He spoke single words at 12 months but lost speech at 18 months. By age 2 years his hypotonia had converted to limb spasticity, worse in the legs, and he had dystonic posturing of all 4 limbs. A working diagnosis of spastic-dystonic cerebral palsy was made. At age 9 years he had generalized dystonia, spasticity, hyperreflexia, leg clonus, an unsteady spastic-dystonic gait, no expressive language, and moderate intellectual disability. He had no dysmorphic features. Brain MRI at age 3 years showed reduced parietal and occipital white matter volume and global white matter dysmyelination.
 
-Galaz-Montoya et al. (2026) reevaluated 3 previously published individuals and described 4 additional probands with the recurrent de novo FBXO31 D334N mutation. The core phenotype comprised cerebral palsy (mixed hypotonia, spasticity, and dystonia), global developmental delay/intellectual disability, and speech impairment. Neuropsychiatric features were sometimes prominent and included ADHD, anxiety, stereotypies, autistic features, and behavioral dysregulation. The authors noted a subtle but consistent facial gestalt. Neuroimaging often showed a hypoplastic corpus callosum and posterior-predominant white matter changes, and 1 individual also had gray matter heterotopias.
+Galaz-Montoya et al. (2026) reevaluated 3 previously published individuals and described 4 additional probands with the recurrent de novo FBXO31 D334N mutation. The core phenotype comprised [passage identical to curator text removed] were sometimes prominent and included ADHD[passage identical to curator text removed] The authors noted a subtle but consistent facial gestalt. Neuroimaging often showed a hypoplastic corpus callosum and posterior-predominant white matter changes, and 1 individual also had gray matter heterotopias.
 
 ### Inheritance
 

@@ -69,12 +69,12 @@ Itoh et al. (2000) found that recovery of replicative DNA synthesis in XPV cells
 **.0001 XERODERMA PIGMENTOSUM, VARIANT TYPE**  
 POLH, LYS535GLU [c.1840A>G; p.Lys535Glu]
 
-In a Japanese patient with xeroderma pigmentosum variant type (XPV), Itoh et al. (2000) found compound heterozygosity for 2 missense mutations in the POLH gene. One was an A-to-G transition at nucleotide 1840 causing a lys535-to-glu (K535E) substitution. The other was an A-to-C transversion at nucleotide 2003 affecting lys589. Each mutation was inherited from a heterozygous parent and was absent from 52 unrelated Japanese individuals. Cells from the heterozygous parents showed reduced recovery of replicative DNA synthesis after UV irradiation in the presence of 1 mM caffeine. ⚠︎
+In a Japanese patient with xeroderma pigmentosum variant type (XPV), Itoh et al. (2000) [passage identical to curator text removed]OLH gene. One was an A-to-G transition at nucleotide 1840 causing a lys535-to-glu (K535E) substitution. The other was an A-to-C transversion at nucleotide 2003 affecting lys589. Each mutation was inherited from a heterozygous parent and was absent from 52 unrelated Japanese individuals. Cells from the heterozygous parents showed reduced recovery of replicative DNA synthesis after UV irradiation in the presence of 1 mM caffeine. ⚠︎
 
 **.0002 XERODERMA PIGMENTOSUM, VARIANT TYPE**  
 POLH, 2003A-C [c.2003A>C]
 
-For discussion of the A-to-C transversion at nucleotide 2003 of the POLH gene, which affects lys589 and was found in compound heterozygous state in a Japanese patient with XPV, see the K535E mutation (Itoh et al., 2000). ⚠︎
+For discussion of the A-to-C transversion at nucleotide 2003 of the POLH gene, which affects lys589 and [passage identical to curator text removed] XPV, see the K535E mutation (Itoh et al., 2000). ⚠︎
 
 ### REFERENCES
 

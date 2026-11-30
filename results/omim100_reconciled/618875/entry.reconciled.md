@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is caused by homozygous or other biallelic mutation in the NRROS gene (615322) on chromosome 3q29.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous or other biallelic mutation in the NRROS gene (615322) on chromosome 3q29.
 
 ### Description
 
-Early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is an autosomal recessive neurodegenerative disorder. Development is normal or mildly delayed at first. Refractory seizures begin in infancy or early childhood and are followed by developmental regression. Brain imaging shows intracranial calcification, white matter abnormalities and progressive atrophy. In the patients reported by Smith et al. (2020), death occurred in early childhood.
+[passage identical to curator text removed] neurodegenerative disorder. Development is normal or mildly delayed at first. Refractory seizures begin in infancy or early childhood and are followed by developmental regression. Brain imaging shows intracranial calcification, white matter abnormalities and progressive atrophy. In the patients reported by Smith et al. (2020), death occurred in early childhood.
 
 ### Clinical Features
 
@@ -28,7 +28,7 @@ The transmission pattern of SENEBAC is consistent with autosomal recessive inher
 
 ### Molecular Genetics
 
-Smith et al. (2020) performed exome sequencing on the affected children in 2 families with SENEBAC and found homozygous truncating mutations in the NRROS gene. The 2 affected sibs in a Maori family (F1442) carried a c.1777C-T transition that results in a gln593-to-ter (Q593X) substitution. The affected child of consanguineous South Asian parents (F2382) carried a 1-bp deletion (c.1257del) that results in a frameshift and premature termination (Gly420AlafsTer14). The authors noted that the Q593X variant had not been recorded before and that the frameshift variant was present on only 1 of 251,438 alleles in the gnomAD database. No cellular material was available for functional studies.
+Smith et al. (2020) performed exome sequencing on the affected children in 2 families with SENEBAC and found homozygous truncating mutations in the NRROS gene. The 2 affected sibs in a Maori family (F1442) carried a c.1777C-T transition that results in a gln593-to-ter (Q593X) substitution. The affected child of consanguineous South Asian parents (F2382) carried a 1-bp deletion (c.1257del) that results [passage identical to curator text removed] authors noted that the Q593X variant had not been recorded before and that the frameshift variant was present on only 1 of 251,438 alleles in the gnomAD database. No cellular material was available for functional studies.
 
 Dong et al. (2020) found biallelic loss-of-function variants in the NRROS gene in 6 individuals with SENEBAC from 4 families. The variants affected two significant functional domains of NRROS. In HEK293T cells, confocal microscopy showed that both wild-type and mutant NRROS proteins colocalized with latent TGF-beta-1 inside the cell. However, flow cytometry showed that, unlike wild-type NRROS, the mutant proteins failed to anchor latent TGF-beta-1 at the cell surface. Wild-type NRROS rescued this defect in the disease-associated mutants. Dong et al. (2020) suggested that loss of NRROS function causes a severe childhood-onset neurodegenerative condition with features suggestive of a disordered response to inflammation.
 
@@ -69,12 +69,12 @@ Smith et al. (2020) noted that the features of their patients recapitulated thos
 **.0001 SEIZURES, EARLY-ONSET, WITH NEURODEGENERATION AND BRAIN CALCIFICATIONS (SENEBAC)**  
 NRROS, GLN593TER [c.1777C>T; p.Q593*]
 
-Smith et al. (2020) used exome sequencing to find a homozygous c.1777C-T transition in the NRROS gene, resulting in a gln593-to-ter (Q593X) substitution. It was found in 2 sisters with SENEBAC (patients 1 and 2, family F1442), born to nonconsanguineous parents of Maori descent. Refractory seizures and neurodegeneration began in the second year of life, and both girls died in early childhood. CT showed spot and linear calcification in the deep and subcortical white matter. The variant had not been recorded before. No cellular material was available for functional studies.
+Smith et al. (2020) used exome sequencing to fin[passage identical to curator text removed] It was found in 2 sisters with SENEBAC (patients 1 and 2, family F1442), born to nonconsanguineous parents of Maori descent. Refractory seizures and neurodegeneration began in the second year of life, and both girls died in early childhood. CT showed spot and linear calcification in the deep and subcortical white matter. The variant had not been recorded before. No cellular material was available for functional studies.
 
 **.0002 SEIZURES, EARLY-ONSET, WITH NEURODEGENERATION AND BRAIN CALCIFICATIONS (SENEBAC)**  
 NRROS, 1-BP DEL, 1257 [c.1257del; p.G420A]
 
-Smith et al. (2020) used exome sequencing to find a homozygous 1-bp deletion (c.1257del) in the NRROS gene, resulting in a frameshift and premature termination (Gly420AlafsTer14). It was found in a boy with SENEBAC (patient 3, family F2382), the first child of South Asian parents who were first cousins. He developed refractory seizures and neurodegeneration in the second year of life and died in early childhood. Imaging showed cerebral calcification, progressive atrophy and diffuse white matter signal abnormality. Neuropathologic examination showed neuronal loss with gliosis, perivascular foamy macrophages, reduced myelin and occasional axonal spheroids. The variant was present on only 1 of 251,438 alleles in the gnomAD database.
+Smith et al. (2020) used exome sequencing to find a homozygous 1-bp deletion (c.1257del) in [passage identical to curator text removed] It was found in a boy with SENEBAC (patient 3, family F2382), the first child of South Asian parents who were first cousins. He developed refractory seizures and neurodegeneration in the second year of life and died in early childhood. Imaging showed cerebral calcification, progressive atrophy and diffuse white matter signal abnormality. Neuropathologic examination showed neuronal loss with gliosis, perivascular foamy macrophages, reduced myelin and occasional axonal spheroids. The variant was present on only 1 of 251,438 alleles in the gnomAD database.
 
 ### REFERENCES
 

@@ -24,7 +24,7 @@ Developmental and epileptic encephalopathy-46 (DEE46) is a severe neurologic dis
 
 Li et al. (2016) reported 2 unrelated children with epileptic encephalopathy. Their seizures were refractory to conventional antiepileptic medications. The older proband later developed refractory status epilepticus.
 
-Tsuchida et al. (2018) reported 3 unrelated patients with developmental and epileptic encephalopathy who had severe developmental delay and intractable epilepsy. When they compared these patients with the 2 patients previously reported by Li et al. (2016), Tsuchida et al. (2018) found that all 5 showed similar clinical features.
+Tsuchida et al. (2018) reported 3 [passage identical to curator text removed] who had severe developmental delay and intractable epilepsy. When they compared these patients with the 2 patients previously reported by Li et al. (2016), Tsuchida et al. (2018) found that all 5 showed similar clinical features.
 
 ### Inheritance
 
@@ -62,7 +62,7 @@ Tsuchida et al. (2018) suggested that a genetic diagnosis of GluN2-related disor
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 46**  
 GRIN2D, VAL667ILE [c.1999G>A; p.V667I]
 
-In 2 unrelated children with developmental and epileptic encephalopathy-46 (DEE46), Li et al. (2016) found a recurrent de novo heterozygous c.1999G-A transition in the GRIN2D gene, resulting in a val667-to-ile (V667I) substitution in the M3 transmembrane domain, which is involved in channel gating. They found the mutation by exome and candidate panel sequencing. Functional studies showed a gain-of-function effect: the mutation doubled glutamate and glycine potency, increased channel open probability 6-fold, reduced sensitivity to endogenous negative modulators such as extracellular protons, and prolonged deactivation after glutamate removal. Cultured neurons transfected with the mutant cDNA showed dendritic swelling and cell death, which the authors suggested reflected excitotoxicity. The mutant receptors were sensitive to FDA-approved NMDA receptor antagonists, and treating both patients with memantine led to mild to moderate improvement. ⚠︎
+In 2 unrelated children with developmental and epileptic encephalopathy-46 (DEE46), Li et al. (2016) found a recurrent de novo heterozygous c.1999G-A transition [passage identical to curator text removed] in the M3 transmembrane domain, which is involved in channel gating. They found the mutation by exome and candidate panel sequencing. Functional studies showed a gain-of-function effect: the mutation doubled glutamate and glycine potency, increased channel open probability 6-fold, reduced sensitivity to endogenous negative modulators such as extracellular protons, and prolonged deactivation after glutamate removal. Cultured neurons transfected with the mutant cDNA showed dendritic swelling and cell death, which the authors suggested reflected excitotoxicity. The mutant receptors were sensitive to FDA-approved NMDA receptor antagonists, and treating both patients with memantine led to mild to moderate improvement. ⚠︎
 
 ### REFERENCES
 

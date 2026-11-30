@@ -127,12 +127,12 @@ Muller et al. (2004) reported that RAPSN N88K derives from an ancient Indo-Europ
 **.0002 MYASTHENIC SYNDROME, CONGENITAL, 11, ASSOCIATED WITH ACETYLCHOLINE RECEPTOR DEFICIENCY**  
 RAPSN, LEU14PRO [L14P]
 
-In a patient with endplate AChR deficiency, Ohno et al. (2002) identified compound heterozygous mutations in the RAPSN gene. One was a leu14-to-pro (L14P) substitution in the first tetratricopeptide repeat (TPR1) and the other was N88K in TPR3. Expression studies in HEK cells showed that the mutations did not hinder rapsyn self-association but reduced coclustering of AChR with rapsyn.
+In a patient with endplate AChR deficiency, Ohno et al. (2002) [passage identical to curator text removed]. One was a leu14-to-pro (L14P) substitution in the first tetratricopeptide repeat (TPR1) and the other was N88K in TPR3. Expression studies in HEK cells showed that the mutations did not hinder rapsyn self-association but reduced coclustering of AChR with rapsyn.
 
 **.0003 MYASTHENIC SYNDROME, CONGENITAL, 11, ASSOCIATED WITH ACETYLCHOLINE RECEPTOR DEFICIENCY**  
 RAPSN, 5-BP INS, 553 [553ins5]
 
-In a patient with endplate AChR deficiency, Ohno et al. (2002) identified compound heterozygous mutations in the RAPSN gene. One was N88K and the other was a 5-bp insertion (553ins5) that causes a frameshift in the fifth tetratricopeptide repeat (TPR5). Endplate studies showed reduced staining for rapsyn and AChR.
+In a patient with endplate AChR deficiency, Ohno et al. (2002) [passage identical to curator text removed]. One was N88K and the other was a 5-bp insertion (553ins5) that causes a frameshift in the fifth tetratricopeptide repeat (TPR5). Endplate studies showed reduced staining for rapsyn and AChR.
 
 **.0004 MYASTHENIC SYNDROME, CONGENITAL, 11, ASSOCIATED WITH ACETYLCHOLINE RECEPTOR DEFICIENCY**  
 RAPSN, -38A-G [-38A>G; c.-38A>G]

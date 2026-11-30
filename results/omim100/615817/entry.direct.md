@@ -14,11 +14,11 @@ MENTAL RETARDATION, AUTOSOMAL RECESSIVE 43
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive intellectual developmental disorder-43 (MRT43) is caused by homozygous or compound heterozygous mutation in the WASHC4 gene (also known as SWIP or KIAA1033). ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by homozygous or compound heterozygous mutation in the WASHC4 gene (also known as SWIP or KIAA1033). ⚠︎
 
 ### Description
 
-Autosomal recessive intellectual developmental disorder-43 (MRT43) is an intellectual disability disorder caused by defects in WASHC4 (SWIP), a member of the WASH complex. The WASH complex is involved in actin polymerization and endosomal transport. The disorder was first reported as nonsyndromic intellectual disability (Ropers et al., 2011). Later reports described a broader, variable phenotype. Features can include short stature, macrocephaly or microcephaly, dysmorphic features, skeletal anomalies, motor dysfunction, and skeletal muscle involvement (Assoum et al., 2020; Courtland et al., 2021; Gangfuss et al., 2022). ⚠︎
+[passage identical to curator text removed] an intellectual disability disorder caused by defects in WASHC4 (SWIP), a member of the WASH complex. The WASH complex is involved in actin polymerization and endosomal transport. The disorder was first reported as nonsyndromic intellectual disability (Ropers et al., 2011). Later reports described a broader, variable phenotype. Features can include short stature, macrocephaly or microcephaly, dysmorphic features, skeletal anomalies, motor dysfunction, and skeletal muscle involvement (Assoum et al., 2020; Courtland et al., 2021; Gangfuss et al., 2022). ⚠︎
 
 ### Clinical Features
 

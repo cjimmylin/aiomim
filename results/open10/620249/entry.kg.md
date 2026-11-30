@@ -232,7 +232,7 @@ In 2 sisters with adult-onset myopathy with minicores, respiratory insufficiency
 **.0006 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, 2981-2A-G [c.2981-2A>G]
 
-In a Japanese patient with the milder phenotype of MEGF10 myopathy, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene. One was a splice site mutation (c.2981-2A-G) and the other a novel missense mutation (C810Y).
+In a Japanese patient with the milder phenotype of MEGF10 myopathy, Takayama et al. (2016) [passage identical to curator text removed]. One was a splice site mutation (c.2981-2A-G) and the other a novel missense mutation (C810Y).
 
 **.0007 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS810TYR [p.C810Y]
@@ -272,7 +272,7 @@ In a man with progressive weakness from his thirties and severe respiratory fail
 **.0014 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS699SER [c.2096G>C; p.C699S]
 
-In a 22-year-old Italian man, born to consanguineous parents, with a progressive form of mvEMARDD, Croci et al. (2022) used exome sequencing to identify a homozygous c.2096G-C transversion in the MEGF10 gene, resulting in a cys699-to-ser (C699S) substitution in an EGF-like domain. Sanger sequencing confirmed the mutation, and both parents were heterozygous carriers. The variant was absent from ClinVar and gnomAD and changes a conserved cysteine. In silico tools predicted it to be damaging.
+In a 22-year-old Italian man, born to consanguineous parents, with a progressive form of mvEMARDD, Croci et al. (2022) used exome sequencing to identify a homozygous c.2096G-C transversion [passage identical to curator text removed] in an EGF-like domain. Sanger sequencing confirmed the mutation, and both parents were heterozygous carriers. The variant was absent from ClinVar and gnomAD and changes a conserved cysteine. In silico tools predicted it to be damaging.
 
 ### REFERENCES
 

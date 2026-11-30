@@ -110,21 +110,21 @@ Flex et al. (2023) injected human KIF5B mRNA carrying the kyphomelic dysplasia-a
 **.0001 KYPHOMELIC DYSPLASIA, ITAI-IKEGAWA TYPE**  
 KIF5B, LYS91ARG [c.272A>G; p.K91R]
 
-In 2 of 4 individuals with kyphomelic dysplasia, Itai et al. (2022) used whole-exome sequencing to identify a de novo heterozygous c.272A-G transition in the KIF5B gene, resulting in a lys91-to-arg (K91R) substitution. The affected amino acid is conserved and lies in or close to the ATPase activity-related motifs of the catalytic motor domain.
+In 2 of 4 individuals with kyphomelic dysplasia, Itai et al. (2022) used whole-exome sequencing to identify a de novo heterozygous c.272A-G transition [passage identical to curator text removed]. The affected amino acid is conserved and lies in or close to the ATPase activity-related motifs of the catalytic motor domain.
 
 Flex et al. (2023) re-reviewed the patients with the K91R mutation as part of the 4 previously reported patients with KIF5B-related kyphomelic dysplasia.
 
 **.0002 KYPHOMELIC DYSPLASIA, ITAI-IKEGAWA TYPE**  
 KIF5B, THR195LYS [c.584C>A; p.T195K]
 
-In 1 individual with kyphomelic dysplasia, Itai et al. (2022) used whole-exome sequencing to identify a de novo heterozygous c.584C-A transversion in the KIF5B gene, resulting in a thr195-to-lys (T195K) substitution. The affected amino acid is conserved and lies in or near the ATPase-related motifs of the motor domain.
+In 1 individual with kyphomelic dysplasia, Itai et al. (2022) used whole-exome sequencing to identify a de novo heterozygous c.584C-A transversion [passage identical to curator text removed]. The affected amino acid is conserved and lies in or near the ATPase-related motifs of the motor domain.
 
 Flex et al. (2023) found that zebrafish embryos injected with human KIF5B mRNA carrying the T195K mutation had a significant increase in heart defects and heart edema by 2 days postfertilization, as well as a wider ceratohyal cartilage angle than embryos injected with wildtype KIF5B. Expressing the mutation in motoneurons reduced mitochondrial coverage along the axon and caused mitochondrial transport defects. The authors suggested a dominant-negative effect. ⚠︎
 
 **.0003 KYPHOMELIC DYSPLASIA, ITAI-IKEGAWA TYPE**  
 KIF5B, GLY234VAL [c.701G>T; p.G234V]
 
-In 1 individual with kyphomelic dysplasia, Itai et al. (2022) used whole-exome sequencing to identify a de novo heterozygous c.701G-T transversion in the KIF5B gene, resulting in a gly234-to-val (G234V) substitution. The affected amino acid is conserved and lies in or near the ATPase-related motifs of the motor domain.
+In 1 individual with kyphomelic dysplasia, Itai et al. (2022) used whole-exome sequencing to identify a de novo heterozygous c.701G-T transversion [passage identical to curator text removed]. The affected amino acid is conserved and lies in or near the ATPase-related motifs of the motor domain.
 
 **.0004 NEURODEVELOPMENTAL DISORDER WITH EPILEPSY AND HYPOTONIA (KIF5B-RELATED)**  
 KIF5B, LEU537PRO [c.1610T>C; p.L537P]

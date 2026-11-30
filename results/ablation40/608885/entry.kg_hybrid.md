@@ -43,7 +43,7 @@ In their patient, Bawazir et al. (2012) measured red cell cation content and fou
 
 ### Molecular Genetics
 
-In the 2 patients with stomatin-deficient cryohydrocytosis that their group had reported before, Flatt et al. (2011) found 2 different mutations in the SLC2A1 gene. Expression studies in Xenopus oocytes showed that the mutations caused both loss of glucose transport and a cation leak. Flatt et al. (2011) also compared the molecular basis of the GLUT1 deficiency syndrome, paroxysmal exercise-induced dyskinesia and sdCHC phenotypes.
+In the 2 patients with stomatin-deficient cryohydrocytosis that their group had reported before, Flatt et al. (2011) found 2 different mutations in the SLC2A1 gene. [passage identical to curator text removed]s caused both loss of glucose transport and a cation leak. Flatt et al. (2011) also compared the molecular basis of the GLUT1 deficiency syndrome, paroxysmal exercise-induced dyskinesia and sdCHC phenotypes.
 
 In an infant with pseudohyperkalemia, hemolysis and seizures, Bawazir et al. (2012) identified a trinucleotide deletion in the SLC2A1 gene that results in deletion of isoleucine 435 or 436 of GLUT1.
 

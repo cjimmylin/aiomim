@@ -75,7 +75,7 @@ In an Iranian woman with EBS3 born to consanguineous parents, Liu et al. (2012) 
 **.0003 EPIDERMOLYSIS BULLOSA SIMPLEX 3, LOCALIZED OR GENERALIZED INTERMEDIATE, WITH BP230 DEFICIENCY**  
 DST, 1-BP DUP, 7097A [c.7097dupA; p.Tyr2366X]
 
-In patients with EBS3, Ganani et al. (2021) identified a 1-bp duplication (c.7097dupA) in the DST gene, resulting in a tyr2366-to-ter (Y2366X) substitution. The mutation was found by whole-exome and direct sequencing. The variant had not been previously reported.
+In patients with EBS3, Ganani et al. (2021) identified [passage identical to curator text removed] The mutation was found by whole-exome and direct sequencing. The variant had not been previously reported.
 
 **.0004 EPIDERMOLYSIS BULLOSA SIMPLEX 3, LOCALIZED OR GENERALIZED INTERMEDIATE, WITH BP230 DEFICIENCY**  
 DST, 1-BP DEL, 7429C [c.7429delC; p.Leu2477Serfs*13]

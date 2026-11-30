@@ -162,12 +162,12 @@ Moortgat et al. (2016) found that morpholino knockdown of the zebrafish EIF2S3 o
 **.0001 MEHMO SYNDROME**  
 EIF2S3, ILE222THR [c.665T>C; p.Ile222Thr]
 
-Borck et al. (2012) studied 3 affected males from a Moroccan Jewish family with intellectual disability, microcephaly, short stature, and facial dysmorphism. They identified a hemizygous c.665T-C transition in the EIF2S3 gene, resulting in an ile222-to-thr (I222T) substitution in the GTP-binding domain. The mutation was found by exome sequencing, cosegregated with the disease, and was absent from 188 control X chromosomes and from public databases. Expressed in HeLa cells, the mutant protein showed impaired binding of eIF2-beta. In yeast, mutation of the corresponding residue disrupted eIF2-beta binding, derepressed GCN4 expression, and reduced the fidelity of start codon selection.
+Borck et al. (2012) studied 3 affected males from a Moroccan Jewish family with intellectual disability, microcephaly, short stature, and facial dysmorphism. They identified a hemizygous c.665T-C transition [passage identical to curator text removed] in the GTP-binding domain. The mutation was found by exome sequencing, cosegregated with the disease, and was absent from 188 control X chromosomes and from public databases. Expressed in HeLa cells, the mutant protein showed impaired binding of eIF2-beta. In yeast, mutation of the corresponding residue disrupted eIF2-beta binding, derepressed GCN4 expression, and reduced the fidelity of start codon selection.
 
 **.0002 MEHMO SYNDROME**  
 EIF2S3, ILE259MET [c.777T>G; p.Ile259Met]
 
-Moortgat et al. (2016) identified a c.777T-G transversion in the EIF2S3 gene, resulting in an ile259-to-met (I259M) substitution, in a family with syndromic intellectual disability with severe microcephaly, growth retardation, and epilepsy. The mutation was hemizygous in affected males and heterozygous in obligate carrier females, and was found by X-chromosome exome sequencing.
+Moortgat et al. (2016) identified a c.777T-G transversion [passage identical to curator text removed], in a family with syndromic intellectual disability with severe microcephaly, growth retardation, and epilepsy. The mutation was hemizygous in affected males and heterozygous in obligate carrier females, and was found by X-chromosome exome sequencing.
 
 Gregory et al. (2019) found that the yeast equivalent of this mutation (I318M) increased GCN4-lacZ expression nearly 11-fold.
 
@@ -181,7 +181,7 @@ Skopkova et al. (2017) identified the same hemizygous c.1394_1397delTCAA deletio
 **.0004 MEHMO SYNDROME, MILD VARIANT WITH HYPOPITUITARISM AND GLUCOSE DYSREGULATION**  
 EIF2S3, PRO432SER [c.1294C>T; p.Pro432Ser]
 
-Gregory et al. (2019) found a hemizygous c.1294C-T transition in the EIF2S3 gene, resulting in a pro432-to-ser (P432S) substitution at a highly conserved residue in the C-terminal domain. It was present in 3 related males with hypopituitarism (GH and TSH deficiencies), hyperinsulinemic hypoglycemia followed by hyperglycemia, and mild learning difficulties, without microcephaly or epilepsy. The variant was found by X-chromosome exome sequencing, was inherited from heterozygous mothers, and was absent from ExAC and gnomAD. In yeast, the equivalent mutation modestly increased GCN4-lacZ expression and about doubled initiation at UUG codons.
+Gregory et al. (2019) found a hemizygous c.1294C-T transition [passage identical to curator text removed] It was present in 3 related males with hypopituitarism (GH and TSH deficiencies), hyperinsulinemic hypoglycemia followed by hyperglycemia, and mild learning difficulties, without microcephaly or epilepsy. The variant was found by X-chromosome exome sequencing, was inherited from heterozygous mothers, and was absent from ExAC and gnomAD. In yeast, the equivalent mutation modestly increased GCN4-lacZ expression and about doubled initiation at UUG codons.
 
 ### REFERENCES
 

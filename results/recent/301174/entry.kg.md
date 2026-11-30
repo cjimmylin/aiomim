@@ -66,7 +66,7 @@ Mirzaa et al. (2025) found macrocephaly in 70% of individuals with truncating SM
 
 ### Pathogenesis
 
-Mirzaa et al. (2025) expressed FLAG-tagged SMARCA1 variants in U2OS cells. The R253X, R259G, R751Q and E771K variants all produced stable proteins that localized to the nucleus. R253X produced a stable 35-kD truncated protein at a somewhat lower level, and this protein was also found in the cytoplasm. The authors suggested that some truncating variants generate truncated proteins with hypomorphic or dominant-negative activity.
+Mirzaa et al. (2025) expressed FLAG-tagged SMARCA1 variants in U2OS cells. The R253X, R259G, R751Q and E771K variants all produced stable proteins that localized to the nucleus. R253X produced a stable 35-kD truncated protein at a somewhat lower level, and this protein was also found in the cytoplasm. The authors suggested that some truncating variants [passage identical to curator text removed]
 
 Mirzaa et al. (2025) proposed that SMARCA1 variants associated with macrocephaly lack remodeling activity and act in a dominant-negative fashion. Variants not associated with macrocephaly, in contrast, may be functional hypomorphs. In the authors' view, all of these variants alter NURF composition and function in the developing brain.
 
@@ -179,12 +179,12 @@ In a 20-year-old woman (family 3), Mirzaa et al. (2025) identified a de novo c.3
 **.0006 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, GLN136ARG [c.407A>G; p.Q136R]
 
-In a 5.5-year-old boy (family 4), Mirzaa et al. (2025) identified a maternally inherited c.407A-G transition in the SMARCA1 gene, resulting in a gln136-to-arg (Q136R) substitution. He had normal OFC, motor and speech delay, intellectual disability, ASD and dysmorphic features.
+In a 5.5-year-old boy (family [passage identical to curator text removed] Mirzaa et al. (2025) [passage identical to curator text removed]407A-G transition in the SMARCA1 gene, resulting in a gln136-to-arg (Q136R) substitution. He had normal OFC, motor and speech delay, intellectual disability, ASD and dysmorphic features.
 
 **.0007 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, 1-BP DUP, 543G [c.543dupg; p.P182Afs; p.P182fs]
 
-In a 5-year-old girl (family 5), Mirzaa et al. (2025) identified a 1-bp duplication (c.543dupG) in the SMARCA1 gene, resulting in a frameshift and premature termination (Pro182AlafsTer18). The inheritance of the mutation was not determined. She had OFC of +3.3 SD, intellectual disability, ASD, epilepsy and obesity. Her brother had ASD, epilepsy and hydrocephalus.
+In a 5-year-old girl (family 5), Mirzaa et al. (2025) identified a 1-bp duplication (c.543dupG) in the SMARC[passage identical to curator text removed]82AlafsTer18). The inheritance of the mutation was not determined. She had OFC of +3.3 SD, intellectual disability, ASD, epilepsy and obesity. Her brother had ASD, epilepsy and hydrocephalus.
 
 **.0008 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ARG189TER [c.565C>T; p.R189*]
@@ -204,37 +204,37 @@ In a 12-year-old boy (family 8), Mirzaa et al. (2025) identified a c.685C-T tran
 **.0011 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ARG253TER [c.757C>T; p.R253*]
 
-In a brother and sister (family 9), Mirzaa et al. (2025) identified a maternally inherited c.757C-T transition in the SMARCA1 gene, resulting in an arg253-to-ter (R253X) substitution. The boy had OFC of +5.9 SD, mild intellectual disability and tall stature. His sister had normal OFC but was more severely affected, with severe vision problems, feeding difficulties, laryngeal palsy and facial palsy. Their carrier mother had OFC of +5.6 SD, a mild learning disability and tall stature. When expressed in U2OS cells, R253X produced a stable 35-kD truncated protein at a somewhat lower level. The protein localized to the nucleus and was also found in the cytoplasm.
+In a brother and sister (family 9), Mirzaa et al. (2025) [passage identical to curator text removed]757C-T transition in the SMARCA1 gene, resulting in an arg253-to-ter (R253X) substitution. The boy had OFC of +5.9 SD, mild intellectual disability and tall stature. His sister had normal OFC but was more severely affected, with severe vision problems, feeding difficulties, laryngeal palsy and facial palsy. Their carrier mother had OFC of +5.6 SD, a mild learning disability and tall stature. When expressed in U2OS cells, R253X produced a stable 35-kD truncated protein at a somewhat lower level. The protein localized to the nucleus and was also found in the cytoplasm.
 
 **.0012 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ARG259GLY [c.775C>G; p.R259G]
 
-In a 5-year-old boy (family 10), Mirzaa et al. (2025) identified a maternally inherited c.775C-G transversion in the SMARCA1 gene, resulting in an arg259-to-gly (R259G) substitution. He had normal OFC, developmental delay, intellectual disability, behavioral issues, dysmorphic features and constipation. When expressed in U2OS cells, the mutant protein was stable and localized to the nucleus.
+In a 5-year-old boy (family 10), Mirzaa et al. (2025) [passage identical to curator text removed]775C-G transversion in the SMARCA1 gene, resulting in an arg259-to-gly (R259G) substitution. He had normal OFC, developmental delay, intellectual disability, behavioral issues, dysmorphic features and constipation. When expressed in U2OS cells, the mutant protein was stable and localized to the nucleus.
 
 **.0013 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ARG306TER [c.916C>T; p.R306*]
 
-In a 14-year-old boy (family 11), Mirzaa et al. (2025) identified a maternally inherited c.916C-T transition in the SMARCA1 gene, resulting in an arg306-to-ter (R306X) substitution. He had OFC of +4.1 SD, motor and speech delay, intellectual disability and subtle dysmorphic features.
+In a 14-year-old boy (family 11), Mirzaa et al. (2025) [passage identical to curator text removed]916C-T transition in the SMARCA1 gene, resulting in an arg306-to-ter (R306X) substitution. He had OFC of +4.1 SD, motor and speech delay, intellectual disability and subtle dysmorphic features.
 
 **.0014 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, LEU357TER [c.1070T>G; p.L357*]
 
-In a 15-year-old boy and an 18-year-old female relative (family 12), Mirzaa et al. (2025) identified a maternally inherited c.1070T-G transversion in the SMARCA1 gene, resulting in a leu357-to-ter (L357X) substitution. Both had developmental delay, intellectual disability and epilepsy without macrocephaly. The boy also had ASD and ADHD.
+In a 15-year-old boy and an 18-year-old female relative (family 12), Mirzaa et al. (2025) [passage identical to curator text removed]1070T-G transversion in the SMARCA1 gene, resulting in a leu357-to-ter (L357X) substitution. Both had developmental delay, intellectual disability and epilepsy without macrocephaly. The boy also had ASD and ADHD.
 
 **.0015 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, 1-BP DUP, 1071A [c.1071dupa; p.L358Ifs; p.L358fs]
 
-In a 9-year-old boy (family 13), Mirzaa et al. (2025) identified a maternally inherited 1-bp duplication (c.1071dupA) in the SMARCA1 gene, resulting in a frameshift and premature termination (Leu358IlefsTer3). He had OFC greater than +2 SD, intellectual disability, ASD, ADHD, Hirschsprung disease and Crohn disease.
+In a 9-year-old boy (family 13), Mirzaa et al. (2025) identified a maternally inherited 1-bp duplication (c.1071dupA) in the SMARC[passage identical to curator text removed]358IlefsTer3). He had OFC greater than +2 SD, intellectual disability, ASD, ADHD, Hirschsprung disease and Crohn disease.
 
 **.0016 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, MET432THR [c.1295T>C; p.M432T]
 
-In 2 brothers aged 5 and 4 years (family 14), Mirzaa et al. (2025) identified a maternally inherited c.1295T-C transition in the SMARCA1 gene, resulting in a met432-to-thr (M432T) substitution. Both had speech delay and ASD without macrocephaly or intellectual disability. The variant was present in 4 alleles in gnomAD. ⚠︎
+In 2 brothers aged 5 and 4 years (family 1[passage identical to curator text removed] Mirzaa et al. (2025) [passage identical to curator text removed]1295T-C transition in the SMARCA1 gene, resulting in a met432-to-thr (M432T) substitution. Both had speech delay and ASD without macrocephaly or intellectual disability. The variant was present in 4 alleles in gnomAD. ⚠︎
 
 **.0017 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, VAL505ALA [c.1514T>C; p.V505A]
 
-In a 2-year-old boy (family 15), Mirzaa et al. (2025) identified a maternally inherited c.1514T-C transition in the SMARCA1 gene, resulting in a val505-to-ala (V505A) substitution. He had developmental delay, intellectual disability, dysmorphic features and epilepsy, and his OFC was reported as normal.
+In a 2-year-old boy (family 15), Mirzaa et al. (2025) [passage identical to curator text removed]1514T-C transition in the SMARCA1 gene, resulting in a val505-to-ala (V505A) substitution. He had developmental delay, intellectual disability, dysmorphic features and epilepsy, and his OFC was reported as normal.
 
 **.0018 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, PHE560LEU [c.1680T>A; p.F560L]
@@ -244,7 +244,7 @@ In a 5-year-old girl (family 16), Mirzaa et al. (2025) identified a de novo c.16
 **.0019 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ILE647THR [c.1940T>C; p.I647T]
 
-In a 24-year-old man (family 17), Mirzaa et al. (2025) identified a maternally inherited c.1940T-C transition in the SMARCA1 gene, resulting in an ile647-to-thr (I647T) substitution. He had developmental delay, intellectual disability and epilepsy, and he developed psychotic symptoms.
+In a 24-year-old man (family 17), Mirzaa et al. (2025) [passage identical to curator text removed]1940T-C transition in the SMARCA1 gene, resulting in an ile647-to-thr (I647T) substitution. He had developmental delay, intellectual disability and epilepsy, and he developed psychotic symptoms.
 
 **.0020 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, 1-BP DUP, 1971 [c.1971dup; p.N658*]
@@ -254,7 +254,7 @@ In a 12-year-old boy (family 18), Mirzaa et al. (2025) identified a 1-bp duplica
 **.0021 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ASP721ASN [c.2161G>A; p.D721N]
 
-In a 5-year-old boy (family 19), Mirzaa et al. (2025) identified a maternally inherited c.2161G-A transition in the SMARCA1 gene, resulting in an asp721-to-asn (D721N) substitution. He had developmental delay, intellectual disability, epilepsy and cortical blindness.
+In a 5-year-old boy (family 19), Mirzaa et al. (2025) [passage identical to curator text removed]2161G-A transition in the SMARCA1 gene, resulting in an asp721-to-asn (D721N) substitution. He had developmental delay, intellectual disability, epilepsy and cortical blindness.
 
 **.0022 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ARG751GLN [c.2252G>A; p.R751Q]
@@ -264,27 +264,27 @@ In a 9-year-old boy (family 20), Mirzaa et al. (2025) identified a c.2252G-A tra
 **.0023 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, GLU771LYS [c.2311G>A; p.E771K]
 
-In a 7-year-old boy with motor delay (family 21), Mirzaa et al. (2025) identified a maternally inherited c.2311G-A transition in the SMARCA1 gene, resulting in a glu771-to-lys (E771K) substitution. The authors' table lists his OFC as +0.25 SD. However, the text of their functional study described this variant, which lies near the HSS domain, as associated with macrocephaly. When expressed in U2OS cells, the mutant protein was stable and localized to the nucleus.
+In a 7-year-old boy with motor delay (family 21), Mirzaa et al. (2025) [passage identical to curator text removed]2311G-A transition in the SMARCA1 gene, resulting in a glu771-to-lys (E771K) substitution. The authors' table lists his OFC as +0.25 SD. However, the text of their functional study described this variant, which lies near the HSS domain, as associated with macrocephaly. When expressed in U2OS cells, the mutant protein was stable and localized to the nucleus.
 
 **.0024 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, PRO824LEU [c.2471C>T; p.P824L]
 
-In a 4-year-old boy (family 22), Mirzaa et al. (2025) identified a maternally inherited c.2471C-T transition in the SMARCA1 gene, resulting in a pro824-to-leu (P824L) substitution. He had OFC of +2.5 SD, motor and speech delay, intellectual disability and ASD.
+In a 4-year-old boy (family 22), Mirzaa et al. (2025) [passage identical to curator text removed]2471C-T transition in the SMARCA1 gene, resulting in a pro824-to-leu (P824L) substitution. He had OFC of +2.5 SD, motor and speech delay, intellectual disability and ASD.
 
 **.0025 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, GLU894VAL [c.2681A>T; p.E894V]
 
-In a 10-year-old boy with speech delay, ASD and ADHD (family 23), Mirzaa et al. (2025) identified a maternally inherited c.2681A-T transversion in the SMARCA1 gene, resulting in a glu894-to-val (E894V) substitution.
+In a 10-year-old boy with speech delay, ASD and ADHD (family 23), Mirzaa et al. (2025) [passage identical to curator text removed]2681A-T transversion in the SMARCA1 gene, resulting in a glu894-to-val (E894V) substitution.
 
 **.0026 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, PHE1003LEU [c.3007T>C; p.F1003L]
 
-In a 5-year-old boy (family 24), Mirzaa et al. (2025) identified a maternally inherited c.3007T-C transition in the SMARCA1 gene, resulting in a phe1003-to-leu (F1003L) substitution. He had OFC of +4.9 SD, motor and speech delay, intellectual disability and dysmorphic features.
+In a 5-year-old boy (family 2[passage identical to curator text removed] Mirzaa et al. (2025) [passage identical to curator text removed] in the SMARCA1 gene, resulting in a phe1003-to-leu (F1003L) substitution. He had OFC of +4.9 SD, motor and speech delay, intellectual disability and dysmorphic features.
 
 **.0027 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, 4-BP DEL, NT3103 [c.3103_3106del; p.R1035Qfs; p.R1035fs]
 
-In a 4-year-old boy (family 25), Mirzaa et al. (2025) identified a maternally inherited 4-bp deletion (c.3103_3106del) in the SMARCA1 gene, resulting in a frameshift and premature termination (Arg1035GlnfsTer13). He had OFC of -1.2 SD, motor and speech delay, intellectual disability and dysmorphic features.
+In a 4-year-old boy (family 25), Mirzaa et al. (2025) identified a maternally inherited 4-bp deletion (c.3103_3106del) in the SMARC[passage identical to curator text removed]035GlnfsTer13). He had OFC of -1.2 SD, motor and speech delay, intellectual disability and dysmorphic features.
 
 **.0028 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, SER1039LEU [c.3152C>T; p.S1039L]

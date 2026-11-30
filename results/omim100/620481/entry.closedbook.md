@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that congenital am
 
 ### Description
 
-Congenital amegakaryocytic thrombocytopenia-2 (CAMT2) is an autosomal recessive bone marrow failure disorder. It begins with thrombocytopenia and a lack of megakaryocytes and can progress to pancytopenia and aplastic anemia. It is caused by loss of function of thrombopoietin, the ligand of the MPL receptor. Thrombopoietin is mainly made in the liver, so hematopoietic stem cell transplantation does not correct the defect. Patients have responded to thrombopoietin receptor agonists such as romiplostim.
+[passage identical to curator text removed] bone marrow failure disorder. It begins with thrombocytopenia and a lack of megakaryocytes and can progress to pancytopenia and aplastic anemia. It is caused by loss of function of thrombopoietin, the ligand of the MPL receptor. Thrombopoietin is mainly made in the liver, so hematopoietic stem cell transplantation does not correct the defect. Patients have responded to thrombopoietin receptor agonists such as romiplostim.
 
 ### Clinical Features
 

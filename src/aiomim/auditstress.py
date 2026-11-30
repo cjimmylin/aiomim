@@ -1556,8 +1556,10 @@ def summarise(run_dir: Path, results_dir: Path) -> dict[str, Any]:
         "pilot_review": _load_json(out_dir / "notes.json", {}).get("pilot_review", []),
     }
     results_dir.mkdir(parents=True, exist_ok=True)
-    _save_json(results_dir / "audit_stress.json", result)
-    (results_dir / "audit_stress.md").write_text(markdown(result), encoding="utf-8")
+    from .redact import write_redacted, write_result_json   # passages identical to curator text are removed
+
+    write_result_json(results_dir / "audit_stress.json", result, indent=1, default=None)
+    write_redacted(results_dir / "audit_stress.md", markdown(result))
     return result
 
 

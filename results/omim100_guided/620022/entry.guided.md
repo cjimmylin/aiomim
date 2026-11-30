@@ -110,7 +110,7 @@ In a family with autosomal recessive Stickler syndrome type VI (STL6), Faletra e
 **.0002 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DUP, 650C [NM_001853.3:c.650dupC]
 
-In a boy with STL6 whose parents were third cousins from India, Hanson-Kahn et al. (2018) identified a homozygous 1-bp duplication (c.650dupC; NM_001853.3) in exon 13 of the COL9A3 gene. The mutation was predicted to cause a frameshift, premature termination, and absence of the gene product. It was found by exome sequencing and confirmed by Sanger sequencing, was not found in public SNP databases, and both parents and an unaffected sib were heterozygous.
+In a boy with STL6 whose parents were third cousins from India, Hanson-Kahn et al. (2018) identified a homozygous 1-bp duplication (c.650dupC; NM_001853.3) in exon 13 of the COL9A3 gene. The mutation was predicted to cause a frameshift, premature termination, and absence of the gene product. I[passage identical to curator text removed] public SNP databases, and both parents and an unaffected sib were heterozygous.
 
 **.0003 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG471TER [c.1411C>T; p.Arg471Ter]
@@ -120,7 +120,7 @@ Nixon et al. (2019) found homozygous COL9A3 variants in 2 sibs with STL6. Rad et
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [NM_001853.4:c.268C>T; p.Arg90Ter]
 
-In a Russian boy with STL6 born to nonconsanguineous parents, Markova et al. (2021) identified compound heterozygous mutations in the COL9A3 gene: a c.268C-T transition in exon 5 that results in an arg90-to-ter (R90X) substitution, and a c.1729C-T transition in exon 30 that results in an arg577-to-ter (R577X) substitution. The mutations were found by targeted sequencing, and Sanger sequencing of the parents showed that they were in trans. ⚠︎
+In a Russian boy with STL6 born to nonconsanguineous parents, Markova et al. (2021) [passage identical to curator text removed] COL9A3 gene: a c.268C-T transition in exon 5 that results [passage identical to curator text removed] that results in an arg577-to-ter (R577X) substitution. The mutations were found by targeted sequencing, and Sanger sequencing of the parents showed that they were in trans. ⚠︎
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [NM_001853.4:c.1729C>T; p.Arg577Ter]
@@ -135,7 +135,7 @@ In a 28-year-old Iranian woman with STL6 whose parents were first cousins (famil
 **.0007 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG402TER [NM_001853.3:c.1204C>T; p.Arg402Ter]
 
-In 2 sibs from a consanguineous Iranian family with STL6 (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition in exon 23 of the COL9A3 gene, resulting in an arg402-to-ter (R402X) substitution. The mutation was found by exome sequencing and had not been reported in public databases.
+In 2 sibs from a consanguineous Iranian family with STL6 (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition [passage identical to curator text removed] had not been reported in public databases.
 
 **.0008 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DEL, 355C [NM_001853.3:c.355delC; p.Leu119Serfs*9]

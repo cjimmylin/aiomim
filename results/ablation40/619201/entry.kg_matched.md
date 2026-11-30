@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that nephrotic syn
 
 ### Description
 
-Nephrotic syndrome type 23 (NPHS23) is an autosomal recessive kidney disorder. Affected individuals have steroid-resistant nephrotic syndrome (SRNS) beginning in childhood or adolescence, with proteinuria and no extrarenal features. Renal biopsy shows low-grade mesangial hypercellularity, a picture of minimal change disease or focal segmental glomerulosclerosis, and extensive podocyte foot process effacement. Some patients progress to chronic kidney disease (Solanki et al., 2019).
+[passage identical to curator text removed] kidney disorder. Affected individuals have steroid-resistant nephrotic syndrome (SRNS) beginning in childhood or adolescence, with proteinuria and no extrarenal features. Renal biopsy shows low-grade mesangial hypercellularity, a picture of minimal change disease or focal segmental glomerulosclerosis, and extensive podocyte foot process effacement. Some patients progress to chronic kidney disease (Solanki et al., 2019).
 
 ### Clinical Features
 

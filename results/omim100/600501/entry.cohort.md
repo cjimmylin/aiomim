@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that ABCD syndrome
 
 ### Description
 
-ABCD syndrome is an autosomal recessive neural crest syndrome. Its features are albinism, a black lock of hair, a cell migration disorder of the neurocytes of the gut (Hirschsprung disease), and deafness (Gross et al., 1995; Verheij et al., 2002). Gross et al. (1995) described the gut involvement as a complete lack of neural innervation.
+ABCD syndrome is an autosomal recessive neural crest syndrome. Its features are albinism, a black lock of hair, a [passage identical to curator text removed] (Gross et al., 1995; Verheij et al., 2002). Gross et al. (1995) described the gut involvement as a complete lack of neural innervation.
 
 ### Nomenclature
 

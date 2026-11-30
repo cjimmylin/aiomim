@@ -14,11 +14,11 @@ A number sign (#) is used with this entry because of evidence that early-onset d
 
 ### Description
 
-Early-onset dystonia and/or spastic paraplegia (DYTSPG) is an autosomal dominant neurologic disorder with variable presentation. Affected individuals may have childhood-onset, progressive generalized dystonia or milder focal dystonia, including within a single family. Some patients also have developmental delay and pyramidal signs. Patient fibroblasts show reduced activity of mitochondrial complex V (ATP synthase).
+[passage identical to curator text removed] disorder with variable presentation. Affected individuals may have childhood-onset, progressive generalized dystonia or milder focal dystonia, including within a single family. Some patients also have developmental delay and pyramidal signs. Patient fibroblasts show reduced activity of mitochondrial complex V (ATP synthase).
 
 ### Clinical Features
 
-Gilbert et al. (2009) reported a large multigenerational Ohio kindred with autosomal dominant hereditary spastic paraplegia (HSP) and dystonia. Spasticity and weakness began between the first year and the sixth decade of life, and dystonia between the first and third decades. Generalized dystonia was described in 1 affected child. The family had no ataxia and no apparent cognitive involvement. Neuroimaging and peripheral neurophysiology were normal.
+Gilbert et al. (2009) reported a large multigenerational Ohio [passage identical to curator text removed] (HSP) and dystonia. Spasticity and weakness began between the first year and the sixth decade of life, and dystonia between the first and third decades. Generalized dystonia was described in 1 affected child. The family had no ataxia and no apparent cognitive involvement. Neuroimaging and peripheral neurophysiology were normal.
 
 Neilson et al. (2022) reported a family (Family-1) with an autosomal dominant pedigree of 40 individuals. Eighteen were affected with either childhood-onset, progressive generalized dystonia or adult-onset, gradually progressive spastic paraplegia with progressive leg weakness. Some family members had less severe, later-onset focal limb and neck dystonia and spasmodic dysphonia, which the authors suggested might be related to trauma or overuse. The authors stated that dystonia could generalize when it began in childhood, showed incomplete penetrance, and responded to pallidal deep brain stimulation. The spastic paraplegia began in adulthood (after age 20 years), progressed gradually, and was not accompanied by other neurologic problems. In the proband, dystonia began in one upper limb at age 2 years and generalized to the trunk and all limbs, leading to loss of ambulation. Brain MRI and peripheral nerve physiology were normal. Blood lactate and pyruvate were normal in the 2 individuals tested.
 
@@ -30,7 +30,7 @@ Zech et al. (2022) reported 3 unrelated patients with dystonia and/or spasticity
 
 Neilson et al. (2022) studied fibroblasts from the Family-1 proband, who had dystonia, and his affected father, who had HSP. Activities of complexes I through IV were normal, but complex V activity was reduced by 20%. Cellular ATP was reduced by 20 to 32% and oxygen consumption by 21 to 25%. Because oxygen consumption and ATP fell in proportion, the results did not support uncoupling of oxidative phosphorylation.
 
-Zech et al. (2022) found a slight but significant decrease in ATPase activity, as well as a reduced oxygen consumption rate, in fibroblasts from patient 8. Fibroblasts from patient 10 had deficient ATPase activity and a moderate decrease in assembled ATPase on blue native PAGE.
+Zech et al. (2022) found a slight but significant decrease in ATPase activity, as well as a reduced oxygen consumption rate, in fibroblasts from patient 8. Fibroblasts from patient 10 ha[passage identical to curator text removed] on blue native PAGE.
 
 ### Inheritance
 
@@ -97,19 +97,19 @@ Neilson et al. (2022) expressed the Drosophila ATPsynC (CG1746) homolog carrying
 **.0001 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, ASN106LYS [c.318C>G; g.176043127G>C; p.N106K]
 
-In affected members of a large family (Family-1) with autosomal dominant dystonia and/or spastic paraplegia, Neilson et al. (2022) identified a heterozygous c.318C-G transversion (NM_001689.4) in the ATP5MC3 gene, resulting in an asn106-to-lys (N106K) substitution. The family had 18 affected members, with childhood-onset generalized dystonia, adult-onset spastic paraplegia, or milder focal dystonia. The mutation was found by whole-exome sequencing restricted to the linked region on chromosome 2q24-q31, and Sanger sequencing showed that only affected individuals carried it. Fibroblasts from 2 affected family members showed a 20% reduction in complex V activity, with reduced cellular ATP and oxygen consumption. Drosophila carrying the equivalent mutation showed reduced mobility and reduced complex V activity. In an unrelated boy of European descent (Family-2) with upper limb dystonia beginning at age 7 years, Neilson et al. (2022) identified the same N106K mutation in the heterozygous state by trio whole-exome sequencing; it had occurred de novo.
+In affected members of a large family (Family-1) with autosomal dominant dystonia and/or spastic paraplegia, Neilson et al. (2022) identified a heterozygous c.318C-G transversion ([passage identical to curator text removed]. The family had 18 affected members, with childhood-onset generalized dystonia, adult-onset spastic paraplegia, or milder focal dystonia. The mutation was found by whole-exome sequencing restricted to the linked region on chromosome 2q24-q31, and Sanger sequencing showed that only affected individuals carried it. Fibroblasts from 2 affected family members showed a 20% reduction in complex V activity, with reduced cellular ATP and oxygen consumption. Drosophila carrying the equivalent mutation showed reduced mobility and reduced complex V activity. In an unrelated boy of European descent (Family-2) with upper limb dystonia beginning at age 7 years, Neilson et al. (2022) identified the same N106K mutation in the heterozygous state by trio whole-exome sequencing; it had occurred de novo.
 
 Zech et al. (2022) reported further on the Family-2 patient (patient 8), who at 12 years of age had isolated upper-limb dystonia and carried the de novo heterozygous N106K mutation. His fibroblasts showed a slight but significant decrease in ATPase activity and a reduced oxygen consumption rate. The mutation affected a strictly conserved residue and was absent from gnomAD.
 
 **.0002 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, PRO107ALA [c.319C>G; p.P107A]
 
-In a 15-year-old girl (patient 9) with a history of milestone delay, pyramidal signs, and generalized dystonia with prominent upper-body involvement, Zech et al. (2022) identified a de novo heterozygous c.319C-G transversion in the ATP5MC3 gene, resulting in a pro107-to-ala (P107A) substitution. The variant affected a strictly conserved residue and was absent from gnomAD. Structural modeling placed P107 at the site of interaction between the FO and F1 subcomplexes.
+In a 15-year-old girl (patient 9) with a history of milestone delay, pyramidal signs, and generalized dystonia with prominent upper-body involvement, Zech et al. (2022) [passage identical to curator text removed]. The variant affected a strictly conserved residue and was absent from gnomAD. Structural modeling placed P107 at the site of interaction between the FO and F1 subcomplexes.
 
 **.0003 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, GLY79VAL [c.236G>T; p.G79V]
 
-In a 6-year-old French boy (patient 10) with delayed psychomotor development, lower-extremity spasticity, and elevated blood lactate, Zech et al. (2022) identified a de novo heterozygous c.236G-T transversion in the ATP5MC3 gene, resulting in a gly79-to-val (G79V) substitution. The variant affected a strictly conserved residue and was absent from gnomAD. Patient fibroblasts showed deficient ATPase activity and a moderate decrease in assembled ATPase on blue native PAGE. The ATPase deficit was significantly greater than that caused by the N106K mutation. ⚠︎
+In a 6-year-old French boy (patient 10) with delayed psychomotor development, lower-extremity spasticity, and elevated blood lactate, Zech et al. (2022) [passage identical to curator text removed]. The variant affected a strictly conserved residue and was absent from gnomAD[passage identical to curator text removed] on blue native PAGE. The ATPase deficit was significantly greater than that caused by the N106K mutation. ⚠︎
 
 ### REFERENCES
 

@@ -20,7 +20,7 @@ A number sign (#) is used with this entry because of evidence that Noonan syndro
 
 ### Description
 
-Noonan syndrome-like disorder with loose anagen hair is characterized by Noonan-like facial features, including macrocephaly, high forehead, hypertelorism, ptosis, low-set posteriorly rotated ears, and short webbed neck, together with reduced growth that is often due to growth hormone (GH) deficiency, cognitive deficits, and hyperactive behavior. The ectodermal findings are distinctive. Patients have easily pluckable, sparse, thin, slow-growing hair, which is loose anagen hair on microscopic examination, and darkly pigmented skin, often with eczema or ichthyosis. Cardiac anomalies are common, with mitral valve dysplasia and septal defects overrepresented (Mazzanti et al., 2003; Cordeddu et al., 2009).
+[passage identical to curator text removed] Noonan-like facial features, including macrocephaly, high forehead, hypertelorism, ptosis, low-set posteriorly rotated ears, and short webbed neck, together with reduced growth that is often due to growth hormone (GH) deficiency, cognitive deficits, and hyperactive behavior. The ectodermal findings are distinctive. Patients have easily pluckable, sparse, thin, slow-growing hair, which is loose anagen hair on microscopic examination, and darkly pigmented skin, often with eczema or ichthyosis. Cardiac anomalies are common, with mitral valve dysplasia and septal defects overrepresented (Mazzanti et al., 2003; Cordeddu et al., 2009).
 
 ### Nomenclature
 

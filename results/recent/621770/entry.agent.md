@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that oocyte/zygote
 
 ### Description
 
-Oocyte/zygote/embryo maturation arrest-29 (OZEMA29) is an autosomal recessive form of female infertility. Reported features include oocyte maturation arrest and degeneration, impaired ovarian folliculogenesis, failure of superovulation, and repeated failure of in vitro fertilization (IVF) (Yang et al., 2021; Wang et al., 2021; Du et al., 2023). He et al. (2020) reported diminished ovarian reserve in women with a recurrent TBPL2 mutation. ⚠︎
+[passage identical to curator text removed] form of female infertility. Reported features include oocyte maturation arrest and degeneration, impaired ovarian folliculogenesis, failure of superovulation, and repeated failure of in vitro fertilization (IVF) (Yang et al., 2021; Wang et al., 2021; Du et al., 2023). He et al. (2020) reported diminished ovarian reserve in women with a recurrent TBPL2 mutation. ⚠︎
 
 ### Clinical Features
 
@@ -80,7 +80,7 @@ In 2 infertile sisters from a consanguineous family with oocyte maturation arres
 **.0003 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, ARG268TER [c.802C>T; p.Arg268Ter]
 
-In a 32-year-old woman with 10 years of primary infertility, elevated basal FSH, and 2 failed oocyte collection attempts, Du et al. (2023) identified compound heterozygous mutations in the TBPL2 gene by whole-exome sequencing with Sanger confirmation. One was a novel c.802C-T transition, resulting in an arg268-to-ter (R268X) substitution. The other was the c.788+3A-G mutation.
+In a 32-year-old woman with 10 years of primary infertility, elevated basal FSH, and 2 failed oocyte collection attempts, Du et al. (2023) [passage identical to curator text removed]BPL2 gene by whole-exome sequencing with Sanger confirmation. One was a novel c.802C-T transition, resulting in an arg268-to-ter (R268X) substitution. The other was the c.788+3A-G mutation.
 
 **.0004 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, ARG299TER [c.895A>T; p.Arg299Ter; rs144313315]

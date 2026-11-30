@@ -104,7 +104,7 @@ In a family with autosomal recessive Stickler syndrome, Faletra et al. (2014) id
 **.0002 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DUP, 650C [c.650dupC]
 
-In a boy with Stickler syndrome born to consanguineous parents from India, Hanson-Kahn et al. (2018) identified a homozygous 1-bp duplication (c.650dupC) in exon 13 of the COL9A3 gene, predicted to cause premature termination of translation. The mutation was found by exome sequencing and confirmed by Sanger sequencing. It was not present in public SNP databases. The parents and an unaffected sib were heterozygous.
+In a boy with Stickler syndrome born to consanguineous parents from India, Hanson-Kahn et al. (2018) identified a homozygous 1-bp duplication (c.650dupC) in exon 13 of the COL9A3 gene, predicted to cause premature termination of transla[passage identical to curator text removed] present in public SNP databases. The parents and an unaffected sib were heterozygous.
 
 **.0003 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG471TER [c.1411C>T; p.Arg471Ter]
@@ -114,12 +114,12 @@ Nixon et al. (2019) reported a family with 2 patients with recessive Stickler sy
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [c.268C>T; p.Arg90Ter]
 
-In a boy from a nonconsanguineous family with autosomal recessive Stickler syndrome, Markova et al. (2021) identified compound heterozygous mutations in the COL9A3 gene. One was a c.268C-T transition in exon 5, resulting in an arg90-to-ter (R90X) substitution. The other was R577X. The mutations were found by targeted next-generation sequencing, and Sanger sequencing showed they were in trans.
+In a boy from a nonconsanguineous family with autosomal recessive Stickler syndrome, Markova et al. (2021) [passage identical to curator text removed] COL9A3 gene. One was a c.268C-T transition in exon 5, resulting in an arg90-to-ter (R90X) substitution. The other was R577X. The mutations were found by targeted next-generation sequencing, and Sanger sequencing showed they were in trans.
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [c.1729C>T; p.Arg577Ter]
 
-In a boy with autosomal recessive Stickler syndrome, Markova et al. (2021) identified a c.1729C-T transition in exon 30 of the COL9A3 gene, resulting in an arg577-to-ter (R577X) substitution. It was in compound heterozygosity with R90X.
+In a boy with autosomal recessive Stickler syndrome, Markova et al. (2021) identified a c.1729C-T transition [passage identical to curator text removed]. It was in compound heterozygosity with R90X.
 
 **.0006 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 10-BP DEL, NT107 [c.107_116del; p.Pro36Argfs*49]
@@ -129,7 +129,7 @@ In a 28-year-old Iranian woman with Stickler syndrome, born to first-cousin pare
 **.0007 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG402TER [c.1204C>T; p.Arg402*]
 
-In 2 Iranian brothers with Stickler syndrome, born to first-cousin parents (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition in exon 23 of the COL9A3 gene, resulting in an arg402-to-ter (R402X) substitution. The mutation was found by exome sequencing and was not reported in public databases.
+In 2 Iranian brothers with Stickler syndrome, born to first-cousin parents (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition [passage identical to curator text removed] was not reported in public databases.
 
 **.0008 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DEL, 355C [c.355delC; p.Leu119Serfs*9; p.Leu119Serfs*10]

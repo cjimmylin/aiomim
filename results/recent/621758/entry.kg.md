@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9) is caused by homozygous mutation in the SENP7 gene (612846) on chromosome 3q12.3.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the SENP7 gene (612846) on chromosome 3q12.3.
 
 ### Description
 
-Arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9) is an autosomal recessive, usually lethal disorder. Its main features are congenital arthrogryposis, neurodevelopmental abnormalities, dysmorphism, and immunodeficiency with neutropenia, hypogammaglobulinemia, and recurrent infections. Affected infants have early respiratory failure and die in infancy (Samra et al., 2023; Kobayashi et al., 2024). Prenatal findings can also include central nervous system malformations, congenital heart disease, and renal anomalies (Saad et al., 2025).
+[passage identical to curator text removed], usually lethal disorder. Its main features are congenital arthrogryposis, neurodevelopmental abnormalities, dysmorphism, and immunodeficiency with neutropenia, hypogammaglobulinemia, and recurrent infections. Affected infants have early respiratory failure and die in infancy (Samra et al., 2023; Kobayashi et al., 2024). Prenatal findings can also include central nervous system malformations, congenital heart disease, and renal anomalies (Saad et al., 2025).
 
 ### Clinical Features
 
@@ -40,7 +40,7 @@ Kobayashi et al. (2024) used international collaboration to evaluate a novel can
 
 Kotecha et al. (2025) studied affected members of a consanguineous family with lethal arthrogryposis multiplex congenita. They identified a recessive, noncoding variant in the highly conserved splice donor site of SENP7 that caused mis-splicing of the affected exons.
 
-Saad et al. (2025) performed singleton exome sequencing on fetal DNA from a consanguineous Egyptian family with recurrent lethal multiple congenital anomalies, including arthrogryposis multiplex congenita. They identified a homozygous stop-gain mutation in the SENP7 gene (c.745C-T; R249X). The resulting premature termination codon was predicted to cause nonsense-mediated decay of the mutant mRNA. The authors proposed that the mutation impairs the isopeptidase activity of SENP7 in deconjugating polySUMO chains.
+Saad et al. (2025) performed singleton exome sequencing on fetal DNA from a consanguineous Egyptian family with recurrent lethal [passage identical to curator text removed]. They identified a homozygous stop-gain mutation in the SENP7 gene (c.745C-T; R249X). The resulting premature termination codon was predicted to cause nonsense-mediated decay of the mutant mRNA. The authors proposed that the mutation impairs the isopeptidase activity of SENP7 in deconjugating polySUMO chains.
 
 Pal et al. (2025) reported a novel missense variant in the SENP7 gene in a patient with fatal arthrogryposis multiplex congenita and immunodeficiency. They compared the molecular findings in their case with those in previously reported cases of SENP7-associated disorder. ⚠︎
 
@@ -93,7 +93,7 @@ Kotecha et al. (2025) noted that SENP7 is a deSUMOylase that regulates the trans
 **.0001 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, GLN492TER [c.1474C>T; p.Q492*]
 
-Samra et al. (2023) studied the 4 affected members of a kindred with fatal arthrogryposis multiplex congenita, early respiratory failure, and neutropenia (AMC9). Using exome sequencing and segregation studies, they identified a homozygous c.1474C-T transition in the SENP7 gene, resulting in a gln492-to-ter (Q492X) substitution. SENP7 mRNA expression was reduced in fibroblasts from the proband. These fibroblasts also showed reduced levels of HP1-alpha, several histones, and H3K9me3.
+Samra et al. (2023) studied the 4 affected members of a kindred with fatal arthrogryposis multiplex congenita, early respiratory failure, and neutropenia (AMC9). Using exome sequencing and segregation studies, they identified a homozygous c.1474C-T transition in [passage identical to curator text removed] SENP7 mRNA expression was reduced in fibroblasts from the proband. These fibroblasts also showed reduced levels of HP1-alpha, several histones, and H3K9me3.
 
 **.0002 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, SPLICE DONOR SITE VARIANT
@@ -103,7 +103,7 @@ In affected members of a consanguineous family with lethal arthrogryposis multip
 **.0003 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, ARG249TER [c.745C>T; p.R249*]
 
-Saad et al. (2025) performed singleton exome sequencing on fetal DNA from a consanguineous Egyptian family with recurrent lethal multiple congenital anomalies (AMC9). They identified a homozygous c.745C-T transition in the SENP7 gene, resulting in an arg249-to-ter (R249X) substitution. The resulting premature termination codon was predicted to cause nonsense-mediated decay of the mutant mRNA.
+Saad et al. (2025) performed singleton exome sequencing on fetal DNA from a consanguineous Egyptian family with recurrent lethal multiple congenital anomalies (AMC9). They identified a homozygous c.745C-T transition in the SENP[passage identical to curator text removed] resulting premature termination codon was predicted to cause nonsense-mediated decay of the mutant mRNA.
 
 **.0004 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, MISSENSE VARIANT

@@ -18,7 +18,7 @@ Wang K, Takahashi Y, Gao ZL, Wang GX, Chen XW, Goto J, Lou JN, Tsuji S. Mitochon
 
 *genotype_phenotype_correlations*: Wang et al. (2009) noted that the m.10197G-A mutation in MT-ND3 had also been reported in French and Korean patients with Leigh syndrome. They suggested that the clinical spectrum of this mutation is much wider and includes both LDYT and Leigh syndrome.
 
-*molecular_genetics*: MT-ND3, ALA47THR. In a Chinese family with 18 members affected by Leber hereditary optic neuropathy and dystonia, Wang et al. (2009) used resequencing microarray analysis of the entire mitochondrial genome and identified an m.10197G-A transition in the MT-ND3 gene, resulting in an ala47-to-thr (A47T) substitution at a highly conserved residue. The mutation was homoplasmic in leukocytes of all affected maternal relatives and occurred on a haplogroup D4b background. Wang et al. (2009) noted that the same mutation had been reported in French and Korean patients with Leigh syndrome.
+*molecular_genetics*: MT-ND3, ALA47THR. In a Chinese family with 18 members affected by Leber hereditary optic neuropathy and dystonia, Wang et al. (2009) used resequencing microarray analysis of the entire mitochondrial genome and identified an m.10197G-A transition in the MT-ND3 gene, resulting in an ala47-to-thr (A4[passage identical to curator text removed] homoplasmic in leukocytes of all affected maternal relatives and occurred on a haplogroup D4b background. Wang et al. (2009) noted that the same mutation had been reported in French and Korean patients with Leigh syndrome.
 
 ## [HIGH] Spruijt et al. (2007) — new_causal_gene, new_variants, genotype_phenotype_correlation
 

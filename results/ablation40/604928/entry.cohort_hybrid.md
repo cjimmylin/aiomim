@@ -42,7 +42,7 @@ El-Shanti et al. (2000) found further evidence for genetic heterogeneity of Wolf
 
 In affected members of 3 consanguineous Jordanian families with WFS2, Amr et al. (2007) identified a homozygous mutation in the ZCD2 gene (CISD2): a G-to-C transversion at nucleotide 109 predicting a glu37-to-gln (E37Q) substitution. The amino acid is conserved, but the authors concluded that the mutation caused disease by aberrant splicing. The mutation removed exon 2 from the mRNA and introduced a premature stop codon. They found no mutations in the gene when they screened 377 probands with hearing loss.
 
-In a Caucasian girl with WFS2, Mozzillo et al. (2014) identified a homozygous intragenic deletion in the CISD2 gene that removed exon 2. They found it by PCR and cDNA sequencing and confirmed it by SNP-array analysis. Her parents and brother were heterozygous for the deletion. The parents said they were not consanguineous, and runs of homozygosity showed no parental relationship, but microsatellite analysis supported a common ancestor.
+In a Caucasian girl with WFS2, Mozzillo et al. (2014) [passage identical to curator text removed] that removed exon 2. They found it by PCR and cDNA sequencing and confirmed it by SNP-array analysis. Her parents and brother were heterozygous for the deletion. The parents said they were not consanguineous, and runs of homozygosity showed no parental relationship, but microsatellite analysis supported a common ancestor.
 
 Rondinelli et al. (2015) identified a novel CISD2 mutation in Italian sibs with Wolfram syndrome-2.
 
@@ -99,12 +99,12 @@ Chen et al. (2009) found that Cisd2 deficiency in mice caused mitochondrial brea
 **.0001 WOLFRAM SYNDROME 2**  
 CISD2, GLU37GLN [c.109G>C; p.E37Q]
 
-In affected members of 3 consanguineous Jordanian families with Wolfram syndrome-2, Amr et al. (2007) identified a homozygous G-to-C transversion at nucleotide 109 of the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution. The amino acid is conserved, but the mutation disrupted mRNA splicing by removing exon 2, which introduced a premature stop codon. Lymphoblastoid cells from affected individuals had a significantly greater rise in intracellular calcium after thapsigargin stimulation than control cells.
+In affected members of 3 consanguineous Jordanian families with Wolfram syndrome-2, Amr et al. (2007) [passage identical to curator text removed] 109 of the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution. The amino acid is conserved, but the mutation disrupted mRNA splicing by removing exon 2, which introduced a premature stop codon. Lymphoblastoid cells from affected individuals had a significantly greater rise in intracellular calcium after thapsigargin stimulation than control cells.
 
 **.0002 WOLFRAM SYNDROME 2**  
 CISD2, EX2DEL [homozygous deletion affecting the whole exon 2 of CISD2]
 
-In a Caucasian girl with Wolfram syndrome-2, Mozzillo et al. (2014) identified a homozygous intragenic deletion that removed all of CISD2 exon 2. Using SNP-array analysis, they estimated a minimum deletion size of 739 bp and restricted the maximum to a 2,050-bp region spanning from intron 2 to intron 3. The deleted region included the codons for amino acids 102 to 106 within the 2Fe-2S domain, which the authors suggested may produce a nonfunctional protein. Her parents and brother were heterozygous and had no ophthalmologic abnormalities, diabetes, or deafness, but they had a reversible platelet aggregation defect in response to ADP.
+In a Caucasian girl with Wolfram syndrome-2, Mozzillo et al. (2014) [passage identical to curator text removed] that removed all of CISD2 exon 2. Using SNP-array analysis, they estimated a minimum deletion size of 739 bp and restricted the maximum to a 2,050-bp region spanning from intron 2 to intron 3. The deleted region included the codons for amino acids 102 to 106 within the 2Fe-2S domain, which the authors suggested may produce a nonfunctional protein. Her parents and brother were heterozygous and had no ophthalmologic abnormalities, diabetes, or deafness, but they had a reversible platelet aggregation defect in response to ADP.
 
 ### REFERENCES
 

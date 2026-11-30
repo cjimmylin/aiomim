@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant autoinflammation, panniculitis, and dermatosis syndrome (AIPDSA) is caused by heterozygous mutation in the OTULIN gene.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the OTULIN gene.
 
 ### Description
 
-Autosomal dominant autoinflammation, panniculitis, and dermatosis syndrome (AIPDSA) is a severe autoinflammatory disorder with onset in infancy. Features include fever, raised inflammatory markers, neutrophilia, and sterile neutrophilic skin lesions such as panniculitis, pustules at sites of trauma, erythema nodosum, and necrotizing wounds. Some patients have also had acute respiratory deterioration and growth failure. The disorder resembles OTULIN-related autoinflammatory syndrome (ORAS), which is caused by biallelic loss-of-function mutations in OTULIN. In AIPDSA, however, a single de novo heterozygous OTULIN mutation acts in a dominant-negative way. Treatment with corticosteroids and TNF blockade has been effective (Davidson et al., 2024; Takeda et al., 2024). ⚠︎
+[passage identical to curator text removed] a severe autoinflammatory disorder with onset in infancy. Features include fever, raised inflammatory markers, neutrophilia, and sterile neutrophilic skin lesions such as panniculitis, pustules at sites of trauma, erythema nodosum, and necrotizing wounds. Some patients have also had acute respiratory deterioration and growth failure. The disorder resembles OTULIN-related autoinflammatory syndrome (ORAS), which is caused by biallelic loss-of-function mutations in OTULIN. In AIPDSA, however, a single de novo heterozygous OTULIN mutation acts in a dominant-negative way. Treatment with corticosteroids and TNF blockade has been effective (Davidson et al., 2024; Takeda et al., 2024). ⚠︎
 
 ### Clinical Features
 
@@ -94,12 +94,12 @@ Both patients reported by Davidson et al. (2024) responded to corticosteroids. P
 **.0001 AUTOINFLAMMATION, PANNICULITIS, AND DERMATOSIS SYNDROME, AUTOSOMAL DOMINANT**  
 OTULIN, CYS129SER, 386G-C [ENST00000284274.5:c.386G>C; p.Cys129Ser]
 
-In a 22-month-old Caucasian boy (P1) with neonatal-onset autoinflammatory disease, Davidson et al. (2024) identified a de novo heterozygous c.386G-C transversion in the OTULIN gene by trio exome sequencing. The change causes a cys129-to-ser (C129S) substitution at a catalytic-domain residue. His features included a nonhealing abdominal wound, panniculitis, pathergy, and acute respiratory deterioration. The variant was absent from gnomAD. The C129S protein was stable but catalytically inactive, and it acted in a dominant-negative way: it caused linear ubiquitin chains to accumulate and promoted LUBAC autoubiquitination even when wildtype OTULIN was present. The patient's fibroblasts were more sensitive to TNF-induced cell death.
+In a 22-month-old Caucasian boy (P1) with neonatal-onset autoinflammatory disease, Davidson et al. (2024) [passage identical to curator text removed]6G-C transversion in the OTULIN gene by trio exome sequencing. The change causes a cys129-to-ser (C129S) substitution at a catalytic-domain residue. His features included a nonhealing abdominal wound, panniculitis, pathergy, and acute respiratory deterioration. The variant was absent from gnomAD. The C129S protein was stable but catalytically inactive, and it acted in a dominant-negative way: it caused linear ubiquitin chains to accumulate and promoted LUBAC autoubiquitination even when wildtype OTULIN was present. The patient's fibroblasts were more sensitive to TNF-induced cell death.
 
 **.0002 AUTOINFLAMMATION, PANNICULITIS, AND DERMATOSIS SYNDROME, AUTOSOMAL DOMINANT**  
 OTULIN, CYS129SER, 385T-A [ENST00000284274.5:c.385T>A; p.Cys129Ser]
 
-In a Saudi girl (P2) with autoinflammatory disease, Davidson et al. (2024) identified a de novo heterozygous c.385T-A transversion in the OTULIN gene by whole-genome sequencing. The change causes the same cys129-to-ser (C129S) substitution as in another patient. She had onset at 7 months with fever, tender skin lesions that progressed to necrotizing fasciitis, and panniculitis. Testing of her parents confirmed that the variant was de novo. Functional studies of C129S OTULIN showed loss of deubiquitinase activity and a dominant-negative effect.
+In a Saudi girl (P2) with autoinflammatory disease, Davidson et al. (2024) [passage identical to curator text removed] in the OTULIN gene by whole-genome sequencing. The change causes the same cys129-to-ser (C129S) substitution as in another patient. She had onset at 7 months with fever, tender skin lesions that progressed to necrotizing fasciitis, and panniculitis. Testing of her parents confirmed that the variant was de novo. Functional studies of C129S OTULIN showed loss of deubiquitinase activity and a dominant-negative effect.
 
 **.0003 AUTOINFLAMMATION, PANNICULITIS, AND DERMATOSIS SYNDROME, AUTOSOMAL DOMINANT**  
 OTULIN, ARG306GLN [NM_138348.6:c.917G>A; p.Arg306Gln]

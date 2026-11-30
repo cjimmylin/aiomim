@@ -64,9 +64,9 @@ In affected members of a family with primary nuclear congenital cataract, Gonzal
 
 In a 4-generation Chinese family with autosomal dominant congenital nuclear cataracts and microcornea, Zhang et al. (2009) identified a c.470G-A change in exon 3 of the CRYGC gene, predicted to introduce a stop codon at tryptophan-157 (W157X). The mutation, found by sequencing the CRYGA-CRYGD gene cluster after linkage to 2q, cosegregated with cataract in the family and was not observed in 100 normal controls.
 
-In a 3-generation Chinese family with autosomal dominant congenital nuclear cataract, Li et al. (2012) identified a heterozygous c.385G-T mutation in the CRYGC gene, resulting in a gly129-to-cys (G129C) substitution at a highly conserved residue, by sequencing candidate genes. Molecular modeling and spectroscopic studies indicated that the mutation impaired the tertiary structure of the protein by modifying the H-bonding network in the C-terminal domain. The mutation markedly decreased the thermal stability of gamma-C-crystallin and increased its propensity to aggregate under storage at high concentration, heat, and UV irradiation.
+In a 3-generation Chinese family with autosomal dominant congenital nuclear cataract, Li et al. (2012) identified a heterozygous c.385G-T mutation in [passage identical to curator text removed], by sequencing candidate genes[passage identical to curator text removed]ed [passage identical to curator text removed] mutation markedly decreased the thermal stability of gamma-C-crystallin and increased its propensity to aggregate under storage at high concentration, heat, and UV irradiation.
 
-In a 4-generation Chinese family with autosomal dominant congenital nuclear cataracts and microcornea, Guo et al. (2012) identified a c.471G-A transition in exon 3 of the CRYGC gene, resulting in a trp157-to-ter (W157X) substitution. The mutation was found by sequencing 9 candidate genes, cosegregated with disease in the family, and was not found in 100 ethnically matched controls.
+In a 4-generation Chinese family with autosomal dominant congenital nuclear cataracts and microcornea, Guo et al. (2012) identified [passage identical to curator text removed]. The mutation was found by sequencing 9 candidate genes, cosegregated with disease in the family, and was not found in 100 ethnically matched controls.
 
 ### Genotype/Phenotype Correlations
 
@@ -101,7 +101,7 @@ Li et al. (2012) found that expression of the human CRYGC G129C mutant in zebraf
 **.0001 CATARACT 2, COPPOCK-LIKE**  
 CRYGC, THR5PRO [c.13A>C; T5P]
 
-In affected members of the original family with Coppock-like cataract (Lubsen et al., 1987), Heon et al. (1999) identified a missense mutation in a highly conserved segment of exon 2 of the CRYGC gene that was not present in a large control population. In reviews of CRYGC mutations, Zhang et al. (2009) and Guo et al. (2012) listed the Coppock-like cataract mutation as T5P (c.13A-C); Zhang et al. (2009) noted that the T5P mutation had been reported to cause partial unfolding, reduced protein solubility and stability, and decreased interactions with wildtype gamma-C-crystallin and with alpha-A-, alpha-B-, and beta-B2-crystallins. ⚠︎
+In affected members of the original family with Coppock-like cataract (Lubsen et al., 1987), Heon et al. (1999) identified a missense mutation in a highly conserved segment of exon 2 of the CRYGC gene that was not present in a large control population. In reviews of CRYGC mutations, Zhang et al. (2009) and Guo et al. (2012) listed the Coppock-like cataract mutation as T5P (c.13A-C); Zhang et al. (2009) noted that the T5P mutation had been reported to cause partial unfolding, reduced protein solubility and stability, an[passage identical to curator text removed] with alpha-A-, alpha-B-, and beta-B2-crystallins. ⚠︎
 
 **.0002 CATARACT 2, ZONULAR PULVERULENT**  
 CRYGC, 5-BP DUP, NT123 [c.123_128insGCGGC]
@@ -116,17 +116,17 @@ In affected members of a family with primary nuclear congenital cataract, Gonzal
 **.0004 CATARACT 2, NUCLEAR, WITH MICROCORNEA**  
 CRYGC, TRP157TER, 470G-A [c.470G>A; W157X]
 
-In 6 affected members of a 4-generation Chinese family with autosomal dominant congenital nuclear cataracts and microcornea, Zhang et al. (2009) identified a c.470G-A change in exon 3 of the CRYGC gene, changing a phylogenetically conserved tryptophan codon (TGG) to a stop codon (TAG) (W157X). The mutation cosegregated with cataract and was absent from 100 normal controls. It is predicted to truncate 17 amino acids from the C terminus and to affect the fourth Greek key motif.
+In 6 [passage identical to curator text removed] congenital nuclear cataracts and microcornea, Zhang et al. (2009) identified a c.470G-A change in exon 3 of the CRYGC gene, changing a phylogenetically conserved tryptophan codon (TGG) to a stop codon (TAG) (W157X). The mutation cosegregated with cataract and was absent from 100 normal controls. It is predicted to truncate 17 amino acids from the C terminus and to affect the fourth Greek key motif.
 
 **.0005 CATARACT 2, NUCLEAR**  
 CRYGC, GLY129CYS [c.385G>T; p.Gly129Cys]
 
-In a 3-generation Chinese family with autosomal dominant congenital nuclear cataract, Li et al. (2012) identified a heterozygous c.385G-T mutation in the CRYGC gene, resulting in a gly129-to-cys (G129C) substitution at a highly conserved residue. The mutant protein showed impaired tertiary structure, markedly decreased thermal stability, and increased propensity to aggregate, and in zebrafish the mutant caused lens vacuoles and incomplete lens denucleation.
+In a 3-generation Chinese family with autosomal dominant congenital nuclear cataract, Li et al. (2012) identified a heterozygous c.385G-T mutation in [passage identical to curator text removed]nt protein showed impaired tertiary structure, markedly decreased thermal stability, and increased propensity to aggregate, and in zebrafish the mutant caused lens vacuoles and incomplete lens denucleation.
 
 **.0006 CATARACT 2, NUCLEAR, WITH MICROCORNEA**  
 CRYGC, TRP157TER, 471G-A [c.471G>A; p.W157X]
 
-In affected members of a 4-generation Chinese family with autosomal dominant congenital nuclear cataracts and microcornea, Guo et al. (2012) identified a c.471G-A transition in exon 3 of the CRYGC gene, changing the tryptophan codon TGG to a TGA stop codon (W157X). The mutation was not found in unaffected family members or in 100 ethnically matched controls. Modeling predicted truncation of 18 amino acids and partial loss of the fourth Greek key motif. Guo et al. (2012) noted that this family differed from that reported by Zhang et al. (2009), in which W157X resulted from a c.470G-A change.
+[passage identical to curator text removed] congenital nuclear cataracts and microcornea, Guo et al. (2012) identified a c.471G-A transition in exon 3 of the CRYGC gene, changing the tryptophan codon TGG to a TGA stop codon (W157X[passage identical to curator text removed] Modeling predicted truncation of 18 amino acids and partial loss of the fourth Greek key motif. Guo et al. (2012) noted that this family differed from that reported by Zhang et al. (2009), in which W157X resulted from a c.470G-A change.
 
 ### REFERENCES
 
@@ -142,7 +142,7 @@ In affected members of a 4-generation Chinese family with autosomal dominant con
 
 6. Lubsen NH, Renwick JH, Tsui LC, Breitman ML, Schoenmakers JG. A locus for a human hereditary cataract is closely linked to the gamma-crystallin gene family. Proc Natl Acad Sci U S A 84: 489-92, 1987. [PubMed: 3025877]
 
-7. Ren Z, Li A, Shastry BS, Padma T, Ayyagari R, Scott MH, Parks MM, Kaiser-Kupfer MI, Hejtmancik JF. A 5-base insertion in the gammaC-crystallin gene is associated with autosomal dominant variable zonular pulverulent cataract. Hum Genet 106: 531-7, 2000. [PubMed: 10914683]
+7. Ren Z, Li A, Shastry BS, Padma T, Ayyagari R, Scott MH, Parks MM, Kaiser-Kupfer MI, Hejtmancik JF. A 5-base insertion in the gammaC-crystallin gene is associated [passage identical to curator text removed]. Hum Genet 106: 531-7, 2000. [PubMed: 10914683]
 
 8. Scott MH, Hejtmancik JF, Wozencraft LA, Reuter LM, Parks MM, Kaiser-Kupfer MI. Autosomal dominant congenital cataract. Interocular phenotypic variability. Ophthalmology 101: 866-71, 1994. [PubMed: 8190472]
 

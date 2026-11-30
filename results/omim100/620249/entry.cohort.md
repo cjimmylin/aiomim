@@ -40,15 +40,15 @@ Boyden et al. (2012) performed genomewide linkage analysis in family 1030 under 
 
 ### Molecular Genetics
 
-In the 3 affected sibs of family 1030, Boyden et al. (2012) identified compound heterozygous missense mutations in the MEGF10 gene: c.976T-C (C326R) and c.2320T-C (C774R). MEGF10 was the sole remaining candidate gene in the linkage regions. Sanger sequencing confirmed that the mutations were in trans in the affected sibs and segregated with the myopathy in all 6 family members. The mutations were absent from 715 and 645 control subjects, respectively, and both affected cysteine residues were conserved in all 43 species examined.
+In the 3 affected sibs of family 1030, Boyden et al. (2012) [passage identical to curator text removed]EGF10 gene: c.976T-C (C326R) and c.2320T-C (C774R). MEGF10 was the sole remaining candidate gene in the linkage regions. Sanger sequencing confirmed that the mutations were in trans in the affected sibs and segregated with the myopathy in all 6 family members. The mutations were absent from 715 and 645 control subjects, respectively, and both affected cysteine residues were conserved in all 43 species examined.
 
 Boyden et al. (2012) also screened the entire MEGF10 open reading frame in 190 patients with unexplained myopathies and selected exons in another 82. Only 1 patient carried a mutation: a heterozygous c.211C-T (R71W) change. She was a Caucasian girl of distant Portuguese ancestry who had been diagnosed with multiminicore disease and was the only affected member of her family. She presented at several weeks of age with hypotonia, a weak neck and a floppy head. She also had a markedly high arched palate, failure to thrive due to poor feeding, blue-tinged sclerae, hyperflexible joints, frequent pulmonary infections in childhood, mild scoliosis, facial weakness, and mild nonprogressive proximal weakness. Her serum CK was mildly elevated (302 U/L). Muscle biopsy showed minicores, confirmed by electron microscopy, together with internalized nuclei and marked variation in fiber size. The variant was also present in the heterozygous state in an unaffected parent, so it had not arisen de novo, and no second mutation was found.
 
-In a Japanese patient with a milder, minicore myopathy-like phenotype, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene: a c.2981-2A-G splice site mutation and a novel missense mutation, cys810-to-tyr (C810Y).
+In a Japanese patient with a milder, minicore myopathy-like phenotype, Takayama et al. (2016) [passage identical to curator text removed]981-2A-G splice site mutation and a novel missense mutation, cys810-to-tyr (C810Y).
 
 Using exome sequencing, Harris et al. (2018) identified 2 novel mutations in the MEGF10 gene in a 66-year-old man with adult-onset disease: an essential splice site mutation (c.1426+1G-T) and a c.352T-C transition resulting in a cys118-to-arg (C118R) substitution.
 
-Using exome sequencing in a 22-year-old Italian man born to consanguineous parents, Croci et al. (2022) identified a homozygous c.2096G-C transversion (NM_001256545.2) in the MEGF10 gene, resulting in a cys699-to-ser (C699S) substitution. Sanger sequencing confirmed that the patient was homozygous and that both healthy parents were heterozygous carriers.
+Using exome sequencing in a 22-year-old Italian man born to consanguineous parents, Croci et al. (2022) [passage identical to curator text removed]. Sanger sequencing confirmed that the patient was homozygous and that both healthy parents were heterozygous carriers.
 
 ### Genotype/Phenotype Correlations
 
@@ -149,7 +149,7 @@ Boyden et al. (2012) knocked down megf10 in zebrafish using 4 splice-blocking mo
 **.0001 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS326ARG [c.976T>C; p.C326R]
 
-In 3 affected sibs from a nonconsanguineous Caucasian family of mixed European ancestry (family 1030) with CMYO10B, Boyden et al. (2012) identified compound heterozygous mutations in the MEGF10 gene. One was a c.976T-C transition resulting in a cys326-to-arg (C326R) substitution, and the other was C774R. Sanger sequencing confirmed that the mutations were in trans and segregated with the disorder in all 6 family members. The mutation was absent from 715 control subjects, and the affected cysteine was conserved in all 43 species examined. Boyden et al. (2012) noted that the mutation replaces a conserved cysteine in an atypical EGF-like domain and is likely to disrupt a disulfide bond.
+In 3 affected sibs from a nonconsanguineous Caucasian family of mixed European ancestry (family 1030) with CMYO10B, Boyden et al. (2012) [passage identical to curator text removed]. One was a c.976T-C transition resulting in a cys326-to-arg (C326R) substitution, and the other was C774R. Sanger sequencing confirmed that the mutations were in trans and segregated with the disorder in all 6 family members. The mutation was absent from 715 control subjects, and the affected cysteine was conserved in all 43 species examined. Boyden et al. (2012) noted that the mutation replaces a conserved cysteine in an atypical EGF-like domain and is likely to disrupt a disulfide bond.
 
 **.0002 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS774ARG [c.2320T>C; p.C774R]
@@ -159,12 +159,12 @@ In 3 affected sibs from family 1030 with CMYO10B, Boyden et al. (2012) identifie
 **.0003 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, 2981-2A-G [c.2981-2A>G]
 
-In a Japanese patient with a milder, minicore myopathy-like phenotype of MEGF10 myopathy, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene: a c.2981-2A-G splice site mutation and C810Y.
+In a Japanese patient with a milder, minicore myopathy-like phenotype of MEGF10 myopathy, Takayama et al. (2016) [passage identical to curator text removed]981-2A-G splice site mutation and C810Y.
 
 **.0004 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS810TYR [p.C810Y]
 
-In a Japanese patient with a milder, minicore myopathy-like phenotype, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene: a novel cys810-to-tyr (C810Y) missense mutation and a c.2981-2A-G splice site mutation. The authors suggested that cysteine mutations in the extracellular EGF-like domain may be responsible for the milder phenotype.
+In a Japanese patient with a milder, minicore myopathy-like phenotype, Takayama et al. (2016) [passage identical to curator text removed] novel cys810-to-tyr (C810Y) missense mutation and a c.2981-2A-G splice site mutation. The authors suggested that cysteine mutations in the extracellular EGF-like domain may be responsible for the milder phenotype.
 
 **.0005 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, 1426+1G-T [c.1426+1G>T]
@@ -179,7 +179,7 @@ In a 66-year-old man with adult-onset CMYO10B, Harris et al. (2018) identified a
 **.0007 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS699SER [c.2096G>C; p.C699S]
 
-In a 22-year-old Italian man with CMYO10B born to consanguineous parents, Croci et al. (2022) identified a homozygous c.2096G-C transversion (NM_001256545.2) in the MEGF10 gene, resulting in a cys699-to-ser (C699S) substitution in an EGF-like domain. The mutation was found by exome sequencing and confirmed by Sanger sequencing, and both healthy parents were heterozygous carriers. The patient had early-onset, slowly progressive myopathy with minicores and myofibrillar changes on muscle biopsy.
+In a 22-year-old Italian man with CMYO10B born to consanguineous parents, Croci et al. (2022) [passage identical to curator text removed] in an EGF-like [passage identical to curator text removed] and both healthy parents were heterozygous carriers. The patient had early-onset, slowly progressive myopathy with minicores and myofibrillar changes on muscle biopsy.
 
 ### REFERENCES
 

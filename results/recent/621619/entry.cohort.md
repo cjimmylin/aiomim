@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that spermatogenic
 
 ### Description
 
-Spermatogenic failure-103 (SPGF103) is an autosomal recessive form of male infertility. Affected men have nonobstructive azoospermia, with spermatogenesis arrested at the spermatocyte stage, or cryptozoospermia. In 1 consanguineous family, a female family member with the same homozygous MEI1 mutation had infertility with embryonic arrest.
+[passage identical to curator text removed] form of male infertility. Affected men have nonobstructive azoospermia, with spermatogenesis arrested at the spermatocyte stage, or cryptozoospermia. In 1 consanguineous family, a female family member with the same homozygous MEI1 mutation had infertility with embryonic arrest.
 
 ### Clinical Features
 
@@ -32,7 +32,7 @@ SPGF103 is inherited in an autosomal recessive pattern. In the family reported b
 
 Malcher et al. (2022) performed whole-genome sequencing in 39 men with nonobstructive azoospermia and identified candidate variants in 29 of them. Among these candidates, 1 patient was compound heterozygous for 2 missense variants in the MEI1 gene: c.1546A-G (I516V) and c.3542G-A (R1181Q). The authors did not assign causality to these variants.
 
-In 2 Chinese brothers with SPGF103, Chen et al. (2023) identified compound heterozygous mutations in the MEI1 gene. One was a splice site mutation (c.529+5G-A) downstream of exon 5. The other was a c.2071C-G transversion in exon 18, resulting in a gln691-to-glu (Q691E) substitution. Sanger sequencing confirmed the mutations in both brothers. Their father was heterozygous for the c.2071C-G mutation and their mother was heterozygous for the c.529+5G-A mutation. Neither variant was present in the ExAC or gnomAD databases. varSEAK classified the splice variant as class 5, likely to affect splicing, and several prediction programs predicted the missense variant to be deleterious. Functional studies could not be done because too few sperm were available and no testicular tissue was obtained.
+In 2 Chinese brothers with SPGF103, Chen et al. (2023) [passage identical to curator text removed]. One was a splice site mutation (c.529+5G-A) downstream of exon 5. The other was a c.2071C-G transversion in exon 18, resulting in a gln691-to-glu (Q691E) substitution. Sanger sequencing confirmed the mutations in both brothers. Their father was heterozygous for the c.2071C-G mutation and their mother was heterozygous for the c.529+5G-A mutation. Neither variant was present in the ExAC or gnomAD databases. varSEAK classified the splice variant as class 5, likely to affect splicing, and several prediction programs predicted the missense variant to be deleterious. Functional studies could not be done because too few sperm were available and no testicular tissue was obtained.
 
 By whole-exome sequencing, Zhang et al. (2023) identified biallelic MEI1 mutations in 4 Chinese men with nonobstructive azoospermia. The mutations were c.186G-C, c.251delT, and c.1585T-A. In vitro, the c.186G-C missense mutation reduced MEI1 expression and the c.251delT frameshift mutation produced a truncated MEI1 protein. Based on bioinformatic analysis, the authors suggested that the c.1585T-A missense mutation affects the interaction of MEI1 with its partners.
 
@@ -73,12 +73,12 @@ Nguyen et al. (2018) found that 8% of oocytes from Mei1-deficient female mice lo
 **.0001 SPERMATOGENIC FAILURE 103**  
 MEI1, IVS5DS, G-A, +5 [c.529+5G>A]
 
-In 2 Chinese brothers with SPGF103 and cryptozoospermia, Chen et al. (2023) identified compound heterozygous mutations in the MEI1 gene. One was a c.529+5G-A splice site mutation downstream of exon 5, inherited from their mother. The other was a c.2071C-G transversion resulting in a gln691-to-glu (Q691E) substitution, inherited from their father. varSEAK classified the splice variant as class 5, likely to affect splicing, and it was absent from the ExAC and gnomAD databases. No functional studies were done.
+In 2 Chinese brothers with SPGF103 and cryptozoospermia, Chen et al. (2023) [passage identical to curator text removed]. One was a c.529+5G-A splice site mutation downstream of exon 5, inherited from their mother. The other was a c.2071C-G transversion resulting in a gln691-to-glu (Q691E) substitution, inherited from their father. varSEAK classified the splice variant as class 5, likely to affect splicing, and it was absent from the ExAC and gnomAD databases. No functional studies were done.
 
 **.0002 SPERMATOGENIC FAILURE 103**  
 MEI1, GLN691GLU [c.2071C>G; p.Q691E]
 
-In 2 Chinese brothers with SPGF103 and cryptozoospermia, Chen et al. (2023) identified compound heterozygous mutations in the MEI1 gene. One was a c.2071C-G transversion in exon 18 resulting in a gln691-to-glu (Q691E) substitution, inherited from their father. The other was a c.529+5G-A splice site mutation inherited from their mother. Several prediction programs predicted the missense mutation to be deleterious, and it was absent from the ExAC and gnomAD databases.
+In 2 Chinese brothers with SPGF103 and cryptozoospermia, Chen et al. (2023) [passage identical to curator text removed]. One was a c.2071C-G transversion in exon 18 resulting in a gln691-to-glu (Q691E) substitution, inherited from their father. The other was a c.529+5G-A splice site mutation inherited from their mother. Several prediction programs predicted the missense mutation to be deleterious, and it was absent from the ExAC and gnomAD databases.
 
 **.0003 SPERMATOGENIC FAILURE 103**  
 MEI1, 186G-C [c.186G>C]

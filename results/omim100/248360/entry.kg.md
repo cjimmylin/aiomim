@@ -48,7 +48,7 @@ Gao et al. (1999) identified the human malonyl-CoA decarboxylase cDNA by its hom
 
 Sacksteder et al. (1999) found the MCD gene in a computer-based search for new peroxisomal proteins. In a patient with malonyl-CoA decarboxylase deficiency, they identified a severe mutation in the MCD gene, a 2-bp deletion (c.947-948delTT). Together with the high malonyl-CoA decarboxylase activity of the recombinant protein, the mutation confirmed that the gene encodes human MCD.
 
-Wightman et al. (2003) sequenced the genomic MLYCD gene in 9 unrelated patients with MLYCD deficiency and identified 16 of the 18 pathogenic alleles. They recorded the variants in a newly created Human MLYCD Allelic Variant Database. Western blot analysis of fibroblast cell lines from 8 of their patients and 2 previously reported patients with homozygous MLYCD mutations showed that the 66-kDa MLYCD band was absent in 6 patients and substantially reduced in 3. One patient had increased protein levels, with a prominent smeary band at 68 to 83 kDa. The mutations included an extreme N-terminal mutation (G3D), whose mutant protein mislocalized to the plasma membrane on immunocytochemistry; a mutation (M40T) that ablates the second of the putative mitochondrial and peroxisomal initiating codons; and a 25-base deletion between the putative mitochondrial (M1) and peroxisomal (M40) initiating codons. The protein from the last 2 mutants showed punctate perinuclear staining.
+Wightman et al. (2003) sequenced the genomic MLYCD gene in 9 unrelated patients with MLYCD deficiency and identified 16 of the 18 pathogenic alleles. They recorded the variants in a newly created Human MLYCD Allelic Variant Database. Western blot analysis of fibroblast cell lines from 8 of their patients and 2 previously reported patients with homozygous MLYCD mutations showed that the 66-kDa MLYCD band was absent in 6 patients and substantially reduced in 3. One patient had increased protein levels, with a prominent smeary band at 68 to 83 kDa. The mutations included an extreme N-terminal mutation (G3D), whose mutant protein mislocalized to the plasma membrane on immunocytochemistry; a mutation (M40T) that ablates the second of [passage identical to curator text removed]; and a 25-base deletion between the putative mitochondrial (M1) and peroxisomal (M40) initiating codons. The protein from the last 2 mutants showed punctate perinuclear staining.
 
 In their patient with MCD deficiency, de Wit et al. (2006) found a normal MLYCD genomic sequence but no MLYCD messenger product, suggesting an abnormality of transcription regulation.
 
@@ -115,7 +115,7 @@ FitzPatrick et al. (1999) studied a previously reported patient with MCD deficie
 **.0002 MALONYL-COA DECARBOXYLASE DEFICIENCY**  
 MLYCD, IVS4AS, A-G, -14
 
-In a patient with MCD deficiency from a consanguineous Scottish family, FitzPatrick et al. (1999) identified a homozygous A-to-G transition in intron 4 of the MCD gene (IVS4-14A-G). The mutation created a novel splice acceptor site, leading to a 13-bp insertion in the mature RNA, a frameshift, and predicted truncation of the protein. It segregated appropriately within the family and was absent from 100 normal unrelated controls.
+In a patient with MCD deficiency from a consanguineous Scottish family, FitzPatrick et al. (1999) [passage identical to curator text removed] MCD gene (IVS4-14A-G). The mutation created a novel splice acceptor site, leading to a 13-bp insertion in the mature RNA, a frameshift, and predicted truncation of the protein. It segregated appropriately within the family and was absent from 100 normal unrelated controls.
 
 **.0003 MALONYL-COA DECARBOXYLASE DEFICIENCY**  
 MLYCD, 2-BP DEL, 947TT [c.947-948deltt]
@@ -130,7 +130,7 @@ In a patient with MLYCD deficiency, Wightman et al. (2003) identified an extreme
 **.0005 MALONYL-COA DECARBOXYLASE DEFICIENCY**  
 MLYCD, MET40THR [c.119T>C; p.M40T]
 
-In a patient with MLYCD deficiency, Wightman et al. (2003) identified a c.119T-C transition in the MLYCD gene, resulting in a met40-to-thr (M40T) substitution. The mutation ablates the second of the putative mitochondrial and peroxisomal initiating codons (M40). On immunocytochemistry, the mutant protein showed punctate perinuclear staining.
+In a patient with MLYCD deficiency, Wightman et al. (2003) identified a c.119T-C transition in the MLYCD gene, resulting in a met40-to-thr (M40T) substitution. The mutation ablates the second of [passage identical to curator text removed]40). On immunocytochemistry, the mutant protein showed punctate perinuclear staining.
 
 **.0006 MALONYL-COA DECARBOXYLASE DEFICIENCY**  
 MLYCD, 25-BP DEL

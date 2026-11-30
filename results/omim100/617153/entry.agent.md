@@ -24,7 +24,7 @@ Developmental and epileptic encephalopathy-45 (DEE45) is a severe neurologic dis
 
 The Epi4K Consortium et al. (2013) sequenced the exomes of 264 probands with infantile spasms (149 patients) or Lennox-Gastaut syndrome (115 patients) and their parents. Patients were enrolled through the Epilepsy Phenome/Genome Project. Patients with infantile spasms were required to have hypsarrhythmia on EEG. One proband carried a de novo mutation in GABRB1. Janve et al. (2016) stated that this patient had infantile spasms. They noted that the infantile spasms phenotype was severe in this patient and in a patient with a GABRB3 mutation.
 
-Burgess et al. (2019) studied a cohort of 135 patients from 128 unrelated families with epilepsy of infancy with migrating focal seizures (EIMFS). One patient (patient 63) had a de novo GABRB1 variant. Seizures in this patient began at 4 months of age, and the patient was 2 years old at the time of the study. The patient had focal seizures at onset, severe to profound developmental impairment, and hypotonia. EIMFS was defined in that study by focal seizures that migrated between the hemispheres, clinically and/or electrically, with onset before 6 months of age.
+Burgess et al. (2019) studied a cohort of 135 patients from 128 unrelated familie[passage identical to curator text removed]. One patient (patient 63) had a de novo GABRB1 variant. Seizures in this patient began at 4 months of age, and the patient was 2 years old at the time of the study. The patient had focal seizures at onset, severe to profound developmental impairment, and hypotonia. EIMFS was defined in that study by focal seizures that migrated between the hemispheres, clinically and/or electrically, with onset before 6 months of age.
 
 ### Inheritance
 

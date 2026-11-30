@@ -29,7 +29,7 @@ Jordan et al. (1992) referred to the late-onset autosomal dominant retinitis pig
 
 Farrar et al. (1991) studied a large Irish pedigree with late-onset autosomal dominant retinitis pigmentosa. ⚠︎
 
-Weleber et al. (1993) described a family in which a 75-year-old woman, her 2 daughters (aged 44 and 50 years), and her 49-year-old son carried the same peripherin/RDS deletion but had different phenotypes. The mother presented at age 63 years with a profoundly abnormal electroretinogram (ERG) and adult-onset retinitis pigmentosa that progressed dramatically over 12 years, with marked loss of peripheral visual field. One daughter developed pattern macular dystrophy at age 31 years; at age 44 years her ERG was moderately abnormal, but her clinical disease was limited to the macula. The other daughter presented at age 42 years with macular degeneration and over 10 years developed the clinical picture of fundus flavimaculatus; her peripheral visual field was preserved, but her ERG was moderately abnormal. The son had onset of macular degeneration at age 44 years, with pericentral scotomas, a markedly abnormal ERG, and punctate pigment epithelial transmission defects on fluorescein angiography. ⚠︎
+Weleber et al. (1993) described a family in which a 75-year-old woman, her 2 daughters (aged 44 and 50 years), and her 49-year-old son carried the same peripherin/RDS deletion but had different phenotypes. The mother presented at age 63 years with a profoundly abnormal electroretinogram (ERG) and adult-onset retinitis pigmentosa [passage identical to curator text removed] macular dystrophy at age 31 years; at age 44 years [passage identical to curator text removed] The [passage identical to curator text removed] and over 10 years developed the clinical picture of fundus flavimaculatus; her peripheral visual field was preserved, but her ERG was moderately abnormal. The son had onset of macular degeneration at age 44 years, with pericentral scotomas, a markedly abnormal ERG, and punctate pigment epithelial transmission defects on fluorescein angiography. ⚠︎
 
 Kikawa et al. (1994) reported autosomal dominant retinitis pigmentosa associated with bull's-eye maculopathy in patients with a mutation in the peripherin/RDS gene.
 
@@ -51,13 +51,13 @@ In the large Irish family with late-onset autosomal dominant RP linked to 6p, Jo
 
 Farrar et al. (1991) noted that autosomal dominant RP is genetically heterogeneous, with loci mapped to chromosome 3q near the rhodopsin gene, to chromosome 8p, and to chromosome 6p.
 
-Kajiwara et al. (1994) concluded that the allelic and nonallelic heterogeneity of monogenic RP is further complicated by interactions between unlinked mutations causing digenic RP.
+Kajiwara et al. (1994) concluded that the allelic and nonallelic heterogeneity of monogenic RP [passage identical to curator text removed] causing digenic RP.
 
 ### Molecular Genetics
 
 Kajiwara et al. (1991) identified 3 mutations in the human homolog of the mouse rds gene (RDS; PRPH2), each cosegregating with autosomal dominant retinitis pigmentosa in a separate family. They concluded that some cases of autosomal dominant RP are due to mutations at the RDS locus.
 
-In a large Irish pedigree with autosomal dominant RP linked to chromosome 6p, Farrar et al. (1991) identified a heterozygous 3-bp deletion in the peripherin-RDS gene resulting in the loss of one of a pair of highly conserved cysteine residues in the predicted third transmembrane domain of peripherin. The deletion segregated with the disease phenotype and was not present in unaffected controls, suggesting that mutant peripherin gives rise to RP. ⚠︎
+In a large Irish pedigree with autosomal dominant RP linked to chromosome 6p, Farrar et al. (1991) identified a heterozygous 3-bp deletion in the peripherin-RDS gene resulting in the [passage identical to curator text removed]. The deletion segregated with the disease phenotype and was not present in unaffected controls, suggesting that mutant peripherin gives rise to RP. ⚠︎
 
 Jordan et al. (1992) concluded that their linkage results in the Irish family gave strong evidence for a role of peripherin-RDS, a photoreceptor-specific protein, in the cause of one form of autosomal dominant RP.
 
@@ -121,7 +121,7 @@ Kajiwara et al. (1991) noted that the mouse retinal degeneration slow (rds) muta
 **.0001 RETINITIS PIGMENTOSA 7**  
 PRPH2, 3-BP DEL, CYS
 
-In a large Irish pedigree with autosomal dominant retinitis pigmentosa, Farrar et al. (1991) identified a heterozygous 3-bp deletion in the peripherin-RDS gene that results in the loss of one of a pair of highly conserved cysteine residues in the predicted third transmembrane domain of peripherin. The deletion segregated with the disease phenotype and was not present in unaffected controls. ⚠︎
+[passage identical to curator text removed], Farrar et al. (1991) identified a heterozygous 3-bp deletion in the peripherin-RDS gene that results in the [passage identical to curator text removed]. The deletion segregated with the disease phenotype and was not present in unaffected controls. ⚠︎
 
 **.0002 RETINITIS PIGMENTOSA 7**  
 PRPH2, 3-BP DEL, CODON 153 OR 154

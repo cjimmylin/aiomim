@@ -8,7 +8,7 @@ This entry describes a neurologic disorder with onset in childhood, in which aff
 
 ### Description
 
-Early-onset dystonia and/or spastic paraplegia (DYTSPG) is a neurologic disorder that begins in childhood. Affected individuals have dystonia, lower-limb spasticity consistent with spastic paraplegia, or a combination of the two. The severity of the movement disorder and the balance between dystonic and spastic features differ between patients. ⚠︎
+[passage identical to curator text removed] neurologic disorder that begins in childhood. Affected individuals have dystonia, lower-limb spasticity consistent with spastic paraplegia, or a combination of the two. The severity of the movement disorder and the balance between dystonic and spastic features differ between patients. ⚠︎
 
 ### Clinical Synopsis
 

@@ -28,7 +28,7 @@ Martínez-Glez et al. (2012) studied 2 sibs with severe autosomal recessive OI b
 
 The proband's 5-year-old brother had bilateral femoral bowing on fetal ultrasound, and both femora were fractured at birth (Martínez-Glez et al., 2012). He had recurrent fractures at an average rate of 15 per year. His facial features resembled his sister's, and he had normal mentality and no dentinogenesis imperfecta. He could not stand unsupported. He had generalized bone deformities, hyperextensible joints, arachnodactyly, and a large umbilical hernia (4 cm wide and 5 cm long). Radiographs showed wormian bones, deformed long bones lacking modeling, fractures with callus formation, scoliosis, platyspondyly and a wide symphysis pubis. His weight was -3.7 SD and length -7.2 SD, with normal head circumference. DEXA showed borderline osteoporosis at the spine (Z-score -1.63) and osteoporosis at the left femur (Z-score -2.75). In both sibs, audiologic and cardiovascular examinations were unremarkable, serum calcium and phosphate were normal, and alkaline phosphatase was slightly high. Both were diagnosed with OI type III according to the Sillence classification (Sillence et al., 1979).
 
-Asharani et al. (2012) studied a consanguineous family in which affected members had increased bone mineral density and multiple recurrent fractures.
+Asharani et al. (2012) studied a consanguineous family in which affected members had [passage identical to curator text removed].
 
 Valencia et al. (2014) reported an additional patient with OI and normal bone density.
 
@@ -48,7 +48,7 @@ Martínez-Glez et al. (2012) performed genomewide homozygosity mapping with SNP 
 
 In 2 Egyptian sibs with severe autosomal recessive OI born to first-cousin parents, Martínez-Glez et al. (2012) found a homozygous c.747C-G transversion in exon 6 of the BMP1 gene, predicting a phe249-to-leu (F249L) substitution. The variant was identified by sequencing BMP1, a candidate gene within a region of homozygosity on chromosome 8p. Phe249 lies in the protease domain and is conserved in all members of the astacin family of metalloproteases. The parents and 2 unaffected sibs were heterozygous. The variant was absent from 100 control chromosomes of the same ethnic origin and 884 European control chromosomes, and COL1A1 and COL1A2 sequencing in 1 patient found no mutations. Patient fibroblasts showed reduced C-terminal processing of type I procollagen, with less pN-alpha-1(I) relative to pC-alpha-1(I) and less free C-terminal propeptide. Fibroblasts from a heterozygous sib showed slight impairment. In NIH3T3 cells and human primary fibroblasts, overexpression of wildtype mTLD (the longer BMP1 isoform) enhanced C-terminal processing of pro-alpha-1(I), whereas the mutant protein did not. Mutant protein levels in patient cells were not significantly reduced.
 
-In affected members of a consanguineous family with increased bone mineral density and multiple recurrent fractures, Asharani et al. (2012) identified a homozygous c.34G-C mutation in the BMP1 gene. The mutation was found by whole-exome sequencing combined with filtering for homozygous stretches. It is located within the BMP1 signal peptide, and it impaired secretion and altered posttranslational modification of the protein.
+In affected members of a consanguineous family with [passage identical to curator text removed], Asharani et al. (2012) identified a homozygous c.34G-C mutation in the BMP1 gene. The mutation was found by whole-exome sequencing combined with filtering for homozygous stretches. It is located within the BMP1 signal peptide, and it impaired secretion and altered posttranslational modification of the protein.
 
 In a patient with OI and normal bone density, Valencia et al. (2014) identified the homozygous c.34G-C mutation in the BMP1 gene, which they described as recurrent. Patient dermal fibroblasts had decreased levels of both alternatively spliced BMP1 products and abnormal cleavage of the type I procollagen C-terminal propeptide.
 
@@ -58,7 +58,7 @@ In a Korean patient with OI, Cho et al. (2015) used whole-exome sequencing to id
 
 ### Pathogenesis
 
-Valencia et al. (2014) studied cultured fibroblasts from 2 patients, one homozygous for the BMP1 c.34G-C mutation and one homozygous for the c.747C-G (F249L) mutation. Fluorescence and electron microscopy showed impaired assembly of type I collagen fibrils in the extracellular matrix. Valencia et al. (2014) concluded that BMP1 is essential for human type I collagen fibrillogenesis. ⚠︎
+Valencia et al. (2014) studied cultured fibroblasts from 2 patients, one homozygous for the BMP1 c.34G-C mutation and one homozygous for the c.747C-G (F249L) mutation. Fluorescence and electron microscopy show[passage identical to curator text removed] Valencia et al. (2014) concluded that BMP1 is essential for human type I collagen fibrillogenesis. ⚠︎
 
 Martínez-Glez et al. (2012) noted that their patients were more severely affected than patients with dominant mutations at the C-propeptide cleavage site of COL1A1 or COL1A2. They suggested that deficient BMP1/mTLD function would impair C-terminal processing of both procollagen I chains. Because the F249L mutation lies in the catalytic domain, they proposed that processing of other BMP1 substrates, such as type II and III procollagens and the lysyl oxidase zymogen, might also be compromised.
 
@@ -134,12 +134,12 @@ BMP1, PHE249LEU [c.747C>G; p.Phe249Leu]
 
 In 2 sibs with severe autosomal recessive OI and large umbilical hernias, born to consanguineous Egyptian parents, Martínez-Glez et al. (2012) identified a homozygous c.747C-G transversion in exon 6 of the BMP1 gene, predicting a phe249-to-leu (F249L) substitution. Phe249 lies in the protease domain and is conserved across the astacin family of metalloproteases. The parents and 2 unaffected sibs were heterozygous. The mutation was absent from 100 ethnically matched and 884 European control chromosomes. Patient fibroblasts showed deficient C-terminal propeptide processing of type I procollagen. When overexpressed in NIH3T3 cells and human fibroblasts, the mutant mTLD failed to enhance processing, whereas the wildtype protein did.
 
-Valencia et al. (2014) showed impaired assembly of type I collagen fibrils in the extracellular matrix of cultured fibroblasts from a patient homozygous for the c.747C-G mutation.
+Valencia et al. (2014) show[passage identical to curator text removed] fibroblasts from a patient homozygous for the c.747C-G mutation.
 
 **.0002 OSTEOGENESIS IMPERFECTA, TYPE XIII**  
 BMP1, 34G-C [c.34G>C]
 
-In affected members of a consanguineous family with increased bone mineral density and multiple recurrent fractures, Asharani et al. (2012) identified a homozygous c.34G-C mutation in the signal peptide of BMP1 by whole-exome sequencing. The mutation impaired secretion and altered posttranslational modification of the protein.
+In affected members of a consanguineous family with [passage identical to curator text removed], Asharani et al. (2012) identified a homozygous c.34G-C mutation in the signal peptide of BMP1 by whole-exome sequencing. The mutation impaired secretion and altered posttranslational modification of the protein.
 
 Valencia et al. (2014) identified the homozygous c.34G-C mutation in a patient with OI and normal bone density. Patient fibroblasts had decreased levels of both alternatively spliced BMP1 products, abnormal cleavage of the type I procollagen C-terminal propeptide, and impaired assembly of type I collagen fibrils.
 

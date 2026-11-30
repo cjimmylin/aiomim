@@ -30,7 +30,7 @@ MED is genetically heterogeneous. Other autosomal dominant forms are caused by m
 
 ### Molecular Genetics
 
-Muragaki et al. (1996) studied the family originally reported by Briggs et al. (1994). They found that affected members were heterozygous for a splice site mutation in the COL9A2 gene. The mutation caused exon 3 to be skipped from the mRNA, which deletes 12 amino acids from the COL3 domain of the alpha-2(IX) chain while keeping the reading frame intact. This was the first report showing that a type IX collagen gene causes human disease. ✗
+Muragaki et al. (1996) studied the family originally reported by Briggs et al. (1994). They found that [passage identical to curator text removed] in the COL9A2 gene. The mutation caused exon 3 to be skipped from the mRNA, which deletes 12 amino acids from the COL3 domain of the alpha-2(IX) chain while keeping the reading frame intact. This was the first report showing that a type IX collagen gene causes human disease. ✗
 
 Later studies of other families with MED also found heterozygous COL9A2 mutations that affect the exon 3 splice donor site and cause exon 3 to be skipped. This suggests that in-frame loss of exon 3 is a recurrent disease mechanism. ⚠︎
 

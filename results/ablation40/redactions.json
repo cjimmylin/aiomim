@@ -1,0 +1,2162 @@
+{
+ "rule": "Every maximal passage of at least 60 characters identical to a passage of the entry's OMIM curator text (whitespace runs collapsed to one space, case-insensitive) is replaced by `[passage identical to curator text removed]`; overlapping and adjacent passages are merged; citations, PMIDs, Markdown headings, JSON keys and table/TSV cell boundaries are kept. Entry names (OMIM titles and alternative titles) are identifiers, not redacted: a passage counts only if 60 of its characters lie outside them.",
+ "marker": "[passage identical to curator text removed]",
+ "files": {
+  "108770/entry.cohort.json": {
+   "spans": 2,
+   "chars": 126
+  },
+  "108770/entry.cohort_hybrid.json": {
+   "spans": 1,
+   "chars": 63
+  },
+  "108770/entry.cohort_matched.json": {
+   "spans": 2,
+   "chars": 126
+  },
+  "108770/entry.direct.json": {
+   "spans": 3,
+   "chars": 228
+  },
+  "108770/entry.direct.md": {
+   "spans": 1,
+   "chars": 102
+  },
+  "108770/entry.kg.json": {
+   "spans": 2,
+   "chars": 126
+  },
+  "108770/entry.kg_hybrid.json": {
+   "spans": 2,
+   "chars": 126
+  },
+  "108770/entry.kg_matched.json": {
+   "spans": 2,
+   "chars": 126
+  },
+  "225060/cohort.json": {
+   "spans": 3,
+   "chars": 185
+  },
+  "225060/entry.cohort.json": {
+   "spans": 4,
+   "chars": 249
+  },
+  "225060/entry.cohort.md": {
+   "spans": 1,
+   "chars": 69
+  },
+  "225060/entry.cohort_hybrid.json": {
+   "spans": 8,
+   "chars": 507
+  },
+  "225060/entry.cohort_hybrid.md": {
+   "spans": 3,
+   "chars": 197
+  },
+  "225060/entry.cohort_matched.json": {
+   "spans": 9,
+   "chars": 669
+  },
+  "225060/entry.cohort_matched.md": {
+   "spans": 3,
+   "chars": 295
+  },
+  "225060/entry.direct.json": {
+   "spans": 8,
+   "chars": 507
+  },
+  "225060/entry.direct.md": {
+   "spans": 3,
+   "chars": 197
+  },
+  "225060/entry.kg.json": {
+   "spans": 8,
+   "chars": 501
+  },
+  "225060/entry.kg.md": {
+   "spans": 3,
+   "chars": 195
+  },
+  "225060/entry.kg_hybrid.json": {
+   "spans": 11,
+   "chars": 717
+  },
+  "225060/entry.kg_hybrid.md": {
+   "spans": 5,
+   "chars": 325
+  },
+  "225060/entry.kg_matched.json": {
+   "spans": 11,
+   "chars": 702
+  },
+  "225060/entry.kg_matched.md": {
+   "spans": 5,
+   "chars": 332
+  },
+  "225060/extractions.json": {
+   "spans": 3,
+   "chars": 191
+  },
+  "225060/kg.json": {
+   "spans": 2,
+   "chars": 131
+  },
+  "225060/kg_triples.tsv": {
+   "spans": 2,
+   "chars": 131
+  },
+  "225060/papers.json": {
+   "spans": 1,
+   "chars": 60
+  },
+  "225300/entry.cohort.json": {
+   "spans": 4,
+   "chars": 160
+  },
+  "225300/entry.cohort.md": {
+   "spans": 2,
+   "chars": 80
+  },
+  "225300/entry.cohort_matched.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "225300/entry.direct.json": {
+   "spans": 3,
+   "chars": 120
+  },
+  "225300/entry.direct.md": {
+   "spans": 1,
+   "chars": 40
+  },
+  "225300/entry.kg_hybrid.json": {
+   "spans": 3,
+   "chars": 120
+  },
+  "225300/entry.kg_hybrid.md": {
+   "spans": 1,
+   "chars": 40
+  },
+  "236730/cohort.json": {
+   "spans": 2,
+   "chars": 121
+  },
+  "236730/extractions.json": {
+   "spans": 2,
+   "chars": 121
+  },
+  "236730/kg.json": {
+   "spans": 1,
+   "chars": 60
+  },
+  "236730/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 60
+  },
+  "236730/papers.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "251950/cohort.json": {
+   "spans": 1,
+   "chars": 143
+  },
+  "251950/entry.cohort.json": {
+   "spans": 9,
+   "chars": 635
+  },
+  "251950/entry.cohort.md": {
+   "spans": 7,
+   "chars": 432
+  },
+  "251950/entry.cohort_hybrid.json": {
+   "spans": 10,
+   "chars": 915
+  },
+  "251950/entry.cohort_hybrid.md": {
+   "spans": 7,
+   "chars": 487
+  },
+  "251950/entry.cohort_matched.json": {
+   "spans": 8,
+   "chars": 626
+  },
+  "251950/entry.cohort_matched.md": {
+   "spans": 5,
+   "chars": 351
+  },
+  "251950/entry.direct.json": {
+   "spans": 4,
+   "chars": 249
+  },
+  "251950/entry.direct.md": {
+   "spans": 3,
+   "chars": 187
+  },
+  "251950/entry.kg.json": {
+   "spans": 8,
+   "chars": 592
+  },
+  "251950/entry.kg.md": {
+   "spans": 7,
+   "chars": 528
+  },
+  "251950/entry.kg_hybrid.json": {
+   "spans": 9,
+   "chars": 717
+  },
+  "251950/entry.kg_hybrid.md": {
+   "spans": 7,
+   "chars": 513
+  },
+  "251950/entry.kg_matched.json": {
+   "spans": 11,
+   "chars": 874
+  },
+  "251950/entry.kg_matched.md": {
+   "spans": 5,
+   "chars": 345
+  },
+  "251950/extractions.json": {
+   "spans": 1,
+   "chars": 93
+  },
+  "251950/kg.json": {
+   "spans": 1,
+   "chars": 93
+  },
+  "251950/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 93
+  },
+  "251950/papers.json": {
+   "spans": 1,
+   "chars": 143
+  },
+  "301059/entry.cohort_hybrid.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "301059/entry.cohort_matched.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "301059/entry.cohort_matched.md": {
+   "spans": 1,
+   "chars": 66
+  },
+  "600740/entry.cohort.json": {
+   "spans": 2,
+   "chars": 182
+  },
+  "600740/entry.cohort.md": {
+   "spans": 1,
+   "chars": 91
+  },
+  "600740/entry.cohort_hybrid.json": {
+   "spans": 1,
+   "chars": 91
+  },
+  "600740/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 91
+  },
+  "600740/entry.direct.json": {
+   "spans": 2,
+   "chars": 182
+  },
+  "600740/entry.direct.md": {
+   "spans": 1,
+   "chars": 91
+  },
+  "600740/entry.kg.json": {
+   "spans": 2,
+   "chars": 128
+  },
+  "600740/entry.kg.md": {
+   "spans": 2,
+   "chars": 128
+  },
+  "600740/entry.kg_hybrid.json": {
+   "spans": 9,
+   "chars": 781
+  },
+  "600740/entry.kg_hybrid.md": {
+   "spans": 4,
+   "chars": 299
+  },
+  "600740/entry.kg_matched.json": {
+   "spans": 4,
+   "chars": 256
+  },
+  "600740/entry.kg_matched.md": {
+   "spans": 2,
+   "chars": 128
+  },
+  "604928/cohort.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "604928/entry.cohort.json": {
+   "spans": 6,
+   "chars": 398
+  },
+  "604928/entry.cohort.md": {
+   "spans": 1,
+   "chars": 68
+  },
+  "604928/entry.cohort_hybrid.json": {
+   "spans": 8,
+   "chars": 454
+  },
+  "604928/entry.cohort_hybrid.md": {
+   "spans": 3,
+   "chars": 161
+  },
+  "604928/entry.cohort_matched.json": {
+   "spans": 10,
+   "chars": 620
+  },
+  "604928/entry.cohort_matched.md": {
+   "spans": 4,
+   "chars": 244
+  },
+  "604928/entry.direct.json": {
+   "spans": 8,
+   "chars": 440
+  },
+  "604928/entry.direct.md": {
+   "spans": 3,
+   "chars": 154
+  },
+  "604928/entry.kg.json": {
+   "spans": 4,
+   "chars": 218
+  },
+  "604928/entry.kg.md": {
+   "spans": 2,
+   "chars": 109
+  },
+  "604928/entry.kg_hybrid.json": {
+   "spans": 7,
+   "chars": 441
+  },
+  "604928/entry.kg_hybrid.md": {
+   "spans": 3,
+   "chars": 176
+  },
+  "604928/entry.kg_matched.json": {
+   "spans": 7,
+   "chars": 415
+  },
+  "604928/entry.kg_matched.md": {
+   "spans": 2,
+   "chars": 111
+  },
+  "604928/extractions.json": {
+   "spans": 2,
+   "chars": 123
+  },
+  "604928/kg.json": {
+   "spans": 1,
+   "chars": 57
+  },
+  "604928/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 57
+  },
+  "604928/papers.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "606763/entry.cohort.json": {
+   "spans": 4,
+   "chars": 297
+  },
+  "606763/entry.cohort.md": {
+   "spans": 3,
+   "chars": 236
+  },
+  "606763/entry.cohort_hybrid.json": {
+   "spans": 5,
+   "chars": 471
+  },
+  "606763/entry.cohort_hybrid.md": {
+   "spans": 3,
+   "chars": 275
+  },
+  "606763/entry.cohort_matched.json": {
+   "spans": 4,
+   "chars": 300
+  },
+  "606763/entry.cohort_matched.md": {
+   "spans": 3,
+   "chars": 236
+  },
+  "606763/entry.direct.json": {
+   "spans": 5,
+   "chars": 419
+  },
+  "606763/entry.direct.md": {
+   "spans": 4,
+   "chars": 343
+  },
+  "606763/entry.kg.json": {
+   "spans": 10,
+   "chars": 794
+  },
+  "606763/entry.kg.md": {
+   "spans": 7,
+   "chars": 620
+  },
+  "606763/entry.kg_hybrid.json": {
+   "spans": 9,
+   "chars": 792
+  },
+  "606763/entry.kg_hybrid.md": {
+   "spans": 4,
+   "chars": 331
+  },
+  "606763/entry.kg_matched.json": {
+   "spans": 10,
+   "chars": 659
+  },
+  "606763/entry.kg_matched.md": {
+   "spans": 7,
+   "chars": 470
+  },
+  "606763/extractions.json": {
+   "spans": 1,
+   "chars": 98
+  },
+  "606763/kg.json": {
+   "spans": 1,
+   "chars": 98
+  },
+  "606763/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 98
+  },
+  "606824/entry.cohort.json": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.cohort.md": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.cohort_hybrid.json": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.cohort_matched.json": {
+   "spans": 1,
+   "chars": 115
+  },
+  "606824/entry.cohort_matched.md": {
+   "spans": 1,
+   "chars": 115
+  },
+  "606824/entry.direct.json": {
+   "spans": 2,
+   "chars": 134
+  },
+  "606824/entry.direct.md": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.kg.json": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.kg.md": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.kg_hybrid.json": {
+   "spans": 3,
+   "chars": 167
+  },
+  "606824/entry.kg_hybrid.md": {
+   "spans": 1,
+   "chars": 60
+  },
+  "606824/entry.kg_matched.json": {
+   "spans": 4,
+   "chars": 282
+  },
+  "606824/entry.kg_matched.md": {
+   "spans": 2,
+   "chars": 175
+  },
+  "606824/extractions.json": {
+   "spans": 1,
+   "chars": 60
+  },
+  "606824/kg.json": {
+   "spans": 1,
+   "chars": 60
+  },
+  "606824/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 60
+  },
+  "607721/cohort.json": {
+   "spans": 1,
+   "chars": 65
+  },
+  "607721/entry.cohort.json": {
+   "spans": 5,
+   "chars": 434
+  },
+  "607721/entry.cohort_hybrid.json": {
+   "spans": 5,
+   "chars": 324
+  },
+  "607721/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 64
+  },
+  "607721/entry.cohort_matched.json": {
+   "spans": 7,
+   "chars": 549
+  },
+  "607721/entry.cohort_matched.md": {
+   "spans": 3,
+   "chars": 215
+  },
+  "607721/entry.direct.json": {
+   "spans": 6,
+   "chars": 528
+  },
+  "607721/entry.direct.md": {
+   "spans": 2,
+   "chars": 130
+  },
+  "607721/entry.kg.json": {
+   "spans": 4,
+   "chars": 274
+  },
+  "607721/entry.kg.md": {
+   "spans": 1,
+   "chars": 72
+  },
+  "607721/entry.kg_hybrid.json": {
+   "spans": 9,
+   "chars": 737
+  },
+  "607721/entry.kg_hybrid.md": {
+   "spans": 4,
+   "chars": 265
+  },
+  "607721/entry.kg_matched.json": {
+   "spans": 7,
+   "chars": 459
+  },
+  "607721/entry.kg_matched.md": {
+   "spans": 3,
+   "chars": 197
+  },
+  "607721/extractions.json": {
+   "spans": 1,
+   "chars": 65
+  },
+  "607721/papers.json": {
+   "spans": 2,
+   "chars": 280
+  },
+  "607734/cohort.json": {
+   "spans": 1,
+   "chars": 83
+  },
+  "607734/entry.cohort.json": {
+   "spans": 6,
+   "chars": 532
+  },
+  "607734/entry.cohort.md": {
+   "spans": 3,
+   "chars": 295
+  },
+  "607734/entry.cohort_hybrid.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "607734/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "607734/entry.cohort_matched.json": {
+   "spans": 2,
+   "chars": 131
+  },
+  "607734/entry.cohort_matched.md": {
+   "spans": 2,
+   "chars": 131
+  },
+  "607734/entry.direct.json": {
+   "spans": 1,
+   "chars": 69
+  },
+  "607734/entry.direct.md": {
+   "spans": 1,
+   "chars": 69
+  },
+  "607734/entry.kg.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "607734/entry.kg.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "607734/entry.kg_hybrid.json": {
+   "spans": 4,
+   "chars": 262
+  },
+  "607734/entry.kg_hybrid.md": {
+   "spans": 3,
+   "chars": 200
+  },
+  "608885/cohort.json": {
+   "spans": 3,
+   "chars": 231
+  },
+  "608885/entry.cohort.json": {
+   "spans": 3,
+   "chars": 208
+  },
+  "608885/entry.cohort.md": {
+   "spans": 2,
+   "chars": 124
+  },
+  "608885/entry.cohort_hybrid.json": {
+   "spans": 2,
+   "chars": 156
+  },
+  "608885/entry.cohort_matched.json": {
+   "spans": 2,
+   "chars": 156
+  },
+  "608885/entry.direct.json": {
+   "spans": 2,
+   "chars": 146
+  },
+  "608885/entry.direct.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "608885/entry.kg.json": {
+   "spans": 2,
+   "chars": 146
+  },
+  "608885/entry.kg.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "608885/entry.kg_hybrid.json": {
+   "spans": 3,
+   "chars": 230
+  },
+  "608885/entry.kg_hybrid.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "608885/entry.kg_matched.json": {
+   "spans": 2,
+   "chars": 146
+  },
+  "608885/entry.kg_matched.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "608885/extractions.json": {
+   "spans": 2,
+   "chars": 146
+  },
+  "608885/kg.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "608885/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 62
+  },
+  "608885/papers.json": {
+   "spans": 1,
+   "chars": 84
+  },
+  "609057/cohort.json": {
+   "spans": 2,
+   "chars": 177
+  },
+  "609057/entry.cohort.json": {
+   "spans": 3,
+   "chars": 247
+  },
+  "609057/entry.cohort_hybrid.json": {
+   "spans": 5,
+   "chars": 463
+  },
+  "609057/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 108
+  },
+  "609057/entry.cohort_matched.json": {
+   "spans": 5,
+   "chars": 414
+  },
+  "609057/entry.cohort_matched.md": {
+   "spans": 1,
+   "chars": 101
+  },
+  "609057/entry.direct.json": {
+   "spans": 4,
+   "chars": 318
+  },
+  "609057/entry.kg.json": {
+   "spans": 3,
+   "chars": 247
+  },
+  "609057/entry.kg_hybrid.json": {
+   "spans": 5,
+   "chars": 379
+  },
+  "609057/entry.kg_hybrid.md": {
+   "spans": 1,
+   "chars": 66
+  },
+  "609057/entry.kg_matched.json": {
+   "spans": 5,
+   "chars": 379
+  },
+  "609057/entry.kg_matched.md": {
+   "spans": 1,
+   "chars": 66
+  },
+  "609057/extractions.json": {
+   "spans": 2,
+   "chars": 177
+  },
+  "609057/papers.json": {
+   "spans": 3,
+   "chars": 276
+  },
+  "611521/cohort.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "611521/entry.cohort.json": {
+   "spans": 9,
+   "chars": 670
+  },
+  "611521/entry.cohort.md": {
+   "spans": 5,
+   "chars": 394
+  },
+  "611521/entry.cohort_hybrid.json": {
+   "spans": 18,
+   "chars": 1428
+  },
+  "611521/entry.cohort_hybrid.md": {
+   "spans": 7,
+   "chars": 583
+  },
+  "611521/entry.cohort_matched.json": {
+   "spans": 10,
+   "chars": 748
+  },
+  "611521/entry.cohort_matched.md": {
+   "spans": 4,
+   "chars": 330
+  },
+  "611521/entry.direct.json": {
+   "spans": 9,
+   "chars": 650
+  },
+  "611521/entry.direct.md": {
+   "spans": 4,
+   "chars": 308
+  },
+  "611521/entry.kg.json": {
+   "spans": 6,
+   "chars": 407
+  },
+  "611521/entry.kg_hybrid.json": {
+   "spans": 12,
+   "chars": 884
+  },
+  "611521/entry.kg_hybrid.md": {
+   "spans": 4,
+   "chars": 365
+  },
+  "611521/entry.kg_matched.json": {
+   "spans": 11,
+   "chars": 856
+  },
+  "611521/entry.kg_matched.md": {
+   "spans": 4,
+   "chars": 394
+  },
+  "611521/extractions.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "611521/papers.json": {
+   "spans": 3,
+   "chars": 209
+  },
+  "613730/cohort.json": {
+   "spans": 3,
+   "chars": 223
+  },
+  "613730/entry.cohort.json": {
+   "spans": 19,
+   "chars": 1625
+  },
+  "613730/entry.cohort.md": {
+   "spans": 8,
+   "chars": 707
+  },
+  "613730/entry.cohort_hybrid.json": {
+   "spans": 17,
+   "chars": 1438
+  },
+  "613730/entry.cohort_hybrid.md": {
+   "spans": 8,
+   "chars": 727
+  },
+  "613730/entry.cohort_matched.json": {
+   "spans": 22,
+   "chars": 1909
+  },
+  "613730/entry.cohort_matched.md": {
+   "spans": 10,
+   "chars": 902
+  },
+  "613730/entry.direct.json": {
+   "spans": 16,
+   "chars": 1365
+  },
+  "613730/entry.direct.md": {
+   "spans": 6,
+   "chars": 501
+  },
+  "613730/entry.kg.json": {
+   "spans": 13,
+   "chars": 1117
+  },
+  "613730/entry.kg.md": {
+   "spans": 5,
+   "chars": 466
+  },
+  "613730/entry.kg_hybrid.json": {
+   "spans": 15,
+   "chars": 1254
+  },
+  "613730/entry.kg_hybrid.md": {
+   "spans": 6,
+   "chars": 527
+  },
+  "613730/entry.kg_matched.json": {
+   "spans": 19,
+   "chars": 1569
+  },
+  "613730/entry.kg_matched.md": {
+   "spans": 8,
+   "chars": 673
+  },
+  "613730/extractions.json": {
+   "spans": 4,
+   "chars": 355
+  },
+  "613730/kg.json": {
+   "spans": 4,
+   "chars": 380
+  },
+  "613730/kg_triples.tsv": {
+   "spans": 2,
+   "chars": 198
+  },
+  "613730/papers.json": {
+   "spans": 7,
+   "chars": 656
+  },
+  "613744/entry.cohort.json": {
+   "spans": 2,
+   "chars": 82
+  },
+  "613744/entry.cohort.md": {
+   "spans": 1,
+   "chars": 41
+  },
+  "613744/entry.cohort_hybrid.json": {
+   "spans": 2,
+   "chars": 166
+  },
+  "613744/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 86
+  },
+  "613744/entry.cohort_matched.json": {
+   "spans": 1,
+   "chars": 41
+  },
+  "613744/entry.direct.json": {
+   "spans": 4,
+   "chars": 367
+  },
+  "613744/entry.direct.md": {
+   "spans": 2,
+   "chars": 222
+  },
+  "613744/entry.kg.json": {
+   "spans": 3,
+   "chars": 159
+  },
+  "613744/entry.kg.md": {
+   "spans": 2,
+   "chars": 120
+  },
+  "613744/entry.kg_hybrid.json": {
+   "spans": 6,
+   "chars": 528
+  },
+  "613744/entry.kg_hybrid.md": {
+   "spans": 3,
+   "chars": 294
+  },
+  "613744/entry.kg_matched.json": {
+   "spans": 3,
+   "chars": 232
+  },
+  "613744/entry.kg_matched.md": {
+   "spans": 2,
+   "chars": 172
+  },
+  "614501/cohort.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "614501/entry.cohort.json": {
+   "spans": 4,
+   "chars": 299
+  },
+  "614501/entry.cohort.md": {
+   "spans": 1,
+   "chars": 113
+  },
+  "614501/entry.cohort_hybrid.json": {
+   "spans": 6,
+   "chars": 541
+  },
+  "614501/entry.cohort_hybrid.md": {
+   "spans": 2,
+   "chars": 215
+  },
+  "614501/entry.cohort_matched.json": {
+   "spans": 9,
+   "chars": 707
+  },
+  "614501/entry.cohort_matched.md": {
+   "spans": 4,
+   "chars": 356
+  },
+  "614501/entry.direct.json": {
+   "spans": 4,
+   "chars": 461
+  },
+  "614501/entry.direct.md": {
+   "spans": 2,
+   "chars": 259
+  },
+  "614501/entry.kg.json": {
+   "spans": 5,
+   "chars": 443
+  },
+  "614501/entry.kg.md": {
+   "spans": 2,
+   "chars": 257
+  },
+  "614501/entry.kg_hybrid.json": {
+   "spans": 8,
+   "chars": 692
+  },
+  "614501/entry.kg_hybrid.md": {
+   "spans": 4,
+   "chars": 353
+  },
+  "614501/entry.kg_matched.json": {
+   "spans": 6,
+   "chars": 543
+  },
+  "614501/entry.kg_matched.md": {
+   "spans": 2,
+   "chars": 270
+  },
+  "614501/extractions.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "614651/entry.cohort.json": {
+   "spans": 5,
+   "chars": 412
+  },
+  "614651/entry.cohort.md": {
+   "spans": 4,
+   "chars": 329
+  },
+  "614651/entry.cohort_hybrid.json": {
+   "spans": 4,
+   "chars": 346
+  },
+  "614651/entry.cohort_hybrid.md": {
+   "spans": 3,
+   "chars": 285
+  },
+  "614651/entry.cohort_matched.json": {
+   "spans": 6,
+   "chars": 440
+  },
+  "614651/entry.cohort_matched.md": {
+   "spans": 5,
+   "chars": 379
+  },
+  "614651/entry.direct.json": {
+   "spans": 4,
+   "chars": 289
+  },
+  "614651/entry.direct.md": {
+   "spans": 4,
+   "chars": 289
+  },
+  "614651/entry.kg.json": {
+   "spans": 4,
+   "chars": 362
+  },
+  "614651/entry.kg.md": {
+   "spans": 4,
+   "chars": 362
+  },
+  "614651/entry.kg_hybrid.json": {
+   "spans": 8,
+   "chars": 680
+  },
+  "614651/entry.kg_hybrid.md": {
+   "spans": 6,
+   "chars": 551
+  },
+  "614651/entry.kg_matched.json": {
+   "spans": 10,
+   "chars": 744
+  },
+  "614651/entry.kg_matched.md": {
+   "spans": 7,
+   "chars": 578
+  },
+  "615073/entry.cohort.json": {
+   "spans": 4,
+   "chars": 168
+  },
+  "615073/entry.cohort.md": {
+   "spans": 2,
+   "chars": 84
+  },
+  "615073/entry.cohort_hybrid.json": {
+   "spans": 10,
+   "chars": 853
+  },
+  "615073/entry.cohort_hybrid.md": {
+   "spans": 6,
+   "chars": 511
+  },
+  "615073/entry.cohort_matched.json": {
+   "spans": 4,
+   "chars": 432
+  },
+  "615073/entry.cohort_matched.md": {
+   "spans": 4,
+   "chars": 432
+  },
+  "615073/entry.direct.json": {
+   "spans": 12,
+   "chars": 756
+  },
+  "615073/entry.direct.md": {
+   "spans": 8,
+   "chars": 550
+  },
+  "615073/entry.kg.json": {
+   "spans": 6,
+   "chars": 354
+  },
+  "615073/entry.kg.md": {
+   "spans": 4,
+   "chars": 270
+  },
+  "615073/entry.kg_hybrid.json": {
+   "spans": 7,
+   "chars": 495
+  },
+  "615073/entry.kg_hybrid.md": {
+   "spans": 5,
+   "chars": 415
+  },
+  "615073/entry.kg_matched.json": {
+   "spans": 15,
+   "chars": 1146
+  },
+  "615073/entry.kg_matched.md": {
+   "spans": 7,
+   "chars": 535
+  },
+  "615073/extractions.json": {
+   "spans": 8,
+   "chars": 549
+  },
+  "615073/kg.json": {
+   "spans": 8,
+   "chars": 549
+  },
+  "615073/kg_triples.tsv": {
+   "spans": 8,
+   "chars": 549
+  },
+  "615582/cohort.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "615582/entry.cohort.json": {
+   "spans": 12,
+   "chars": 873
+  },
+  "615582/entry.cohort.md": {
+   "spans": 5,
+   "chars": 360
+  },
+  "615582/entry.cohort_hybrid.json": {
+   "spans": 26,
+   "chars": 1890
+  },
+  "615582/entry.cohort_hybrid.md": {
+   "spans": 6,
+   "chars": 517
+  },
+  "615582/entry.cohort_matched.json": {
+   "spans": 20,
+   "chars": 1350
+  },
+  "615582/entry.cohort_matched.md": {
+   "spans": 9,
+   "chars": 585
+  },
+  "615582/entry.direct.json": {
+   "spans": 7,
+   "chars": 506
+  },
+  "615582/entry.direct.md": {
+   "spans": 2,
+   "chars": 170
+  },
+  "615582/entry.kg.json": {
+   "spans": 12,
+   "chars": 955
+  },
+  "615582/entry.kg.md": {
+   "spans": 7,
+   "chars": 568
+  },
+  "615582/entry.kg_hybrid.json": {
+   "spans": 15,
+   "chars": 1127
+  },
+  "615582/entry.kg_hybrid.md": {
+   "spans": 7,
+   "chars": 548
+  },
+  "615582/entry.kg_matched.json": {
+   "spans": 8,
+   "chars": 610
+  },
+  "615582/entry.kg_matched.md": {
+   "spans": 3,
+   "chars": 226
+  },
+  "615582/extractions.json": {
+   "spans": 7,
+   "chars": 519
+  },
+  "615582/kg.json": {
+   "spans": 4,
+   "chars": 305
+  },
+  "615582/kg_triples.tsv": {
+   "spans": 4,
+   "chars": 305
+  },
+  "615582/papers.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "615972/cohort.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "615972/entry.cohort.json": {
+   "spans": 12,
+   "chars": 906
+  },
+  "615972/entry.cohort.md": {
+   "spans": 5,
+   "chars": 389
+  },
+  "615972/entry.cohort_hybrid.json": {
+   "spans": 15,
+   "chars": 1088
+  },
+  "615972/entry.cohort_hybrid.md": {
+   "spans": 7,
+   "chars": 568
+  },
+  "615972/entry.cohort_matched.json": {
+   "spans": 14,
+   "chars": 1020
+  },
+  "615972/entry.cohort_matched.md": {
+   "spans": 6,
+   "chars": 446
+  },
+  "615972/entry.direct.json": {
+   "spans": 8,
+   "chars": 653
+  },
+  "615972/entry.direct.md": {
+   "spans": 4,
+   "chars": 387
+  },
+  "615972/entry.kg.json": {
+   "spans": 4,
+   "chars": 278
+  },
+  "615972/entry.kg.md": {
+   "spans": 2,
+   "chars": 158
+  },
+  "615972/entry.kg_hybrid.json": {
+   "spans": 6,
+   "chars": 443
+  },
+  "615972/entry.kg_hybrid.md": {
+   "spans": 2,
+   "chars": 160
+  },
+  "615972/entry.kg_matched.json": {
+   "spans": 6,
+   "chars": 369
+  },
+  "615972/entry.kg_matched.md": {
+   "spans": 2,
+   "chars": 142
+  },
+  "615972/extractions.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "616326/entry.cohort.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "616326/entry.cohort.md": {
+   "spans": 1,
+   "chars": 68
+  },
+  "616326/entry.kg.json": {
+   "spans": 2,
+   "chars": 136
+  },
+  "616326/entry.kg.md": {
+   "spans": 2,
+   "chars": 136
+  },
+  "616326/entry.kg_hybrid.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "616326/entry.kg_hybrid.md": {
+   "spans": 1,
+   "chars": 61
+  },
+  "617153/cohort.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "617153/entry.cohort.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "617153/entry.cohort_hybrid.json": {
+   "spans": 2,
+   "chars": 124
+  },
+  "617153/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 62
+  },
+  "617153/entry.cohort_matched.json": {
+   "spans": 5,
+   "chars": 357
+  },
+  "617153/entry.cohort_matched.md": {
+   "spans": 4,
+   "chars": 293
+  },
+  "617153/entry.direct.json": {
+   "spans": 2,
+   "chars": 128
+  },
+  "617153/entry.direct.md": {
+   "spans": 1,
+   "chars": 64
+  },
+  "617153/entry.kg.json": {
+   "spans": 2,
+   "chars": 128
+  },
+  "617153/entry.kg.md": {
+   "spans": 1,
+   "chars": 66
+  },
+  "617153/entry.kg_hybrid.json": {
+   "spans": 3,
+   "chars": 166
+  },
+  "617153/entry.kg_hybrid.md": {
+   "spans": 2,
+   "chars": 102
+  },
+  "617153/extractions.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "617153/kg.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "617153/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 62
+  },
+  "617162/entry.cohort_hybrid.json": {
+   "spans": 1,
+   "chars": 69
+  },
+  "617162/entry.kg.json": {
+   "spans": 3,
+   "chars": 201
+  },
+  "617162/entry.kg.md": {
+   "spans": 2,
+   "chars": 135
+  },
+  "617162/entry.kg_hybrid.json": {
+   "spans": 6,
+   "chars": 396
+  },
+  "617162/entry.kg_hybrid.md": {
+   "spans": 2,
+   "chars": 132
+  },
+  "617162/entry.kg_matched.json": {
+   "spans": 4,
+   "chars": 270
+  },
+  "617162/entry.kg_matched.md": {
+   "spans": 2,
+   "chars": 135
+  },
+  "617162/extractions.json": {
+   "spans": 3,
+   "chars": 198
+  },
+  "617162/kg.json": {
+   "spans": 2,
+   "chars": 132
+  },
+  "617162/kg_triples.tsv": {
+   "spans": 2,
+   "chars": 132
+  },
+  "617162/papers.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "617927/entry.cohort_matched.json": {
+   "spans": 2,
+   "chars": 122
+  },
+  "617927/entry.cohort_matched.md": {
+   "spans": 1,
+   "chars": 61
+  },
+  "617927/entry.direct.json": {
+   "spans": 2,
+   "chars": 131
+  },
+  "617927/entry.direct.md": {
+   "spans": 1,
+   "chars": 70
+  },
+  "617927/entry.kg.json": {
+   "spans": 2,
+   "chars": 122
+  },
+  "617927/entry.kg.md": {
+   "spans": 1,
+   "chars": 61
+  },
+  "617927/entry.kg_hybrid.json": {
+   "spans": 2,
+   "chars": 131
+  },
+  "617927/entry.kg_hybrid.md": {
+   "spans": 1,
+   "chars": 68
+  },
+  "617927/entry.kg_matched.json": {
+   "spans": 5,
+   "chars": 361
+  },
+  "617927/entry.kg_matched.md": {
+   "spans": 3,
+   "chars": 219
+  },
+  "618400/entry.cohort.json": {
+   "spans": 6,
+   "chars": 522
+  },
+  "618400/entry.cohort.md": {
+   "spans": 3,
+   "chars": 261
+  },
+  "618400/entry.cohort_hybrid.json": {
+   "spans": 10,
+   "chars": 887
+  },
+  "618400/entry.cohort_hybrid.md": {
+   "spans": 6,
+   "chars": 533
+  },
+  "618400/entry.cohort_matched.json": {
+   "spans": 6,
+   "chars": 566
+  },
+  "618400/entry.cohort_matched.md": {
+   "spans": 3,
+   "chars": 283
+  },
+  "618400/entry.direct.json": {
+   "spans": 5,
+   "chars": 600
+  },
+  "618400/entry.direct.md": {
+   "spans": 3,
+   "chars": 444
+  },
+  "618400/entry.kg.json": {
+   "spans": 2,
+   "chars": 312
+  },
+  "618400/entry.kg.md": {
+   "spans": 2,
+   "chars": 312
+  },
+  "618400/entry.kg_hybrid.json": {
+   "spans": 9,
+   "chars": 868
+  },
+  "618400/entry.kg_hybrid.md": {
+   "spans": 4,
+   "chars": 494
+  },
+  "618400/entry.kg_matched.json": {
+   "spans": 3,
+   "chars": 208
+  },
+  "618400/entry.kg_matched.md": {
+   "spans": 1,
+   "chars": 116
+  },
+  "618400/extractions.json": {
+   "spans": 1,
+   "chars": 105
+  },
+  "618400/kg.json": {
+   "spans": 1,
+   "chars": 105
+  },
+  "618400/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 105
+  },
+  "619124/entry.cohort.json": {
+   "spans": 6,
+   "chars": 390
+  },
+  "619124/entry.cohort.md": {
+   "spans": 6,
+   "chars": 390
+  },
+  "619124/entry.cohort_hybrid.json": {
+   "spans": 9,
+   "chars": 672
+  },
+  "619124/entry.cohort_hybrid.md": {
+   "spans": 8,
+   "chars": 612
+  },
+  "619124/entry.cohort_matched.json": {
+   "spans": 10,
+   "chars": 664
+  },
+  "619124/entry.cohort_matched.md": {
+   "spans": 5,
+   "chars": 345
+  },
+  "619124/entry.direct.json": {
+   "spans": 21,
+   "chars": 1499
+  },
+  "619124/entry.direct.md": {
+   "spans": 13,
+   "chars": 972
+  },
+  "619124/entry.kg.json": {
+   "spans": 12,
+   "chars": 805
+  },
+  "619124/entry.kg.md": {
+   "spans": 8,
+   "chars": 556
+  },
+  "619124/entry.kg_hybrid.json": {
+   "spans": 7,
+   "chars": 466
+  },
+  "619124/entry.kg_hybrid.md": {
+   "spans": 6,
+   "chars": 422
+  },
+  "619124/entry.kg_matched.json": {
+   "spans": 6,
+   "chars": 389
+  },
+  "619124/entry.kg_matched.md": {
+   "spans": 4,
+   "chars": 301
+  },
+  "619124/extractions.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "619124/kg.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "619124/kg_triples.tsv": {
+   "spans": 1,
+   "chars": 62
+  },
+  "619201/cohort.json": {
+   "spans": 1,
+   "chars": 65
+  },
+  "619201/entry.cohort.json": {
+   "spans": 3,
+   "chars": 191
+  },
+  "619201/entry.cohort.md": {
+   "spans": 3,
+   "chars": 191
+  },
+  "619201/entry.cohort_hybrid.json": {
+   "spans": 4,
+   "chars": 254
+  },
+  "619201/entry.cohort_hybrid.md": {
+   "spans": 2,
+   "chars": 127
+  },
+  "619201/entry.cohort_matched.json": {
+   "spans": 2,
+   "chars": 124
+  },
+  "619201/entry.cohort_matched.md": {
+   "spans": 2,
+   "chars": 124
+  },
+  "619201/entry.direct.json": {
+   "spans": 3,
+   "chars": 193
+  },
+  "619201/entry.direct.md": {
+   "spans": 2,
+   "chars": 127
+  },
+  "619201/entry.kg.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "619201/entry.kg.md": {
+   "spans": 1,
+   "chars": 61
+  },
+  "619201/entry.kg_hybrid.json": {
+   "spans": 3,
+   "chars": 193
+  },
+  "619201/entry.kg_hybrid.md": {
+   "spans": 2,
+   "chars": 127
+  },
+  "619201/entry.kg_matched.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "619201/entry.kg_matched.md": {
+   "spans": 1,
+   "chars": 61
+  },
+  "619681/entry.cohort.json": {
+   "spans": 6,
+   "chars": 427
+  },
+  "619681/entry.cohort.md": {
+   "spans": 5,
+   "chars": 336
+  },
+  "619681/entry.cohort_hybrid.json": {
+   "spans": 11,
+   "chars": 1030
+  },
+  "619681/entry.cohort_hybrid.md": {
+   "spans": 7,
+   "chars": 581
+  },
+  "619681/entry.cohort_matched.json": {
+   "spans": 6,
+   "chars": 530
+  },
+  "619681/entry.cohort_matched.md": {
+   "spans": 3,
+   "chars": 321
+  },
+  "619681/entry.direct.json": {
+   "spans": 3,
+   "chars": 208
+  },
+  "619681/entry.direct.md": {
+   "spans": 1,
+   "chars": 91
+  },
+  "619681/entry.kg.json": {
+   "spans": 8,
+   "chars": 594
+  },
+  "619681/entry.kg.md": {
+   "spans": 5,
+   "chars": 385
+  },
+  "619681/entry.kg_hybrid.json": {
+   "spans": 12,
+   "chars": 945
+  },
+  "619681/entry.kg_hybrid.md": {
+   "spans": 7,
+   "chars": 577
+  },
+  "619681/entry.kg_matched.json": {
+   "spans": 6,
+   "chars": 418
+  },
+  "619681/entry.kg_matched.md": {
+   "spans": 3,
+   "chars": 209
+  },
+  "619681/extractions.json": {
+   "spans": 3,
+   "chars": 178
+  },
+  "619681/kg.json": {
+   "spans": 3,
+   "chars": 178
+  },
+  "619681/kg_triples.tsv": {
+   "spans": 3,
+   "chars": 178
+  },
+  "620022/cohort.json": {
+   "spans": 2,
+   "chars": 200
+  },
+  "620022/entry.cohort.json": {
+   "spans": 14,
+   "chars": 1375
+  },
+  "620022/entry.cohort.md": {
+   "spans": 6,
+   "chars": 582
+  },
+  "620022/entry.cohort_hybrid.json": {
+   "spans": 9,
+   "chars": 668
+  },
+  "620022/entry.cohort_hybrid.md": {
+   "spans": 6,
+   "chars": 441
+  },
+  "620022/entry.cohort_matched.json": {
+   "spans": 10,
+   "chars": 687
+  },
+  "620022/entry.cohort_matched.md": {
+   "spans": 6,
+   "chars": 420
+  },
+  "620022/entry.direct.json": {
+   "spans": 16,
+   "chars": 1185
+  },
+  "620022/entry.direct.md": {
+   "spans": 10,
+   "chars": 755
+  },
+  "620022/entry.kg.json": {
+   "spans": 12,
+   "chars": 866
+  },
+  "620022/entry.kg.md": {
+   "spans": 6,
+   "chars": 413
+  },
+  "620022/entry.kg_hybrid.json": {
+   "spans": 16,
+   "chars": 1057
+  },
+  "620022/entry.kg_hybrid.md": {
+   "spans": 9,
+   "chars": 580
+  },
+  "620022/entry.kg_matched.json": {
+   "spans": 9,
+   "chars": 736
+  },
+  "620022/entry.kg_matched.md": {
+   "spans": 5,
+   "chars": 434
+  },
+  "620022/extractions.json": {
+   "spans": 4,
+   "chars": 269
+  },
+  "620022/kg.json": {
+   "spans": 3,
+   "chars": 191
+  },
+  "620022/kg_triples.tsv": {
+   "spans": 3,
+   "chars": 191
+  },
+  "620022/papers.json": {
+   "spans": 1,
+   "chars": 122
+  },
+  "620029/entry.cohort.json": {
+   "spans": 11,
+   "chars": 836
+  },
+  "620029/entry.cohort.md": {
+   "spans": 7,
+   "chars": 552
+  },
+  "620029/entry.cohort_hybrid.json": {
+   "spans": 7,
+   "chars": 452
+  },
+  "620029/entry.cohort_hybrid.md": {
+   "spans": 4,
+   "chars": 288
+  },
+  "620029/entry.cohort_matched.json": {
+   "spans": 9,
+   "chars": 681
+  },
+  "620029/entry.cohort_matched.md": {
+   "spans": 8,
+   "chars": 627
+  },
+  "620029/entry.direct.json": {
+   "spans": 8,
+   "chars": 792
+  },
+  "620029/entry.direct.md": {
+   "spans": 4,
+   "chars": 396
+  },
+  "620029/entry.kg.json": {
+   "spans": 15,
+   "chars": 1160
+  },
+  "620029/entry.kg.md": {
+   "spans": 7,
+   "chars": 555
+  },
+  "620029/entry.kg_hybrid.json": {
+   "spans": 7,
+   "chars": 540
+  },
+  "620029/entry.kg_hybrid.md": {
+   "spans": 7,
+   "chars": 540
+  },
+  "620029/entry.kg_matched.json": {
+   "spans": 10,
+   "chars": 682
+  },
+  "620029/entry.kg_matched.md": {
+   "spans": 4,
+   "chars": 283
+  },
+  "620029/extractions.json": {
+   "spans": 2,
+   "chars": 82
+  },
+  "620029/kg.json": {
+   "spans": 2,
+   "chars": 82
+  },
+  "620029/kg_triples.tsv": {
+   "spans": 2,
+   "chars": 82
+  },
+  "620249/entry.cohort.json": {
+   "spans": 11,
+   "chars": 842
+  },
+  "620249/entry.cohort.md": {
+   "spans": 8,
+   "chars": 673
+  },
+  "620249/entry.cohort_hybrid.json": {
+   "spans": 6,
+   "chars": 401
+  },
+  "620249/entry.cohort_hybrid.md": {
+   "spans": 4,
+   "chars": 266
+  },
+  "620249/entry.cohort_matched.json": {
+   "spans": 11,
+   "chars": 962
+  },
+  "620249/entry.cohort_matched.md": {
+   "spans": 9,
+   "chars": 755
+  },
+  "620249/entry.direct.json": {
+   "spans": 10,
+   "chars": 745
+  },
+  "620249/entry.direct.md": {
+   "spans": 8,
+   "chars": 567
+  },
+  "620249/entry.kg.json": {
+   "spans": 3,
+   "chars": 189
+  },
+  "620249/entry.kg.md": {
+   "spans": 3,
+   "chars": 189
+  },
+  "620249/entry.kg_hybrid.json": {
+   "spans": 9,
+   "chars": 713
+  },
+  "620249/entry.kg_hybrid.md": {
+   "spans": 8,
+   "chars": 639
+  },
+  "620249/entry.kg_matched.json": {
+   "spans": 6,
+   "chars": 371
+  },
+  "620249/entry.kg_matched.md": {
+   "spans": 4,
+   "chars": 249
+  },
+  "620402/entry.cohort.json": {
+   "spans": 10,
+   "chars": 533
+  },
+  "620402/entry.cohort.md": {
+   "spans": 6,
+   "chars": 337
+  },
+  "620402/entry.cohort_hybrid.json": {
+   "spans": 13,
+   "chars": 700
+  },
+  "620402/entry.cohort_hybrid.md": {
+   "spans": 7,
+   "chars": 383
+  },
+  "620402/entry.cohort_matched.json": {
+   "spans": 4,
+   "chars": 298
+  },
+  "620402/entry.cohort_matched.md": {
+   "spans": 2,
+   "chars": 140
+  },
+  "620402/entry.direct.json": {
+   "spans": 7,
+   "chars": 542
+  },
+  "620402/entry.direct.md": {
+   "spans": 4,
+   "chars": 325
+  },
+  "620402/entry.kg.json": {
+   "spans": 5,
+   "chars": 348
+  },
+  "620402/entry.kg.md": {
+   "spans": 4,
+   "chars": 279
+  },
+  "620402/entry.kg_hybrid.json": {
+   "spans": 10,
+   "chars": 618
+  },
+  "620402/entry.kg_hybrid.md": {
+   "spans": 5,
+   "chars": 299
+  },
+  "620402/entry.kg_matched.json": {
+   "spans": 6,
+   "chars": 415
+  },
+  "620402/entry.kg_matched.md": {
+   "spans": 2,
+   "chars": 140
+  },
+  "620402/papers.json": {
+   "spans": 1,
+   "chars": 87
+  },
+  "620457/entry.cohort.json": {
+   "spans": 2,
+   "chars": 100
+  },
+  "620457/entry.cohort.md": {
+   "spans": 1,
+   "chars": 60
+  },
+  "620457/entry.cohort_hybrid.json": {
+   "spans": 4,
+   "chars": 319
+  },
+  "620457/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 74
+  },
+  "620457/entry.cohort_matched.json": {
+   "spans": 2,
+   "chars": 171
+  },
+  "620457/entry.direct.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "620457/entry.kg.json": {
+   "spans": 3,
+   "chars": 239
+  },
+  "620457/entry.kg_hybrid.json": {
+   "spans": 2,
+   "chars": 171
+  },
+  "620457/entry.kg_matched.json": {
+   "spans": 1,
+   "chars": 103
+  },
+  "620457/papers.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "620481/cohort.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "620481/entry.cohort.json": {
+   "spans": 7,
+   "chars": 565
+  },
+  "620481/entry.cohort.md": {
+   "spans": 4,
+   "chars": 398
+  },
+  "620481/entry.cohort_hybrid.json": {
+   "spans": 8,
+   "chars": 589
+  },
+  "620481/entry.cohort_hybrid.md": {
+   "spans": 4,
+   "chars": 354
+  },
+  "620481/entry.cohort_matched.json": {
+   "spans": 12,
+   "chars": 781
+  },
+  "620481/entry.cohort_matched.md": {
+   "spans": 6,
+   "chars": 463
+  },
+  "620481/entry.direct.json": {
+   "spans": 4,
+   "chars": 288
+  },
+  "620481/entry.direct.md": {
+   "spans": 3,
+   "chars": 224
+  },
+  "620481/entry.kg.json": {
+   "spans": 5,
+   "chars": 360
+  },
+  "620481/entry.kg.md": {
+   "spans": 3,
+   "chars": 237
+  },
+  "620481/entry.kg_hybrid.json": {
+   "spans": 7,
+   "chars": 575
+  },
+  "620481/entry.kg_hybrid.md": {
+   "spans": 3,
+   "chars": 268
+  },
+  "620481/entry.kg_matched.json": {
+   "spans": 8,
+   "chars": 675
+  },
+  "620481/entry.kg_matched.md": {
+   "spans": 4,
+   "chars": 379
+  },
+  "620481/papers.json": {
+   "spans": 1,
+   "chars": 67
+  },
+  "620851/cohort.json": {
+   "spans": 2,
+   "chars": 137
+  },
+  "620851/entry.cohort.json": {
+   "spans": 2,
+   "chars": 137
+  },
+  "620851/entry.cohort_hybrid.json": {
+   "spans": 5,
+   "chars": 356
+  },
+  "620851/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 73
+  },
+  "620851/entry.direct.json": {
+   "spans": 2,
+   "chars": 138
+  },
+  "620851/entry.kg.json": {
+   "spans": 1,
+   "chars": 73
+  },
+  "620851/entry.kg_hybrid.json": {
+   "spans": 2,
+   "chars": 138
+  },
+  "620851/entry.kg_matched.json": {
+   "spans": 3,
+   "chars": 211
+  },
+  "620851/extractions.json": {
+   "spans": 1,
+   "chars": 72
+  },
+  "621313/entry.cohort.json": {
+   "spans": 7,
+   "chars": 462
+  },
+  "621313/entry.cohort.md": {
+   "spans": 4,
+   "chars": 262
+  },
+  "621313/entry.cohort_hybrid.json": {
+   "spans": 1,
+   "chars": 71
+  },
+  "621313/entry.cohort_hybrid.md": {
+   "spans": 1,
+   "chars": 71
+  },
+  "621313/entry.cohort_matched.json": {
+   "spans": 10,
+   "chars": 690
+  },
+  "621313/entry.cohort_matched.md": {
+   "spans": 9,
+   "chars": 628
+  },
+  "621313/entry.direct.json": {
+   "spans": 3,
+   "chars": 198
+  },
+  "621313/entry.direct.md": {
+   "spans": 3,
+   "chars": 198
+  },
+  "621313/entry.kg.json": {
+   "spans": 3,
+   "chars": 223
+  },
+  "621313/entry.kg.md": {
+   "spans": 3,
+   "chars": 223
+  },
+  "621313/entry.kg_hybrid.json": {
+   "spans": 10,
+   "chars": 643
+  },
+  "621313/entry.kg_hybrid.md": {
+   "spans": 6,
+   "chars": 401
+  },
+  "621313/entry.kg_matched.json": {
+   "spans": 4,
+   "chars": 248
+  },
+  "621313/entry.kg_matched.md": {
+   "spans": 2,
+   "chars": 127
+  }
+ },
+ "total": {
+  "spans": 2470,
+  "chars": 186545
+ }
+}

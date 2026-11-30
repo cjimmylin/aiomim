@@ -34,11 +34,11 @@ The transmission pattern of PMGEDSV is autosomal recessive. Plancke et al. (2009
 
 In a girl, born of consanguineous parents, with recessive EDS, Plancke et al. (2009) sequenced COL3A1 cDNA and identified a homozygous 1-bp duplication (c.479dupT) resulting in a premature termination codon (Lys161GlnfsTer45). Analysis of genomic DNA showed that the mutation was inherited from each parent. Expression studies (RT-PCR, quantitative PCR, immunohistochemistry, and Western blot) showed strong mRNA decay and an absence of type III collagen in the proband. The expected COL3A1 haploinsufficiency in her healthy relatives did not lead to manifestations of vascular EDS.
 
-In 2 sibs with vascular-type EDS, 1 of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) identified compound heterozygous mutations in the COL3A1 gene: a c.1786C-T transition in exon 26, resulting in an arg596-to-ter (R596X) substitution in the triple helical domain, and a c.3851G-A transition in exon 50, resulting in a gly1284-to-glu (G1284E) substitution in the carboxyl-terminal propeptide. The mutations were found by sequencing of COL3A1 in the proband; no variants were found in FBN1, TGFBR1, or TGFBR2. The father was heterozygous for R596X and the mother for G1284E, confirming that the variants were in trans, and an unaffected brother carried neither. Cultured dermal fibroblasts from the affected sister produced a reduced amount of type III procollagen, all the chains of which had abnormal electrophoretic mobility, consistent with overmodification. Fibroblasts from the father produced a reduced amount of apparently normal type III procollagen, and fibroblasts from the mother produced mostly normal and a small amount of abnormal type III procollagen.
+In 2 sibs with vascular-type EDS, 1 of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) [passage identical to curator text removed] in the triple helical domai[passage identical to curator text removed]) substitution in the carboxyl-terminal propeptide. The mutations were found by sequencing of COL3A1 in the proband; no variants were found in FBN1, TGFBR1, or TGFBR2. The father was heterozygous for R596X and the mother for G1284E, confirming that the variants were in trans, and an unaffected brother carried neither. Cultured dermal fibroblasts from the affected sister produced a reduced amount of type III procollagen, all the chains of which had abnormal electrophoretic mobility, consistent with overmodification. Fibroblasts from the father produced a reduced amount of apparently normal type III procollagen, and fibroblasts from the mother produced mostly normal and a small amount of abnormal type III procollagen.
 
-By exome analysis in a family with 2 affected sibs with cobblestone-like cortical malformation, white matter changes, and cerebellar cysts, Vandervore et al. (2017) identified a homozygous c.145C-G transversion in exon 2 of the COL3A1 gene, resulting in a pro49-to-ala (P49A) substitution. Functional assays were performed on dermal fibroblasts.
+By exome analysis in a family with 2 affected sibs with cobblestone-like cortical malformation, white matter changes, and cerebellar cysts, Vandervore et al. (2017) [passage identical to curator text removed]. Functional assays were performed on dermal fibroblasts.
 
-In a 3-year-old girl with developmental delay, aneurysmal brain hemorrhage, and bilateral frontoparietal polymicrogyria of the cobblestone variant, Horn et al. (2017) identified compound heterozygous mutations in the COL3A1 gene: a c.1282C-T transition resulting in an arg428-to-ter (R428X) substitution, and a 1-bp deletion (c.2057delC) resulting in a frameshift (Pro686LeufsTer105). In a second family, 2 affected sibs were homozygous for the P49A missense variant in COL3A1.
+In a 3-year-old girl with developmental delay, aneurysmal brain hemorrhage, and bilateral frontoparietal polymicrogyria of the cobblestone variant, Horn et al. (2017) [passage identical to curator text removed]2C-T transition [passage identical to curator text removed]) resulting in a frameshift (Pro686LeufsTer105). In a second family, 2 affected sibs were homozygous for the P49A missense variant in COL3A1.
 
 ### Genotype/Phenotype Correlations
 
@@ -114,34 +114,34 @@ Jeong et al. (2012) found that Col3a1 -/- mice had a cobblestone-like cortical m
 **.0001 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, 1-BP DUP, 479T [c.479dupT; p.Lys161GlnfsX45]
 
-In a girl, born of consanguineous healthy parents, with recessive EDS, Plancke et al. (2009) identified a homozygous 1-bp duplication (c.479dupT) in the COL3A1 gene, resulting in a premature termination codon (Lys161GlnfsTer45). The mutation was inherited from each parent. Expression analysis showed strong mRNA decay and absence of type III collagen in the proband. Jorgensen et al. (2015) noted that this girl had diffuse cortical dysplasia with a predominantly frontal location.
+In a girl, born of consanguineous healthy parents, with recessive EDS, Plancke et al. (2009) [passage identical to curator text removed] the COL3A1 gene, resulting in a premature termination codon (Lys161GlnfsTer45). The mutation was inherited from each parent. Expression analysis showed strong mRNA decay and absence of type III collagen in the proband. Jorgensen et al. (2015) noted that this girl had diffuse cortical dysplasia with a predominantly frontal location.
 
 **.0002 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, ARG596TER [c.1786C>T; p.Arg596*]
 
-In 2 sibs with vascular-type EDS, 1 of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) identified compound heterozygous mutations in the COL3A1 gene: a c.1786C-T transition in exon 26, resulting in an arg596-to-ter (R596X) substitution, and a c.3851G-A transition resulting in a gly1284-to-glu (G1284E) substitution. The father was heterozygous for R596X and had no abnormal clinical findings at age 63; his fibroblasts produced a reduced amount of apparently normal type III procollagen.
+In 2 sibs with vascular-type EDS, 1 of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) [passage identical to curator text removed] resulting in a gly1284-to-glu (G1284E) substitution. The father was heterozygous for R596X and had no abnormal clinical findings at age 63; his fibroblasts produced a reduced amount of apparently normal type III procollagen.
 
 **.0003 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, GLY1284GLU [c.3851G>A; p.Gly1284Glu]
 
-In 2 sibs with vascular-type EDS, 1 of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) identified compound heterozygous mutations in the COL3A1 gene: a c.3851G-A transition in exon 50, resulting in a gly1284-to-glu (G1284E) substitution in the carboxyl-terminal propeptide, and R596X. The G1284E substitution alters a highly conserved residue adjacent to a cysteine involved in interchain disulfide bond formation. The mother, heterozygous for G1284E, did not express a complete picture of vascular EDS by age 60; her fibroblasts produced mostly normal and a small amount of abnormal type III procollagen. Fibroblasts from the compound heterozygous sister produced a reduced amount of type III procollagen with abnormal electrophoretic mobility of all chains.
+In 2 sibs with vascular-type EDS, 1 of whom also had bilateral frontoparietal polymicrogyria, Jorgensen et al. (2015) [passage identical to curator text removed]) substitution in the carboxyl-terminal propeptide, and R596X. The G1284E substitution alters a highly conserved residue adjacent to a cysteine involved in interchain disulfide bond formation. The mother, heterozygous for G1284E, did not express a complete picture of vascular EDS by age 60; her fibroblasts produced mostly normal and a small amount of abnormal type III procollagen. Fibroblasts from the compound heterozygous sister produced a reduced amount of type III procollagen with abnormal electrophoretic mobility of all chains.
 
 **.0004 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, PRO49ALA [c.145C>G; p.Pro49Ala]
 
-By exome analysis in a family with 2 affected and 2 unaffected sibs, Vandervore et al. (2017) identified a homozygous c.145C-G transversion in exon 2 of the COL3A1 gene, resulting in a pro49-to-ala (P49A) substitution. Brain MRI in the affected sibs showed a phenotype similar to that associated with mutations in GPR56.
+By exome analysis in a family with 2 affected and 2 unaffected sibs, Vandervore et al. (2017) [passage identical to curator text removed]. Brain MRI in the affected sibs showed a phenotype similar to that associated with mutations in GPR56.
 
 Horn et al. (2017) reported 2 affected sibs who were homozygous for the P49A variant in COL3A1 and who had cobblestone-like cortical malformation, cerebellar cysts, white matter abnormalities, developmental delay, and seizures.
 
 **.0005 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, ARG428TER [c.1282C>T; p.Arg428*]
 
-In a 3-year-old girl with developmental delay, bilateral clubfoot, joint laxity, aneurysmal brain hemorrhage at age 2 years, and bilateral frontoparietal polymicrogyria of the cobblestone variant, Horn et al. (2017) identified compound heterozygous mutations in the COL3A1 gene: a c.1282C-T transition, resulting in an arg428-to-ter (R428X) substitution, and a 1-bp deletion (c.2057delC) resulting in a frameshift (Pro686LeufsTer105).
+In a 3-year-old girl with developmental delay, bilateral clubfoot, joint laxity, aneurysmal brain hemorrhage at age 2 years, and bilateral frontoparietal polymicrogyria of the cobblestone variant, Horn et al. (2017) [passage identical to curator text removed]2C-T transition[passage identical to curator text removed]) resulting in a frameshift (Pro686LeufsTer105).
 
 **.0006 POLYMICROGYRIA WITH OR WITHOUT VASCULAR-TYPE EHLERS-DANLOS SYNDROME**  
 COL3A1, 1-BP DEL, 2057C [c.2057delC; p.Pro686Leufs*105]
 
-For discussion of the 1-bp deletion (c.2057delC) in the COL3A1 gene, resulting in a frameshift (Pro686LeufsTer105), that was found in compound heterozygous state with R428X in a girl with polymicrogyria and connective tissue abnormalities by Horn et al. (2017), see COL3A1, ARG428TER.
+For discussion of the 1-bp deletion (c.2057delC) in the COL3A1 gene, resulting in a frameshift [passage identical to curator text removed] with R428X in a girl with polymicrogyria and connective tissue abnormalities by Horn et al. (2017), see COL3A1, ARG428TER.
 
 ### REFERENCES
 

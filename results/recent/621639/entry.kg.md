@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that congenital nonprogressive movement disorder with ataxia and eye movement abnormalities (CONMAE) is caused by heterozygous mutation in the ESRRG gene (602969) on chromosome 1q41.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the ESRRG gene (602969) on chromosome 1q41.
 
 ### Description
 
-Congenital nonprogressive movement disorder with ataxia and eye movement abnormalities (CONMAE) is a nonprogressive congenital movement disorder. Its main features are motor developmental delay, muscular hypotonia, eye movement disorders, and congenital ataxia or gait imbalance. Some patients also have joint hyperflexibility, dysarthria, myopia, and growth delay (Bresack et al., 2025).
+[passage identical to curator text removed] a nonprogressive congenital movement disorder. Its main features are motor developmental delay, muscular hypotonia, eye movement disorders, and congenital ataxia or gait imbalance. Some patients also have joint hyperflexibility, dysarthria, myopia, and growth delay (Bresack et al., 2025).
 
 ### Clinical Features
 

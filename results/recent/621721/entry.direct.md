@@ -56,7 +56,7 @@ Saharan et al. (2026) performed whole-exome sequencing in a woman with recurrent
 **.0001 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, ARG519TER [NM_144688:c.1555C>T; p.(Arg519*)]
 
-In a Jordanian woman with 3 hydatidiform moles and 2 miscarriages (HYDM6), Rezaei et al. (2024) identified compound heterozygous mutations in the KASH5 gene: a c.1555C-T transition, predicted to cause an arg519-to-ter (R519X) substitution, and a c.1604T-A transversion, predicted to cause a leu535-to-gln (L535Q) substitution. They were identified by whole-exome sequencing and confirmed by Sanger sequencing. The R519X variant, which had a CADD score of 36, was inherited from the patient's mother.
+In a Jordanian woman with 3 hydatidiform moles and 2 miscarriages (HYDM6), Rezaei et al. (2024) [passage identical to curator text removed] KASH5 gene: a c.1555C-T transition, predicted to cause an arg519-to-ter (R519X) substitution, and a c.1604T-A transversion, predicted to cause a leu535-to-gln (L535Q) substitution. They [passage identical to curator text removed] R519X variant, which had a CADD score of 36, was inherited from the patient's mother.
 
 **.0002 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, LEU535GLN [NM_144688:c.1604T>A; p.(Leu535Gln)]

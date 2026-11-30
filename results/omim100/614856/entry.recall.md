@@ -24,7 +24,7 @@ Osteogenesis imperfecta type XIII is an autosomal recessive form of OI (Martíne
 
 Martínez-Glez et al. (2012) studied a consanguineous Egyptian family with 2 children diagnosed with severe autosomal recessive OI. The affected children had recurrent fractures. They had generalized decreased bone density, with borderline osteoporosis to osteoporosis on bone densitometry. ⚠︎
 
-Asharani et al. (2012) described a consanguineous family affected by increased bone mineral density and multiple recurrent fractures.
+Asharani et al. (2012) described a consanguineous famil[passage identical to curator text removed].
 
 ### Inheritance
 
@@ -32,7 +32,7 @@ The transmission pattern of OI13 in the family reported by Martínez-Glez et al.
 
 ### Molecular Genetics
 
-In 2 affected children from a consanguineous Egyptian family with OI13, Martínez-Glez et al. (2012) identified a homozygous c.747C-G transversion in exon 6 of the BMP1 gene, resulting in a phe249-to-leu (F249L) substitution within the protease domain. Type I procollagen analysis in supernatants from cultured patient fibroblasts showed abnormal processing of the procollagen C-propeptide, and the authors concluded that the mutation caused a strong reduction of BMP1/mTLD proteolytic function.
+In 2 affected children from a consanguineous Egyptian family with OI13, Martínez-Glez et al. (2012) identified a homozygous c.[passage identical to curator text removed] within the protease domain. Type I procollagen analysis in supernatants from cultured patient fibroblasts showed abnormal processing of the procollagen C-propeptide, and the authors concluded that the mutation caused a strong reduction of BMP1/mTLD proteolytic function.
 
 In a consanguineous family with OI13, Asharani et al. (2012) identified a homozygous c.34G-C mutation in the BMP1 gene. The mutation was located within the BMP1 signal peptide and led to impaired secretion and an alteration in posttranslational modification, consistent with reduced BMP1 function.
 

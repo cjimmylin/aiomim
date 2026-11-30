@@ -18,7 +18,7 @@ Isolated glycolic aciduria is a biochemical abnormality caused by loss of glycol
 
 ### Clinical Features
 
-Frishberg et al. (2014) reported 2 brothers of Arab descent, born to healthy consanguineous parents, who were evaluated for psychomotor delay associated with a triple-A-like syndrome (anisocoria, alacrima, and achalasia). The proband had markedly increased urinary glycolic acid excretion. His excretion of oxalate, citrate, and glycerate was normal. Abdominal ultrasound showed normal-sized kidneys with normal echotexture. The authors found that the genetic cause of the triple-A-like syndrome in this family was unrelated to the metabolic abnormality. They described the glycolic aciduria as isolated and asymptomatic.
+Frishberg et al. (2014) reported 2 brothers of Arab descent, born to healthy consanguineous parents, who were evaluated for psychomotor delay associated with a triple-A-like syndrome (anisocoria, alacrima, and achalasia). The proband had markedly increased urinary glycolic acid excretion. His [passage identical to curator text removed] showed normal-sized kidneys with normal echotexture. The authors found that the genetic cause of the triple-A-like syndrome in this family was unrelated to the metabolic abnormality. They described the glycolic aciduria as isolated and asymptomatic.
 
 McGregor et al. (2020) described a healthy British-Pakistani woman in her fifth decade who had a lifelong complete HAO1 knockout. She was identified by exome sequencing of autozygous population cohorts (Born in Bradford and Genes and Health). She was overweight (BMI 30-35 kg/m2) and was the mother of 3 healthy children. A renal ultrasound was normal, and apart from common short-term illnesses she was otherwise healthy. The authors concluded that lifelong HAO1 knockout was safe and caused no clinical phenotype in this woman.
 
@@ -72,7 +72,7 @@ Frishberg et al. (2014) studied a patient of Arab descent with isolated asymptom
 **.0002 GLYCOLIC ACIDURIA, ISOLATED**  
 HAO1, 1-BP DEL, 997C [c.997delc; p.L333Sfs; p.L333fs]
 
-McGregor et al. (2020) studied a healthy British-Pakistani woman with raised plasma and urinary glycolate and normal oxalate. They identified a homozygous 1-bp deletion in the HAO1 gene (c.997delC; rs1186715161) within a 5.2-Mb autozygous region. The deletion was predicted to cause a frameshift (Leu333SerfsTer4) that truncates the final 37 amino acids. It was found by exome sequencing and confirmed by Sanger sequencing. When the variant was expressed in CHO-K1 cells, the protein was markedly reduced and diffusely mislocalized while mRNA levels were unaffected. The authors linked this to loss of the C-terminal SKI peroxisomal targeting tripeptide. They estimated that the woman retained less than 2% residual glycolate oxidase activity. ⚠︎
+McGregor et al. (2020) studied a healthy British-Pakistani woman with raised plasma and urinary glycolate and normal oxalate. They identified a homozygous 1-bp deletion in the HAO1 gene (c.997delC; rs1186715161) within a 5.2-Mb autozygous region. The deletion was predicted to cause a frameshift (Leu333SerfsTer4) that truncates the final 37 amino acids. I[passage identical to curator text removed] When the variant was expressed in CHO-K1 cells, the protein was markedly reduced and diffusely mislocalized while mRNA levels were unaffected. The authors linked this to loss of the C-terminal SKI peroxisomal targeting tripeptide. They estimated that the woman retained less than 2% residual glycolate oxidase activity. ⚠︎
 
 ### REFERENCES
 

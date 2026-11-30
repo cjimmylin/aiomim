@@ -14,11 +14,11 @@ MUSCULAR DYSTROPHY, LIMB-GIRDLE, TYPE 2Z
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive limb-girdle muscular dystrophy-21 (LGMDR21) is caused by homozygous or compound heterozygous mutation in the POGLUT1 gene (615618) on chromosome 3q13.33.
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]aused by homozygous or compound heterozygous mutation in the POGLUT1 gene (615618) on chromosome 3q13.33.
 
 ### Description
 
-Autosomal recessive limb-girdle muscular dystrophy-21 (LGMDR21) is a slowly progressive muscular dystrophy in which proximal weakness mainly affects the lower limbs. Onset is usually in adulthood, but congenital and infantile onset have been reported. Muscle biopsy shows hypoglycosylation of alpha-dystroglycan and fewer satellite cells than normal. Muscle imaging shows a distinctive 'inside-to-outside' pattern of fatty degeneration in the thigh muscles (Servián-Morilla et al., 2020).
+[passage identical to curator text removed] a slowly progressive muscular dystrophy in which proximal weakness mainly affects the lower limbs. Onset is usually in adulthood, but congenital and infantile onset have been reported. Muscle biopsy shows hypoglycosylation of alpha-dystroglycan and fewer satellite cells than normal. Muscle imaging shows a distinctive 'inside-to-outside' pattern of fatty degeneration in the thigh muscles (Servián-Morilla et al., 2020).
 
 ### Nomenclature
 

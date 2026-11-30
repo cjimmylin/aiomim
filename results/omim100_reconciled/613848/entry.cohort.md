@@ -59,7 +59,7 @@ Duran et al. (2015) found evidence that HSP47 and FKBP65 act cooperatively durin
 **.0001 OSTEOGENESIS IMPERFECTA, TYPE X**  
 SERPINH1, LEU78PRO [c.233T>C; p.L78P]
 
-In an individual with severe autosomal recessive osteogenesis imperfecta (OI10), Christiansen et al. (2010) identified a homozygous c.233T-C transition in the SERPINH1 gene, resulting in a leu78-to-pro (L78P) substitution in HSP47. The mutation led to proteasomal degradation of ER-resident HSP47. Type I procollagen accumulated in the Golgi of the patient's fibroblasts, and part of the secreted type I procollagen was protease sensitive.
+In an individual with severe autosomal recessive osteogenesis imperfecta (OI10), Christiansen et al. (2010) identified a homozygous c.[passage identical to curator text removed] in HSP47. The mutation led to proteasomal degradation of ER-resident HSP47. Type I procollagen accumulated in the Golgi of the patient's fibroblasts, and part of the secreted type I procollagen was protease sensitive.
 
 ### REFERENCES
 

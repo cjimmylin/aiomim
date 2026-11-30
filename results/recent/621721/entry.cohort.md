@@ -14,11 +14,11 @@ A number sign (#) is used with this entry because of evidence that recurrent hyd
 
 ### Description
 
-Recurrent hydatidiform mole-6 (HYDM6) is an autosomal recessive female reproductive disorder in which affected women have recurrent hydatidiform moles. Reported patients have also had miscarriages, and in one family, recurrent or metastatic gestational trophoblastic neoplasia (GTN). ⚠︎
+[passage identical to curator text removed] female reproductive disorder in which affected women have recurrent hydatidiform moles. Reported patients have also had miscarriages, and in one family, recurrent or metastatic gestational trophoblastic neoplasia (GTN). ⚠︎
 
 ### Clinical Features
 
-Rezaei et al. (2024) reported a Jordanian woman (patient 439) with recurrent hydatidiform moles. She had had 3 hydatidiform moles and 2 miscarriages. She came from a cohort of 75 unrelated patients with recurrent hydatidiform moles who did not have recessive mutations in NLRP7 or KHDC3L.
+Rezaei et al. (2024) reported [passage identical to curator text removed]s. She had had 3 hydatidiform moles and 2 miscarriages. She came from a cohort of 75 unrelated patients with recurrent hydatidiform moles who did not have recessive mutations in NLRP7 or KHDC3L.
 
 Saharan et al. (2026) reported a woman with recurrent hydatidiform moles who went on to have recurrent gestational trophoblastic neoplasia (GTN). Her sister also had recurrent moles and died of metastatic GTN. Saharan et al. (2026) also reviewed the literature on GTN rates in patients with recurrent hydatidiform moles and compared them across genetic causes. They noted that current data are too limited for interpreting overall risk. ⚠︎
 
@@ -66,12 +66,12 @@ Rezaei et al. (2024) suggested that recurrent androgenetic complete moles may be
 **.0001 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, ARG519TER [c.1555C>T; p.R519*]
 
-In a Jordanian woman (patient 439) with recurrent hydatidiform moles (HYDM6), who had had 3 hydatidiform moles and 2 miscarriages, Rezaei et al. (2024) found compound heterozygous mutations in the KASH5 gene by exome sequencing. One was a c.1555C-T transition (NM_144688), resulting in an arg519-to-ter (R519X) substitution, which she had inherited from her mother. The other was a c.1604T-A transversion, resulting in a leu535-to-gln (L535Q) substitution. The authors concluded that the 2 variants were most likely on different parental chromosomes.
+[passage identical to curator text removed]s (HYDM6), who had had 3 hydatidiform moles and 2 miscarriages, Rezaei et al. (2024) found compound heterozygous mutations in the KASH5 gene by exome sequencing. One was a c.1555C-T transition (NM_144688), resulting in an arg519-to-ter (R519X) substitution, which she had inherited from her mother. The other was a c.1604T-A transversion, resulting in a leu535-to-gln (L535Q) substitution. The authors concluded that the 2 variants were most likely on different parental chromosomes.
 
 **.0002 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, LEU535GLN [c.1604T>A; p.L535Q]
 
-For a discussion of the leu535-to-gln (L535Q) mutation in the KASH5 gene, caused by a c.1604T-A transversion, that was found in compound heterozygous state in a patient with recurrent hydatidiform moles (HYDM6) by Rezaei et al. (2024), see KASH5, ARG519TER. The L535Q variant was not inherited from the patient's mother, so the 2 variants were most likely on different parental chromosomes.
+For a discussion of the leu535-to-gln (L535Q) mutation in the KASH5 gene, caused by a c.1604T-A transvers[passage identical to curator text removed]current hydatidiform moles (HYDM6) by Rezaei et al. (2024), see KASH5, ARG519TER. The L535Q variant was not inherited from the patient's mother, so the 2 variants were most likely on different parental chromosomes.
 
 **.0003 HYDATIDIFORM MOLE, RECURRENT, 6**  
 KASH5, ARG196HIS [p.R196H]

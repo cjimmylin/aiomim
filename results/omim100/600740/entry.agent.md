@@ -122,14 +122,14 @@ Howles et al. (2016) administered oral cinacalcet, 30 to 60 mg daily, to 3 sympt
 **.0001 HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III**  
 AP2S1, ARG15CYS [Arg15Cys]
 
-In affected members of 2 unrelated FHH3 kindreds, including the Oklahoma kindred, Nesbit et al. (2013) identified a heterozygous C-to-T transition in exon 2 of the AP2S1 gene, resulting in an arg15-to-cys (R15C) substitution. The mutation was found by exome sequencing and segregated with the disorder in the 2 kindreds. The same mutation was found in 4 of 50 unrelated FHH patients without CASR mutations. In HEK293 cells expressing CASR, the mutant increased the EC50 for extracellular calcium beyond that seen with vector alone, suggesting a possible dominant-negative effect, and reduced calcium-stimulated CASR endocytosis.
+In affected members of 2 unrelated FHH3 kindreds, including the Oklahoma kindred, Nesbit et al. (2013) identified a heterozygous C-to[passage identical to curator text removed] 2 kindreds. The same mutation was found in 4 of 50 unrelated FHH patients without CASR mutations. In HEK293 cells expressing CASR, the mutant increased the EC50 for extracellular calcium beyond that seen with vector alone, suggesting a possible dominant-negative effect, and reduced calcium-stimulated CASR endocytosis.
 
 Howles et al. (2016) reported a symptomatic FHH3 proband with a heterozygous R15C mutation whose serum calcium decreased and whose symptoms abated with cinacalcet treatment.
 
 **.0002 HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III**  
 AP2S1, ARG15LEU [Arg15Leu; p.Arg15Leu]
 
-Among 50 unrelated FHH patients without CASR mutations, Nesbit et al. (2013) found 4 with a heterozygous CGC-to-CTC change in the AP2S1 gene, resulting in an arg15-to-leu (R15L) substitution. The mutant decreased the sensitivity of CASR-expressing HEK293 cells to extracellular calcium.
+Among 50 unrelated FHH patients without CASR mutations, Nesbit et al. (2013) found 4 with a heterozygous CGC-to-CTC change in [passage identical to curator text removed]. The mutant decreased the sensitivity of CASR-expressing HEK293 cells to extracellular calcium.
 
 In a Japanese infant with hypercalcemia and hypercalciuria, Fujisawa et al. (2013) identified a presumably de novo heterozygous R15L mutation in AP2S1.
 
@@ -138,7 +138,7 @@ Howles et al. (2016) reported a symptomatic FHH3 proband with a heterozygous R15
 **.0003 HYPOCALCIURIC HYPERCALCEMIA, FAMILIAL, TYPE III**  
 AP2S1, ARG15HIS [Arg15His]
 
-Among 50 unrelated FHH patients without CASR mutations, Nesbit et al. (2013) found 3 with a heterozygous CGC-to-CAC change in the AP2S1 gene, resulting in an arg15-to-his (R15H) substitution. Although arginine and histidine are both positively charged, the mutant significantly increased the EC50 of CASR-expressing HEK293 cells for extracellular calcium compared with wildtype.
+Among 50 unrelated FHH patients without CASR mutations, Nesbit et al. (2013) found 3 with a heterozygous CGC-to-CAC change in [passage identical to curator text removed]. Although arginine and histidine are both positively charged, the mutant significantly increased the EC50 of CASR-expressing HEK293 cells for extracellular calcium compared with wildtype.
 
 Howles et al. (2016) reported a symptomatic FHH3 proband with a heterozygous R15H mutation who responded to cinacalcet.
 

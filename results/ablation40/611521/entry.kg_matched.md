@@ -21,7 +21,7 @@ A number sign (#) is used with this entry because of evidence that immunodeficie
 
 ### Description
 
-Immunodeficiency-35 (IMD35) is an autosomal recessive primary immunodeficiency caused by complete deficiency of tyrosine kinase-2 (TYK2). Kreins et al. (2015) concluded that its core clinical phenotype is mycobacterial and/or viral infections, caused by impaired responses to IL-12 and IFN-alpha/beta. They also concluded that impaired IL-6 responses and hyper-IgE syndrome (HIES) do not appear to be intrinsic features of TYK2 deficiency in humans. Wu et al. (2020) summarized the disorder as autosomal recessive and marked by normal lymphocyte counts with defects in signaling by multiple cytokines. Patients are susceptible to viruses or intracellular bacteria, and serum IgE may or may not be elevated.
+[passage identical to curator text removed]aused by complete deficiency of tyrosine kinase-2 (TYK2). Kreins et al. (2015) concluded that its core clinical phenotype is mycobacterial and/or viral infections, caused by impaired responses to IL-12 and IFN-alpha/beta. They also concluded that impaired IL-6 responses and hyper-IgE syndrome (HIES) do not appear to be intrinsic features of TYK2 deficiency in humans. Wu et al. (2020) summarized the disorder as autosomal recessive and marked by normal lymphocyte counts with defects in signaling by multiple cytokines. Patients are susceptible to viruses or intracellular bacteria, and serum IgE may or may not be elevated.
 
 ### Clinical Features
 
@@ -207,7 +207,7 @@ In Moroccan sibs (P3 and P4) with IMD35, born to first-cousin parents, Kreins et
 **.0005 IMMUNODEFICIENCY 35**  
 TYK2, GLU154TER [c.462G>T; p.E154*]
 
-In Iranian sibs (P5 and P6) with IMD35 and BCG disease, born to consanguineous parents, Kreins et al. (2015) identified by whole-exome sequencing a homozygous c.462G-T transversion in exon 5 of the TYK2 gene, resulting in a glu154-to-ter (E154X) substitution.
+In Iranian sibs (P5 and P6) with IMD35 and BCG disease, born to consanguineous parents, Kreins et al. (2015) identified by whole-exome sequencing [passage identical to curator text removed]
 
 **.0006 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 149C [c.149delc; p.S50Hfs; p.S50fs]
@@ -217,7 +217,7 @@ In a 9-year-old Iranian girl (P7) with IMD35 and miliary tuberculosis, born to c
 **.0007 IMMUNODEFICIENCY 35**  
 TYK2, ARG638TER [c.1912C>T; p.R638*]
 
-In an 11-year-old adopted Argentinian boy (P8) with IMD35 and recurrent disseminated HSV disease, Kreins et al. (2015) identified by targeted next-generation sequencing a homozygous c.1912C-T transition in exon 13 of the TYK2 gene, resulting in an arg638-to-ter (R638X) substitution.
+In an 11-year-old adopted Argentinian boy (P8) with IMD35 and recurrent disseminated HSV disease, Kreins et al. (2015) identified by targeted next-generation sequencing [passage identical to curator text removed]
 
 **.0008 IMMUNODEFICIENCY 35**  
 TYK2, GLY799ARG [c.2395G>A; p.G799R]
@@ -227,7 +227,7 @@ In a Chinese boy with IMD35, born to nonconsanguineous parents, Wu et al. (2020)
 **.0009 IMMUNODEFICIENCY 35**  
 TYK2, FS, PRO216ARGFSTER14 [p.P216Rfs; p.P216fs]
 
-In 3 unrelated Turkish children with COVID-19 pneumonia, each born to consanguineous parents, Zhang et al. (2022) identified the same homozygous frameshift mutation in the TYK2 gene (P216Rfs*14). The mutation was found by whole-exome or whole-genome sequencing and confirmed by Sanger sequencing, and family segregation analysis confirmed autosomal recessive inheritance. The 3-year-old younger sister of one patient was also homozygous for the mutation. She had critical influenza pneumonia and disseminated varicella but had not been infected with SARS-CoV-2. The variant had previously been shown to cause loss of expression in patient cells, and the authors confirmed that it was loss-of-function. SARS-CoV-2-infected fibroblasts from a patient homozygous for P216fs*14 did not control viral replication normally. These cells also failed to induce ISGs after infection or after IFN-alpha-2b pretreatment.
+In 3 unrelated Turkish children with COVID-19 pneumonia, each born to consanguineous parents, Zhang et al. (2022) identified the same homozygous frameshift mutation in the TYK2 gene (P216Rfs*14). The mutation [passage identical to curator text removed] and family segregation analysis confirmed autosomal recessive inheritance. The 3-year-old younger sister of one patient was also homozygous for the mutation. She had critical influenza pneumonia and disseminated varicella but had not been infected with SARS-CoV-2. The variant had previously been shown to cause loss of expression in patient cells, and the authors confirmed that it was loss-of-function. SARS-CoV-2-infected fibroblasts from a patient homozygous for P216fs*14 did not control viral replication normally. These cells also failed to induce ISGs after infection or after IFN-alpha-2b pretreatment.
 
 ### REFERENCES
 

@@ -40,7 +40,7 @@ In 3 MER2-negative patients of Indian Jewish origin with end-stage kidney diseas
 
 ### Pathogenesis
 
-Karamatic Crew et al. (2004) noted that CD151 forms very stable laminin-binding complexes with integrins alpha-3/beta-1 and alpha-6/beta-1 in kidney and alpha-3/beta-1 and alpha-6/beta-4 in skin. From their findings in patients with a truncating CD151 mutation, they concluded that CD151 is essential for the proper assembly of the glomerular and tubular basement membrane in kidney and has functional significance in skin, is probably a component of the inner ear, and could play a role in erythropoiesis.
+Karamatic Crew et al. (2004) noted that CD151 forms very stable laminin-binding complexes with integrins alpha-3/beta-1 and alpha-6/beta-1 in kidney and alpha-3/beta-1 and alpha-6/beta-4 in skin. From their findings in patients with a truncating CD151 mutation, they conclud[passage identical to curator text removed] and has functional significance in skin, is probably a component of the inner ear, and could play a role in erythropoiesis.
 
 ### Clinical Synopsis
 

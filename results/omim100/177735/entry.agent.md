@@ -14,7 +14,7 @@ PHA I, AUTOSOMAL DOMINANT
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal dominant pseudohypoaldosteronism type I (PHA1A) is caused by heterozygous mutation in the gene encoding the mineralocorticoid receptor (MLR, MR; NR3C2).
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by heterozygous mutation in the gene encoding the mineralocorticoid receptor (MLR, MR; NR3C2).
 
 ### Description
 
@@ -54,7 +54,7 @@ In a sporadic case of PHA1, Viemann et al. (2001) identified a frameshift mutati
 
 In 14 families with autosomal dominant or sporadic PHA1, Sartorato et al. (2003) detected 6 heterozygous MR mutations: 2 frameshift mutations in exon 2 (insT1354 and del8bp537), a nonsense mutation in exon 4 (C2157A, cys645-to-ter), and 3 missense mutations (G633R, Q776R, and L979P). The DNA-binding domain mutant G633R showed reduced maximal transactivation, whereas the ligand-binding domain mutants Q776R and L979P had reduced or absent aldosterone binding, respectively, with reduced or absent ligand-dependent transactivation. L979P had a transdominant-negative effect on wildtype receptor activity, whereas G633R and Q776R were thought to result in haploinsufficiency.
 
-Riepe et al. (2006) detected 6 heterozygous NR3C2 mutations in 6 PHA1 patients: a previously reported frameshift (c.1131dupT), the frameshift c.2871dupC, 2 novel nonsense mutations, and 2 missense mutations, S818L and the novel E972G. The c.2871dupC mutant showed no aldosterone binding and no transactivation; S818L did not bind aldosterone, activate transcription, or translocate into the nucleus; and E972G showed significantly lower ligand-binding affinity and only 9% of wildtype transcriptional activity.
+Riepe et al. (2006) detected 6 heterozygous NR3C2 mutations in 6 PHA1 patients: a previously reported frameshift (c.1131dupT), the frameshift c.2871dupC, 2 novel nonsense mutations, and 2 missense mutations, S818L and the novel E972G. The c.2871dupC mutant showed no aldosterone binding and no transactivation; S818L did not bind aldosterone, activate transcription, or translocate into the nucleus; and E972G showed [passage identical to curator text removed].
 
 Pujo et al. (2007) screened the MR gene for nucleotide substitutions in coding regions, intron-exon junctions, and untranslated exons, as well as for large deletions, and found a total of 22 MR gene abnormalities in 33 patients with PHA1. They concluded that MR mutations are extremely frequent in PHA1 patients classified according to aldosterone and potassium levels.
 
@@ -111,7 +111,7 @@ In a family with autosomal dominant or sporadic PHA1, Sartorato et al. (2003) id
 **.0004 PSEUDOHYPOALDOSTERONISM, TYPE I, AUTOSOMAL DOMINANT**  
 NR3C2, GLY633ARG [G633R]
 
-In a family with autosomal dominant or sporadic PHA1, Sartorato et al. (2003) identified a heterozygous gly633-to-arg (G633R) mutation in the DNA-binding domain of the MR. The mutant showed reduced maximal transactivation, although its binding characteristics and ED50 of transactivation were comparable to wildtype; the mutation was thought to cause haploinsufficiency.
+In a family with autosomal dominant or sporadic PHA1, Sartorato et al. (2003) identified a heterozygous gly633-to-arg (G633R) mutation in the DNA-binding domain of the MR. The mutant show[passage identical to curator text removed] to wildtype; the mutation was thought to cause haploinsufficiency.
 
 **.0005 PSEUDOHYPOALDOSTERONISM, TYPE I, AUTOSOMAL DOMINANT**  
 NR3C2, GLN776ARG [Q776R]
@@ -141,7 +141,7 @@ In a patient with PHA1, Riepe et al. (2006) identified a heterozygous ser818-to-
 **.0010 PSEUDOHYPOALDOSTERONISM, TYPE I, AUTOSOMAL DOMINANT**  
 NR3C2, GLU972GLY [E972G]
 
-In a patient with PHA1, Riepe et al. (2006) identified a heterozygous glu972-to-gly (E972G) mutation in the NR3C2 gene. The mutant showed significantly lower ligand-binding affinity and only 9% of wildtype transcriptional activity, caused by major changes in receptor conformation.
+In a patient with PHA1, Riepe et al. (2006) identified a heterozygous glu972-to-gly (E972G) mutation in the NR3C2 gene. The mutant showed [passage identical to curator text removed], caused by major changes in receptor conformation.
 
 ### REFERENCES
 
@@ -163,7 +163,7 @@ In a patient with PHA1, Riepe et al. (2006) identified a heterozygous glu972-to-
 
 9. Sartorato P, Lapeyraque AL, Armanini D, Kuhnle U, Khaldi Y, Salomon R, Abadie V, Di Battista E, Naselli A, Racine A, and others. Different inactivating mutations of the mineralocorticoid receptor in fourteen families affected by type I pseudohypoaldosteronism. J Clin Endocrinol Metab 88: 2508-17, 2003. [PubMed: 12788847]
 
-10. Tajima T, Kitagawa H, Yokoya S, Tachibana K, Adachi M, Nakae J, Suwa S, Katoh S, Fujieda K. A novel missense mutation of mineralocorticoid receptor gene in one Japanese family with a renal form of pseudohypoaldosteronism type 1. J Clin Endocrinol Metab 85: 4690-4, 2000. [PubMed: 11134129]
+10. Tajima T, Kitagawa H, Yokoya S, Tachibana K, Adachi M, Nakae J, Suwa S, Katoh S, Fujieda K. A novel missense mutation of mineralocorticoid receptor gene in one [passage identical to curator text removed] 1. J Clin Endocrinol Metab 85: 4690-4, 2000. [PubMed: 11134129]
 
 11. Viemann M, Peter M, López-Siguero JP, Simic-Schleicher G, Sippell WG. Evidence for genetic heterogeneity of pseudohypoaldosteronism type 1: identification of a novel mutation in the human mineralocorticoid receptor in one sporadic case and no mutations in two autosomal dominant kindreds. J Clin Endocrinol Metab 86: 2056-9, 2001. [PubMed: 11344206]
 

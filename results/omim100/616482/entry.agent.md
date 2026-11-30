@@ -22,7 +22,7 @@ Tavormina et al. (1999) named the phenotype caused by the FGFR3 lys650-to-met mu
 
 ### Clinical Features
 
-Tavormina et al. (1999) described 4 unrelated individuals with a skeletal dysplasia approaching the severity of thanatophoric dysplasia type I. Three of the 4 developed extensive areas of acanthosis nigricans beginning in early childhood, had severe neurologic impairment, and survived past infancy without prolonged life-support measures.
+Tavormina et al. (1999) described 4 unrelated individuals with a skeletal dysplasia approaching the severity of thanatophoric dysplasia type I. Three of the 4 developed [passage identical to curator text removed], had severe neurologic impairment, and survived past infancy without prolonged life-support measures.
 
 Bellus et al. (1999) provided a more detailed clinical account of the 4 unrelated individuals reported by Tavormina et al. (1999). Severe disturbances of endochondral bone growth approached and overlapped those of thanatophoric dysplasia type I, but the disorder was most often compatible with survival into adulthood. Some patients had unusual bone deformities, such as femoral bowing with reverse (posterior apex) tibial and fibular bowing and 'ram's horn' bowing of the clavicle. Surviving patients had progressive acanthosis nigricans, central nervous system structural anomalies, seizures, and severe developmental delay. Cloverleaf skull and craniosynostosis were not observed. ⚠︎
 
@@ -30,7 +30,7 @@ Zankl et al. (2008) described the prenatal and postnatal features of a patient w
 
 ### Molecular Genetics
 
-In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified a missense mutation in the FGFR3 gene (A1949T), resulting in a lys650-to-met (K650M) substitution at a highly conserved codon in the kinase domain activation loop. The mutation occurred at the nucleotide adjacent to the A1948G (lys650-to-glu; K650E) mutation that causes thanatophoric dysplasia type II. In transient transfection studies, the K650M mutation caused a dramatic increase in constitutive receptor kinase activity, approximately 3 times greater than that observed with the K650E mutation.
+In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified a missense mutation in the FGFR3 gene (A1949T), resulting in a lys650-to-met (K650M) substitution at a highly conserved codon in the kinase domain activation loop. The mutation occurred at the nucleotide adjacent to the A1948G (lys650-to-glu; K650E) mutation that causes thanatophoric dysplasia type II. In transient transfection studies, the K650M [passage identical to curator text removed] K650E mutation.
 
 In a patient with prenatally and postnatally recognized features of SADDAN, Zankl et al. (2008) confirmed the clinical diagnosis by detecting the FGFR3 K650M mutation.
 
@@ -75,7 +75,7 @@ Iwata et al. (2001) introduced the K644M point mutation, corresponding to human 
 **.0001 SEVERE ACHONDROPLASIA WITH DEVELOPMENTAL DELAY AND ACANTHOSIS NIGRICANS (SADDAN)**  
 FGFR3, LYS650MET [A1949T; Lys650Met; K650M]
 
-In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified an A1949T transversion in the FGFR3 gene, resulting in a lys650-to-met (K650M) substitution at a highly conserved codon in the kinase domain activation loop, adjacent to the A1948G (K650E) thanatophoric dysplasia type II mutation. Transient transfection studies showed that K650M caused a dramatic increase in constitutive receptor kinase activity, approximately 3 times greater than that of K650E.
+In 4 unrelated individuals with SADDAN, Tavormina et al. (1999) identified an A1949T transversion in the FGFR3 gene, resulting in a lys650-to-met (K650M) substitution at a highly conserved codon in the kinase domain activation loop, adjacent to the A1948G (K650E) thanatophoric dysplasia type II mutation. Transient transfection studies showed that K650M [passage identical to curator text removed]f K650E.
 
 Iwata et al. (2001) found that mice heterozygous for the corresponding Fgfr3 K644M mutation showed a phenotype similar to human SADDAN, with most surviving the perinatal period.
 

@@ -20,7 +20,7 @@ A number sign (#) is used with this entry because of evidence that brachyolmia t
 
 ### Description
 
-Brachyolmia type 4 with mild epiphyseal and metaphyseal changes is an autosomal recessive skeletal dysplasia. It causes short-trunk short stature that becomes noticeable in childhood. Intelligence and facies are normal. Radiographic features include rectangular vertebral bodies with irregular endplates and narrow intervertebral discs, precocious calcification of the rib cartilages, short femoral necks, and mildly shortened metacarpals. Epiphyseal and metaphyseal changes of the tubular bones vary between patients (Miyake et al., 2012). Miyake et al. (2012) concluded that PAPSS2 mutations produce a skeletal dysplasia family with a gradation of phenotypes ranging from brachyolmia to spondyloepimetaphyseal dysplasia.
+Brachyolmia type 4 with mild epiphyseal and metaphyseal changes is an autosomal recessive skeletal dysplasia. It causes short-trunk short stature that becomes noticeable in childhood. Intelligence and facies are normal. [passage identical to curator text removed] the rib cartilages, short femoral necks, and mildly shortened metacarpals. Epiphyseal and metaphyseal changes of the tubular bones vary between patients (Miyake et al., 2012). Miyake et al. (2012) concluded that PAPSS2 mutations produce a skeletal dysplasia family with a gradation of phenotypes ranging from brachyolmia to spondyloepimetaphyseal dysplasia.
 
 ### Clinical Features
 
@@ -30,7 +30,7 @@ Faiyaz ul Haque et al. (1998) studied a large inbred Pakistani family with a dis
 
 Noordam et al. (2009) described a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, and increased androgen levels.
 
-Miyake et al. (2012) described 6 patients with autosomal recessive brachyolmia: 3 affected members of a Turkish family, 2 Japanese patients, and 1 Korean patient. The patients had short-trunk short stature that became conspicuous during childhood, with normal intelligence and facies. Radiographic features included rectangular vertebral bodies with irregular endplates and narrow intervertebral discs, precocious calcification of the rib cartilages, short femoral necks, and mildly shortened metacarpals. The spinal changes were very similar in all 6 patients, whereas the epiphyseal and metaphyseal changes of the tubular bones varied.
+Miyake et al. (2012) described 6 patients with autosomal recessive brachyolmia: 3 affected members of a Turkish family, 2 Japanese patients, and 1 Korean patient. The patients had short-trunk short stature that became conspicuous during childhood, with normal intelligence and facies. Radiographic features included [passage identical to curator text removed] the rib cartilages, short femoral necks, and mildly shortened metacarpals. The spinal changes were very similar in all 6 patients, whereas the epiphyseal and metaphyseal changes of the tubular bones varied.
 
 ### Inheritance
 
@@ -50,9 +50,9 @@ Miyake et al. (2012) noted that brachyolmia is clinically and genetically hetero
 
 In affected members of a large inbred Pakistani family with SEMD, Faiyaz ul Haque et al. (1998) identified a nonsense mutation in the ATPSK2 gene (PAPSS2). The gene encodes a novel ATP sulfurylase/APS kinase that catalyzes the activation of inorganic sulfate to PAPS.
 
-In a girl with premature pubarche and androgen excess, Noordam et al. (2009) identified compound heterozygous mutations in the PAPSS2 gene. In vitro, they coincubated human SULT2A1 with wildtype or mutant PAPSS2 proteins, which confirmed that the mutations were inactivating.
+In a girl with premature pubarche and androgen excess, Noordam et al. (2009) [passage identical to curator text removed]. In vitro, they coincubated human SULT2A1 with wildtype or mutant PAPSS2 proteins, which confirmed that the mutations were inactivating.
 
-In 3 affected members of a Turkish family with autosomal recessive brachyolmia, Miyake et al. (2012) used exon capture followed by next-generation sequencing. They identified a homozygous loss-of-function mutation in the PAPSS2 gene, c.337_338insG (p.A113GfsX18). In 3 additional patients with a similar brachyolmia phenotype (2 Japanese and 1 Korean), they found PAPSS2 mutations as follows: - 1 patient was homozygous for a splice site mutation (IVS3+2delT). - 1 patient was compound heterozygous for 2 loss-of-function mutations, c.616-634del19 (p.V206SfsX9) and c.1309-1310delAG (p.R437GfsX19). - 1 patient was compound heterozygous for 2 loss-of-function mutations, c.480_481insCGTA (p.K161RfsX6) and c.661delA (p.I221SfsX40).
+In 3 affected members of a Turkish family with autosomal recessive brachyolmia, Miyake et al. (2012) used exon capture followed by next-generation sequencing. They [passage identical to curator text removed], c.337_338insG (p.A113GfsX18). In 3 additional patients with a similar brachyolmia phenotype (2 Japanese and 1 Korean), they found PAPSS2 mutations as follows: - 1 patient was homozygous for a splice site mutation (IVS3+2delT). - 1 patient was compound heterozygous for 2 loss-of-function mutations, c.616-634del19 (p.V206SfsX9) and c.1309-1310delAG (p.R437GfsX19). - 1 patient was compound heterozygous for 2 loss-of-function mutations, c.480_481insCGTA (p.K161RfsX6) and c.661delA (p.I221SfsX40).
 
 ### Genotype/Phenotype Correlations
 
@@ -113,7 +113,7 @@ In affected members of a large inbred Pakistani family with autosomal recessive 
 **.0002 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 1-BP INS, 337G [c.337_338insg; p.A113G]
 
-In 3 affected members of a Turkish family with autosomal recessive brachyolmia, Miyake et al. (2012) used exon capture followed by next-generation sequencing. They identified a homozygous loss-of-function mutation in the PAPSS2 gene, c.337_338insG, which results in a frameshift (p.A113GfsX18).
+In 3 affected members of a Turkish family with autosomal recessive brachyolmia, Miyake et al. (2012) used exon capture followed by next-generation sequencing. They [passage identical to curator text removed], c.337_338insG, which results in a frameshift (p.A113GfsX18).
 
 **.0003 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 1-BP DEL, IVS3DS, T, +2
@@ -123,22 +123,22 @@ Miyake et al. (2012) studied 3 patients (2 Japanese and 1 Korean) with brachyolm
 **.0004 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 19-BP DEL, NT616 [c.616-634del19; p.V206S]
 
-Miyake et al. (2012) studied 3 patients (2 Japanese and 1 Korean) with brachyolmia. In 1 of them, they identified compound heterozygous loss-of-function mutations in the PAPSS2 gene: a 19-bp deletion (c.616-634del19), which results in a frameshift (p.V206SfsX9), and a 2-bp deletion (c.1309-1310delAG; p.R437GfsX19).
+Miyake et al. (2012) studied 3 patients (2 Japanese and 1 Korean) with brachyolmia. In 1 of them, they [passage identical to curator text removed] PAPSS2 gene: a 19-bp deletion (c.616-634del19), which results in a frameshift (p.V206SfsX9), and a 2-bp deletion (c.1309-1310delAG; p.R437GfsX19).
 
 **.0005 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 2-BP DEL, 1309AG [c.1309-1310delag; p.R437G]
 
-Miyake et al. (2012) studied 3 patients (2 Japanese and 1 Korean) with brachyolmia. In 1 of them, they identified compound heterozygous loss-of-function mutations in the PAPSS2 gene: a 2-bp deletion (c.1309-1310delAG), which results in a frameshift (p.R437GfsX19), and a 19-bp deletion (c.616-634del19; p.V206SfsX9).
+Miyake et al. (2012) studied 3 patients (2 Japanese and 1 Korean) with brachyolmia. In 1 of them, they [passage identical to curator text removed] PAPSS2 gene: a 2-bp deletion (c.1309-1310delAG), which results in a frameshift (p.R437GfsX19), and a 19-bp deletion (c.616-634del19; p.V206SfsX9).
 
 **.0006 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 4-BP INS, 480CGTA [c.480_481inscgta; p.K161R]
 
-Miyake et al. (2012) studied 3 patients (2 Japanese and 1 Korean) with brachyolmia. In 1 of them, they identified compound heterozygous loss-of-function mutations in the PAPSS2 gene: a 4-bp insertion (c.480_481insCGTA), which results in a frameshift (p.K161RfsX6), and a 1-bp deletion (c.661delA; p.I221SfsX40).
+Miyake et al. (2012) studied 3 patients (2 Japanese and 1 Korean) with brachyolmia. In 1 of them, they [passage identical to curator text removed] PAPSS2 gene: a 4-bp insertion (c.480_481insCGTA), which results in a frameshift (p.K161RfsX6), and a 1-bp deletion (c.661delA; p.I221SfsX40).
 
 **.0007 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 1-BP DEL, 661A [c.661dela; p.I221S]
 
-Miyake et al. (2012) studied 3 patients (2 Japanese and 1 Korean) with brachyolmia. In 1 of them, they identified compound heterozygous loss-of-function mutations in the PAPSS2 gene: a 1-bp deletion (c.661delA), which results in a frameshift (p.I221SfsX40), and a 4-bp insertion (c.480_481insCGTA; p.K161RfsX6).
+Miyake et al. (2012) studied 3 patients (2 Japanese and 1 Korean) with brachyolmia. In 1 of them, they [passage identical to curator text removed] PAPSS2 gene: a 1-bp deletion (c.661delA), which results in a frameshift (p.I221SfsX40), and a 4-bp insertion (c.480_481insCGTA; p.K161RfsX6).
 
 ### REFERENCES
 

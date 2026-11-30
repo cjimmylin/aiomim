@@ -74,17 +74,17 @@ Mitchison et al. (2012) found that morpholino knockdown of dnaaf3 in zebrafish m
 **.0001 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, LEU108PRO [c.323T>C; p.L108P]
 
-In affected members of a consanguineous family of Arabic origin (UCL89) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) identified a homozygous c.323T-C transition in exon 3 of the DNAAF3 gene, resulting in a leu108-to-pro (L108P) substitution. Unaffected parents and sibs were heterozygous. The mutation was not found in population-matched control chromosomes or in the dbSNP, 1000 Genomes, or NHLBI-ESP databases. Respiratory cilia from affected individuals were immotile. Transmission electron microscopy showed loss of both outer and inner dynein arms.
+In affected members of a consanguineous family of Arabic origin (UCL89) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed]. Unaffected parents and sibs were heterozygous. The mutation was not found in population-matched control chromosomes or in the dbSNP, 1000 Genomes, or NHLBI-ESP databases. Respiratory cilia from affected individuals were immotile. Transmission electron microscopy showed loss of both outer and inner dynein arms.
 
 **.0002 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, ARG136TER [c.406C>T; p.R136*]
 
-In affected members of a consanguineous family of Arabic origin (UCL66/67) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) identified a homozygous c.406C-T transition in exon 4 of the DNAAF3 gene, resulting in an arg136-to-ter (R136X) substitution. Unaffected parents and sibs were heterozygous. The mutation was not found in population-matched control chromosomes or in the dbSNP, 1000 Genomes, or NHLBI-ESP databases. Respiratory cilia from affected individuals were immotile.
+In affected members of a consanguineous family of Arabic origin (UCL66/67) with primary ciliary dyskinesia-2 (CILD2), Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] Unaffected parents and sibs were heterozygous. The mutation was not found in population-matched control chromosomes or in the dbSNP, 1000 Genomes, or NHLBI-ESP databases. Respiratory cilia from affected individuals were immotile.
 
 **.0003 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, 1-BP INS, 762T [c.762_763inst; p.V255Cfs; p.V255fs]
 
-In affected members of a UK-Pakistani family (UCL71) with primary ciliary dyskinesia-2 (CILD2) from a first-cousin union, Mitchison et al. (2012) identified a homozygous 1-bp insertion (c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion was predicted to cause a frameshift, giving a val255-to-cys change followed by 11 novel amino acids and a premature stop codon (V255CfsX12). Unaffected parents and sibs were heterozygous. The variant was absent from 172 control UK-Pakistani chromosomes. Respiratory cilia from affected individuals were immotile.
+In affected members of a UK-Pakistani family (UCL71) with primary ciliary dyskinesia-2 (CILD2) from a first-cousin union, Mitchison et al. (2012) [passage identical to curator text removed]c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion was predicted to cause a frameshift, giving a val255-to-cys change followed by 11 novel amino acids and a premature stop codon (V255CfsX12). Unaffected parents and sibs were heterozygous. The variant was absent from 172 control UK-Pakistani chromosomes. Respiratory cilia from affected individuals were immotile.
 
 ### REFERENCES
 

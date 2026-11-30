@@ -134,7 +134,7 @@ In a patient with CIDFS (patient 3), Ufartes et al. (2020) used single exome seq
 **.0004 CAMPTODACTYLY, IMPAIRED INTELLECTUAL DEVELOPMENT, AND FACIAL DYSMORPHISM SYNDROME**  
 FBRSL1, 1-BP DUP, 371C [c.371dupC; p.Cys125Leufs*7]
 
-In an Italian girl with CIDFS, Bukvic et al. (2024) used trio clinical exome sequencing to identify a de novo heterozygous 1-bp duplication (c.371dupC, NM_001142641.2) in exon 2 of the FBRSL1 gene, predicted to cause a frameshift and premature stop codon (Cys125LeufsTer7). The result is a predicted protein of 131 amino acids. Sanger sequencing of the patient and parents confirmed de novo occurrence.
+In an Italian girl with CIDFS, Bukvic et al. (2024) used trio clinical exome sequencing to identify a de novo heterozygous 1-bp [passage identical to curator text removed] (Cys125LeufsTer7). The result is a predicted protein of 131 amino acids. Sanger sequencing of the patient and parents confirmed de novo occurrence.
 
 **.0005 CAMPTODACTYLY, IMPAIRED INTELLECTUAL DEVELOPMENT, AND FACIAL DYSMORPHISM SYNDROME**  
 FBRSL1, FS, ALA128CYS [p.Ala128Cysfs*5]

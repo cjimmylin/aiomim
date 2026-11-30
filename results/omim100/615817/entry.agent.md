@@ -14,7 +14,7 @@ MENTAL RETARDATION, AUTOSOMAL RECESSIVE 43
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive intellectual developmental disorder-43 (MRT43) is caused by homozygous or compound heterozygous mutation in the WASHC4 gene (also known as KIAA1033 or SWIP). ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]aused by homozygous or compound heterozygous mutation in the WASHC4 gene (also known as KIAA1033 or SWIP). ⚠︎
 
 ### Description
 

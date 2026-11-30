@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that common variab
 
 ### Description
 
-Common variable immunodeficiency-15 (CVID15) is an autosomal dominant primary antibody deficiency. Patients have low levels of IgM, IgG and IgA, or more broadly hypogammaglobulinemia, and recurrent bacterial infections of the respiratory and gastrointestinal tracts. Peripheral B- and T-cell subpopulations are normal, but circulating plasmablasts are reduced and B cells do not differentiate normally into plasma cells. Severity varies, ranging from transient hypogammaglobulinemia and specific antibody deficiency to CVID (Schubert et al., 2018). ⚠︎
+[passage identical to curator text removed] primary antibody deficiency. Patients have low levels of IgM, IgG and IgA, or more broadly hypogammaglobulinemia, and recurrent bacterial infections of the respiratory and gastrointestinal tracts. Peripheral B- and T-cell subpopulations are normal, but circulating plasmablasts are reduced and B cells do not differentiate normally into plasma cells. Severity varies, ranging from transient hypogammaglobulinemia and specific antibody deficiency to CVID (Schubert et al., 2018). ⚠︎
 
 ### Clinical Features
 
@@ -32,7 +32,7 @@ Schubert et al. (2018) performed genome-wide linkage analysis in Family I and fo
 
 ### Molecular Genetics
 
-In the 10 affected members of Family I, Schubert et al. (2018) identified a heterozygous c.254T-A transversion in the SEC61A1 gene, resulting in a val85-to-asp (V85D) substitution. Sanger sequencing confirmed that the mutation segregated perfectly with the disease in the family. In HeLa cells, the V85D mutation impaired cotranslational translocation of preprolactin. Overexpressing the mutant reduced the calcium load of the endoplasmic reticulum, which the authors attributed to a dominant effect of increased calcium leakage through the channel. ⚠︎
+In the 10 affected members of Family I, Schubert et al. (2018) [passage identical to curator text removed]. Sanger sequencing confirmed that the mutation segregated perfectly with the disease in the family. In HeLa cells, the V85D mutation impaired cotranslational translocation of preprolactin. Overexpressing the mutant reduced the calcium load of the endoplasmic reticulum, which the authors attributed to a dominant effect of increased calcium leakage through the channel. ⚠︎
 
 Schubert et al. (2018) carried out targeted sequencing of SEC61A1 in more than 200 additional patients with primary antibody deficiency and found a nonsense mutation in 1 of them. They identified a heterozygous c.1325G-T transversion in SEC61A1, resulting in a glu381-to-ter (E381X) substitution, in the index patient of Family II (II.P3). His mother and grandmother (II.P1) also carried the mutation. The gnomAD database listed no premature stop mutations in SEC61A1 in healthy individuals.
 
@@ -81,12 +81,12 @@ Schubert et al. (2018) found that purified B cells from mutation carriers in bot
 **.0001 IMMUNODEFICIENCY, COMMON VARIABLE, 15**  
 SEC61A1, VAL85ASP [c.254T>A; p.V85D]
 
-Schubert et al. (2018) studied 10 affected members of a family (Family I) with IgM, IgG and IgA deficiency, severe recurrent bacterial infections and defective plasma cell differentiation (CVID15). In all of them they identified a heterozygous c.254T-A transversion in the SEC61A1 gene, resulting in a val85-to-asp (V85D) substitution. The mutation segregated perfectly with the disease in the family, which showed linkage to chromosome 3 with a peak LOD score of 3.31. In HeLa cells, the mutant impaired cotranslational translocation of preprolactin and reduced the calcium load of the endoplasmic reticulum, consistent with a dominant effect from increased calcium leakage. In multiple myeloma cell lines, stable expression of V85D activated the terminal unfolded protein response. ⚠︎
+Schubert et al. (2018) studied 10 affected members of a family (Family I) with IgM, IgG and IgA deficiency, severe recurrent bacterial infections and defective plasma cell differentiation (CVID15). In all of them they [passage identical to curator text removed]. The mutation segregated perfectly with the disease in the family, which showed linkage to chromosome 3 with a peak LOD score of 3.31. In HeLa cells, the mutant impaired cotranslational translocation of preprolactin and reduced the calcium load of the endoplasmic reticulum, consistent with a dominant effect from increased calcium leakage. In multiple myeloma cell lines, stable expression of V85D activated the terminal unfolded protein response. ⚠︎
 
 **.0002 IMMUNODEFICIENCY, COMMON VARIABLE, 15**  
 SEC61A1, GLU381TER [c.1325G>T; p.E381*]
 
-In an 8-year-old boy (II.P3, Family II) with hypogammaglobulinemia since birth (CVID15), Schubert et al. (2018) identified a heterozygous c.1325G-T transversion in the SEC61A1 gene, resulting in a glu381-to-ter (E381X) substitution. His mother and grandmother (II.P1) also carried the mutation. The grandmother had more frequent upper respiratory infections and recurrent bilateral bacterial otitis media in childhood, but her immunoglobulin levels were normal at age 66. Naive B cells from carriers had reduced SEC61A1 protein, and no truncated protein was detected, which the authors took to indicate nonsense-mediated mRNA decay and haploinsufficiency. B cells from carriers showed reduced plasma cell differentiation in vitro. ⚠︎
+In an 8-year-old boy (II.P3, Family II) with hypogammaglobulinemia since birth (CVID15), Schubert et al. (2018) [passage identical to curator text removed] His mother and grandmother (II.P1) also carried the mutation. The grandmother had more frequent upper respiratory infections and recurrent bilateral bacterial otitis media in childhood, but her immunoglobulin levels were normal at age 66. Naive B cells from carriers had reduced SEC61A1 protein, and no truncated protein was detected, which the authors took to indicate nonsense-mediated mRNA decay and haploinsufficiency. B cells from carriers showed reduced plasma cell differentiation in vitro. ⚠︎
 
 ### REFERENCES
 

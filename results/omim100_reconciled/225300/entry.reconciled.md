@@ -64,7 +64,7 @@ In their kindred, Ugur and Tolun (2008) excluded linkage to 4 of the 5 known SHF
 
 Ugur and Tolun (2008) studied a large consanguineous kindred with autosomal recessive SHFM. They identified a homozygous missense mutation in the WNT10B gene, arg332-to-trp (R332W), in all affected members except the 1 atypical case. An asymptomatic female was also homozygous for the mutation. In most affected subjects they also detected a rare TP63 insertion variant (rs34201045) at the alternate promoter for the N-terminally truncated p63 isoform.
 
-In a patient with sporadic SHFM, Blattner et al. (2010) identified a homozygous 4-bp duplication in the WNT10B gene that results in a premature termination codon. Nine relatives who were heterozygous for the duplication showed no sign of SHFM.
+In a patient with sporadic SHFM, Blattner et al. (2010) [passage identical to curator text removed] in the WNT10B gene that results in a premature termination codon. Nine relatives who were heterozygous for the duplication showed no sign of SHFM.
 
 In an Indian girl with SHFM, sparse hair, and interrupted eyebrows, Kantaputra et al. (2018) identified a novel homozygous 3-bp deletion in the WNT10B gene (c.695_697delACA), which removes asn232 (N232del). The deletion lies at a critical position in the protein structure. Protein modeling predicted that it was likely to severely affect protein structure and function. The authors predicted that it would probably shorten the protein's lifetime and prevent binding to its receptors and other ligands.
 
@@ -99,7 +99,7 @@ Ugur and Tolun (2008) studied a large consanguineous kindred with autosomal rece
 **.0002 SPLIT-HAND/FOOT MALFORMATION 6**  
 WNT10B, 4-BP DUP
 
-In a patient with sporadic SHFM, Blattner et al. (2010) identified a homozygous 4-bp duplication in the WNT10B gene that results in a premature termination codon. Nine heterozygous relatives showed no sign of SHFM.
+In a patient with sporadic SHFM, Blattner et al. (2010) [passage identical to curator text removed] in the WNT10B gene that results in a premature termination codon. Nine heterozygous relatives showed no sign of SHFM.
 
 **.0003 SPLIT-HAND/FOOT MALFORMATION 6**  
 WNT10B, 3-BP DEL, 695ACA [c.695_697delaca; p.N232del]

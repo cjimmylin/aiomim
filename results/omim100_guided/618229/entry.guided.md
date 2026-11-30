@@ -30,7 +30,7 @@ The transmission pattern of MC1DN7 in the families reported by Benit et al. (200
 
 In 3 sibs from a consanguineous family with MC1DN7, Benit et al. (2003) identified a homozygous 4-bp deletion in intron 2 of the NDUFV2 gene (IVS2+5_+8delGTAA). They detected it by denaturing high performance liquid chromatography and sequence analysis. The mutation altered the consensus splice-donor site of exon 2 and resulted in a 70% decrease in NDUFV2 protein and complex I deficiency.
 
-In 2 sibs with MC1DN7 who had hypertrophic cardiomyopathy and brain atrophy, Cameron et al. (2015) identified compound heterozygous mutations in the NDUFV2 gene by whole-exome sequencing. One allele was the previously reported intronic mutation (c.IVS2+1delGTAA). The other was a novel insertion (c.669_670insG) predicted to cause a frameshift (Ser224ValfsTer3). Screening of 10 probands with complex I deficiency from different families revealed a second, consanguineous family in which the affected sibs were homozygous for the c.IVS2+1delGTAA mutation. These 3 affected sibs (of 5) had Leigh syndrome without cardiac involvement.
+In 2 sibs with MC1DN7 who had hypertrophic cardiomyopathy and brain atrophy, Cameron et al. (2015) [passage identical to curator text removed] NDUFV2 gene by whole-exome sequencing. One allele was the previously reported intronic mutation (c.IVS2+1delGTAA). The other was a novel insertion (c.669_670insG) predicted to cause a frameshift (Ser224ValfsTer3). Screening of 10 probands with complex I deficiency from different families revealed a second, consanguineous family in which the affected sibs were homozygous for the c.IVS2+1delGTAA mutation. These 3 affected sibs (of 5) had Leigh syndrome without cardiac involvement.
 
 ### Genotype/Phenotype Correlations
 
@@ -69,7 +69,7 @@ Cameron et al. (2015) found this intronic mutation, which they designated c.IVS2
 **.0002 MITOCHONDRIAL COMPLEX I DEFICIENCY, NUCLEAR TYPE 7**  
 NDUFV2, 1-BP INS, 669G [c.669_670insG; p.Ser224Valfs*3]
 
-In 2 sibs with MC1DN7 who had hypertrophic cardiomyopathy and brain atrophy, Cameron et al. (2015) identified compound heterozygous mutations in the NDUFV2 gene by whole-exome sequencing. One allele was a 1-bp insertion (c.669_670insG) predicted to cause a frameshift (Ser224ValfsTer3). The other was the intronic c.IVS2+1delGTAA mutation.
+In 2 sibs with MC1DN7 who had hypertrophic cardiomyopathy and brain atrophy, Cameron et al. (2015) [passage identical to curator text removed] NDUFV2 gene by whole-exome sequencing. One allele was a 1-bp insertion (c.669_670insG) predicted to cause a frameshift (Ser224ValfsTer3). The other was the intronic c.IVS2+1delGTAA mutation.
 
 ### REFERENCES
 

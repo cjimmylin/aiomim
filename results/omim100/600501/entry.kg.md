@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that ABCD syndrome
 
 ### Description
 
-ABCD syndrome is an autosomal recessive neural crest syndrome. Its name comes from its features: albinism, black lock, cell migration disorder of the neurocytes of the gut (Hirschsprung disease), and deafness (Gross et al., 1995; Verheij et al., 2002). Verheij et al. (2002) noted that the phenotype clearly overlaps with Shah-Waardenburg syndrome, which comprises sensorineural deafness, hypopigmentation of the skin, hair and irides, and Hirschsprung disease.
+ABCD syndrome is an autosomal recessive neural crest syndrome. Its name comes from its features: [passage identical to curator text removed] (Gross et al., 1995; Verheij et al., 2002). Verheij et al. (2002) noted that the phenotype clearly overlaps with Shah-Waardenburg syndrome, which comprises sensorineural deafness, hypopigmentation of the skin, hair and irides, and Hirschsprung disease.
 
 ### Clinical Features
 

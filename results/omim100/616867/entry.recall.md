@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that spinal muscular atrophy with congenital bone fractures-2 (SMABF2) is caused by homozygous mutation in the ASCC1 gene (614215) on chromosome 10q22.1.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous mutation in the ASCC1 gene (614215) on chromosome 10q22.1.
 
 ### Description
 

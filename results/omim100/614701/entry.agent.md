@@ -146,12 +146,12 @@ Deardorff et al. (2012) found that RAD21 mutations disrupted transcription in a 
 **.0001 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, PRO376ARG [c.1127C>G; p.Pro376Arg]
 
-In patient 5 of Deardorff et al. (2012), Krab et al. (2020) tabulated a de novo c.1127C-G transversion in exon 9 of the RAD21 gene, resulting in a pro376-to-arg (P376R) substitution in the RAD21-STAG domain. Protein modeling predicted that the variant forms a new salt bridge between RAD21 and STAG2, over-stabilizing their interaction.
+In patient 5 of Deardorff et al. (2012), Krab et al. (2020) tabulated a de novo c.1127C-G transversion in exon 9 of [passage identical to curator text removed] the RAD21-STAG domain. Protein modeling predicted that the variant forms a new salt bridge between RAD21 and STAG2, over-stabilizing their interaction.
 
 **.0002 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, CYS585ARG [c.1753T>C; p.Cys585Arg]
 
-In patient 6 of Deardorff et al. (2012), Krab et al. (2020) tabulated a de novo c.1753T-C transition in exon 14 of the RAD21 gene, resulting in a cys585-to-arg (C585R) substitution. Krab et al. (2020) found the same variant in 2 members of an unrelated family (parents not tested). Molecular dynamics modeling showed that C585R causes the adjacent arg586 to lose its interaction with glu577, destabilizing the RAD21-SMC1A domain.
+In patient 6 of Deardorff et al. (2012), Krab et al. (2020) tabulated a de novo c.1753T-C transition in exon 14 of [passage identical to curator text removed]. Krab et al. (2020) found the same variant in 2 members of an unrelated family (parents not tested). Molecular dynamics modeling showed that C585R causes the adjacent arg586 to lose its interaction with glu577, destabilizing the RAD21-SMC1A domain.
 
 **.0003 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, 665-BP DEL, EX13 [c.1621-388_1704+193del; p.Asp541_Gln568del]
@@ -166,7 +166,7 @@ In a patient with atypical CdLS with developmental delay, characteristic facial 
 **.0005 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, 1-BP DEL, 704G [c.704delG; p.Ser235IlefsTer19]
 
-In a patient with mild CdLS, Boyle et al. (2017) identified a heterozygous 1-bp deletion (c.704delG) in the RAD21 gene, predicted to result in a frameshift and premature stop codon (Ser235IlefsTer19). The deletion was also present in the patient's mother and 2 aunts, who did not fulfill the diagnostic criteria for CdLS. ⚠︎
+In a patient with mild CdLS, Boyle et al. (2017) identified a heterozygous 1-bp deletion (c.704delG) [passage identical to curator text removed] stop codon (Ser235IlefsTer19). The deletion was also present in the patient's mother and 2 aunts, who did not fulfill the diagnostic criteria for CdLS. ⚠︎
 
 **.0006 CORNELIA DE LANGE SYNDROME 4**  
 RAD21, GLN592DEL [c.1774_1776del; p.Gln592del]

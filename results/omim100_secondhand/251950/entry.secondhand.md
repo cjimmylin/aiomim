@@ -34,7 +34,7 @@ Burnyte et al. (2023) reported 2 adult sibs whose symptoms began at about 14 yea
 
 Abdel-Hamid et al. (2024) reported 3 patients from 2 families. Patient 1 had the congenital form of the disease. Patients 2 and 3 had progressive microcephaly, infantile-onset seizures, progressive cortical atrophy, white matter loss, bilateral degeneration of the basal ganglia, and cystic encephalomalacia. The authors proposed infantile onset as a distinct phenotype within a spectrum defined by age at onset.
 
-Nakamura et al. (2024) reported 14 individuals from 12 unrelated families with biallelic PNPLA8 variants. These included a family previously reported by Denommé-Pichon et al. (2022) without details. Common features were central hypotonia (13 of 13), dystonia (8 of 12), seizures (10 of 14), and cerebellar atrophy (12 of 12). The 8 patients from families 1 through 8 had severe disease. Features in this group included congenital microcephaly (5 of 7), global developmental delay with no milestones attained (7 of 7), peripheral spasticity (7 of 8), and seizures beginning within 7 months of age (8 of 8). Their brain imaging showed a simplified gyral pattern (6 of 6), pontocerebellar hypoplasia (7 of 7), and severe progressive atrophy of the cerebral cortex (5 of 5). By contrast, 4 patients from families 11 and 12 had milder disease. All 4 learned to walk and later lost milestones, 3 had ataxia, and 3 had mild or no intellectual disability. Their MRI showed progressive cerebellar atrophy with little or no loss of cerebral cortical volume. Patients from families 9 and 10 were of intermediate severity. Nakamura et al. (2024) concluded that PNPLA8-related neurologic disease forms a continuum, ranging from developmental and/or degenerative epileptic-dyskinetic encephalopathy to childhood-onset neurodegeneration.
+Nakamura et al. (2024) reported 14 individuals from 12 unrelated families with biallelic PNPLA8 variants. These included a family previously reported by Denommé-Pichon et al. (2022) without details. Common features were central hypotonia (13 of 13), dystonia (8 of 12), seizures (10 of 14), and cerebellar atrophy (12 of 12). The 8 patients from families 1 through 8 had severe disease. Features in this group included congenital microcephaly (5 of 7), global developmental delay with no milestones attained (7 of 7), peripheral spasticity (7 of 8), and seizures beginning within 7 months of age (8 of 8). Their brain imaging showed a simplified gyral pattern (6 of 6), pontocerebellar hypoplasia (7 of 7), and severe progressive atrophy of the cerebral cortex (5 of 5). By contrast, 4 patients from families 11 and 12 had milder disease. All 4 learned to walk and later lost milestones, 3 had ataxia, and 3 had mild or no intellectual disability. Their MRI showed progressive cerebellar atrophy with little or no loss of cerebral cortical volume. Patients from families 9 and 10 were of intermediate severity. Nakamura et al. (2024) concluded that PNPLA8-related neurologic disease forms a continuum, ranging from developmental and/or degenerative epileptic-[passage identical to curator text removed].
 
 ### Inheritance
 
@@ -136,29 +136,29 @@ Mancuso et al. (2009) found that loss of iPLA2-gamma (Pnpla8) in mice caused pro
 **.0001 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, 4-BP DEL, 334AATT [NM_001256011.1:c.334_337delAATT; p.Asn112HisfsX29]
 
-In a girl with mitochondrial myopathy and lactic acidosis, Saunders et al. (2015) found compound heterozygosity for 2 mutations in the PNPLA8 gene: a 4-bp deletion (c.334_337delAATT), predicted to cause a frameshift (p.Asn112HisfsX29), and a 2-bp deletion (c.1975_1976delAG; p.Leu659AlafsX4). The mutations were found by exome sequencing and confirmed by Sanger sequencing, and each was inherited from a carrier parent. Neither was found in the Exome Sequencing Project. PNPLA8 protein was markedly reduced in the patient's muscle.
+In a girl with mitochondrial myopathy and lactic acidosis, Saunders et al. (2015) found compound heterozygosity for 2 [passage identical to curator text removed]), predicted to cause a frameshift (p.Asn112HisfsX29), and a 2-bp deletion (c.1975_1976delAG; p.Leu659AlafsX4)[passage identical to curator text removed] and each was inherited from a carrier parent. Neither was found in the Exome Sequencing Project. PNPLA8 protein was markedly reduced in the patient's muscle.
 
 **.0002 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, 2-BP DEL, 1975AG [NM_001256011.1:c.1975_1976delAG; p.Leu659AlafsX4]
 
-For discussion of the 2-bp deletion in the PNPLA8 gene (c.1975_1976delAG; p.Leu659AlafsX4), found in compound heterozygous state in a patient with mitochondrial myopathy and lactic acidosis by Saunders et al. (2015), see PNPLA8, 4-BP DEL, 334AATT.
+For discussion of the 2-bp deletion in the PNPLA8 gene (c.1975_1976delAG; p.Leu659AlafsX4), [passage identical to curator text removed] and lactic acidosis by Saunders et al. (2015), see PNPLA8, 4-BP DEL, 334AATT.
 
 **.0003 MITOCHONDRIAL NEURODEGENERATIVE DISEASE, PNPLA8-RELATED**  
 PNPLA8, GLU173TER [NM_001256007.1:c.517G>T; p.Glu173Ter]
 
-In a girl born to consanguineous Indian parents, with congenital microcephaly, neonatal seizures, spasticity, and hypoplasia of the cerebellum and brainstem, Shukla et al. (2018) used whole-exome sequencing to identify a homozygous c.517G-T transversion in the PNPLA8 gene, resulting in a glu173-to-ter (E173X) substitution. Sanger sequencing showed that both parents were heterozygous.
+In a girl born to consanguineous Indian parents, with congenital microcephaly, neonatal seizures, spasticity, and hypoplasia of the cerebellum and brainstem, Shukla et al. (2018) used whole-exome sequencing to identify a homozygous c.517G-T transversion [passage identical to curator text removed] Sanger sequencing showed that both parents were heterozygous.
 
 **.0004 MITOCHONDRIAL NEURODEGENERATIVE DISEASE, PNPLA8-RELATED**  
 PNPLA8, 2-BP DEL, 2275CT [NM_001256007.1:c.2275_2276delCT; p.Leu759AlafsTer4]
 
-In a girl with regression after 13 months of age, epilepsia partialis continua, acquired microcephaly, dystonia, lactic acidosis, and hypertrophic cardiomyopathy, Shukla et al. (2018) found compound heterozygosity for 2 mutations in the PNPLA8 gene: a 2-bp deletion (c.2275_2276delCT; p.Leu759AlafsTer4) and a c.419C-A transversion resulting in a ser140-to-ter (S140X) substitution. The mutations were found by whole-exome sequencing and were inherited from carrier parents.
+In a girl with regression after 13 months of age, epilepsia partialis continua, acquired microcephaly, dystonia, lactic acidosis, and hypertrophic cardiomyopathy, Shukla et al. (2018) found compound heterozygosity for 2 mutations in the PNPLA8 gene: a 2-bp deletion (c.2275_2276delCT; p.Leu759AlafsTer4) and a c.419C-A transversion resulting in a ser140-to-ter (S140X[passage identical to curator text removed] were inherited from carrier parents.
 
 In 2 sibs with adolescent-onset cerebellar ataxia and sensorimotor polyneuropathy with preserved cognition, Burnyte et al. (2023) found compound heterozygosity for the maternally inherited c.2275_2276del (p.Leu759AlafsTer4) mutation and a novel 1-bp deletion, c.2269del (p.Thr757GlnfsTer10). The 2 variants were shown to be in trans.
 
 **.0005 MITOCHONDRIAL NEURODEGENERATIVE DISEASE, PNPLA8-RELATED**  
 PNPLA8, SER140TER [NM_001256007.1:c.419C>A; p.Ser140Ter]
 
-For discussion of the c.419C-A transversion in the PNPLA8 gene, resulting in a ser140-to-ter (S140X) substitution, found in compound heterozygous state in a patient with a neurodegenerative mitochondrial phenotype by Shukla et al. (2018), see PNPLA8, 2-BP DEL, 2275CT.
+For discussion of the c.419C-A transversion [passage identical to curator text removed] found in compound heterozygous state in a patient with a neurodegenerative mitochondrial phenotype by Shukla et al. (2018), see PNPLA8, 2-BP DEL, 2275CT.
 
 **.0006 MITOCHONDRIAL NEURODEGENERATIVE DISEASE, PNPLA8-RELATED**  
 PNPLA8, 1874A-G [c.1874A>G]
@@ -173,7 +173,7 @@ For discussion of the 1-bp deletion in the PNPLA8 gene (c.2269del; p.Thr757Glnfs
 **.0008 MITOCHONDRIAL NEURODEGENERATIVE DISEASE, PNPLA8-RELATED**  
 PNPLA8, ARG411TER [c.1231C>T; p.Arg411Ter]
 
-Using exome sequencing, Abdel-Hamid et al. (2024) identified a c.1231C-T transition in the PNPLA8 gene, resulting in an arg411-to-ter (R411X) substitution, in a family with PNPLA8-related mitochondriopathy.
+Using exome sequencing, Abdel-Hamid et al. (2024) identified a c.1231C-T transition [passage identical to curator text removed], in a family with PNPLA8-related mitochondriopathy.
 
 **.0009 MITOCHONDRIAL NEURODEGENERATIVE DISEASE, PNPLA8-RELATED**  
 PNPLA8, VAL520ASP [c.1559T>A; p.Val520Asp]

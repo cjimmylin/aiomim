@@ -35,7 +35,7 @@ Bell et al. (1992) described deficiency of the monocyte ectoenzyme non-specific 
 
 Schaller et al. (2001) found increased concentrations of IgG against glucose-6-phosphate isomerase (GPI) in the serum and synovial fluid of 64% of patients with RA, but not in controls. Concentrations of soluble GPI were also elevated in the sera and synovial fluids of RA patients, which led to immune complex formation.
 
-Mahdi et al. (2009) studied 1,497 individuals from 3 RA cohorts. Antibodies to the immunodominant CEP-1 epitope of citrullinated alpha-enolase were present in 43 to 63% of anti-CCP-positive individuals, and this subset was preferentially linked to HLA-DRB1*04.
+Mahdi et al. (2009) studied 1,497 individuals from 3 RA cohorts. Antibodies to the immunodominant CEP-1 epitope of citrullinated alpha-enolase were present in 43 to 63% of [passage identical to curator text removed]
 
 Ito et al. (2014) used ELISA to show that serum IgG autoantibodies against RPL23A were present in a significantly higher proportion of RA patients (16.8% of 374) than of healthy controls (1.3% of 74). Two of 23 patients with psoriatic arthritis (8.7%) were positive. None of 11 patients with osteoarthritis, 30 with systemic lupus erythematosus or 10 with polymyositis/dermatomyositis were positive. Ito et al. (2014) tested synovial fluid from 24 RA patients and 9 healthy individuals and found CD4+ T cells that produced IFN-gamma on stimulation with recombinant RPL23A in a subset of the RA patients. RPL23A mRNA was expressed ubiquitously in healthy human tissues. RPL23A protein was present in the cytoplasm of synovial cells, including CD55+ fibroblast-like synoviocytes, in both RA and osteoarthritis synovium. The authors suggested that these responses may have a pathogenic role in at least a subset of patients with RA or psoriatic arthritis. ⚠︎
 
@@ -163,7 +163,7 @@ Remmers et al. (2007) tested SNPs in and around 13 candidate genes in the previo
 
 Martínez et al. (2008) genotyped STAT4 rs7574865 in 575 Spanish RA patients and 723 ethnically matched controls and confirmed the association with RA (T vs G allele, P = 1.2 x 10(-6); OR 1.59).
 
-Suzuki et al. (2008) identified an RA-associated linkage disequilibrium block in the chromosome 1q region that contains multiple SLAM family genes. The association peaked at 2 functional CD244 SNPs, rs3766379 and rs6682654, in 2 independent Japanese RA cohorts (P = 3.23 x 10(-8) and 7.45 x 10(-8)). The susceptibility alleles and their haplotype increased expression in luciferase and allele-specific transcript quantification assays.
+Suzuki et al. (2008) identified an RA-associated linkage disequilibrium block in the chromosome 1q region that contains multiple SLAM family genes. The association peaked at 2 functional CD244 SNPs, rs3766379 and rs6682654, in 2 independent Japanese RA cohorts (P = 3.23 x 10(-8) and 7.45 x 10(-8)). The susceptibility alleles and their haplotype increased expression [passage identical to curator text removed]
 
 Barton et al. (2009) genotyped 18 SNPs at 14 previously suggested type 1 diabetes loci in 3,962 UK RA cases and 3,531 controls. They identified association with rs10865035 at the AFF3 locus on chromosome 2. In a combined analysis of 6,819 cases and 12,650 controls, the OR was 1.12 (P = 2.8 x 10(-7)). The associated variants map to the 5-prime and promoter region of AFF3, which is preferentially expressed in lymphoid cells. They also replicated association with rs3087243 in the 3-prime region of CTLA4 (OR 0.87, P = 1.1 x 10(-4)), which was confirmed in a meta-analysis with 2 previous studies (OR 0.88, P = 2.6 x 10(-6)).
 
@@ -374,7 +374,7 @@ Suzuki et al. (2008) found that the association of a chromosome 1q linkage diseq
 **.0010 RHEUMATOID ARTHRITIS, SUSCEPTIBILITY TO**  
 CD244, rs6682654
 
-Suzuki et al. (2008) found that the association with RA in 2 independent Japanese cohorts peaked at rs6682654 and rs3766379 in CD244. The RA-susceptible alleles and their haplotype increased expression in luciferase and allele-specific transcript quantification assays.
+Suzuki et al. (2008) found that the association with RA in 2 independent Japanese cohorts peaked at rs6682654 and rs3766379 in CD244. The RA-susceptible alleles and their haplotype increased expression [passage identical to curator text removed]
 
 **.0011 RHEUMATOID ARTHRITIS, SUSCEPTIBILITY TO**  
 AFF3, rs10865035

@@ -26,7 +26,7 @@ Christiansen et al. (2010) found that the severe OI phenotype caused by a missen
 
 ### Molecular Genetics
 
-In an individual with severe osteogenesis imperfecta, Christiansen et al. (2010) identified a homozygous c.233T-C transition in the SERPINH1 gene, resulting in a leu78-to-pro (L78P) substitution. The mutation caused the endoplasmic reticulum (ER)-resident HSP47 protein to be degraded by the proteasome. In fibroblasts from the affected individual, type I procollagen accumulated in the Golgi, and part of the secreted type I procollagen was sensitive to protease.
+In an individual with severe osteogenesis imperfecta, Christiansen et al. (2010) identified a homozygous c.[passage identical to curator text removed] mutation caused the endoplasmic reticulum (ER)-resident HSP47 protein to be degraded by the proteasome. In fibroblasts from the affected individual, type I procollagen accumulated in the Golgi, and part of the secreted type I procollagen was sensitive to protease.
 
 Duran et al. (2015) identified a new OI mutation in the SERPINH1 gene. The mutation destabilized HSP47 and caused it to be mislocalized. It had similar secondary effects on FKBP65.
 
@@ -49,7 +49,7 @@ Duran et al. (2015) found evidence that HSP47 and FKBP65 work together during po
 **.0001 OSTEOGENESIS IMPERFECTA, TYPE X**  
 SERPINH1, LEU78PRO [c.233T>C; p.Leu78Pro]
 
-In an individual with severe autosomal recessive osteogenesis imperfecta, Christiansen et al. (2010) identified a homozygous c.233T-C transition in the SERPINH1 gene, resulting in a leu78-to-pro (L78P) substitution. The mutant HSP47 protein was degraded by the proteasome. In the patient's fibroblasts, type I procollagen accumulated in the Golgi, and part of the secreted type I procollagen was sensitive to protease.
+In an individual with severe autosomal recessive osteogenesis imperfecta, Christiansen et al. (2010) identified a homozygous c.[passage identical to curator text removed] mutant HSP47 protein was degraded by the proteasome. In the patient's fibroblasts, type I procollagen accumulated in the Golgi, and part of the secreted type I procollagen was sensitive to protease.
 
 ### REFERENCES
 

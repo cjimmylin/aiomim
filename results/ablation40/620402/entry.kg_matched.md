@@ -14,11 +14,11 @@ NEUROPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is caused by homozygous mutation in the COQ7 gene (601683) on chromosome 16p12.3.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the COQ7 gene (601683) on chromosome 16p12.3.
 
 ### Description
 
-Autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is a progressive, length-dependent motor neuropathy. Distal weakness and atrophy begin in the lower limbs in late childhood or early adolescence and later involve the hands. Pes cavus is common, sensation is preserved, and some patients have pyramidal signs (Jacquier et al., 2023; Smith et al., 2023). The disorder results from loss of COQ7 function and is associated with reduced coenzyme Q10 (CoQ10) and accumulation of the COQ7 substrate 6-demethoxycoenzyme Q10 (Jacquier et al., 2023; Smith et al., 2023).
+[passage identical to curator text removed] progressive, length-dependent motor neuropathy. Distal weakness and atrophy begin in the lower limbs in late childhood or early adolescence and later involve the hands. Pes cavus is common, sensation is preserved, and some patients have pyramidal signs (Jacquier et al., 2023; Smith et al., 2023). The disorder results from loss of COQ7 function and is associated with reduced coenzyme Q10 (CoQ10) and accumulation of the COQ7 substrate 6-demethoxycoenzyme Q10 (Jacquier et al., 2023; Smith et al., 2023).
 
 ### Clinical Features
 

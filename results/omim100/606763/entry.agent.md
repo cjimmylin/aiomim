@@ -89,17 +89,17 @@ Mitchison et al. (2012) found that morpholino knockdown of dnaaf3 in zebrafish p
 **.0001 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, LEU108PRO [c.323T>C; p.Leu108Pro]
 
-In affected members of a consanguineous Arabic family (UCL89) with primary ciliary dyskinesia, Mitchison et al. (2012) identified a homozygous c.323T-C transition in exon 3 of the DNAAF3 gene, resulting in a leu108-to-pro (L108P) substitution at a highly conserved residue. The mutation segregated with the disorder, as unaffected parents and sibs were heterozygous. It was not found on 148 control Arabic chromosomes and was predicted to be probably damaging. Affected individuals had cilia lacking both outer and inner dynein arms.
+In affected members of a consanguineous Arabic family (UCL89) with primary ciliary dyskinesia, Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] the disorder, as unaffected parents and sibs were heterozygous. It was not found on 148 control Arabic chromosomes and was predicted to be probably damaging. Affected individuals had cilia lacking both outer and inner dynein arms.
 
 **.0002 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, ARG136TER [c.406C>T; p.Arg136X]
 
-In affected members of an Arabic family (UCL66/67) with primary ciliary dyskinesia, Mitchison et al. (2012) identified a homozygous c.406C-T transition in exon 4 of the DNAAF3 gene, resulting in an arg136-to-ter (R136X) substitution. Unaffected parents and sibs were heterozygous, and the variant was absent from 148 control Arabic chromosomes.
+In affected members of an Arabic family (UCL66/67) with primary ciliary dyskinesia, Mitchison et al. (2012) identified a homozygous c.[passage identical to curator text removed] Unaffected parents and sibs were heterozygous, and the variant was absent from 148 control Arabic chromosomes.
 
 **.0003 CILIARY DYSKINESIA, PRIMARY, 2**  
 DNAAF3, 1-BP INS, 762T [c.762_763insT; p.Val255CysfsX12]
 
-In affected members of a UK-Pakistani family (UCL71) from a first-cousin union, Mitchison et al. (2012) identified a homozygous 1-bp insertion (c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion was predicted to cause a frameshift, with a val255-to-cys change followed by 11 novel amino acids and a premature stop codon (Val255CysfsTer12). The variant was absent from 172 control UK-Pakistani chromosomes, and unaffected parents and sibs were heterozygous.
+In affected members of a UK-Pakistani family (UCL71) from a first-cousin union, Mitchison et al. (2012) [passage identical to curator text removed]c.762_763insT) in exon 6 of the DNAAF3 gene. The insertion was predicted to cause a frameshift, with a val255-to-cys change followed by 11 novel amino acids and a premature stop codon (Val255CysfsTer12). The variant was absent from 172 control UK-Pakistani chromosomes, and unaffected parents and sibs were heterozygous.
 
 ### REFERENCES
 

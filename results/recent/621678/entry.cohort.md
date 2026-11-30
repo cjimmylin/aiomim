@@ -162,7 +162,7 @@ In the proband of an Australian family (family B), Seabrook et al. (2021) identi
 **.0004 MULTIPLE ENDOCRINE NEOPLASIA, TYPE V**  
 MAX, ARG75TER [c.223C>T; p.R75*]
 
-In a man with metachronous bilateral pheochromocytoma first diagnosed at age 24 years (family A), Lian et al. (2024) identified a heterozygous c.223C-T transition (NM_002382.5) in exon 4 of the MAX gene, resulting in an arg75-to-ter (R75X) substitution. His parents did not carry the mutation. His unaffected 13-year-old son was also a carrier. Lian et al. (2024) noted that R75X was the second most frequent germline MAX alteration in their review of the literature (13.8%).
+In a man with metachronous bilateral pheochromocytoma first diagnosed at age 24 years (family A), Lian et al. (2024) identified a heterozygous c.223C-T transition (NM_002382.5) [passage identical to curator text removed] His parents did not carry the mutation. His unaffected 13-year-old son was also a carrier. Lian et al. (2024) noted that R75X was the second most frequent germline MAX alteration in their review of the literature (13.8%).
 
 **.0005 MULTIPLE ENDOCRINE NEOPLASIA, TYPE V**  
 MAX, 2-BP DUP, 242AC [c.242_243dupac; p.Q82Tfs; p.Q82fs]

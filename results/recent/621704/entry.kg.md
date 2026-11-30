@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that infantile-onset neurodegeneration with optic atrophy and structural brain abnormalities-2 (NDOABA2) is caused by homozygous mutation in the BORCS5 gene (616598) on chromosome 12p13.2. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the BORCS5 gene (616598) on chromosome 12p13.2. ⚠︎
 
 ### Description
 

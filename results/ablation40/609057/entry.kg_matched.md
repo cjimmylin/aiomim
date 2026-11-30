@@ -36,7 +36,7 @@ Karamatic Crew et al. (2004) studied 3 MER2-negative patients of Indian Jewish o
 
 ### Pathogenesis
 
-Karamatic Crew et al. (2004) showed that CD151, a tetraspanin, carries the MER2 blood group antigen and is located on erythrocytes. CD151 is encoded at the same chromosome 11p15.5 position as the MER2 blood group gene. The authors noted that CD151 forms stable laminin-binding complexes with integrins alpha-3/beta-1 and alpha-6/beta-1 in kidney and with alpha-3/beta-1 and alpha-6/beta-4 in skin. They concluded that CD151 is essential for proper assembly of the glomerular and tubular basement membrane in the kidney and has functional significance in the skin. They further concluded that CD151 is probably a component of the inner ear and could play a role in erythropoiesis.
+Karamatic Crew et al. (2004) showed that CD151, a tetraspanin, carries the MER2 blood group antigen and is located on erythrocytes. CD151 is encoded at the same chromosome 11p15.5 position as the MER2 blood group gene. The authors noted that CD151 forms stable laminin-binding complexes with integrins alpha-3/beta-1 and alpha-6/beta-1 in kidney and with alpha-3/beta-1 and alpha-6/beta-4 in skin. They concluded that CD151 is essential for [passage identical to curator text removed] the kidney and has functional significance in the skin. They further concluded that CD151 is probably a component of the inner ear and could play a role in erythropoiesis.
 
 ### Clinical Synopsis
 

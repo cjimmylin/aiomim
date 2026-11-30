@@ -14,11 +14,11 @@ MUSCULAR DYSTROPHY, LIMB-GIRDLE, TYPE 2Z
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive limb-girdle muscular dystrophy-21 (LGMDR21) is caused by homozygous or compound heterozygous mutation in the POGLUT1 gene on chromosome 3q.
+A number sign (#) is used with this entry because of evidence tha[passage identical to curator text removed]aused by homozygous or compound heterozygous mutation in the POGLUT1 gene on chromosome 3q.
 
 ### Description
 
-Autosomal recessive limb-girdle muscular dystrophy-21 (LGMDR21) is a muscular dystrophy with proximal limb weakness that predominates in the lower limbs. Onset is usually in adulthood but can be infantile or congenital. Serum creatine kinase is usually normal. Servián-Morilla et al. (2020) found that muscle imaging showed a distinctive 'inside-to-outside' pattern of fatty degeneration in the thigh muscles. Muscle biopsies showed reduced glycosylation of alpha-dystroglycan, reduced NOTCH1 intracellular domain, and fewer satellite cells.
+[passage identical to curator text removed] a muscular dystrophy with proximal limb weakness that predominates in the lower limbs. Onset is usually in adulthood but can be infantile or congenital. Serum creatine kinase is usually normal. Servián-Morilla et al. (2020) found that muscle imaging showed a distinctive 'inside-to-outside' pattern of fatty degeneration in the thigh muscles. Muscle biopsies showed reduced glycosylation of alpha-dystroglycan, reduced NOTCH1 intracellular domain, and fewer satellite cells.
 
 ### Nomenclature
 
@@ -105,7 +105,7 @@ Servián-Morilla et al. (2020) suggested considering LGMDR21 and sequencing POGL
 **.0001 MUSCULAR DYSTROPHY, LIMB-GIRDLE, AUTOSOMAL RECESSIVE 21**  
 POGLUT1, ASP233GLU [c.699T>G; p.D233E]
 
-Servián-Morilla et al. (2016) studied 4 affected sibs from a consanguineous Spanish family with adult-onset limb-girdle muscular dystrophy. They found a homozygous c.699T-G transversion in the POGLUT1 gene, resulting in an asp233-to-glu (D233E) substitution. The mutation segregated with the disease and was absent from ExAC and from 919 samples from 57 populations. The mutant enzyme had markedly reduced, though not absent, O-glucosyltransferase activity on Notch EGF repeats. It only weakly rescued muscle development in Rumi-deficient Drosophila.
+Servián-Morilla et al. (2016) studied 4 affected sibs from a consanguineous Spanish family with adult-onset limb-girdle muscular dystrophy. They foun[passage identical to curator text removed]. The mutation segregated with the disease and was absent from ExAC and from 919 samples from 57 populations. The mutant enzyme had markedly reduced, though not absent, O-glucosyltransferase activity on Notch EGF repeats. It only weakly rescued muscle development in Rumi-deficient Drosophila.
 
 Servián-Morilla et al. (2020) reported D233E in compound heterozygous state with R279Q in a patient with congenital-onset disease (family 2, patient II.1). However, the results text gave this patient as homozygous for R279Q.
 

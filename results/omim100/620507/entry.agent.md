@@ -55,7 +55,7 @@ Gong et al. (2023) found that mice homozygous for a c.131G-A (G44E) Klk11 varian
 **.0001 ICHTHYOSIS WITH ERYTHROKERATODERMA**  
 KLK11, GLY50GLU [c.149G>A; p.Gly50Glu]
 
-In patients with ichthyosis with erythrokeratoderma, Gong et al. (2023) identified a heterozygous c.149G-A transition in the KLK11 gene, resulting in a gly50-to-glu (G50E) substitution near the signal peptide cleavage site. In vitro, the variant perturbed signal peptide cleavage, leading to subcellular mislocalization and impaired extracellular secretion of KLK11. Mice homozygous for the equivalent Klk11 variant (c.131G-A, G44E) showed hyperkeratosis and abnormal desquamation.
+In patients with ichthyosis with erythrokeratoderma, Gong et al. (2023) identified a heterozygous c.149G-A transition [passage identical to curator text removed] near the signal peptide cleavage site. In vitro, the variant perturbed signal peptide cleavage, leading to subcellular mislocalization and impaired extracellular secretion of KLK11. Mice homozygous for the equivalent Klk11 variant (c.131G-A, G44E) showed hyperkeratosis and abnormal desquamation.
 
 ### REFERENCES
 

@@ -14,7 +14,7 @@ MENTAL RETARDATION, AUTOSOMAL RECESSIVE 37
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive intellectual developmental disorder-37 (MRT37) is caused by homozygous mutation in the ANK3 gene (600465) on chromosome 10q21.2. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous mutation in the ANK3 gene (600465) on chromosome 10q21.2. ⚠︎
 
 ### Clinical Features
 

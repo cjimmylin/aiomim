@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that long-chain 3-
 
 ### Description
 
-Long-chain 3-hydroxyacyl-CoA dehydrogenase (LCHAD) deficiency is an autosomal recessive inborn error of mitochondrial fatty acid oxidation (den Boer et al., 2002). Sewell et al. (1994) described it as a newly recognized fatty acid oxidation disorder that is usually fatal. Most patients lack only the LCHAD activity of the mitochondrial trifunctional protein (MTP), and the long-chain enoyl-CoA hydratase and long-chain 3-ketothiolase activities are near normal (IJlst et al., 1996). ⚠︎
+[passage identical to curator text removed] is an autosomal recessive inborn error of mitochondrial fatty acid oxidation (den Boer et al., 2002). Sewell et al. (1994) described it as a newly recognized fatty acid oxidation disorder that is usually fatal. Most patients lack only the LCHAD activity of the mitochondrial trifunctional protein (MTP), and the long-chain enoyl-CoA hydratase and long-chain 3-ketothiolase activities are near normal (IJlst et al., 1996). ⚠︎
 
 ### Clinical Features
 
@@ -44,9 +44,9 @@ Fryburg et al. (1994) described a black boy with findings of Bannayan-Riley-Ruva
 
 Treem et al. (1994) reported a woman with acute fatty liver of pregnancy who gave birth to a seemingly normal full-term infant. At 4 months of age the infant presented with hypoglycemia, coma, and profound hepatic steatosis and was found to have LCHAD deficiency. The mother was shown to be heterozygous for the defect.
 
-Sims et al. (1995) reported 3 families whose children had LCHAD deficiency and presented with sudden unexplained death or with hypoglycemia and abnormal liver enzymes (a Reye-like syndrome). In all 3 families, the mothers had acute fatty liver and associated severe complications during their pregnancies with the affected infants.
+Sims et al. (1995) reported 3 families whose children had LCHAD deficiency and presented with sudden unexplained death or with hypoglycemia and abnormal liver enzymes (a Reye-like syndrome). In all 3 families, the mothers [passage identical to curator text removed] their pregnancies with the affected infants.
 
-Tyni et al. (1997) reported 13 patients with LCHAD deficiency, all homozygous for the G1528C mutation. In the first 2 years of life the patients had hypoglycemia, cardiomyopathy, muscle hypotonia, and hepatomegaly. Seven patients had recurrent metabolic crises, and 6 had a steadily progressive course. Two had cholestatic liver disease, which the authors noted is uncommon in beta-oxidation defects. One patient had peripheral neuropathy. Six had retinopathy with focal pigmentary aggregations or retinal hypopigmentation. Dicarboxylic aciduria was found in 9 of 10 patients tested. Some patients had lactic acidosis, increased serum creatine kinase, or low serum carnitine. Three patients had bilateral periventricular or focal cortical brain lesions, and 1 had brain atrophy. Only 1 patient was alive, at 14 years of age, after 9 years of dietary treatment; all the others died before 2 years of age. ⚠︎
+Tyni et al. (1997) reported 13 patients with LCHAD deficiency, all homozygous for the G1528C mutation. In the first 2 years of life [passage identical to curator text removed]. Seven patients had recurrent metabolic crises, and 6 had a steadily progressive course. Two had cholestatic liver disease, which the authors noted is uncommon in beta-oxidation defects. One patient had peripheral neuropathy. Six [passage identical to curator text removed] Dicarboxylic aciduria was found in 9 of 10 patients tested. Some patients had lactic acidosis, increased serum creatine kinase, or low serum carnitine. Three patients had bilateral periventricular or focal cortical brain lesions, and 1 had brain atrophy. Only 1 patient was alive, at 14 years of age, after 9 years of dietary treatment; all the others died before 2 years of age. ⚠︎
 
 Schrijver-Wieling et al. (1997) reported 2 girls with LCHAD deficiency, aged 8 and 15 years. Both had extensive macular pigmentary deposits and a 'salt and pepper' scattering of pigment in the retina, with decreasing visual acuity.
 

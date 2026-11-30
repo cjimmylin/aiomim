@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is caused by homozygous or compound heterozygous mutation in the NRROS gene. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous or compound heterozygous mutation in the NRROS gene. ⚠︎
 
 ### Description
 
-Early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is a severe neurodegenerative disorder. Early development is normal or mildly delayed. It is followed by refractory seizures beginning in infancy or the second year of life, and then by developmental regression. Neuroimaging shows intracranial calcification and white matter abnormalities, with progressive brain atrophy. Death has been reported in early childhood (Smith et al., 2020; Dong et al., 2020). ⚠︎
+[passage identical to curator text removed] severe neurodegenerative disorder. Early development is normal or mildly delayed. It is followed by refractory seizures beginning in infancy or the second year of life, and then by developmental regression. Neuroimaging shows intracranial calcification and white matter abnormalities, with progressive brain atrophy. Death has been reported in early childhood (Smith et al., 2020; Dong et al., 2020). ⚠︎
 
 ### Clinical Features
 
@@ -30,7 +30,7 @@ The transmission pattern of SENEBAC in the families reported by Smith et al. (20
 
 ### Molecular Genetics
 
-Smith et al. (2020) used exome sequencing to identify homozygous mutations in the NRROS gene in 3 patients from 2 families with SENEBAC. The 2 Maori sisters were homozygous for a c.1777C-T transition that resulted in a gln593-to-ter (Q593X) substitution. The south Asian boy was homozygous for a 1-bp deletion (c.1257del) that resulted in a frameshift and premature termination (Gly420AlafsTer14). Both mutations were predicted to truncate the protein. Q593X had not been recorded before, and c.1257del was found on only 1 of 251,438 alleles in gnomAD. No cellular material was available from any patient for functional studies.
+Smith et al. (2020) used exome sequencing to identify homozygous mutations in the NRROS gene in 3 patients from 2 families with SENEBAC. The 2 Maori sisters were homozygous for a c.1777C-T transition that resulted in a gln593-to-ter (Q593X) substitution. The south Asian boy was homozygous for a 1-bp deletion (c.1257del) that resulted [passage identical to curator text removed] Both mutations were predicted to truncate the protein. Q593X had not been recorded before, and c.1257del was found on only 1 of 251,438 alleles in gnomAD. No cellular material was available from any patient for functional studies.
 
 Dong et al. (2020) identified biallelic NRROS variants in 6 individuals from 4 families with SENEBAC. The variants affected 2 significant functional domains of NRROS. In HEK293T cells, wildtype and mutant NRROS proteins both colocalized with latent TGF-beta-1 inside the cell on confocal microscopy. However, flow cytometry showed that the mutant proteins failed to anchor latent TGF-beta-1 at the cell surface, unlike wildtype NRROS. Wildtype NRROS rescued the ability of the mutants to present latent TGF-beta-1 at the cell surface. Dong et al. (2020) concluded that loss of NRROS function causes the disorder. ⚠︎
 
@@ -73,7 +73,7 @@ Smith et al. (2020) used exome sequencing to find a homozygous c.1777C-T transit
 **.0002 SEIZURES, EARLY-ONSET, WITH NEURODEGENERATION AND BRAIN CALCIFICATIONS**  
 NRROS, 1-BP DEL, 1257 [c.1257del; p.(Gly420AlafsTer14)]
 
-Smith et al. (2020) used exome sequencing to find a homozygous 1-bp deletion (c.1257del) in the NRROS gene in a boy with SENEBAC (family F2382). He was born to south Asian parents who were first cousins. The deletion resulted in a frameshift and premature termination (Gly420AlafsTer14) and was predicted to truncate the protein. It was reported on 1 of 251,438 alleles in gnomAD.
+Smith et al. (2020) used exome sequencing to find a homozygous 1-bp deletion (c.1257del) in the NRROS gene in a boy with SENEBAC (family F2382). He was born to south Asian parents who were first cousins. The deletion resulted [passage identical to curator text removed] and was predicted to truncate the protein. It was reported on 1 of 251,438 alleles in gnomAD.
 
 ### REFERENCES
 

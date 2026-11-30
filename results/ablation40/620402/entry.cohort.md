@@ -14,11 +14,11 @@ NEUROPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is caused by homozygous mutation in the COQ7 gene (601683) on chromosome 16p12.3.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the COQ7 gene (601683) on chromosome 16p12.3.
 
 ### Description
 
-Autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is a length-dependent, pure motor axonal neuropathy that begins in childhood. Patients have progressive walking difficulties and distal weakness and atrophy, which affect the lower limbs more than the upper limbs, with pes cavus. Sensation is preserved. The disorder is associated with decreased coenzyme Q10 (CoQ10) and accumulation of the COQ7 substrate 6-demethoxy-CoQ10 in patient cells (Jacquier et al., 2023; Smith et al., 2023).
+[passage identical to curator text removed] length-dependent, pure motor axonal neuropathy that begins in childhood. Patients have progressive walking difficulties and distal weakness and atrophy, which affect the lower limbs more than the upper limbs, with pes cavus. Sensation is preserved. The disorder is associated with decreased coenzyme Q10 (CoQ10) and accumulation of the COQ7 substrate 6-demethoxy-CoQ10 in patient cells (Jacquier et al., 2023; Smith et al., 2023).
 
 ### Clinical Features
 
@@ -40,7 +40,7 @@ The transmission pattern of HMNR9 in the family reported by Jacquier et al. (202
 
 ### Molecular Genetics
 
-By whole-exome sequencing in 3 Portuguese sibs with distal hereditary motor neuropathy, Jacquier et al. (2023) identified a homozygous c.3G-T transversion in the start codon of isoform 1 of the COQ7 gene (p.Met1?). The mutation segregated with the disorder in the family, with both unaffected parents heterozygous. The variant was present once in heterozygous state in the gnomAD database. Alternative isoforms 2 and 3 use other start codons and were predicted to be unaffected. In transfected SH-EP neuroblastoma cells, the mutation reduced COQ7 protein levels by 85% without changing mRNA levels or subcellular localization. COQ7 protein was barely detectable in patient fibroblasts, consistent with a defect in translation initiation. A FLAG-tagged isoform 2 localized to mitochondria, suggesting partial compensation.
+By whole-exome sequencing in 3 Portuguese sibs with distal hereditary motor neuropathy, Jacquier et al. (2023) [passage identical to curator text removed] in the start codon of isoform 1 of the COQ7 gene (p.Met1?). The mutation segregated with the disorder in the family, with both unaffected parents heterozygous. The variant was present once in heterozygous state in the gnomAD database. Alternative isoforms 2 and 3 use other start codons and were predicted to be unaffected. In transfected SH-EP neuroblastoma cells, the mutation reduced COQ7 protein levels by 85% without changing mRNA levels or subcellular localization. COQ7 protein was barely detectable in patient fibroblasts, consistent with a defect in translation initiation. A FLAG-tagged isoform 2 localized to mitochondria, suggesting partial compensation.
 
 Liu et al. (2023) reported that biallelic variants in the COQ7 gene caused distal hereditary motor neuropathy in 2 Chinese families.
 
@@ -114,12 +114,12 @@ Wongkittichote et al. (2023) found that a yeast strain lacking CAT5 (cat5-delta)
 **.0001 NEURONOPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9**  
 COQ7, 3G-T [c.3G>T; p.M1]
 
-In 3 sibs from a nonconsanguineous Portuguese family with HMNR9, Jacquier et al. (2023) identified a homozygous c.3G-T transversion in the start codon of isoform 1 of the COQ7 gene (p.Met1?). The mutation was found by whole-exome sequencing and segregated with the disorder; the unaffected parents were heterozygous. The variant was present once in heterozygous state in gnomAD. Alternative isoforms 2 and 3 were predicted to be unaffected. In transfected SH-EP cells, the mutation reduced COQ7 protein levels by 85% without changing mRNA levels or localization, and COQ7 protein was barely detectable in patient fibroblasts. Patient fibroblasts had decreased CoQ10 and accumulated 6-demethoxy-CoQ10, which was also detected in patient plasma.
+In 3 sibs from a nonconsanguineous Portuguese family with HMNR9, Jacquier et al. (2023) [passage identical to curator text removed] in the start codon of isoform 1 of the COQ7 gene (p.Met1?)[passage identical to curator text removed] the disorder; the unaffected parents were heterozygous. The variant was present once in heterozygous state in gnomAD. Alternative isoforms 2 and 3 were predicted to be unaffected. In transfected SH-EP cells, the mutation reduced COQ7 protein levels by 85% without changing mRNA levels or localization, and COQ7 protein was barely detectable in patient fibroblasts. Patient fibroblasts had decreased CoQ10 and accumulated 6-demethoxy-CoQ10, which was also detected in patient plasma.
 
 **.0002 NEURONOPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9**  
 COQ7, 1A-G [c.1A>G]
 
-In 3 sibs from a consanguineous Syrian family with HMNR9, Smith et al. (2023) identified a homozygous c.1A-G transition in the COQ7 gene, which was predicted to abolish the initiating methionine. The mutation was found by duo-exome sequencing. The parents and an unaffected sib were heterozygous carriers. The variant was absent from gnomAD. It was predicted to shift translation initiation to methionine-39, which would remove the mitochondrial targeting sequence. Fibroblasts from affected sibs had severely reduced COQ7 protein, 87% lower CoQ10, and accumulation of DMQ10. Muscle CoQ10 in 1 sib was 67% lower than in a control.
+In 3 sibs from a consanguineous Syrian family with HMNR9, Smith et al. (2023) [passage identical to curator text removed] in the COQ7 gene, which was predicted to abolish the initiating methionine. The mutation was found by duo-exome sequencing. The parents and an unaffected sib were heterozygous carriers. The variant was absent from gnomAD. It was predicted to shift translation initiation to methionine-39, which would remove the mitochondrial targeting sequence. Fibroblasts from affected sibs had severely reduced COQ7 protein, 87% lower CoQ10, and accumulation of DMQ10. Muscle CoQ10 in 1 sib was 67% lower than in a control.
 
 ### REFERENCES
 

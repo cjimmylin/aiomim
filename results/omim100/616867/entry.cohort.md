@@ -10,7 +10,7 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that spinal muscular atrophy with congenital bone fractures-2 (SMABF2) is caused by homozygous or compound heterozygous mutation in the ASCC1 gene (614215) on chromosome 10q22.1. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]) is caused by homozygous or compound heterozygous mutation in the ASCC1 gene (614215) on chromosome 10q22.1. ⚠︎
 
 ### Description
 
@@ -42,7 +42,7 @@ Oliveira et al. (2017) performed whole-exome sequencing under a recessive model 
 
 In 3 families with SMABF2, Böhm et al. (2019) identified recessive nonsense or frameshift mutations in the ASCC1 gene, 2 of which were novel.
 
-In a stillborn infant with SMABF2, Giuffrida et al. (2020) identified compound heterozygous mutations in the ASCC1 gene. Microarray analysis first detected a microdeletion of about 64 kb that removed 4 exons of ASCC1. Exome analysis then found a c.1027C-T transition that produced an arg343-to-ter (R343X) substitution, introducing a premature termination codon. The authors stated that this was the first reported case of ASCC1 compound heterozygosity due to an exonic microdeletion together with a nucleotide variant. They suggested that exonic copy number variants are an underestimated cause of disease alleles.
+In a stillborn infant with SMABF2, Giuffrida et al. (2020) [passage identical to curator text removed]. Microarray analysis first detected a microdeletion of about 64 kb that removed 4 exons of ASCC1. Exome analysis then found a c.1027C-T transition that produced an arg343-to-ter (R343X) substitution, introducing a premature termination codon[passage identical to curator text removed] ASCC1 compound heterozygosity due to an exonic microdeletion together with a nucleotide variant. They suggested that exonic copy number variants are an underestimated cause of disease alleles.
 
 ### Pathogenesis
 
@@ -103,7 +103,7 @@ In a stillborn infant with SMABF2, arthrogryposis, and hydrops, Giuffrida et al.
 **.0003 SPINAL MUSCULAR ATROPHY WITH CONGENITAL BONE FRACTURES 2**  
 ASCC1, ARG343TER [c.1027C>T; p.R343*]
 
-In a stillborn infant with SMABF2, arthrogryposis, and hydrops, Giuffrida et al. (2020) used exome analysis to identify a c.1027C-T transition in the ASCC1 gene, resulting in an arg343-to-ter (R343X) substitution and a premature termination codon. It was in compound heterozygosity with a 64-kb exonic deletion of ASCC1.
+In a stillborn infant with SMABF2, arthrogryposis, and hydrops, Giuffrida et al. (2020) used exome analysis to identify a c.1027C-T transition in [passage identical to curator text removed] and a premature termination codon. It was in compound heterozygosity with a 64-kb exonic deletion of ASCC1.
 
 ### REFERENCES
 

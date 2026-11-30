@@ -21,7 +21,7 @@ A number sign (#) is used with this entry because of evidence that immunodeficie
 
 ### Description
 
-Immunodeficiency-35 (IMD35) is an autosomal recessive primary immunodeficiency caused by tyrosine kinase-2 (TYK2) deficiency. Affected people are susceptible to intracellular bacteria, mainly mycobacteria (including BCG and environmental mycobacteria) and Salmonella, and to viral infections. The first reported patient also had features of hyper-IgE syndrome, including atopic dermatitis and very high serum IgE. Patients reported later did not have hyper-IgE syndrome. The cellular defect is impaired response to IL-12 and type I interferons (IFN-alpha/beta), which require TYK2 for signaling. ⚠︎
+[passage identical to curator text removed]aused by tyrosine kinase-2 (TYK2) deficiency. Affected people are susceptible to intracellular bacteria, mainly mycobacteria (including BCG and environmental mycobacteria) and Salmonella, and to viral infections. The first reported patient also had features of hyper-IgE syndrome, including atopic dermatitis and very high serum IgE. Patients reported later did not have hyper-IgE syndrome. The cellular defect is impaired response to IL-12 and type I interferons (IFN-alpha/beta), which require TYK2 for signaling. ⚠︎
 
 ### Nomenclature
 
@@ -43,7 +43,7 @@ In a Japanese patient with hyper-IgE syndrome and atypical mycobacteriosis, Mine
 
 Kreins et al. (2015) found homozygous TYK2 mutations in further patients. Most of the mutations caused complete loss of TYK2 expression. The patients' cells had impaired responses to IL-12 and IFN-alpha/beta, leading to reduced IFN-gamma production. However, responses to IL-6, IL-10, and IL-23 were largely preserved. This contrasted with the findings in the first patient and fits the lack of hyper-IgE syndrome in these patients. ✗
 
-Boisson-Dupuis et al. (2018) found that homozygosity for the common TYK2 variant P1104A is a cause of mycobacterial disease, including tuberculosis. This variant selectively impairs IL-23 signaling but leaves IL-12 and IFN-alpha/beta responses largely intact. Kerner et al. (2019) found an association between P1104A homozygosity and tuberculosis in a large population cohort. ✗
+Boisson-Dupuis et al. (2018) [passage identical to curator text removed] common TYK2 variant P1104A is a cause of mycobacterial disease, including tuberculosis. This variant selectively impairs IL-23 signaling but leaves IL-12 and IFN-alpha/beta responses largely intact. Kerner et al. (2019) found an association between P1104A homozygosity and tuberculosis in a large population cohort. ✗
 
 ### Clinical Synopsis
 
@@ -73,7 +73,7 @@ In a Japanese patient with hyper-IgE syndrome and atypical mycobacteriosis, Mine
 **.0002 IMMUNODEFICIENCY 35 (MYCOBACTERIAL DISEASE/TUBERCULOSIS SUSCEPTIBILITY)**  
 TYK2, PRO1104ALA [p.Pro1104Ala]
 
-Boisson-Dupuis et al. (2018) found that homozygosity for the common TYK2 variant pro1104-to-ala (P1104A) confers susceptibility to mycobacterial disease, including tuberculosis. The variant protein is catalytically impaired. It selectively disrupts IL-23-dependent induction of IFN-gamma but leaves responses to IL-12 and type I interferons largely intact. Kerner et al. (2019) found that P1104A homozygosity was associated with tuberculosis in a large population cohort. ✗
+Boisson-Dupuis et al. (2018) [passage identical to curator text removed] common TYK2 variant pro1104-to-ala (P1104A) confers susceptibility to mycobacterial disease, including tuberculosis. The variant protein is catalytically impaired. It selectively disrupts IL-23-dependent induction of IFN-gamma but leaves responses to IL-12 and type I interferons largely intact. Kerner et al. (2019) found that P1104A homozygosity was associated with tuberculosis in a large population cohort. ✗
 
 ### REFERENCES
 

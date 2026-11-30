@@ -77,17 +77,17 @@ Bressman et al. (1994) examined 53 individuals from 4 generations of a non-Jewis
 **.0001 DYSTONIA 25**  
 GNAL, VAL137MET [c.409G>A; p.V137M]
 
-Fuchs et al. (2013) used exome sequencing to study family D1, a family of mixed European origin with autosomal dominant primary torsion dystonia. In affected members they found a heterozygous c.409G-A transition in the GNAL gene, resulting in a val137-to-met (V137M) substitution. The mutation segregated with the disease in the family and was not found in 572 control chromosomes. Seven carriers were affected. Six had segmental dystonia beginning in the neck between 19 and 50 years of age. The proband had dystonia beginning in the legs at age 7 years, and it became generalized. In a BRET assay of coupling to the dopamine D1 receptor, the V137M mutant gave intermediate results, consistent with impaired association with Gbeta-gamma subunits.
+Fuchs et al. (2013) used exome sequencing to study family D1, a family of mixed European origin with autosomal dominant primary torsion dystonia. In affected members they found a heterozygous c.[passage identical to curator text removed] 572 control chromosomes. Seven carriers were affected. Six had segmental dystonia beginning in the neck between 19 and 50 years of age. The proband had dystonia beginning in the legs at age 7 years, and it became generalized. In a BRET assay of coupling to the dopamine D1 receptor, the V137M mutant gave intermediate results, consistent with impaired association with Gbeta-gamma subunits.
 
 **.0002 DYSTONIA 25**  
 GNAL, SER293TER [c.878C>A; p.S293*]
 
-Fuchs et al. (2013) used exome sequencing to study family P, a family of mixed Russian and Swiss Mennonite ancestry with autosomal dominant primary torsion dystonia. In affected members they found a heterozygous c.878C-A transversion in the GNAL gene, resulting in a ser293-to-ter (S293X) substitution. The mutation co-segregated with dystonia in the family. Six members were affected. In 5, onset was in the neck between 32 and 48 years of age; the proband had leg-onset dystonia at 25 years that became generalized. In a BRET assay, the S293X mutant supported no D1 receptor-driven responses.
+Fuchs et al. (2013) used exome sequencing to study family P, a family of mixed Russian and Swiss Mennonite ancestry with autosomal dominant primary torsion dystonia. In affected members they found a heterozygous c.[passage identical to curator text removed] co-segregated with dystonia in the family. Six members were affected. In 5, onset was in the neck between 32 and 48 years of age; the proband had leg-onset dystonia at 25 years that became generalized. In a BRET assay, the S293X mutant supported no D1 receptor-driven responses.
 
 **.0003 DYSTONIA 25**  
 GNAL, GLU155LYS [c.463G>A; p.E155K]
 
-In 2 brothers from family S with neck-onset dystonia beginning at 18 and 17 years of age, Fuchs et al. (2013) found a heterozygous c.463G-A transition in the GNAL gene, resulting in a glu155-to-lys (E155K) substitution. The family was of mixed European origin. The mutation segregated with the disease. In a BRET assay of coupling to the dopamine D1 receptor, the E155K mutant gave intermediate results, consistent with impaired association with Gbeta-gamma subunits. ⚠︎
+In 2 brothers from family S with neck-onset dystonia beginning at 18 and 17 years of age, Fuchs et al. (2013) found a heterozygous c.[passage identical to curator text removed]. The family was of mixed European origin. The mutation segregated with the disease. In a BRET assay of coupling to the dopamine D1 receptor, the E155K mutant gave intermediate results, consistent with impaired association with Gbeta-gamma subunits. ⚠︎
 
 **.0004 DYSTONIA 25**  
 GNAL, 1-BP INS, 283T [c.283-284inst; p.S95fs]
@@ -107,7 +107,7 @@ In 2 members of family B with neck-onset dystonia beginning at 54 and 36 years o
 **.0007 DYSTONIA 25**  
 GNAL, ARG21TER [c.61C>T; p.R21*]
 
-In 3 members of family T, a family of mixed European origin, Fuchs et al. (2013) found a heterozygous c.61C-T transition in the GNAL gene, resulting in an arg21-to-ter (R21X) substitution. The mutation segregated with the disease. Two males had focal neck dystonia beginning at 25 and 42 years, and a female had segmental dystonia beginning in the larynx at 25 years.
+In 3 members of family T, a family of mixed European origin, Fuchs et al. (2013) found a heterozygous c.[passage identical to curator text removed] The mutation segregated with the disease. Two males had focal neck dystonia beginning at 25 and 42 years, and a female had segmental dystonia beginning in the larynx at 25 years.
 
 **.0008 DYSTONIA 25**  
 GNAL, 9-BP DEL, NT304 [c.304-312delcctccagtt; p.P102]

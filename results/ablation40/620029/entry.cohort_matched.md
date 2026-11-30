@@ -38,7 +38,7 @@ This disorder shows autosomal dominant inheritance. In the patients reported by 
 
 Kosaki et al. (2018) used exome analysis in a 5-year-old girl with NEDHLSS. They identified a de novo heterozygous missense mutation in the CACNA1C gene, arg1024-to-gly (R1024G), which had not been described before.
 
-Bozarth et al. (2018) performed trio exome sequencing in a girl with neonatal-onset epileptic encephalopathy, hypotonia, and syndactyly. They identified a de novo heterozygous c.4087G-A transition in the CACNA1C gene, resulting in a val1363-to-met (V1363M) substitution. The variant was absent from gnomAD, ExAC, and 1000 Genomes, affected a highly conserved residue, and was predicted to be damaging by in silico tools. The authors classified it as likely pathogenic. As an additional finding, the patient also carried a de novo heterozygous terminal deletion of MSH2 exons 11 to 16, which was considered pathogenic for Lynch syndrome.
+Bozarth et al. (2018) performed trio exome sequencing in a girl with neonatal-onset epileptic encephalopathy, hypotonia, and syndactyly. They identified a de novo heterozygous c.4087G-A transition [passage identical to curator text removed]. The variant was absent from gnomAD, ExAC, and 1000 Genomes, affected a highly conserved residue, and was predicted to be damaging by in silico tools. The authors classified it as likely pathogenic. As an additional finding, the patient also carried a de novo heterozygous terminal deletion of MSH2 exons 11 to 16, which was considered pathogenic for Lynch syndrome.
 
 In the family with cardiac and neurodevelopmental features reported by Bozarth et al. (2018), the proband (patient 2) carried a heterozygous CACNA1C splice site variant (c.3717+1_3717+2insA) inherited from her affected father (patient 3). She also carried a heterozygous splice site variant in the ALPK3 gene (c.5105+2dupT) and a heterozygous missense variant in the TPM1 gene (I130T). The TPM1 variant was absent in her father. The significance of these variants was considered uncertain. Bozarth et al. (2018) proposed that splice site variants and haploinsufficiency might account for a Timothy syndrome phenotype, pending mRNA studies. ⚠︎
 
@@ -139,7 +139,7 @@ Kosaki et al. (2018) used exome analysis in a 5-year-old girl with cutaneous syn
 **.0002 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, VAL1363MET [c.4087G>A; p.V1363M]
 
-Bozarth et al. (2018) used trio exome sequencing in a girl with drug-resistant neonatal-onset epileptic encephalopathy, profound hypotonia, absent developmental progress, clubfeet, and finger and toe syndactyly. They identified a de novo heterozygous c.4087G-A transition in the CACNA1C gene, resulting in a val1363-to-met (V1363M) substitution. The variant was absent from gnomAD, ExAC, and 1000 Genomes, affected a highly conserved residue, and was predicted to be damaging. Structural modeling placed V1363 in the fifth transmembrane helix of domain IV, facing the pore-forming sixth helix.
+Bozarth et al. (2018) used trio exome sequencing in a girl with drug-resistant neonatal-onset epileptic encephalopathy, profound hypotonia, absent developmental progress, clubfeet, and finger and toe syndactyly. They identified a de novo heterozygous c.4087G-A transition [passage identical to curator text removed]. The variant was absent from gnomAD, ExAC, and 1000 Genomes, affected a highly conserved residue, and was predicted to be damaging. Structural modeling placed V1363 in the fifth transmembrane helix of domain IV, facing the pore-forming sixth helix.
 
 **.0003 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, PHE166LEU [c.496T>C; p.F166L]
@@ -179,12 +179,12 @@ In a 2.5-year-old boy (P7) with NEDHLSS, Rodan et al. (2021) identified a de nov
 **.0010 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, LEU614PRO [c.1841T>C; p.L614P]
 
-In a 24-year-old man (P8) with NEDHLSS, Rodan et al. (2021) identified a de novo heterozygous c.1841T-C transition in the CACNA1C gene, resulting in a leu614-to-pro (L614P) substitution. He was nonambulatory and nonverbal, with hypotonia, autism, intellectual disability, and fever-sensitive generalized epilepsy beginning at 1 year. He also had kyphosis, hyperopia, astigmatism, and dysmorphic features. In patch-clamp studies in HEK293 cells, L614P caused a modest current increase that was not statistically significant.
+In a 24-year-old man (P8) with NEDHLSS, Rodan et al. (2021) identified a de novo heterozygous c.1841T-C transition [passage identical to curator text removed] He was nonambulatory and nonverbal, with hypotonia, autism, intellectual disability, and fever-sensitive generalized epilepsy beginning at 1 year. He also had kyphosis, hyperopia, astigmatism, and dysmorphic features. In patch-clamp studies in HEK293 cells, L614P caused a modest current increase that was not statistically significant.
 
 **.0011 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, LEU657PHE [c.1969C>T; p.L657F]
 
-In a 15-year-old girl (P9) with NEDHLSS, Rodan et al. (2021) identified a de novo heterozygous c.1969C-T transition in the CACNA1C gene, resulting in a leu657-to-phe (L657F) substitution. She had motor and language delay, moderate to severe intellectual disability, and behavioral arrest spells with or without head or limb jerking from 6 years. She also had small-appearing feet, tapered fingers, and dysmorphic features, but no hypotonia. In HEK293 cells, L657F increased current density and protein level about 2-fold, indicating gain of function.
+In a 15-year-old girl (P9) with NEDHLSS, Rodan et al. (2021) [passage identical to curator text removed] She had motor and language delay, moderate to severe intellectual disability, and behavioral arrest spells with or without head or limb jerking from 6 years. She also had small-appearing feet, tapered fingers, and dysmorphic features, but no hypotonia. In HEK293 cells, L657F increased current density and protein level about 2-fold, indicating gain of function.
 
 **.0012 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, 3-BP DEL, 2227ATC [c.2227_2229delatc; p.I743del]
@@ -199,7 +199,7 @@ In a 1.5-year-old boy (P11) with NEDHLSS, Rodan et al. (2021) identified a de no
 **.0014 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, LEU1408VAL [c.4222C>G; p.L1408V]
 
-In a 6.8-year-old girl (P12) with NEDHLSS, Rodan et al. (2021) identified a de novo heterozygous c.4222C-G transversion in the CACNA1C gene, resulting in a leu1408-to-val (L1408V) substitution. She was nonambulatory and nonverbal, with hypotonia, severe intellectual disability, and myoclonic seizures from 6 months that evolved to generalized epilepsy. Other findings were kyphoscoliosis, coxa valga, strabismus, a possible ventricular conduction delay, and trace aortic insufficiency. In patch-clamp studies in HEK293 cells, L1408V reduced current density to about 30% of wildtype without changing protein expression, indicating loss of function.
+In a 6.8-year-old girl (P12) with NEDHLSS, Rodan et al. (2021) [passage identical to curator text removed] She was nonambulatory and nonverbal, with hypotonia, severe intellectual disability, and myoclonic seizures from 6 months that evolved to generalized epilepsy. Other findings were kyphoscoliosis, coxa valga, strabismus, a possible ventricular conduction delay, and trace aortic insufficiency. In patch-clamp studies in HEK293 cells, L1408V reduced current density to about 30% of wildtype without changing protein expression, indicating loss of function.
 
 **.0015 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, VAL1411LEU [c.4231G>C; c.4231G>T; p.V1411L]
@@ -229,17 +229,17 @@ In a 16-year-old boy (P18) with NEDHLSS, Rodan et al. (2021) identified a hetero
 **.0020 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, 1-BP DEL, 2926G [c.2926delg; p.V996Wfs; p.V996fs]
 
-In a 6-year-old boy (P19) with NEDHLSS, Rodan et al. (2021) identified a de novo heterozygous 1-bp deletion (c.2926delG) in the CACNA1C gene, resulting in a frameshift (Val996TrpfsTer19). He walked at 18 months and had abnormal balance, language delay, ADHD, and dysmorphic features, with normal cognition.
+In a 6-year-old boy (P19) with NEDHLSS, Rodan et al. (2021) [passage identical to curator text removed]2926delG) in the CACNA1C gene, resulting in a frameshift (Val996TrpfsTer19). He walked at 18 months and had abnormal balance, language delay, ADHD, and dysmorphic features, with normal cognition.
 
 **.0021 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, 1-BP DUP, NT4129 [c.4129dup; p.R1377Pfs; p.R1377fs]
 
-In a 4-year-old girl (P20) with language delay, autism, moderate global developmental delay, and dysmorphic features, Rodan et al. (2021) identified a de novo heterozygous 1-bp duplication (c.4129dup) in the CACNA1C gene, resulting in a frameshift (Arg1377ProfsTer61). She had no motor delay.
+In a 4-year-old girl (P20) with language delay, autism, moderate global developmental delay, and dysmorphic features, Rodan et al. (2021) [passage identical to curator text removed]4129dup) in the CACNA1C gene, resulting in a frameshift (Arg1377ProfsTer61). She had no motor delay.
 
 **.0022 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, 1-BP DEL, NT4553 [c.4553del; p.L1518Pfs; p.L1518fs]
 
-In a 40-year-old woman (P21) with NEDHLSS, Rodan et al. (2021) identified a de novo heterozygous 1-bp deletion (c.4553del) in the CACNA1C gene, resulting in a frameshift (Leu1518ProfsTer3). She walked at 26 months and had language delay, moderate intellectual disability, and strabismus.
+In a 40-year-old woman (P21) with NEDHLSS, Rodan et al. (2021) [passage identical to curator text removed]4553del) in the CACNA1C gene, resulting in a frameshift (Leu1518ProfsTer3). She walked at 26 months and had language delay, moderate intellectual disability, and strabismus.
 
 **.0023 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, ARG1989TER [c.5860C>T; p.R189*; p.R1989*]

@@ -14,11 +14,11 @@ NEUROPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is caused by homozygous mutation in the COQ7 gene (601683) on chromosome 16p12.3.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the COQ7 gene (601683) on chromosome 16p12.3.
 
 ### Description
 
-Autosomal recessive distal hereditary motor neuronopathy-9 (HMNR9) is a length-dependent, predominantly pure motor axonal neuropathy that begins in late childhood or early adolescence. It causes progressive distal weakness and atrophy, first in the lower limbs and later in the hands, with walking difficulty, foot drop, and pes cavus. Sensation and cognition are preserved (Jacquier et al., 2023; Smith et al., 2023). Some patients have pyramidal signs (Jacquier et al., 2023). Patient cells show reduced COQ7 protein and coenzyme Q10 (CoQ10), with accumulation of the COQ7 substrate demethoxy-CoQ10 (Jacquier et al., 2023; Smith et al., 2023).
+[passage identical to curator text removed] length-dependent, predominantly pure motor axonal neuropathy that begins in late childhood or early adolescence. It causes progressive distal weakness and atrophy, first in the lower limbs and later in the hands, with walking difficulty, foot drop, and pes cavus. Sensation and cognition are preserved (Jacquier et al., 2023; Smith et al., 2023). Some patients have pyramidal signs (Jacquier et al., 2023). Patient cells show reduced COQ7 protein and coenzyme Q10 (CoQ10), with accumulation of the COQ7 substrate demethoxy-CoQ10 (Jacquier et al., 2023; Smith et al., 2023).
 
 ### Clinical Features
 
@@ -38,11 +38,11 @@ The transmission pattern of HMNR9 in the families reported by Jacquier et al. (2
 
 ### Molecular Genetics
 
-By whole-exome sequencing of a Portuguese family, Jacquier et al. (2023) identified a homozygous c.3G-T transversion in the start codon of COQ7 isoform 1 (p.Met1?) in 3 affected sibs with HMNR9. The mutation was confirmed by Sanger sequencing, and the unaffected parents were heterozygous. It was absent from the ExAC database and present once in the heterozygous state in gnomAD. The mutation disrupts the canonical ATG start codon of isoform 1, which is the main isoform in the spinal cord. It is not expected to affect isoforms 2 and 3, which use alternative start codons. In transfected SH-EP neuroblastoma cells, the mutation reduced COQ7 protein by 85% without changing mRNA levels or subcellular localization. In patient fibroblasts, COQ7 protein was barely detectable. Isoform 2 was expressed and colocalized with mitochondria, and the authors suggested that the alternative isoforms might partially compensate.
+By whole-exome sequencing of a Portuguese family, Jacquier et al. (2023) [passage identical to curator text removed] in the start codon of COQ7 isoform 1 (p.Met1?) in 3 affected sibs with HMNR9. The mutation was confirmed by Sanger sequencing, and the unaffected parents were heterozygous. It was absent from the ExAC database and present once in the heterozygous state in gnomAD. The mutation disrupts the canonical ATG start codon of isoform 1, which is the main isoform in the spinal cord. It is not expected to affect isoforms 2 and 3, which use alternative start codons. In transfected SH-EP neuroblastoma cells, the mutation reduced COQ7 protein by 85% without changing mRNA levels or subcellular localization. In patient fibroblasts, COQ7 protein was barely detectable. Isoform 2 was expressed and colocalized with mitochondria, and the authors suggested that the alternative isoforms might partially compensate.
 
 Liu et al. (2023) reported biallelic variants in the COQ7 gene in 2 Chinese families with distal hereditary motor neuropathy.
 
-By exome sequencing of 2 affected sibs from a consanguineous Syrian family with HMNR9, Smith et al. (2023) identified a homozygous c.1A-G transition in the COQ7 gene. The third affected sib was also homozygous. The parents and an unaffected sib were heterozygous. The variant was absent from gnomAD, and sequencing of muscle cDNA from 1 patient confirmed the change. The mutation was predicted to abolish the initiating methionine so that translation would start at methionine-39, removing the cleavable mitochondrial targeting presequence. Immunoblotting showed COQ7 levels 85 +/- 7% lower in fibroblasts from affected sibs than in carrier relatives, and no COQ7 was detected in muscle from 1 patient.
+By exome sequencing of 2 affected sibs from a consanguineous Syrian family with HMNR9, Smith et al. (2023) [passage identical to curator text removed] in the COQ7 gene. The third affected sib was also homozygous. The parents and an unaffected sib were heterozygous. The variant was absent from gnomAD, and sequencing of muscle cDNA from 1 patient confirmed the change. The mutation was predicted to abolish the initiating methionine so that translation would start at methionine-39, removing the cleavable mitochondrial targeting presequence. Immunoblotting showed COQ7 levels 85 +/- 7% lower in fibroblasts from affected sibs than in carrier relatives, and no COQ7 was detected in muscle from 1 patient.
 
 ### Genotype/Phenotype Correlations
 
@@ -108,12 +108,12 @@ Jacquier et al. (2023) reported that 1 patient described symptom stabilization w
 **.0001 NEURONOPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9**  
 COQ7, 3G-T [c.3G>T; p.M1; NM_016138.5:c.3G>T; NP_057222.2:p.Met1?]
 
-In 3 sibs from a nonconsanguineous Portuguese family with HMNR9, Jacquier et al. (2023) identified a homozygous c.3G-T transversion in the start codon of COQ7 isoform 1 (p.Met1?). It was found by whole-exome sequencing and confirmed by Sanger sequencing. The unaffected parents were heterozygous, and the variant was absent from ExAC and present once in the heterozygous state in gnomAD. In transfected SH-EP cells, the mutation reduced COQ7 protein by 85% without affecting mRNA levels. In patient fibroblasts, COQ7 was barely detectable and CoQ10 was decreased, with accumulation of 6-DMQ. 6-DMQ also accumulated in the patient's plasma.
+In 3 sibs from a nonconsanguineous Portuguese family with HMNR9, Jacquier et al. (2023) [passage identical to curator text removed] in the start codon of COQ7 isoform 1 (p.Met1?). It [passage identical to curator text removed] unaffected parents were heterozygous, and the variant was absent from ExAC and present once in the heterozygous state in gnomAD. In transfected SH-EP cells, the mutation reduced COQ7 protein by 85% without affecting mRNA levels. In patient fibroblasts, COQ7 was barely detectable and CoQ10 was decreased, with accumulation of 6-DMQ. 6-DMQ also accumulated in the patient's plasma.
 
 **.0002 NEURONOPATHY, DISTAL HEREDITARY MOTOR, AUTOSOMAL RECESSIVE 9**  
 COQ7, 1A-G [c.1A>G; NM_016138.5:c.1A>G; p.?]
 
-In 3 sibs from a consanguineous Syrian family with HMNR9, Smith et al. (2023) identified a homozygous c.1A-G transition in the COQ7 gene, predicted to cause loss of the initiating methionine. The mutation was found by exome sequencing. The parents and an unaffected sib were heterozygous, and the variant was absent from gnomAD. Translation was predicted to start at methionine-39, with loss of the mitochondrial targeting presequence. Fibroblasts from the affected sibs had reduced COQ7 and CoQ10 and accumulated DMQ10. Muscle from 1 patient had no detectable COQ7 and 67% less CoQ10 than control muscle.
+In 3 sibs from a consanguineous Syrian family with HMNR9, Smith et al. (2023) [passage identical to curator text removed] in the COQ7 gene, predicted to cause loss of the initiating methionine. The mutation was found by exome sequencing. The parents and an unaffected sib were heterozygous, and the variant was absent from gnomAD. Translation was predicted to start at methionine-39, with loss of the mitochondrial targeting presequence. Fibroblasts from the affected sibs had reduced COQ7 and CoQ10 and accumulated DMQ10. Muscle from 1 patient had no detectable COQ7 and 67% less CoQ10 than control muscle.
 
 ### REFERENCES
 

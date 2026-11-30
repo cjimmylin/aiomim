@@ -49,12 +49,12 @@ In 2 unrelated males with X-linked intellectual disability, Nishimura et al. (20
 **.0001 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, GLN599TER [c.1795C>T; p.Q599*]
 
-In a male (patient 1) with X-linked intellectual disability, macrocephaly, behavioral difficulty, and learning disability, Nishimura et al. (2025) identified a hemizygous c.1795C-T transition (NM_003069.5) in the SMARCA1 gene, resulting in a gln599-to-ter (Q599X) substitution. The mutation, which was found by exome sequencing, led to nonsense-mediated decay. It was inherited from the patient's unaffected, healthy mother.
+In a male (patient 1) with X-linked intellectual disability, macrocephaly, behavioral difficulty, and learning disability, Nishimura et al. (2025) identified a hemizygous c.1795C-T transition (NM_003069.5) in the SMARCA1 gene, resulting in a gln599-to-ter (Q599[passage identical to curator text removed] led to nonsense-mediated decay. It was inherited from the patient's unaffected, healthy mother.
 
 **.0002 NEURODEVELOPMENTAL DISORDER WITH OR WITHOUT MACROCEPHALY**  
 SMARCA1, ARG448LEU [c.1343G>T; p.R448L]
 
-In a male (patient 2) with X-linked intellectual disability, ataxia, and speech delay, Nishimura et al. (2025) identified a hemizygous c.1343G-T transversion (NM_003069.5) in the SMARCA1 gene, resulting in an arg448-to-leu (R448L) substitution. The mutation, which was found by exome sequencing, was inherited from the patient's unaffected, healthy mother. Structural modeling suggested that the mutation might destabilize interactions between SMARCA1 and nucleosomal DNA, contributing to an aberrant effect of the mutant protein.
+In a male (patient 2) with X-linked intellectual disability, ataxia, and speech delay, Nishimura et al. (2025) [passage identical to curator text removed]NM_003069.5) in the SMARCA1 gene, resulting in an arg448-to-leu (R448[passage identical to curator text removed] inherited from the patient's unaffected, healthy mother. Structural modeling suggested that the mutation might destabilize interactions between SMARCA1 and nucleosomal DNA, contributing to an aberrant effect of the mutant protein.
 
 ### REFERENCES
 

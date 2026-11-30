@@ -21,7 +21,7 @@ A number sign (#) is used with this entry because of evidence that immunodeficie
 
 ### Description
 
-Immunodeficiency-35 (IMD35) is an autosomal recessive primary immunodeficiency. Its core feature is susceptibility to intracellular bacteria, such as BCG and other mycobacteria, Salmonella, and Brucella, and/or to viruses, particularly herpesviruses. The first reported patient was diagnosed with hyper-IgE syndrome (HIES) because he had atopic dermatitis, high serum IgE, and staphylococcal infections (Minegishi et al., 2006). Most later patients have had no features of HIES (Kreins et al., 2015). Patient cells show impaired but not abolished responses to IL-12, IL-23, IFN-alpha/beta, and IL-10 (Kreins et al., 2015). ⚠︎
+[passage identical to curator text removed]. Its core feature is susceptibility to intracellular bacteria, such as BCG and other mycobacteria, Salmonella, and Brucella, and/or to viruses, particularly herpesviruses. The first reported patient was diagnosed with hyper-IgE syndrome (HIES) because he had atopic dermatitis, high serum IgE, and staphylococcal infections (Minegishi et al., 2006). Most later patients have had no features of HIES (Kreins et al., 2015). Patient cells show impaired but not abolished responses to IL-12, IL-23, IFN-alpha/beta, and IL-10 (Kreins et al., 2015). ⚠︎
 
 ### Nomenclature
 
@@ -138,7 +138,7 @@ In Moroccan sibs with IMD35 born to first-cousin parents, Kreins et al. (2015) u
 **.0004 IMMUNODEFICIENCY 35**  
 TYK2, GLU154TER [c.462G>T; E154X]
 
-In Iranian sibs with IMD35 born to consanguineous parents, Kreins et al. (2015) used whole-exome sequencing to identify a homozygous c.462G-T transversion in exon 5 of the TYK2 gene, resulting in a glu154-to-ter (E154X) substitution. Both sibs had BCG disease, and the sister also had a viral skin infection. The mutation was absent from public databases, and TYK2 protein was undetectable in patient cells.
+In Iranian sibs with IMD35 born to consanguineous parents, Kreins et al. (2015) used whole-exome sequencing to identify [passage identical to curator text removed] Both sibs had BCG disease, and the sister also had a viral skin infection. The mutation was absent from public databases, and TYK2 protein was undetectable in patient cells.
 
 **.0005 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 149C [c.149delC; S50HfsX1]
@@ -148,7 +148,7 @@ In a 9-year-old Iranian girl with IMD35 and miliary tuberculosis, born to consan
 **.0006 IMMUNODEFICIENCY 35**  
 TYK2, ARG638TER [c.1912C>T; R638X]
 
-In an 11-year-old Argentinian boy with IMD35 and recurrent disseminated HSV disease, Kreins et al. (2015) used targeted next-generation sequencing to identify a homozygous c.1912C-T transition in exon 13 of the TYK2 gene, resulting in an arg638-to-ter (R638X) substitution. TYK2 protein was undetectable in his EBV-B cells.
+In an 11-year-old Argentinian boy with IMD35 and recurrent disseminated HSV disease, Kreins et al. (2015) used targeted next-generation sequencing to identify [passage identical to curator text removed]YK2 protein was undetectable in his EBV-B cells.
 
 **.0007 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 647C [c.647delC; P216RfsX14; P216fs*14]

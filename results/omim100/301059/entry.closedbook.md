@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that X-linked sper
 
 ### Description
 
-X-linked spermatogenic failure-3 is a form of male infertility marked by asthenoteratozoospermia. Sperm motility is reduced and the sperm flagella show abnormal shapes, which places the disorder within the spectrum of multiple morphologic abnormalities of the sperm flagella (MMAF).
+X-linked spermatogenic failure-3 is a form of male infertility marked by asthenoteratozoospermia. Sperm motility is reduced and the sperm flagella show abnormal shapes, which places the disorder within the spectrum of [passage identical to curator text removed].
 
 ### Inheritance
 

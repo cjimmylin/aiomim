@@ -4,11 +4,11 @@
 
 ### TEXT
 
-This entry describes NDOABA2, a form of infantile-onset neurodegeneration with optic atrophy and structural brain abnormalities. The causal gene and the primary reports are not recalled here with enough confidence to state them. ✗
+This entry describes NDOABA2, a form of [passage identical to curator text removed]. The causal gene and the primary reports are not recalled here with enough confidence to state them. ✗
 
 ### Description
 
-Infantile-onset neurodegeneration with optic atrophy and structural brain abnormalities is a severe neurologic disorder. Its cardinal features, as the name states, are neurodegeneration beginning in infancy, optic atrophy, and structural abnormalities on brain imaging. ⚠︎
+[passage identical to curator text removed] is a severe neurologic disorder. Its cardinal features, as the name states, are neurodegeneration beginning in infancy, optic atrophy, and structural abnormalities on brain imaging. ⚠︎
 
 ### Heterogeneity
 

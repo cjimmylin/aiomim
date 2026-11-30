@@ -69,7 +69,7 @@ Pauws et al. (2013) studied the family with X-linked Abruzzo-Erickson syndrome o
 **.0001 ABRUZZO-ERICKSON SYNDROME**  
 TBX22, 593-5T-A [c.593-5T>A]
 
-In the family with X-linked Abruzzo-Erickson syndrome originally reported by Abruzzo and Erickson (1977), Pauws et al. (2013) identified a novel splice acceptor mutation in the TBX22 gene (c.593-5T-A) that tracked with the phenotype. In silico analysis predicted that the variant would abolish normal mRNA splicing. An in vitro splicing assay indicated that the use of alternative splice sites was a likely outcome. ⚠︎
+In the family with X-linked Abruzzo-Erickson syndrome originally report[passage identical to curator text removed] Abruzzo and Erickson (1977), Pauws et al. (2013) [passage identical to curator text removed] novel splice acceptor mutation in the TBX22 gene (c.593-5T-A) that tracked with the phenotype. In silico analysis predicted that the variant would abolish normal mRNA splicing. An in vitro splicing assay indicated that the use of alternative splice sites was a likely outcome. ⚠︎
 
 ### REFERENCES
 

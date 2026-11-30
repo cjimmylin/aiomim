@@ -103,7 +103,7 @@ Schneider et al. (2026) compared ECTD19 with Van der Woude syndrome-1, popliteal
 **.0001 ECTODERMAL DYSPLASIA 19, HYPOHIDROTIC/TOOTH/NAIL TYPE**  
 IRF6, ILE218ASN [c.653T>A; p.Ile218Asn]
 
-Peschel et al. (2025) and Schneider et al. (2026) reported 2 unrelated male patients with ECTD19 and natal teeth. Both carried a de novo heterozygous c.653T-A transition in exon 6 of the IRF6 gene, resulting in an ile218-to-asn (I218N) substitution. The substitution was predicted to be deleterious, and the parents did not carry the variant. ⚠︎
+Peschel et al. (2025) and Schneider et al. (2026) reported 2 unrelated male patients with ECTD19 and natal teeth. Both carried a de novo heterozygous c.653T-A transition in exon 6 of [passage identical to curator text removed] substitution was predicted to be deleterious, and the parents did not carry the variant. ⚠︎
 
 Schneider et al. (2026) stated that Zhang et al. (2026) found the I218N substitution in another patient with ECTD19, who did not have natal teeth.
 

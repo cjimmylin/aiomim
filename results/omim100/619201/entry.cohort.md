@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that nephrotic syn
 
 ### Description
 
-Nephrotic syndrome type 23 (NPHS23) is an autosomal recessive kidney disorder in which steroid-resistant nephrotic syndrome (SRNS) begins in childhood or adolescence. No extrarenal manifestations were reported. Renal biopsy has shown mesangial hypercellularity consistent with minimal change disease, or focal segmental glomerulosclerosis with podocyte foot process effacement. In one reported patient renal function stayed normal over long-term follow-up, while another developed progressive chronic kidney disease (Solanki et al., 2019).
+[passage identical to curator text removed] kidney disorder in which steroid-resistant nephrotic syndrome (SRNS) begins in childhood or adolescence. No extrarenal manifestations were reported. Renal biopsy has shown mesangial hypercellularity consistent with minimal change disease, or focal segmental glomerulosclerosis with podocyte foot process effacement. In one reported patient renal function stayed normal over long-term follow-up, while another developed progressive chronic kidney disease (Solanki et al., 2019).
 
 ### Clinical Features
 
@@ -38,7 +38,7 @@ Solanki et al. (2019) found that the R440C and S573L KIRREL1 mutants, when stabl
 
 ### Population Genetics
 
-Solanki et al. (2019) noted that the S573L variant had an allele frequency of 0.0011 in European populations in the gnomAD database and was present in the homozygous state in 1 control individual. They raised the possibility of variable expressivity or incomplete penetrance.
+Solanki et al. (2019) [passage identical to curator text removed] European populations in the gnomAD database and was present in the homozygous state in 1 control individual. They raised the possibility of variable expressivity or incomplete penetrance.
 
 ### Animal Model
 
@@ -65,7 +65,7 @@ Liu et al. (2003) disrupted the Neph1-nephrin interaction in rodents by giving c
 **.0001 NEPHROTIC SYNDROME, TYPE 23**  
 KIRREL1, ARG440CYS [p.R440C]
 
-In a boy (A666_21) from a consanguineous family who had steroid-resistant nephrotic syndrome beginning at 5 years of age, Solanki et al. (2019) found a homozygous arg440-to-cys (R440C) mutation in the KIRREL1 gene. The mutation was identified by whole-exome sequencing and lay within the maximum NPL peak on chromosome 1 found by homozygosity mapping. When stably expressed in human podocytes, the mutant protein was mislocalized from the cell membrane and accumulated in the Golgi, early endosomes, and lysosomes. Podocyte monolayers expressing the mutant showed significantly increased albumin permeability. Renal biopsy in the patient showed mesangial hypercellularity, and his renal function remained normal over 12.5 years of follow-up.
+In a boy (A666_21) from a consanguineous family who had steroid-resistant nephrotic syndrome beginning at 5 years of age, Solanki et al. (2019) found a homozygous arg440-to-cys (R440C) mutation in the KIRREL[passage identical to curator text removed] lay within the maximum NPL peak on chromosome 1 found by homozygosity mapping. When stably expressed in human podocytes, the mutant protein was mislocalized from the cell membrane and accumulated in the Golgi, early endosomes, and lysosomes. Podocyte monolayers expressing the mutant showed significantly increased albumin permeability. Renal biopsy in the patient showed mesangial hypercellularity, and his renal function remained normal over 12.5 years of follow-up.
 
 **.0002 NEPHROTIC SYNDROME, TYPE 23**  
 KIRREL1, SER573LEU [p.S573L]

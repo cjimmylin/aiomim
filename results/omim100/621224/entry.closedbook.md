@@ -4,11 +4,11 @@
 
 ### TEXT
 
-This entry describes ectodermal dysplasia-17 with or without limb malformations (ECTD17). I do not reliably remember the causal gene, the inheritance pattern or the reports behind this entry. ✗
+This entry describes [passage identical to curator text removed]. I do not reliably remember the causal gene, the inheritance pattern or the reports behind this entry. ✗
 
 ### Description
 
-Ectodermal dysplasia-17 with or without limb malformations (ECTD17) is a form of ectodermal dysplasia. Ectodermal dysplasias affect structures that develop from the ectoderm, such as hair, teeth, nails and sweat glands. As the name of this entry indicates, some patients also have limb malformations. I do not remember the specific features, the causal gene or the original reports well enough to describe them. ⚠︎
+[passage identical to curator text removed] a form of ectodermal dysplasia. Ectodermal dysplasias affect structures that develop from the ectoderm, such as hair, teeth, nails and sweat glands. As the name of this entry indicates, some patients also have limb malformations. I do not remember the specific features, the causal gene or the original reports well enough to describe them. ⚠︎
 
 ### Clinical Synopsis
 

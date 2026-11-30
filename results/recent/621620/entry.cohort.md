@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that oocyte/zygote
 
 ### Description
 
-Oocyte/zygote/embryo maturation arrest-26 (OZEMA26) is an autosomal recessive form of female primary infertility. The main features are early embryonic arrest and recurrent implantation failure. Some affected women have recurrent hydatidiform moles, and others show abnormal fertilization with multiple pronuclei. Embryos from affected women have frequently shown chromosomal aneuploidy or triploidy. ⚠︎
+[passage identical to curator text removed] form of female primary infertility. The main features are early embryonic arrest and recurrent implantation failure. Some affected women have recurrent hydatidiform moles, and others show abnormal fertilization with multiple pronuclei. Embryos from affected women have frequently shown chromosomal aneuploidy or triploidy. ⚠︎
 
 ### Clinical Features
 
@@ -36,7 +36,7 @@ The transmission pattern of OZEMA26 is consistent with autosomal recessive inher
 
 Dong et al. (2021) studied 9 women with primary infertility from 7 families. Using whole-exome sequencing with Sanger confirmation, they identified 5 novel biallelic mutations in the MEI1 gene. Two of these mutations were found in a pedigree with 2 sisters who had recurrent hydatidiform moles. The other 3 were found in 7 patients from 6 families with embryonic arrest or recurrent implantation failure. On in vitro Western blotting, protein-truncating and missense mutations reduced MEI1 protein levels. In minigene assays, the splicing mutations caused abnormal alternative splicing of MEI1. The authors noted that the exact mechanism remained unknown because no in vivo oocyte data were available.
 
-In a woman with embryonic arrest and recurrent implantation failure, Wu et al. (2024) identified compound heterozygous frameshift mutations in the MEI1 gene. One was a 1-bp deletion (c.3002delC). The other was a 16-bp deletion (c.2264_2268+11delGTGAGGTATGGACCAC). Each mutation was inherited from a heterozygous parent.
+In a woman with embryonic arrest and recurrent implantation failure, Wu et al. (2024) [passage identical to curator text removed] MEI1 gene. One was a 1-bp deletion (c.3002delC). The other was a 16-bp deletion (c.2264_2268+11delGTGAGGTATGGACCAC). Each mutation was inherited from a heterozygous parent.
 
 In a woman with embryonic arrest from a consanguineous family, Liu et al. (2025) used whole-exome sequencing to identify a novel homozygous deletion of exon 19 of the MEI1 gene. The same deletion was found in her male relative with azoospermia, and their mother was a heterozygous carrier. cDNA analysis showed almost no detectable expression of MEI1 exon 19 in the patients. Western blotting in transfected HEK293T cells showed a truncated MEI1 protein, consistent with premature termination in exon 20. The authors described this as the first exon rearrangement reported in MEI1. ⚠︎
 
@@ -84,7 +84,7 @@ Jiao et al. (2025) recommended screening for MEI1 variants in patients with abno
 **.0001 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 26**  
 MEI1, 1-BP DEL, 3002C [c.3002delc]
 
-Wu et al. (2024) reported an infertile woman with embryonic arrest and recurrent implantation failure (OZEMA26). She was compound heterozygous for 2 frameshift mutations in the MEI1 gene. One was a 1-bp deletion (c.3002delC, NM_152513.3), and the other was a 16-bp deletion (c.2264_2268+11delGTGAGGTATGGACCAC). Each mutation was inherited from a heterozygous parent. Her embryos were all aneuploid.
+Wu et al. (2024) reported an infertile woman with [passage identical to curator text removed]). She was compound heterozygous for 2 frameshift mutations in the MEI1 gene. One was a 1-bp deletion (c.3002delC, NM_152513.3), and the other was a 16-bp deletion (c.2264_2268+11delGTGAGGTATGGACCAC). Each mutation was inherited from a heterozygous parent. Her embryos were all aneuploid.
 
 **.0002 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 26**  
 MEI1, 16-BP DEL, NT2264 [c.11delgtgaggtatggaccac; c.2264_2268+11delgtgaggtatggaccac]

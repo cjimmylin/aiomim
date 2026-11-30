@@ -40,7 +40,7 @@ Karamatic Crew et al. (2004) showed that CD151, a tetraspanin, expresses the MER
 
 ### Pathogenesis
 
-Karamatic Crew et al. (2004) stated that the frameshift mutation would produce a truncated CD151 protein without its integrin-binding domain. They concluded that CD151 is essential for the proper assembly of the glomerular and tubular basement membrane in the kidney and has functional significance in the skin. They also suggested that CD151 is probably a component of the inner ear and could play a role in erythropoiesis.
+Karamatic Crew et al. (2004) stated that the frameshift mutation would produce a truncated CD151 protein without its integrin-binding domain. They conclud[passage identical to curator text removed] the kidney and has functional significance in the skin. They also suggested that CD151 is probably a component of the inner ear and could play a role in erythropoiesis.
 
 ### Clinical Synopsis
 

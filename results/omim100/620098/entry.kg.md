@@ -137,7 +137,7 @@ Verberne et al. (2022) used EPIC arrays to analyze peripheral blood DNA methylat
 **.0001 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, 1-BP DUP, 2866G [c.15511546dup; c.2866dupg; p.E956G]
 
-Verberne et al. (2022) reported a 14-year-old boy (patient 4) with DIDDF who had moderate intellectual disability, autism spectrum disorder, and behavior abnormalities. He carried a de novo heterozygous 1-bp duplication (c.2866dupG) in the JARID2 gene, which resulted in a frameshift and premature termination (Glu956GlyfsTer72). The variant was classified as pathogenic. ⚠︎
+Verberne et al. (2022) reported a 14-year-old boy (patient 4) with DIDDF who had moderate intellectual disability, autism spectrum disorder, and behavior abnormalities. He carried a de novo heterozygous 1-bp duplication (c.2866dupG) in the JARID2 gene, which resulted [passage identical to curator text removed] The variant was classified as pathogenic. ⚠︎
 
 **.0002 DEVELOPMENTAL DELAY WITH VARIABLE INTELLECTUAL DISABILITY AND DYSMORPHIC FACIES**  
 JARID2, 2731+1G-C [c.15507648G>C; c.2731+1G>C]

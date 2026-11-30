@@ -48,7 +48,7 @@ Boyden et al. (2012) performed genomewide linkage analysis in family 1030 using 
 
 Boyden et al. (2012) performed whole-genome sequencing in 1 affected member of family 1030 and filtered the variants using the linkage data. They identified 2 missense mutations in the MEGF10 gene, C326R and C774R, as compound heterozygous changes in the affected sibs. Sanger sequencing confirmed that the mutations were in trans and segregated with the disorder in all 6 family members. Both mutations changed cysteines that were conserved in all 43 species examined. These cysteines lie in atypical EGF-like domains and are predicted to form disulfide bonds. The mutations were absent from public databases and from 715 and 645 genotyped controls, respectively. The authors screened the MEGF10 open reading frame in 190 further patients with unexplained myopathies and found only 1 heterozygous mutation, R71W, in subject 105-1. This mutation was inherited from an unaffected parent, and no second mutation was found, including by sequencing of muscle cDNA. In zebrafish, knockdown of megf10 caused a myopathic phenotype.
 
-In a Japanese patient with the milder phenotype, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene: a splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
+In a Japanese patient with the milder phenotype, Takayama et al. (2016) [passage identical to curator text removed] splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
 
 By exome sequencing in a 66-year-old man with adult-onset myopathy and respiratory failure, Harris et al. (2018) identified 2 novel mutations in the MEGF10 gene: an essential splice site mutation (c.1426+1G-T) and a missense mutation (c.352T-C; C118R).
 
@@ -137,7 +137,7 @@ Boyden et al. (2012) knocked down megf10 in zebrafish with 4 different splice-bl
 **.0001 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS326ARG [c.976T>C; p.C326R]
 
-In 3 affected sibs from a nonconsanguineous Caucasian family (family 1030) with congenital myopathy with minicores (CMYO10B), Boyden et al. (2012) identified compound heterozygous mutations in the MEGF10 gene. One was a c.976T-C transition in exon 10, resulting in a cys326-to-arg (C326R) substitution in EGF-like domain 6. The other was C774R. The mutations were in trans and segregated with the disorder. C326R was absent from 715 genotyped controls, and the cysteine it changes is conserved in all 43 species examined.
+In 3 affected sibs from a nonconsanguineous Caucasian family (family 1030) with congenital myopathy with minicores (CMYO10B), Boyden et al. (2012) [passage identical to curator text removed]. One was a c.976T-C transition in exon 10, resulting in a cys326-to-arg (C326R) substitution in EGF-like domain 6. The other was C774R. The mutations were in trans and segregated with the disorder. C326R was absent from 715 genotyped controls, and the cysteine it changes is conserved in all 43 species examined.
 
 **.0002 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS774ARG [c.2320T>C; p.C774R]
@@ -167,7 +167,7 @@ For discussion of the c.352T-C transition in the MEGF10 gene, which results in a
 **.0007 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS699SER [c.2096G>C; p.C699S; p.Cys699Ser]
 
-In a 22-year-old Italian man with progressive congenital myopathy (CMYO10B), born to consanguineous parents, Croci et al. (2022) identified a homozygous c.2096G-C transversion in the MEGF10 gene (NM_001256545.2), resulting in a cys699-to-ser (C699S) substitution. The mutation was found by exome sequencing and confirmed by Sanger sequencing, and both parents were heterozygous carriers. It was absent from ClinVar and gnomAD, affected a conserved residue, and was predicted to be damaging by in silico tools.
+In a 22-year-old Italian man with progressive congenital myopathy (CMYO10B), born to consanguineous parents, Croci et al. (2022) [passage identical to curator text removed] in the MEGF10 gene (NM_001256545.2), resulting in a cys699-to-ser (C699[passage identical to curator text removed] and both parents were heterozygous carriers. It was absent from ClinVar and gnomAD, affected a conserved residue, and was predicted to be damaging by in silico tools.
 
 ### REFERENCES
 

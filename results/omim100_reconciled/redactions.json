@@ -1,0 +1,1498 @@
+{
+ "rule": "Every maximal passage of at least 60 characters identical to a passage of the entry's OMIM curator text (whitespace runs collapsed to one space, case-insensitive) is replaced by `[passage identical to curator text removed]`; overlapping and adjacent passages are merged; citations, PMIDs, Markdown headings, JSON keys and table/TSV cell boundaries are kept. Entry names (OMIM titles and alternative titles) are identifiers, not redacted: a passage counts only if 60 of its characters lie outside them.",
+ "marker": "[passage identical to curator text removed]",
+ "files": {
+  "108770/entry.cohort.json": {
+   "spans": 2,
+   "chars": 126
+  },
+  "108770/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 126
+  },
+  "118210/cohort.json": {
+   "spans": 1,
+   "chars": 86
+  },
+  "118210/entry.cohort.json": {
+   "spans": 1,
+   "chars": 92
+  },
+  "118210/entry.cohort.md": {
+   "spans": 1,
+   "chars": 92
+  },
+  "118210/entry.reconciled.json": {
+   "spans": 1,
+   "chars": 92
+  },
+  "118210/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 92
+  },
+  "177735/cohort.json": {
+   "spans": 5,
+   "chars": 588
+  },
+  "177735/entry.cohort.json": {
+   "spans": 11,
+   "chars": 800
+  },
+  "177735/entry.cohort.md": {
+   "spans": 3,
+   "chars": 219
+  },
+  "177735/entry.reconciled.json": {
+   "spans": 11,
+   "chars": 800
+  },
+  "177735/entry.reconciled.md": {
+   "spans": 3,
+   "chars": 219
+  },
+  "177735/papers.json": {
+   "spans": 5,
+   "chars": 451
+  },
+  "186100/cohort.json": {
+   "spans": 1,
+   "chars": 43
+  },
+  "186100/entry.cohort.json": {
+   "spans": 2,
+   "chars": 86
+  },
+  "186100/entry.cohort.md": {
+   "spans": 1,
+   "chars": 43
+  },
+  "186100/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 86
+  },
+  "186100/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 43
+  },
+  "225060/cohort.json": {
+   "spans": 3,
+   "chars": 185
+  },
+  "225060/entry.cohort.json": {
+   "spans": 4,
+   "chars": 249
+  },
+  "225060/entry.cohort.md": {
+   "spans": 1,
+   "chars": 69
+  },
+  "225060/entry.reconciled.json": {
+   "spans": 4,
+   "chars": 249
+  },
+  "225060/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 69
+  },
+  "225060/papers.json": {
+   "spans": 1,
+   "chars": 60
+  },
+  "225300/entry.cohort.json": {
+   "spans": 4,
+   "chars": 160
+  },
+  "225300/entry.cohort.md": {
+   "spans": 2,
+   "chars": 80
+  },
+  "225300/entry.reconciled.json": {
+   "spans": 4,
+   "chars": 160
+  },
+  "225300/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 80
+  },
+  "236730/cohort.json": {
+   "spans": 2,
+   "chars": 121
+  },
+  "236730/papers.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "248360/cohort.json": {
+   "spans": 5,
+   "chars": 417
+  },
+  "248360/entry.cohort.json": {
+   "spans": 10,
+   "chars": 817
+  },
+  "248360/entry.cohort.md": {
+   "spans": 2,
+   "chars": 167
+  },
+  "248360/entry.reconciled.json": {
+   "spans": 10,
+   "chars": 817
+  },
+  "248360/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 167
+  },
+  "248360/papers.json": {
+   "spans": 2,
+   "chars": 174
+  },
+  "250220/cohort.json": {
+   "spans": 2,
+   "chars": 177
+  },
+  "250220/entry.cohort.json": {
+   "spans": 4,
+   "chars": 282
+  },
+  "250220/entry.cohort.md": {
+   "spans": 1,
+   "chars": 77
+  },
+  "250220/entry.reconciled.json": {
+   "spans": 4,
+   "chars": 282
+  },
+  "250220/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 77
+  },
+  "250220/papers.json": {
+   "spans": 1,
+   "chars": 83
+  },
+  "251950/cohort.json": {
+   "spans": 1,
+   "chars": 143
+  },
+  "251950/entry.cohort.json": {
+   "spans": 9,
+   "chars": 630
+  },
+  "251950/entry.cohort.md": {
+   "spans": 7,
+   "chars": 427
+  },
+  "251950/entry.reconciled.json": {
+   "spans": 9,
+   "chars": 630
+  },
+  "251950/entry.reconciled.md": {
+   "spans": 7,
+   "chars": 427
+  },
+  "251950/papers.json": {
+   "spans": 1,
+   "chars": 143
+  },
+  "278750/entry.cohort.json": {
+   "spans": 2,
+   "chars": 92
+  },
+  "278750/entry.cohort.md": {
+   "spans": 1,
+   "chars": 46
+  },
+  "278750/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 92
+  },
+  "278750/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 46
+  },
+  "300148/entry.cohort.json": {
+   "spans": 8,
+   "chars": 571
+  },
+  "300148/entry.cohort.md": {
+   "spans": 5,
+   "chars": 368
+  },
+  "300148/entry.reconciled.json": {
+   "spans": 8,
+   "chars": 619
+  },
+  "300148/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 326
+  },
+  "302905/entry.reconciled.json": {
+   "spans": 1,
+   "chars": 17
+  },
+  "302905/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 17
+  },
+  "500001/cohort.json": {
+   "spans": 2,
+   "chars": 232
+  },
+  "500001/entry.cohort.json": {
+   "spans": 13,
+   "chars": 924
+  },
+  "500001/entry.cohort.md": {
+   "spans": 4,
+   "chars": 248
+  },
+  "500001/entry.reconciled.json": {
+   "spans": 13,
+   "chars": 924
+  },
+  "500001/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 248
+  },
+  "500001/papers.json": {
+   "spans": 1,
+   "chars": 319
+  },
+  "600501/cohort.json": {
+   "spans": 3,
+   "chars": 279
+  },
+  "600501/entry.cohort.json": {
+   "spans": 3,
+   "chars": 237
+  },
+  "600501/entry.cohort.md": {
+   "spans": 1,
+   "chars": 89
+  },
+  "600501/entry.reconciled.json": {
+   "spans": 3,
+   "chars": 237
+  },
+  "600501/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 89
+  },
+  "600501/papers.json": {
+   "spans": 1,
+   "chars": 113
+  },
+  "600740/entry.cohort.json": {
+   "spans": 2,
+   "chars": 182
+  },
+  "600740/entry.cohort.md": {
+   "spans": 1,
+   "chars": 91
+  },
+  "600740/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 196
+  },
+  "600740/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 65
+  },
+  "603552/entry.cohort.json": {
+   "spans": 3,
+   "chars": 243
+  },
+  "603552/entry.cohort.md": {
+   "spans": 2,
+   "chars": 157
+  },
+  "603552/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 124
+  },
+  "603552/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 63
+  },
+  "603689/entry.cohort.json": {
+   "spans": 5,
+   "chars": 316
+  },
+  "603689/entry.cohort.md": {
+   "spans": 4,
+   "chars": 256
+  },
+  "603689/entry.reconciled.json": {
+   "spans": 5,
+   "chars": 316
+  },
+  "603689/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 256
+  },
+  "604307/cohort.json": {
+   "spans": 5,
+   "chars": 380
+  },
+  "604307/entry.cohort.json": {
+   "spans": 21,
+   "chars": 1584
+  },
+  "604307/entry.cohort.md": {
+   "spans": 11,
+   "chars": 851
+  },
+  "604307/entry.reconciled.json": {
+   "spans": 23,
+   "chars": 1690
+  },
+  "604307/entry.reconciled.md": {
+   "spans": 9,
+   "chars": 692
+  },
+  "604307/papers.json": {
+   "spans": 5,
+   "chars": 368
+  },
+  "604928/cohort.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "604928/entry.cohort.json": {
+   "spans": 6,
+   "chars": 398
+  },
+  "604928/entry.cohort.md": {
+   "spans": 1,
+   "chars": 68
+  },
+  "604928/entry.reconciled.json": {
+   "spans": 6,
+   "chars": 398
+  },
+  "604928/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 68
+  },
+  "604928/papers.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "606763/entry.cohort.json": {
+   "spans": 5,
+   "chars": 361
+  },
+  "606763/entry.cohort.md": {
+   "spans": 3,
+   "chars": 236
+  },
+  "606763/entry.reconciled.json": {
+   "spans": 5,
+   "chars": 361
+  },
+  "606763/entry.reconciled.md": {
+   "spans": 3,
+   "chars": 236
+  },
+  "606824/entry.cohort.json": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.cohort.md": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.reconciled.json": {
+   "spans": 1,
+   "chars": 67
+  },
+  "606824/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 67
+  },
+  "607721/cohort.json": {
+   "spans": 1,
+   "chars": 65
+  },
+  "607721/entry.cohort.json": {
+   "spans": 18,
+   "chars": 1358
+  },
+  "607721/entry.cohort.md": {
+   "spans": 6,
+   "chars": 447
+  },
+  "607721/entry.reconciled.json": {
+   "spans": 18,
+   "chars": 1358
+  },
+  "607721/entry.reconciled.md": {
+   "spans": 6,
+   "chars": 447
+  },
+  "607721/papers.json": {
+   "spans": 2,
+   "chars": 280
+  },
+  "607734/cohort.json": {
+   "spans": 1,
+   "chars": 83
+  },
+  "607734/entry.cohort.json": {
+   "spans": 6,
+   "chars": 532
+  },
+  "607734/entry.cohort.md": {
+   "spans": 3,
+   "chars": 295
+  },
+  "607734/entry.reconciled.json": {
+   "spans": 6,
+   "chars": 532
+  },
+  "607734/entry.reconciled.md": {
+   "spans": 3,
+   "chars": 295
+  },
+  "607876/entry.cohort.json": {
+   "spans": 5,
+   "chars": 290
+  },
+  "607876/entry.cohort.md": {
+   "spans": 3,
+   "chars": 184
+  },
+  "607876/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 131
+  },
+  "607876/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 131
+  },
+  "607876/papers.json": {
+   "spans": 1,
+   "chars": 63
+  },
+  "608133/cohort.json": {
+   "spans": 11,
+   "chars": 991
+  },
+  "608133/entry.cohort.json": {
+   "spans": 20,
+   "chars": 1771
+  },
+  "608133/entry.cohort.md": {
+   "spans": 7,
+   "chars": 638
+  },
+  "608133/entry.reconciled.json": {
+   "spans": 26,
+   "chars": 2032
+  },
+  "608133/entry.reconciled.md": {
+   "spans": 9,
+   "chars": 754
+  },
+  "608133/papers.json": {
+   "spans": 5,
+   "chars": 594
+  },
+  "608885/cohort.json": {
+   "spans": 3,
+   "chars": 231
+  },
+  "608885/entry.cohort.json": {
+   "spans": 3,
+   "chars": 208
+  },
+  "608885/entry.cohort.md": {
+   "spans": 2,
+   "chars": 124
+  },
+  "608885/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 156
+  },
+  "608885/papers.json": {
+   "spans": 1,
+   "chars": 84
+  },
+  "609057/cohort.json": {
+   "spans": 2,
+   "chars": 177
+  },
+  "609057/entry.cohort.json": {
+   "spans": 3,
+   "chars": 247
+  },
+  "609057/entry.reconciled.json": {
+   "spans": 5,
+   "chars": 373
+  },
+  "609057/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 63
+  },
+  "609057/papers.json": {
+   "spans": 3,
+   "chars": 276
+  },
+  "609220/cohort.json": {
+   "spans": 2,
+   "chars": 138
+  },
+  "609220/entry.cohort.json": {
+   "spans": 6,
+   "chars": 386
+  },
+  "609220/entry.cohort.md": {
+   "spans": 2,
+   "chars": 123
+  },
+  "609220/entry.reconciled.json": {
+   "spans": 6,
+   "chars": 386
+  },
+  "609220/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 123
+  },
+  "609220/papers.json": {
+   "spans": 1,
+   "chars": 69
+  },
+  "609296/entry.cohort.json": {
+   "spans": 6,
+   "chars": 508
+  },
+  "609296/entry.cohort.md": {
+   "spans": 4,
+   "chars": 412
+  },
+  "609296/entry.reconciled.json": {
+   "spans": 6,
+   "chars": 509
+  },
+  "609296/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 413
+  },
+  "611521/cohort.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "611521/entry.cohort.json": {
+   "spans": 10,
+   "chars": 863
+  },
+  "611521/entry.cohort.md": {
+   "spans": 6,
+   "chars": 484
+  },
+  "611521/entry.reconciled.json": {
+   "spans": 9,
+   "chars": 670
+  },
+  "611521/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 328
+  },
+  "611521/papers.json": {
+   "spans": 3,
+   "chars": 209
+  },
+  "612847/cohort.json": {
+   "spans": 1,
+   "chars": 150
+  },
+  "612847/entry.cohort.json": {
+   "spans": 16,
+   "chars": 1057
+  },
+  "612847/entry.cohort.md": {
+   "spans": 9,
+   "chars": 577
+  },
+  "612847/entry.reconciled.json": {
+   "spans": 16,
+   "chars": 1057
+  },
+  "612847/entry.reconciled.md": {
+   "spans": 9,
+   "chars": 577
+  },
+  "612847/papers.json": {
+   "spans": 1,
+   "chars": 150
+  },
+  "613581/cohort.json": {
+   "spans": 4,
+   "chars": 345
+  },
+  "613581/entry.cohort.json": {
+   "spans": 18,
+   "chars": 1626
+  },
+  "613581/entry.cohort.md": {
+   "spans": 2,
+   "chars": 162
+  },
+  "613581/entry.reconciled.json": {
+   "spans": 18,
+   "chars": 1626
+  },
+  "613581/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 162
+  },
+  "613581/papers.json": {
+   "spans": 3,
+   "chars": 252
+  },
+  "613730/cohort.json": {
+   "spans": 3,
+   "chars": 223
+  },
+  "613730/entry.cohort.json": {
+   "spans": 19,
+   "chars": 1625
+  },
+  "613730/entry.cohort.md": {
+   "spans": 8,
+   "chars": 707
+  },
+  "613730/entry.reconciled.json": {
+   "spans": 19,
+   "chars": 1625
+  },
+  "613730/entry.reconciled.md": {
+   "spans": 8,
+   "chars": 707
+  },
+  "613730/papers.json": {
+   "spans": 7,
+   "chars": 656
+  },
+  "613744/entry.cohort.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "613744/entry.cohort.md": {
+   "spans": 1,
+   "chars": 64
+  },
+  "613744/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 82
+  },
+  "613744/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 41
+  },
+  "613848/entry.cohort.json": {
+   "spans": 2,
+   "chars": 174
+  },
+  "613848/entry.cohort.md": {
+   "spans": 1,
+   "chars": 87
+  },
+  "613848/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 174
+  },
+  "613848/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 87
+  },
+  "614501/cohort.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "614501/entry.cohort.json": {
+   "spans": 4,
+   "chars": 299
+  },
+  "614501/entry.cohort.md": {
+   "spans": 1,
+   "chars": 113
+  },
+  "614501/entry.reconciled.json": {
+   "spans": 4,
+   "chars": 299
+  },
+  "614501/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 113
+  },
+  "614651/entry.cohort.json": {
+   "spans": 5,
+   "chars": 412
+  },
+  "614651/entry.cohort.md": {
+   "spans": 4,
+   "chars": 329
+  },
+  "614651/entry.reconciled.json": {
+   "spans": 5,
+   "chars": 412
+  },
+  "614651/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 329
+  },
+  "614701/entry.cohort.json": {
+   "spans": 26,
+   "chars": 1927
+  },
+  "614701/entry.cohort.md": {
+   "spans": 15,
+   "chars": 1157
+  },
+  "614701/entry.reconciled.json": {
+   "spans": 10,
+   "chars": 638
+  },
+  "614701/entry.reconciled.md": {
+   "spans": 6,
+   "chars": 370
+  },
+  "614856/cohort.json": {
+   "spans": 5,
+   "chars": 375
+  },
+  "614856/entry.cohort.json": {
+   "spans": 26,
+   "chars": 1827
+  },
+  "614856/entry.cohort.md": {
+   "spans": 7,
+   "chars": 462
+  },
+  "614856/entry.reconciled.json": {
+   "spans": 27,
+   "chars": 1822
+  },
+  "614856/entry.reconciled.md": {
+   "spans": 10,
+   "chars": 620
+  },
+  "614856/papers.json": {
+   "spans": 8,
+   "chars": 706
+  },
+  "615073/entry.cohort.json": {
+   "spans": 4,
+   "chars": 168
+  },
+  "615073/entry.cohort.md": {
+   "spans": 2,
+   "chars": 84
+  },
+  "615073/entry.reconciled.json": {
+   "spans": 5,
+   "chars": 251
+  },
+  "615073/entry.reconciled.md": {
+   "spans": 3,
+   "chars": 167
+  },
+  "615268/entry.cohort.json": {
+   "spans": 4,
+   "chars": 334
+  },
+  "615268/entry.cohort.md": {
+   "spans": 2,
+   "chars": 182
+  },
+  "615268/entry.reconciled.json": {
+   "spans": 7,
+   "chars": 616
+  },
+  "615268/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 394
+  },
+  "615493/entry.cohort.json": {
+   "spans": 2,
+   "chars": 130
+  },
+  "615493/entry.cohort.md": {
+   "spans": 1,
+   "chars": 65
+  },
+  "615493/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 130
+  },
+  "615493/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 65
+  },
+  "615582/cohort.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "615582/entry.cohort.json": {
+   "spans": 7,
+   "chars": 531
+  },
+  "615582/entry.cohort.md": {
+   "spans": 5,
+   "chars": 402
+  },
+  "615582/entry.reconciled.json": {
+   "spans": 7,
+   "chars": 531
+  },
+  "615582/entry.reconciled.md": {
+   "spans": 5,
+   "chars": 402
+  },
+  "615582/papers.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "615631/entry.cohort.json": {
+   "spans": 3,
+   "chars": 142
+  },
+  "615631/entry.reconciled.json": {
+   "spans": 3,
+   "chars": 142
+  },
+  "615710/cohort.json": {
+   "spans": 2,
+   "chars": 135
+  },
+  "615710/entry.cohort.json": {
+   "spans": 6,
+   "chars": 455
+  },
+  "615710/entry.cohort.md": {
+   "spans": 5,
+   "chars": 378
+  },
+  "615710/entry.reconciled.json": {
+   "spans": 10,
+   "chars": 758
+  },
+  "615710/entry.reconciled.md": {
+   "spans": 6,
+   "chars": 454
+  },
+  "615817/entry.cohort.json": {
+   "spans": 7,
+   "chars": 477
+  },
+  "615817/entry.cohort.md": {
+   "spans": 5,
+   "chars": 345
+  },
+  "615817/entry.reconciled.json": {
+   "spans": 9,
+   "chars": 567
+  },
+  "615817/entry.reconciled.md": {
+   "spans": 5,
+   "chars": 318
+  },
+  "615817/papers.json": {
+   "spans": 1,
+   "chars": 61
+  },
+  "615972/cohort.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "615972/entry.cohort.json": {
+   "spans": 12,
+   "chars": 906
+  },
+  "615972/entry.cohort.md": {
+   "spans": 5,
+   "chars": 389
+  },
+  "615972/entry.reconciled.json": {
+   "spans": 12,
+   "chars": 906
+  },
+  "615972/entry.reconciled.md": {
+   "spans": 5,
+   "chars": 389
+  },
+  "616151/entry.cohort.json": {
+   "spans": 8,
+   "chars": 592
+  },
+  "616151/entry.cohort.md": {
+   "spans": 2,
+   "chars": 200
+  },
+  "616151/entry.reconciled.json": {
+   "spans": 8,
+   "chars": 592
+  },
+  "616151/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 200
+  },
+  "616294/cohort.json": {
+   "spans": 3,
+   "chars": 234
+  },
+  "616294/entry.cohort.json": {
+   "spans": 16,
+   "chars": 1236
+  },
+  "616294/entry.cohort.md": {
+   "spans": 7,
+   "chars": 553
+  },
+  "616294/entry.reconciled.json": {
+   "spans": 16,
+   "chars": 1236
+  },
+  "616294/entry.reconciled.md": {
+   "spans": 7,
+   "chars": 553
+  },
+  "616294/papers.json": {
+   "spans": 2,
+   "chars": 147
+  },
+  "616326/entry.cohort.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "616326/entry.cohort.md": {
+   "spans": 1,
+   "chars": 68
+  },
+  "616326/entry.reconciled.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "616326/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 68
+  },
+  "616482/cohort.json": {
+   "spans": 4,
+   "chars": 270
+  },
+  "616482/entry.cohort.json": {
+   "spans": 13,
+   "chars": 881
+  },
+  "616482/entry.cohort.md": {
+   "spans": 3,
+   "chars": 218
+  },
+  "616482/entry.reconciled.json": {
+   "spans": 12,
+   "chars": 809
+  },
+  "616482/entry.reconciled.md": {
+   "spans": 3,
+   "chars": 214
+  },
+  "616482/papers.json": {
+   "spans": 3,
+   "chars": 245
+  },
+  "616867/entry.cohort.json": {
+   "spans": 6,
+   "chars": 375
+  },
+  "616867/entry.cohort.md": {
+   "spans": 4,
+   "chars": 251
+  },
+  "616867/entry.reconciled.json": {
+   "spans": 6,
+   "chars": 375
+  },
+  "616867/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 251
+  },
+  "617153/cohort.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "617153/entry.cohort.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "617153/entry.reconciled.json": {
+   "spans": 3,
+   "chars": 190
+  },
+  "617153/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 126
+  },
+  "617162/papers.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "617232/entry.cohort.json": {
+   "spans": 1,
+   "chars": 63
+  },
+  "617232/entry.cohort.md": {
+   "spans": 1,
+   "chars": 63
+  },
+  "617232/entry.reconciled.json": {
+   "spans": 1,
+   "chars": 63
+  },
+  "617232/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 63
+  },
+  "618184/papers.json": {
+   "spans": 1,
+   "chars": 62
+  },
+  "618229/entry.cohort.json": {
+   "spans": 2,
+   "chars": 98
+  },
+  "618229/entry.cohort.md": {
+   "spans": 1,
+   "chars": 49
+  },
+  "618229/entry.reconciled.json": {
+   "spans": 4,
+   "chars": 159
+  },
+  "618229/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 79
+  },
+  "618343/cohort.json": {
+   "spans": 1,
+   "chars": 109
+  },
+  "618343/entry.cohort.json": {
+   "spans": 19,
+   "chars": 1425
+  },
+  "618343/entry.cohort.md": {
+   "spans": 12,
+   "chars": 914
+  },
+  "618343/entry.reconciled.json": {
+   "spans": 19,
+   "chars": 1425
+  },
+  "618343/entry.reconciled.md": {
+   "spans": 12,
+   "chars": 914
+  },
+  "618400/entry.cohort.json": {
+   "spans": 6,
+   "chars": 522
+  },
+  "618400/entry.cohort.md": {
+   "spans": 3,
+   "chars": 261
+  },
+  "618400/entry.reconciled.json": {
+   "spans": 6,
+   "chars": 522
+  },
+  "618400/entry.reconciled.md": {
+   "spans": 3,
+   "chars": 261
+  },
+  "618875/entry.cohort.json": {
+   "spans": 9,
+   "chars": 786
+  },
+  "618875/entry.cohort.md": {
+   "spans": 5,
+   "chars": 442
+  },
+  "618875/entry.reconciled.json": {
+   "spans": 9,
+   "chars": 786
+  },
+  "618875/entry.reconciled.md": {
+   "spans": 5,
+   "chars": 442
+  },
+  "619124/entry.cohort.json": {
+   "spans": 8,
+   "chars": 410
+  },
+  "619124/entry.cohort.md": {
+   "spans": 5,
+   "chars": 278
+  },
+  "619124/entry.reconciled.json": {
+   "spans": 8,
+   "chars": 410
+  },
+  "619124/entry.reconciled.md": {
+   "spans": 5,
+   "chars": 278
+  },
+  "619201/cohort.json": {
+   "spans": 1,
+   "chars": 65
+  },
+  "619201/entry.cohort.json": {
+   "spans": 3,
+   "chars": 191
+  },
+  "619201/entry.cohort.md": {
+   "spans": 3,
+   "chars": 191
+  },
+  "619201/entry.reconciled.json": {
+   "spans": 3,
+   "chars": 191
+  },
+  "619201/entry.reconciled.md": {
+   "spans": 3,
+   "chars": 191
+  },
+  "619681/entry.cohort.json": {
+   "spans": 6,
+   "chars": 427
+  },
+  "619681/entry.cohort.md": {
+   "spans": 5,
+   "chars": 336
+  },
+  "619681/entry.reconciled.json": {
+   "spans": 12,
+   "chars": 1141
+  },
+  "619681/entry.reconciled.md": {
+   "spans": 7,
+   "chars": 655
+  },
+  "619816/cohort.json": {
+   "spans": 7,
+   "chars": 974
+  },
+  "619816/entry.cohort.json": {
+   "spans": 15,
+   "chars": 1442
+  },
+  "619816/entry.reconciled.json": {
+   "spans": 15,
+   "chars": 1442
+  },
+  "619816/papers.json": {
+   "spans": 7,
+   "chars": 1288
+  },
+  "620022/cohort.json": {
+   "spans": 2,
+   "chars": 200
+  },
+  "620022/entry.cohort.json": {
+   "spans": 8,
+   "chars": 607
+  },
+  "620022/entry.cohort.md": {
+   "spans": 4,
+   "chars": 302
+  },
+  "620022/entry.reconciled.json": {
+   "spans": 8,
+   "chars": 607
+  },
+  "620022/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 302
+  },
+  "620022/papers.json": {
+   "spans": 1,
+   "chars": 122
+  },
+  "620029/entry.cohort.json": {
+   "spans": 15,
+   "chars": 954
+  },
+  "620029/entry.cohort.md": {
+   "spans": 10,
+   "chars": 598
+  },
+  "620029/entry.reconciled.json": {
+   "spans": 15,
+   "chars": 954
+  },
+  "620029/entry.reconciled.md": {
+   "spans": 10,
+   "chars": 598
+  },
+  "620098/entry.cohort.json": {
+   "spans": 2,
+   "chars": 122
+  },
+  "620098/entry.cohort.md": {
+   "spans": 1,
+   "chars": 61
+  },
+  "620098/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 122
+  },
+  "620098/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 61
+  },
+  "620249/entry.cohort.json": {
+   "spans": 11,
+   "chars": 842
+  },
+  "620249/entry.cohort.md": {
+   "spans": 8,
+   "chars": 673
+  },
+  "620249/entry.reconciled.json": {
+   "spans": 11,
+   "chars": 842
+  },
+  "620249/entry.reconciled.md": {
+   "spans": 8,
+   "chars": 673
+  },
+  "620402/entry.cohort.json": {
+   "spans": 4,
+   "chars": 279
+  },
+  "620402/entry.cohort.md": {
+   "spans": 3,
+   "chars": 210
+  },
+  "620402/entry.reconciled.json": {
+   "spans": 4,
+   "chars": 279
+  },
+  "620402/entry.reconciled.md": {
+   "spans": 3,
+   "chars": 210
+  },
+  "620402/papers.json": {
+   "spans": 1,
+   "chars": 87
+  },
+  "620457/entry.cohort.json": {
+   "spans": 2,
+   "chars": 100
+  },
+  "620457/entry.cohort.md": {
+   "spans": 1,
+   "chars": 60
+  },
+  "620457/entry.reconciled.json": {
+   "spans": 3,
+   "chars": 169
+  },
+  "620457/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 61
+  },
+  "620457/papers.json": {
+   "spans": 1,
+   "chars": 68
+  },
+  "620481/cohort.json": {
+   "spans": 1,
+   "chars": 64
+  },
+  "620481/entry.cohort.json": {
+   "spans": 7,
+   "chars": 565
+  },
+  "620481/entry.cohort.md": {
+   "spans": 4,
+   "chars": 398
+  },
+  "620481/entry.reconciled.json": {
+   "spans": 7,
+   "chars": 565
+  },
+  "620481/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 398
+  },
+  "620481/papers.json": {
+   "spans": 1,
+   "chars": 67
+  },
+  "620507/entry.cohort.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "620507/entry.cohort.md": {
+   "spans": 1,
+   "chars": 66
+  },
+  "620507/entry.reconciled.json": {
+   "spans": 1,
+   "chars": 66
+  },
+  "620507/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 66
+  },
+  "620528/entry.cohort.json": {
+   "spans": 2,
+   "chars": 140
+  },
+  "620528/entry.cohort.md": {
+   "spans": 1,
+   "chars": 70
+  },
+  "620528/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 140
+  },
+  "620528/entry.reconciled.md": {
+   "spans": 1,
+   "chars": 70
+  },
+  "620609/entry.cohort.json": {
+   "spans": 5,
+   "chars": 638
+  },
+  "620609/entry.cohort.md": {
+   "spans": 5,
+   "chars": 638
+  },
+  "620609/entry.reconciled.json": {
+   "spans": 5,
+   "chars": 638
+  },
+  "620609/entry.reconciled.md": {
+   "spans": 5,
+   "chars": 638
+  },
+  "620670/entry.cohort.json": {
+   "spans": 5,
+   "chars": 540
+  },
+  "620670/entry.cohort.md": {
+   "spans": 3,
+   "chars": 305
+  },
+  "620670/entry.reconciled.json": {
+   "spans": 8,
+   "chars": 816
+  },
+  "620670/entry.reconciled.md": {
+   "spans": 4,
+   "chars": 421
+  },
+  "620851/cohort.json": {
+   "spans": 2,
+   "chars": 137
+  },
+  "620851/entry.cohort.json": {
+   "spans": 2,
+   "chars": 137
+  },
+  "620851/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 137
+  },
+  "621030/entry.cohort.json": {
+   "spans": 5,
+   "chars": 402
+  },
+  "621030/entry.cohort.md": {
+   "spans": 3,
+   "chars": 244
+  },
+  "621030/entry.reconciled.json": {
+   "spans": 5,
+   "chars": 402
+  },
+  "621030/entry.reconciled.md": {
+   "spans": 3,
+   "chars": 244
+  },
+  "621030/papers.json": {
+   "spans": 1,
+   "chars": 75
+  },
+  "621169/cohort.json": {
+   "spans": 3,
+   "chars": 234
+  },
+  "621169/entry.cohort.json": {
+   "spans": 18,
+   "chars": 1354
+  },
+  "621169/entry.reconciled.json": {
+   "spans": 18,
+   "chars": 1354
+  },
+  "621169/papers.json": {
+   "spans": 3,
+   "chars": 234
+  },
+  "621214/cohort.json": {
+   "spans": 1,
+   "chars": 89
+  },
+  "621214/papers.json": {
+   "spans": 1,
+   "chars": 89
+  },
+  "621224/entry.cohort.json": {
+   "spans": 4,
+   "chars": 284
+  },
+  "621224/entry.cohort.md": {
+   "spans": 2,
+   "chars": 142
+  },
+  "621224/entry.reconciled.json": {
+   "spans": 4,
+   "chars": 284
+  },
+  "621224/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 142
+  },
+  "621313/entry.cohort.json": {
+   "spans": 2,
+   "chars": 141
+  },
+  "621313/entry.cohort.md": {
+   "spans": 2,
+   "chars": 141
+  },
+  "621313/entry.reconciled.json": {
+   "spans": 2,
+   "chars": 141
+  },
+  "621313/entry.reconciled.md": {
+   "spans": 2,
+   "chars": 141
+  },
+  "casebase/individuals.tsv": {
+   "spans": 2,
+   "chars": 200
+  },
+  "casebase/variants.tsv": {
+   "spans": 4,
+   "chars": 396
+  }
+ },
+ "total": {
+  "spans": 1834,
+  "chars": 141067
+ }
+}

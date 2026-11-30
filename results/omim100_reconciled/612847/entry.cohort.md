@@ -20,7 +20,7 @@ A number sign (#) is used with this entry because of evidence that brachyolmia t
 
 ### Description
 
-Brachyolmia type 4 with mild epiphyseal and metaphyseal changes is an autosomal recessive skeletal dysplasia. It is characterized by short-trunk short stature with normal intelligence. Radiographs show rectangular vertebral bodies or platyspondyly with irregular endplates, narrow intervertebral discs, early calcification of rib cartilage, short femoral necks, and mild epiphyseal and metaphyseal changes of the tubular bones (Ahmad et al., 1998; Miyake et al., 2012). The phenotype ranges from brachyolmia to spondyloepimetaphyseal dysplasia (Miyake et al., 2012). ⚠︎
+Brachyolmia type 4 with mild epiphyseal and metaphyseal changes is an autosomal recessive skeletal dysplasia. It is characterized by short-trunk short stature with normal intelligence. Radiographs show rectangular vertebral bodies or platyspondyly with irregular endplates, narrow intervertebral discs, early calcification of rib cartilage, short femoral neck[passage identical to curator text removed] (Ahmad et al., 1998; Miyake et al., 2012). The phenotype ranges from brachyolmia to spondyloepimetaphyseal dysplasia (Miyake et al., 2012). ⚠︎
 
 ### Clinical Features
 
@@ -48,9 +48,9 @@ In a large inbred Pakistani family with recessively inherited SEMD, Faiyaz ul Ha
 
 In affected members of a large inbred Pakistani family with SEMD, Faiyaz ul Haque et al. (1998) identified a nonsense mutation in the ATPSK2 gene (PAPSS2), which encodes ATP sulfurylase/APS kinase.
 
-In a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, and increased androgen levels, Noordam et al. (2009) identified compound heterozygous mutations in the PAPSS2 gene. The mutations were inactivating: when human SULT2A1 was coincubated in vitro with wild-type or mutant PAPSS2 proteins, the mutant proteins failed to support SULT2A1 activity. Noordam et al. (2009) concluded that PAPSS2 deficiency is a monogenic adrenocortical cause of androgen excess. ⚠︎
+In a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, and increased androgen levels, Noordam et al. (2009) [passage identical to curator text removed]. The mutations were inactivating: when human SULT2A1 was coincubated in vitro with wild-type or mutant PAPSS2 proteins, the mutant proteins failed to support SULT2A1 activity. Noordam et al. (2009) concluded that PAPSS2 deficiency is a monogenic adrenocortical cause of androgen excess. ⚠︎
 
-Miyake et al. (2012) used exon capture and next-generation sequencing in 3 affected members of a Turkish family with autosomal recessive brachyolmia. They identified a homozygous loss-of-function mutation in the PAPSS2 gene, c.337_338insG (p.A113GfsX18). In 3 more patients with similar brachyolmia phenotypes (2 Japanese and 1 Korean), they found other loss-of-function PAPSS2 mutations. One patient was homozygous for IVS3+2delT. The second was compound heterozygous for c.616-634del19 (p.V206SfsX9) and c.1309-1310delAG (p.R437GfsX19). The third was compound heterozygous for c.480_481insCGTA (p.K161RfsX6) and c.661delA (p.I221SfsX40).
+Miyake et al. (2012) used exon capture and next-generation sequencing in 3 affected members of a Turkish family with autosomal recessive brachyolmia. They [passage identical to curator text removed], c.337_338insG (p.A113GfsX18). In 3 more patients with similar brachyolmia phenotypes (2 Japanese and 1 Korean), they found other loss-of-function PAPSS2 mutations. One patient was homozygous for IVS3+2delT. The second was compound heterozygous for c.616-634del19 (p.V206SfsX9) and c.1309-1310delAG (p.R437GfsX19). The third was compound heterozygous for c.480_481insCGTA (p.K161RfsX6) and c.661delA (p.I221SfsX40).
 
 ### Genotype/Phenotype Correlations
 
@@ -111,7 +111,7 @@ In affected members of a large inbred Pakistani family with recessively inherite
 **.0002 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, COMPOUND HETEROZYGOUS MUTATIONS
 
-In a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, and increased androgen levels, Noordam et al. (2009) identified compound heterozygous mutations in the PAPSS2 gene. In vitro, the mutant PAPSS2 proteins failed to support the activity of coincubated human SULT2A1, showing that the mutations were inactivating. ⚠︎
+In a girl with premature pubarche, hyperandrogenic anovulation, very low DHEAS levels, and increased androgen levels, Noordam et al. (2009) [passage identical to curator text removed]. In vitro, the mutant PAPSS2 proteins failed to support the activity of coincubated human SULT2A1, showing that the mutations were inactivating. ⚠︎
 
 **.0003 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 1-BP INS, 337G [c.337_338insg; p.A113G]
@@ -121,27 +121,27 @@ In 3 affected members of a Turkish family with autosomal recessive brachyolmia, 
 **.0004 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, IVS3DS, 1-BP DEL, T, +2
 
-In a patient with a brachyolmia phenotype, Miyake et al. (2012) identified a homozygous loss-of-function mutation in the PAPSS2 gene, a deletion of the T at position +2 of intron 3 (IVS3+2delT). This patient was 1 of 3 patients (2 Japanese and 1 Korean) whose phenotype resembled that of a Turkish family.
+In a patient with a brachyolmia phenotype, Miyake et al. (2012) [passage identical to curator text removed], a deletion of the T at position +2 of intron 3 (IVS3+2delT). This patient was 1 of 3 patients (2 Japanese and 1 Korean) whose phenotype resembled that of a Turkish family.
 
 **.0005 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 19-BP DEL, NT616 [c.616-634del19; p.V206S]
 
-In a patient with brachyolmia, Miyake et al. (2012) identified compound heterozygous loss-of-function mutations in the PAPSS2 gene. One was a 19-bp deletion (c.616-634del19) causing a frameshift (p.V206SfsX9). The other was a 2-bp deletion (c.1309-1310delAG; p.R437GfsX19).
+In a patient with brachyolmia, Miyake et al. (2012) [passage identical to curator text removed] PAPSS2 gene. One was a 19-bp deletion (c.616-634del19) causing a frameshift (p.V206SfsX9). The other was a 2-bp deletion (c.1309-1310delAG; p.R437GfsX19).
 
 **.0006 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 2-BP DEL, 1309AG [c.1309-1310delag; p.R437G]
 
-For discussion of the 2-bp deletion (c.1309-1310delAG) in the PAPSS2 gene, which causes a frameshift (p.R437GfsX19) and was found in compound heterozygous state in a patient with brachyolmia by Miyake et al. (2012), see the 19-bp deletion (c.616-634del19; p.V206SfsX9).
+For discussion of the 2-bp deletion (c.1309-1310delAG) in the PAPSS2 gene, which causes a frameshift (p.R437GfsX19) and [passage identical to curator text removed]rachyolmia by Miyake et al. (2012), see the 19-bp deletion (c.616-634del19; p.V206SfsX9).
 
 **.0007 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 4-BP INS, 480CGTA [c.480_481inscgta; p.K161R]
 
-In a patient with brachyolmia, Miyake et al. (2012) identified compound heterozygous loss-of-function mutations in the PAPSS2 gene. One was a 4-bp insertion (c.480_481insCGTA) causing a frameshift (p.K161RfsX6). The other was a 1-bp deletion (c.661delA; p.I221SfsX40).
+In a patient with brachyolmia, Miyake et al. (2012) [passage identical to curator text removed] PAPSS2 gene. One was a 4-bp insertion (c.480_481insCGTA) causing a frameshift (p.K161RfsX6). The other was a 1-bp deletion (c.661delA; p.I221SfsX40).
 
 **.0008 BRACHYOLMIA TYPE 4 WITH MILD EPIPHYSEAL AND METAPHYSEAL CHANGES**  
 PAPSS2, 1-BP DEL, 661A [c.661dela; p.I221S]
 
-For discussion of the 1-bp deletion (c.661delA) in the PAPSS2 gene, which causes a frameshift (p.I221SfsX40) and was found in compound heterozygous state in a patient with brachyolmia by Miyake et al. (2012), see the 4-bp insertion (c.480_481insCGTA; p.K161RfsX6).
+For discussion of the 1-bp deletion (c.661delA) in the PAPSS2 gene, which causes a frameshift (p.I221SfsX40) and [passage identical to curator text removed]rachyolmia by Miyake et al. (2012), see the 4-bp insertion (c.480_481insCGTA; p.K161RfsX6).
 
 ### REFERENCES
 

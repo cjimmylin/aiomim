@@ -75,12 +75,12 @@ In the US family (pedigree 991-F) with autosomal dominant nanophthalmos, Khorram
 **.0001 NANOPHTHALMOS 4**  
 TMEM98, ALA193PRO [c.577G>C; p.A193P]
 
-In affected members of a large white family from South Australia (NNO-SA1) with autosomal dominant nanophthalmos, Awadalla et al. (2014) identified a heterozygous c.577G-C transversion in exon 8 of the TMEM98 gene, resulting in an ala193-to-pro (A193P) substitution. The mutation, found by exome sequencing, was the only novel segregating variant within the linked 17p12-q12 region and was absent from the Exome Variant Server and from 285 local white controls. ⚠︎
+In affected members of a large white family from South Australia (NNO-SA1) with autosomal dominant nanophthalmos, Awadalla et al. (2014) identified a heterozygous [passage identical to curator text removed]. The mutation, found by exome sequencing, was the only novel segregating variant within the linked 17p12-q12 region and was absent from the Exome Variant Server and from 285 local white controls. ⚠︎
 
 **.0002 NANOPHTHALMOS 4**  
 TMEM98, HIS196PRO [p.H196P]
 
-In a Caucasian family of German heritage living in the United States (pedigree 991-F) with autosomal dominant nanophthalmos, Khorram et al. (2015) identified a heterozygous his196-to-pro (H196P) mutation in the TMEM98 gene by exome sequencing. Of 4 nonsynonymous variants in the linked chromosome 17 region, only this mutation cosegregated with nanophthalmos and was predicted to be pathogenic by SIFT, PolyPhen, and BLOSUM62. The mutation affects a highly conserved histidine and was absent from the Exome Variant Server and 1000 Genomes Project databases. ⚠︎
+In a Caucasian family of German heritage living in the United States (pedigree 991-F) with autosomal dominant nanophthalmos, Khorram et al. (2015) [passage identical to curator text removed] in the TMEM98 gene by exome sequencing. Of 4 nonsynonymous variants in the linked chromosome 17 region, only this mutation cosegregated with nanophthalmos and was predicted to be pathogenic by SIFT, PolyPhen, and BLOSUM62. The mutation affects a highly conserved histidine and was absent from the Exome Variant Server and 1000 Genomes Project databases. ⚠︎
 
 **.0003 NANOPHTHALMOS 4**  
 TMEM98, 34-BP DEL, NT694 [c.694_721delagaatgaagactggatcgaagatgcctcgtaagg]

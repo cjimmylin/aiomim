@@ -74,7 +74,7 @@ In 3 affected sibs from a consanguineous family with MC1DN7, Bénit et al. (2003
 **.0002 MITOCHONDRIAL COMPLEX I DEFICIENCY, NUCLEAR TYPE 7**  
 NDUFV2, IVS2, 4-BP DEL, GTAA [c.1delgtaa]
 
-In 2 sibs with MC1DN7 (family 1), Cameron et al. (2015) identified compound heterozygous mutations in the NDUFV2 gene: the intronic c.IVS2+1delGTAA mutation and a 1-bp insertion (c.669_670insG). The sibs had hypertrophic cardiomyopathy, brain atrophy, low complex I activity in muscle, and a high lactate/pyruvate ratio in fibroblasts. The mutations were found by whole-exome sequencing.
+In 2 sibs with MC1DN7 (family 1), Cameron et al. (2015) [passage identical to curator text removed] NDUFV2 gene: the intronic c.IVS2+1delGTAA mutation and a 1-bp insertion (c.669_670insG). The sibs had hypertrophic cardiomyopathy, brain atrophy, low complex I activity in muscle, and a high lactate/pyruvate ratio in fibroblasts. The mutations were found by whole-exome sequencing.
 
 In 3 affected sibs from a consanguineous family (family 2), Cameron et al. (2015) found homozygosity for the c.IVS2+1delGTAA mutation in NDUFV2. The sibs presented with Leigh syndrome but had no cardiac involvement. The authors noted that the mutation had previously been reported in families with hypertrophic cardiomyopathy, trunk hypotonia, and encephalopathy.
 

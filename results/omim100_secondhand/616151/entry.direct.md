@@ -44,11 +44,11 @@ Brandl et al. (2017) screened IMPG1 and IMPG2 in 106 unrelated patients with Bes
 
 In a 25-year-old woman with early-onset vitelliform dystrophy, Gupta et al. (2021) identified a heterozygous L154P mutation in the IMPG1 gene by genetic testing. They suggested that this mutation may cause symptomatic outer retinal disturbance in the heterozygous state.
 
-Olivier et al. (2021) used exome sequencing in a family with autosomal dominant retinitis pigmentosa (RP) and identified a splice variant in IMPG1. The same variant was later found in individuals from 2 families with either RP or VMD. A retrospective study of patients with RP or VMD found 8 more families with various missense or nonsense IMPG1 variants. Morpholino knockdown of Impg1 and its paralog Impg2 in medaka fish reduced the length of rod and cone photoreceptor outer segments.
+Olivier et al. (2021) used exome sequencing [passage identical to curator text removed]) and identified a splice variant in IMPG1. The same variant was later found in individuals from 2 families with either RP or VMD. A retrospective study of patients with RP or VMD found 8 more families with various missense or nonsense IMPG1 variants. Morpholino knockdown of Impg1 and its paralog Impg2 in medaka fish reduced the length of rod and cone photoreceptor outer segments.
 
 ### Genotype/Phenotype Correlations
 
-Brandl et al. (2017) observed that clinical symptoms tended to be more severe in patients with IMPG1 mutations than in those with IMPG2 mutations. They noted that, as reported in the literature, heterozygous carriers of the c.807+1G-T mutation have a slightly decreased EOG Arden ratio and tiny extramacular deposits. In contrast, the heterozygous parents of their patient homozygous for the c.807+5G-A mutation had full visual acuity and normal multimodal retinal imaging. Brandl et al. (2017) suggested that this is because a large fraction of pre-mRNAs carrying the c.807+5G-A mutation are spliced correctly.
+Brandl et al. (2017) observed that clinical [passage identical to curator text removed] than in those with IMPG2 mutations. They noted that, as reported in the literature, heterozygous carriers of the c.807+1G-T mutation have a slightly decreased EOG Arden ratio and tiny extramacular deposits. In contrast, the heterozygous parents of their patient homozygous for the c.807+5G-A mutation had full visual acuity and normal multimodal retinal imaging. Brandl et al. (2017) suggested that this is because a large fraction of pre-mRNAs carrying the c.807+5G-A mutation are spliced correctly.
 
 ### Animal Model
 
@@ -96,7 +96,7 @@ Gupta et al. (2021) identified a heterozygous L154P mutation in the IMPG1 gene i
 **.0004 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, ARG507TER [c.1519C>T; p.Arg507Ter]
 
-For discussion of the c.1519C-T transition in the IMPG1 gene, resulting in an arg507-to-ter (R507X) substitution, which Manes et al. (2013) found in compound heterozygous state in 2 individuals with VMD4, see IMPG1, LEU154PRO.
+For discussion of the c.1519C-T transition in [passage identical to curator text removed] which Manes et al. (2013) found in compound heterozygous state in 2 individuals with VMD4, see IMPG1, LEU154PRO.
 
 **.0005 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, LEU238PRO [c.713T>C; p.Leu238Pro]
@@ -106,7 +106,7 @@ Brandl et al. (2017) identified a heterozygous c.713T-C transition in exon 7 of 
 **.0006 MACULAR DYSTROPHY, VITELLIFORM, 4**  
 IMPG1, IVS7DS, G-A, +5 [c.807+5G>A]
 
-Brandl et al. (2017) identified a homozygous c.807+5G-A splice site mutation in the IMPG1 gene in a boy from a consanguineous Turkish family. He had been diagnosed with VMD4 at age 2 years. Both parents were heterozygous for the mutation and had no symptoms. In an in vitro minigene splicing assay in HEK293 cells, about half of the transcripts skipped exon 7.
+Brandl et al. (2017) identified a homozygous c.807+5G-A splice site mutation in the IMPG1 gene in a boy from a consanguineous Turkish family. He had been diagnosed with VMD4 at age 2 [passage identical to curator text removed] no symptoms. In an in vitro minigene splicing assay in HEK293 cells, about half of the transcripts skipped exon 7.
 
 ### REFERENCES
 

@@ -179,27 +179,27 @@ Kreins et al. (2015) restudied this patient (P2) and designated the homozygous 9
 **.0003 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP INS, 3318C [c.3318_3319insc; p.T1106Hfs; p.T1106fs]
 
-In 2 sibs from a consanguineous Moroccan kindred, Kreins et al. (2015) identified a homozygous 1-bp insertion in exon 23 of the TYK2 gene (c.3318_3319insC), resulting in a frameshift (T1106HfsX4). P3, a girl with disseminated tuberculosis, ascites, a psoas abscess, and bacterial meningitis, died at age 15 years. Her younger brother (P4) had meningitis of unknown etiology at 8 months of age, recurrent otitis, urinary tract infections, asthma, and eczema of the ear canal. TYK2 protein was undetectable in the patients' cells, and the mutation was absent from public databases. ⚠︎
+In 2 sibs from a consanguineous Moroccan kindred, Kreins et al. (2015) [passage identical to curator text removed] in exon 23 of the TYK2 gene (c.3318_3319insC), resulting in a frameshift (T1106HfsX4). P3, a girl with disseminated tuberculosis, ascites, a psoas abscess, and bacterial meningitis, died at age 15 years. Her younger brother (P4) had meningitis of unknown etiology at 8 months of age, recurrent otitis, urinary tract infections, asthma, and eczema of the ear canal. TYK2 protein was undetectable in the patients' cells, and the mutation was absent from public databases. ⚠︎
 
 **.0004 IMMUNODEFICIENCY 35**  
 TYK2, GLU154TER [c.462G>T; p.E154*]
 
-In 2 sibs born to consanguineous Iranian parents, Kreins et al. (2015) identified a homozygous c.462G-T transversion in exon 5 of the TYK2 gene, resulting in a glu154-to-ter (E154X) substitution. P5, a boy, had BCG lymphadenitis followed by paravertebral and psoas abscesses with fistulization and pulmonary involvement. His younger sister (P6) had BCG lymphadenopathy and a viral skin infection. TYK2 protein was undetectable in the patients' cells. ⚠︎
+In 2 sibs born to consanguineous Iranian parents, Kreins et al. (2015) [passage identical to curator text removed] P5, a boy, had BCG lymphadenitis followed by paravertebral and psoas abscesses with fistulization and pulmonary involvement. His younger sister (P6) had BCG lymphadenopathy and a viral skin infection. TYK2 protein was undetectable in the patients' cells. ⚠︎
 
 **.0005 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 149C [c.149delc; p.S50Hfs; p.S50fs]
 
-In a 9-year-old Iranian girl (P7) born to consanguineous parents who had miliary tuberculosis, Kreins et al. (2015) identified a homozygous 1-bp deletion in exon 3 of the TYK2 gene (c.149delC). The deletion creates a premature stop codon at position 50 (S50HfsX1). TYK2 protein was undetectable in the patient's cells.
+In a 9-year-old Iranian girl (P7) born to consanguineous parents who had miliary tuberculosis, Kreins et al. (2015) [passage identical to curator text removed] in exon 3 of the TYK2 gene (c.149delC). The deletion creates a premature stop codon at position 50 (S50HfsX1). TYK2 protein was undetectable in the patient's cells.
 
 **.0006 IMMUNODEFICIENCY 35**  
 TYK2, ARG638TER [c.1912C>T; p.R638*]
 
-In an Argentinian boy (P8) with herpes gingivostomatitis, aseptic meningitis, disseminated cutaneous herpetic lesions, and mild mental disability, Kreins et al. (2015) identified a homozygous c.1912C-T transition in exon 13 of the TYK2 gene, resulting in an arg638-to-ter (R638X) substitution. TYK2 protein was undetectable in the patient's cells.
+In an Argentinian boy (P8) with herpes gingivostomatitis, aseptic meningitis, disseminated cutaneous herpetic lesions, and mild mental disability, Kreins et al. (2015) [passage identical to curator text removed]YK2 protein was undetectable in the patient's cells.
 
 **.0007 IMMUNODEFICIENCY 35**  
 TYK2, GLY799ARG [c.2395G>A; p.G799R]
 
-In a Chinese boy born to nonconsanguineous parents, who had BCG disease, recurrent respiratory tract infections, and Salmonella and influenza virus infections without high serum IgE, Wu et al. (2020) identified a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R) substitution. Both parents were heterozygous for the mutation. The mutation decreased TYK2 mRNA expression in the patient's cells, and no TYK2 protein was detected by Western blot. In transfected HEK293T cells, the mutant decreased expression of tagged TYK2 mRNA and protein. The variant was present in the gnomAD database.
+In a Chinese boy born to nonconsanguineous parents, who had BCG disease, recurrent respiratory tract infections, and Salmonella and influenza virus infections without high serum IgE, Wu et al. (2020) identified a homozygous c.2395G-A transition in exon 17 of the TYK2 gene, resulting in a gly799-to-arg (G799R[passage identical to curator text removed] mutation decreased TYK2 mRNA expression in the patient's cells, and no TYK2 protein was detected by Western blot. In transfected HEK293T cells, the mutant decreased expression of tagged TYK2 mRNA and protein. The variant was present in the gnomAD database.
 
 **.0008 IMMUNODEFICIENCY 35**  
 TYK2, PRO216ARGFS [p.P216Rfs; p.P216fs]

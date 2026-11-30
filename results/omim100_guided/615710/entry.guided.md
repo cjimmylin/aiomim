@@ -116,7 +116,7 @@ Smith et al. (2010) found a homozygous splice donor site mutation in intron 2 of
 **.0002 MITCHELL-RILEY SYNDROME**  
 RFX6, SER217PRO [c.649T>C; p.Ser217Pro]
 
-Smith et al. (2010) found a homozygous ser217-to-pro (S217P) mutation in RFX6 in a patient with MTCHRS born to second-cousin parents (proband 2). The mutation was found by deep sequencing of captured exons and confirmed by direct sequencing. Both parents were carriers. The residue lies between the DNA-binding and dimerization domains. The mutation only modestly reduced DNA binding and did not affect dimer formation. The patient was alive at age 4.5 years. Sansbury et al. (2015) gave the mutation as c.649T-C and identified this patient as the one reported by Chappell et al. (2008).
+Smith et al. (2010) found a homozygous ser217-to-pro (S217P) mutation in RFX6 in a patient with MTCHRS born to second-cousin parents (proband 2). The mutation was found by deep sequencing of captured exons and confirmed by direct sequencing. Both parents were carriers. The residue lies between the DNA-binding and dimerization domains. The mutation [passage identical to curator text removed] was alive at age 4.5 years. Sansbury et al. (2015) gave the mutation as c.649T-C and identified this patient as the one reported by Chappell et al. (2008).
 
 **.0003 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG181GLN [c.542G>A; p.Arg181Gln]
@@ -141,7 +141,7 @@ For discussion of the IVS1-12A-G mutation in the RFX6 gene, found in compound he
 **.0007 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG726TER [c.2176C>T; p.Arg726Ter]
 
-Sansbury et al. (2015) studied 2 Turkish double first cousins with MTCHRS whose diabetes began at ages 3 and 6 years. Targeted next-generation sequencing, confirmed by Sanger sequencing, showed that both were compound heterozygous for 2 nonsense mutations in RFX6. One was a c.2176C-T transition in exon 17, resulting in an arg726-to-ter (R726X) substitution. The other was a c.2596C-T transition in exon 18, resulting in an arg866-to-ter (R866X) substitution. The fathers carried R726X, the mothers carried R866X, and both mutations had been inherited from the grandmothers. R726X is predicted to undergo nonsense-mediated decay. R866X lies within 50 nucleotides of the last exon-exon boundary and is predicted to escape it.
+Sansbury et al. (2015) studied 2 Turkish double first cousins with MTCHRS whose diabetes began at ages 3 and 6 years. Targeted next-generation sequencing, confirmed by Sanger sequencing, showed that both were compound heterozygous for 2 nonsense mutations in RFX6. One was [passage identical to curator text removed]. The other was [passage identical to curator text removed]) substitution. The fathers carried R726X, the mothers carried R866X, and both mutations had been inherited from the grandmothers. R726X is predicted to undergo nonsense-mediated decay. R866X lies within 50 nucleotides of the last exon-exon boundary and is predicted to escape it.
 
 **.0008 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG866TER [c.2596C>T; p.Arg866Ter]

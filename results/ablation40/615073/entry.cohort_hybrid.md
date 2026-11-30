@@ -78,32 +78,32 @@ Fuchs et al. (2013) noted that in striatal medium spiny neurons, Galpha-olf coup
 **.0001 DYSTONIA 25**  
 GNAL, SER293TER [c.878C>A; p.S293*; p.S293X]
 
-In affected members of a family with autosomal dominant primary torsion dystonia (family P), Fuchs et al. (2013) found a heterozygous c.878C-A transversion in the GNAL gene, resulting in a ser293-to-ter (S293X) substitution. The family had mixed Russian and Swiss Mennonite heritage. The mutation was found by exome sequencing and segregated with dystonia in the family. It was not present in about 3,500 European exomes. In a BRET assay, the mutant failed to support any D1 receptor-driven responses.
+In affected members of a family with autosomal dominant primary torsion dystonia (family P), Fuchs et al. (2013) found a heterozygous c.[passage identical to curator text removed] family had mixed Russian and Swiss Mennonite heritage. The mutation was found by exome sequencing and segregated with dystonia in the family. It was not present in about 3,500 European exomes. In a BRET assay, the mutant failed to support any D1 receptor-driven responses.
 
 **.0002 DYSTONIA 25**  
 GNAL, VAL137MET [c.409G>A; p.V137M]
 
-In affected members of a family with primary torsion dystonia (family D1), Fuchs et al. (2013) found a heterozygous c.409G-A transition in the GNAL gene, resulting in a val137-to-met (V137M) substitution at a completely conserved residue. The mutation was found by exome sequencing and segregated with the disease. It was not observed in 572 control chromosomes or in about 3,500 European exomes. In a BRET assay, the mutant showed an intermediate phenotype, largely consistent with impaired association with Gbeta-gamma subunits.
+In affected members of a family with primary torsion dystonia (family D1), Fuchs et al. (2013) found a heterozygous c.[passage identical to curator text removed] completely conserved residue. The mutation was found by exome sequencing and segregated with the disease. It was not observed in 572 control chromosomes or in about 3,500 European exomes. In a BRET assay, the mutant showed an intermediate phenotype, largely consistent with impaired association with Gbeta-gamma subunits.
 
 **.0003 DYSTONIA 25**  
 GNAL, ARG21TER [c.61C>T; p.R21*; p.R21X]
 
-In affected members of a family with primary torsion dystonia (family T), Fuchs et al. (2013) found a heterozygous c.61C-T transition in the GNAL gene, resulting in an arg21-to-ter (R21X) substitution. The authors predicted that the mutant transcript is likely degraded by nonsense-mediated decay.
+In affected members of a family with primary torsion dystonia (family T), Fuchs et al. (2013) found a heterozygous c.[passage identical to curator text removed] The authors predicted that the mutant transcript is likely degraded by nonsense-mediated decay.
 
 **.0004 DYSTONIA 25**  
 GNAL, 1-BP INS, 283T [c.283-284inst; p.S95fs; c.283-284insT; p.S95fsX110]
 
-In affected members of a family with primary torsion dystonia (family D2), Fuchs et al. (2013) found a heterozygous 1-bp insertion (c.283-284insT) in the GNAL gene, resulting in a frameshift and premature termination (S95fsX110).
+In affected members of a family with primary torsion dystonia (family D2), Fuchs et al. (2013) found a heterozygous 1-bp insertion (c.283-284[passage identical to curator text removed]95fsX110).
 
 **.0005 DYSTONIA 25**  
 GNAL, 1-BP INS, 591A [c.591-592insa; p.R198fs; c.591-592insA; p.R198fsX210]
 
-In affected members of a family with primary torsion dystonia (family H), Fuchs et al. (2013) found a heterozygous 1-bp insertion (c.591-592insA) in the GNAL gene, resulting in a frameshift and premature termination (R198fsX210).
+In affected members of a family with primary torsion dystonia (family H), Fuchs et al. (2013) found a heterozygous 1-bp insertion (c.591-592[passage identical to curator text removed]R198fsX210).
 
 **.0006 DYSTONIA 25**  
 GNAL, GLU155LYS [c.463G>A; p.E155K]
 
-In 2 affected members of a family with primary torsion dystonia (family S), Fuchs et al. (2013) found a heterozygous c.463G-A transition in the GNAL gene, resulting in a glu155-to-lys (E155K) substitution at a completely conserved residue. In a BRET assay, the mutant showed an intermediate phenotype, largely consistent with impaired association with Gbeta-gamma subunits.
+In 2 affected members of a family with primary torsion dystonia (family S), Fuchs et al. (2013) found a heterozygous c.[passage identical to curator text removed] completely conserved residue. In a BRET assay, the mutant showed an intermediate phenotype, largely consistent with impaired association with Gbeta-gamma subunits.
 
 **.0007 DYSTONIA 25**  
 GNAL, 9-BP DEL, NT304 [c.304-312delcctccagtt; p.P102; c.304-312delCCTCCAGTT; p.P102-V104del]

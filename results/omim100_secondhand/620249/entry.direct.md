@@ -46,15 +46,15 @@ Boyden et al. (2012) carried out a genomewide linkage scan in family 1030 under 
 
 ### Molecular Genetics
 
-In 3 affected sibs from family 1030, Boyden et al. (2012) identified compound heterozygous missense mutations in the MEGF10 gene: C326R and C774R. They found the mutations by combining linkage analysis with whole-genome sequencing. The mutations were confirmed by Sanger sequencing to be in trans and segregated with the disorder in all 6 family members. Neither mutation was found in the dbSNP, 1000 Genomes Project, or Exome Sequencing Project databases, or in 715 and 645 genotyped controls, respectively. Both affected cysteine residues are completely conserved in 43 species. Each mutation changes 1 of the 8 cysteines in an atypical EGF-like domain (domains 6 and 16), and Boyden et al. (2012) predicted that this would disrupt disulfide bonds. Knockdown of megf10 in zebrafish caused a myopathic phenotype.
+In 3 affected sibs from family 1030, Boyden et al. (2012) [passage identical to curator text removed]EGF10 gene: C326R and C774R. They found the mutations by combining linkage analysis with whole-genome sequencing. The mutations were confirmed by Sanger sequencing to be in trans and segregated with the disorder in all 6 family members. Neither mutation was found in the dbSNP[passage identical to curator text removed], or in 715 and 645 genotyped controls, respectively. Both affected cysteine residues are completely conserved in 43 species. Each mutation changes 1 of the 8 cysteines in an atypical EGF-like domain (domains 6 and 16), and Boyden et al. (2012) predicted that this would disrupt disulfide bonds. Knockdown of megf10 in zebrafish caused a myopathic phenotype.
 
 Boyden et al. (2012) sequenced the MEGF10 coding region in 190 additional patients with unexplained myopathies. They found 1 patient (subject 105-1) with a similar clinical and histologic presentation who carried only a single heterozygous mutation, R71W, in the emilin domain. Her unaffected parent also carried this mutation. Sequencing of muscle cDNA did not find a second mutation, but both alleles were expressed. Boyden et al. (2012) suggested that the patient might carry a second MEGF10 mutation that they could not detect. ⚠︎
 
-In a Japanese patient with the milder phenotype, Takayama et al. (2016) identified compound heterozygous mutations in the MEGF10 gene: a splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
+In a Japanese patient with the milder phenotype, Takayama et al. (2016) [passage identical to curator text removed] splice site mutation (c.2981-2A-G) and a novel missense mutation (C810Y).
 
 In a 66-year-old man with adult-onset myopathy and prominent respiratory failure, Harris et al. (2018) used exome sequencing to identify 2 novel mutations in the MEGF10 gene: an essential splice site mutation (c.1426+1G-T) and a missense mutation (c.352T-C, C118R).
 
-In a 22-year-old Italian man born to consanguineous parents, Croci et al. (2022) used exome sequencing to identify a homozygous c.2096G-C transversion in the MEGF10 gene, resulting in a cys699-to-ser (C699S) substitution. The mutation was confirmed by Sanger sequencing, and both parents were heterozygous carriers. The variant was not present in ClinVar or gnomAD, affected a conserved residue, and was predicted to be pathogenic by in silico tools.
+In a 22-year-old Italian man born to consanguineous parents, Croci et al. (2022) used exome sequencing to identify a homozygous c.2096G-C transversion [passage identical to curator text removed]. The mutation was confirmed by Sanger sequencing, and both parents were heterozygous carriers. The variant was not present in ClinVar or gnomAD, affected a conserved residue, and was predicted to be pathogenic by in silico tools.
 
 ### Genotype/Phenotype Correlations
 
@@ -139,17 +139,17 @@ Boyden et al. (2012) identified a c.2320T-C transition in exon 19 of the MEGF10 
 **.0003 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS810TYR [p.Cys810Tyr]
 
-Takayama et al. (2016) identified a novel cys810-to-tyr (C810Y) missense mutation in the MEGF10 gene in a Japanese patient with the milder phenotype of MEGF10 myopathy. The patient was compound heterozygous for this mutation and a splice site mutation (c.2981-2A-G).
+Takayama et al. (2016) identified a novel cys810-to-tyr (C810Y) missense mutation in the MEGF10 gene in a Japanese patient with the milder phenotype of MEGF10 myopathy[passage identical to curator text removed] a splice site mutation (c.2981-2A-G).
 
 **.0004 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, IVS, A-G, -2 [c.2981-2A>G]
 
-Takayama et al. (2016) identified a splice site mutation (c.2981-2A-G) in the MEGF10 gene in a Japanese patient with the milder phenotype of MEGF10 myopathy. The patient was compound heterozygous for this mutation and the C810Y mutation.
+Takayama et al. (2016) identified a splice site mutation (c.2981-2A-G) in the MEGF10 gene in a Japanese patient with the milder phenotype of MEGF10 myopathy[passage identical to curator text removed] the C810Y mutation.
 
 **.0005 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS118ARG [c.352T>C; p.(Cys118Arg)]
 
-In a 66-year-old man with adult-onset myopathy, facial weakness, dysphagia, and respiratory failure, Harris et al. (2018) identified a novel c.352T-C transition in the MEGF10 gene, resulting in a cys118-to-arg (C118R) substitution. They found the mutation by exome sequencing. The patient also carried a novel essential splice site mutation (c.1426+1G-T).
+In a 66-year-old man with adult-onset myopathy, facial weakness, dysphagia, and respiratory failure, Harris et al. (2018) identified a novel c.352T-C transition in the MEGF10 [passage identical to curator text removed]y found the mutation by exome sequencing. The patient also carried a novel essential splice site mutation (c.1426+1G-T).
 
 **.0006 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, IVS, G-T, +1 [c.1426+1G>T]
@@ -159,7 +159,7 @@ In a 66-year-old man with adult-onset myopathy and prominent respiratory failure
 **.0007 CONGENITAL MYOPATHY 10B, MILD VARIANT**  
 MEGF10, CYS699SER [NM_001256545.2:c.2096G>C; p.Cys699Ser]
 
-In a 22-year-old Italian man born to consanguineous parents, Croci et al. (2022) identified a homozygous c.2096G-C transversion in the MEGF10 gene, resulting in a cys699-to-ser (C699S) substitution at a conserved cysteine in an EGF-like domain. He had a progressive form of the mild variant of EMARDD with myofibrillar alterations on muscle biopsy. They found the mutation by exome sequencing and confirmed it by Sanger sequencing. Both parents were heterozygous carriers. The variant was not present in ClinVar or gnomAD, and in silico tools predicted it to be pathogenic.
+In a 22-year-old Italian man born to consanguineous parents, Croci et al. (2022) [passage identical to curator text removed] cysteine in an EGF-like domain. He had a progressive form of the mild variant of EMARDD with myofibrillar alterations on muscle biopsy. They found the mutation by exome sequencing and confirmed it by Sanger sequencing. Both parents were heterozygous carriers. The variant was not present in ClinVar or gnomAD, and in silico tools predicted it to be pathogenic.
 
 ### REFERENCES
 

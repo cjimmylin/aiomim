@@ -32,7 +32,7 @@ Burnyte et al. (2023) reported 2 adult sibs with slowly progressive ataxia that 
 
 Abdel-Hamid et al. (2024) reported 3 patients from 2 families. Patient 1 had the congenital form of the disease. Patients 2 and 3, from the second family, had progressive microcephaly, infantile-onset seizures, progressive cortical atrophy, white matter loss, bilateral degeneration of the basal ganglia, and cystic encephalomalacia. The authors proposed infantile onset as a new, distinct phenotype. They concluded that PNPLA8-related conditions form a spectrum of overlapping features, with clinical features consistently tracking the age of onset. ⚠︎
 
-Nakamura et al. (2024) reported 14 individuals from 12 unrelated families with biallelic PNPLA8 variants. Ages at last assessment ranged from 3 days to 33 years. Common features were central hypotonia (13 of 13), dystonia (8 of 12), seizures (10 of 14), and cerebellar atrophy (12 of 12). Eight patients (families 1-8) had a severe phenotype. Their features included congenital microcephaly (5 of 7), global developmental delay with no milestones attained (7 of 7), peripheral spasticity (7 of 8), seizures beginning within 7 months of age (8 of 8), a simplified gyral pattern (6 of 6), pontocerebellar hypoplasia (7 of 7), and severe progressive cerebral cortical atrophy (5 of 5). Four patients (families 11 and 12) had a milder phenotype. All 4 attained walking and had regression of milestones. Three of the 4 had ataxia and mild or no intellectual disability, and seizures were isolated or absent. MRI in this group showed little or no cerebral cortical volume loss but progressive cerebellar atrophy. Two patients (families 9 and 10) were of intermediate severity. Together with 11 previously reported individuals, the authors concluded that PNPLA8-related neurologic disease forms a continuum. It ranges from variable developmental and/or degenerative epileptic-dyskinetic encephalopathy to childhood-onset neurodegeneration.
+Nakamura et al. (2024) reported 14 individuals from 12 unrelated families with biallelic PNPLA8 variants. Ages at last assessment ranged from 3 days to 33 years. Common features were central hypotonia (13 of 13), dystonia (8 of 12), seizures (10 of 14), and cerebellar atrophy (12 of 12). Eight patients (families 1-8) had a severe phenotype. Their features included congenital microcephaly (5 of 7), global developmental delay with no milestones attained (7 of 7), peripheral spasticity (7 of 8), seizures beginning within 7 months of age (8 of 8), a simplified gyral pattern (6 of 6), pontocerebellar hypoplasia (7 of 7), and severe progressive cerebral cortical atrophy (5 of 5). Four patients (families 11 and 12) had a milder phenotype. All 4 attained walking and had regression of milestones. Three of the 4 had ataxia and mild or no intellectual disability, and seizures were isolated or absent. MRI in this group showed little or no cerebral cortical volume loss but progressive cerebellar atrophy. Two patients (families 9 and 10) were of intermediate severity. Together with 11 previously reported individuals, the authors concluded that PNPLA8-related neurologic disease forms a continuum. It ranges from variable developmental and/or degenerative epileptic-[passage identical to curator text removed].
 
 ### Biochemical Features
 
@@ -137,12 +137,12 @@ Saunders et al. (2015) noted that their patient's clinical presentation, muscle 
 **.0001 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, 4-BP DEL, 334AATT [c.334_337delaatt; p.N112Hfs; p.N112fs; c.334_337delAATT; p.Asn112HisfsX29]
 
-Saunders et al. (2015) reported a girl with mitochondrial myopathy with lactic acidosis. She was compound heterozygous for a 4-bp deletion (c.334_337delAATT) in the PNPLA8 gene, which caused a frameshift and premature termination (Asn112HisfsTer29), and a 2-bp deletion (c.1975_1976delAG). The mutations were found by exome sequencing and confirmed by Sanger sequencing. Each was inherited from a carrier parent, and neither was present in 2 healthy sibs. The mutation was absent from the Exome Variant Server and from an internal database of 1,913 samples. iPLA2-gamma protein bands were dramatically decreased in the patient's muscle.
+Saunders et al. (2015) reported a girl with mitochondrial myopathy with lactic acidosis. She was compound heterozygous for a 4-bp deletion (c.334_337delAATT) in the PNPLA8 gene, which caused a frameshift and [passage identical to curator text removed]AG)[passage identical to curator text removed] Each was inherited from a carrier parent, and neither was present in 2 healthy sibs. The mutation was absent from the Exome Variant Server and from an internal database of 1,913 samples. iPLA2-gamma protein bands were dramatically decreased in the patient's muscle.
 
 **.0002 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, 2-BP DEL, 1975AG [c.1975_1976delag; p.L659Afs; p.L659fs; c.1975_1976delAG; p.Leu659AlafsX4]
 
-In a girl with mitochondrial myopathy with lactic acidosis, Saunders et al. (2015) identified a 2-bp deletion (c.1975_1976delAG; NM_001256011.1) in the PNPLA8 gene, resulting in a frameshift and premature termination (Leu659AlafsTer4). She was compound heterozygous for this mutation and c.334_337delAATT. Western blot showed that PNPLA8 protein was nearly absent from her muscle.
+In a girl with mitochondrial myopathy with lactic acidosis, Saunders et al. (2015) identified a 2-bp deletion (c.1975_1976delAG; NM_001256011.1) in the PNPLA8 [passage identical to curator text removed]59AlafsTer4). She was compound heterozygous for this mutation and c.334_337delAATT. Western blot showed that PNPLA8 protein was nearly absent from her muscle.
 
 **.0003 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, GLU173TER [c.517G>T; p.E173*; p.(Glu173Ter)]
@@ -152,12 +152,12 @@ Shukla et al. (2018) reported an Indian girl, born to consanguineous parents, wh
 **.0004 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, SER140TER [c.419C>A; p.S140*; p.(Ser140Ter)]
 
-Shukla et al. (2018) reported a girl of Indian/Fijian origin with neuroregression from 13 months of age, seizures, acquired microcephaly, dystonia, proximal weakness, elevated blood lactate, and abnormal muscle mitochondria. She was compound heterozygous for a c.419C-A transversion in the PNPLA8 gene, resulting in a ser140-to-ter (S140X) substitution, and a 2-bp deletion (c.2275_2276delCT). Each mutation was inherited from a carrier parent.
+Shukla et al. (2018) reported a girl of Indian/Fijian origin with neuroregression from 13 months of age, seizures, acquired microcephaly, dystonia, proximal weakness, elevated blood lactate, and abnormal muscle mitochondria. She was compound heterozygous for a c.419C-A transversion [passage identical to curator text removed] and a 2-bp deletion (c.2275_2276delCT). Each mutation was inherited from a carrier parent.
 
 **.0005 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, 2-BP DEL, 2275CT [c.2275_2276del; c.2275_2276delct; p.L759Afs; p.L759fs; c.2275_2276delCT; p.(Leu759AlafsTer4)]
 
-In a girl with childhood-onset neuroregression, lactic acidosis, and abnormal muscle mitochondria, Shukla et al. (2018) identified a 2-bp deletion (c.2275_2276delCT) in the PNPLA8 gene, resulting in a frameshift and premature termination (Leu759AlafsTer4). She was compound heterozygous for this mutation and S140X, and both mutations were inherited from carrier parents.
+In a girl with childhood-onset neuroregression, lactic acidosis, and abnormal muscle mitochondria, Shukla et al. (2018) identified a 2-bp deletion (c.2275_2276delCT) in the PNPLA8 [passage identical to curator text removed]759AlafsTer4). She was compound heterozygous for this mutation and S140X, and both mutations were inherited from carrier parents.
 
 Burnyte et al. (2023) reported 2 sibs with adolescent-onset ataxia and sensorimotor polyneuropathy. Both were compound heterozygous for the c.2275_2276del mutation, inherited from their mother, and a novel 1-bp deletion (c.2269del). The 2 mutations were shown to be in trans.
 
@@ -176,7 +176,7 @@ Burnyte et al. (2023) reported 2 adult sibs with adolescent-onset cerebellar ata
 **.0008 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, ARG411TER [c.1231C>T; p.R411*; p.Arg411Ter]
 
-In a patient with the congenital form of PNPLA8-related disease (family I), Abdel-Hamid et al. (2024) used exome sequencing to identify a c.1231C-T transition in the PNPLA8 gene, resulting in an arg411-to-ter (R411X) substitution. ⚠︎
+In a patient with the congenital form of PNPLA8-related disease (family I), Abdel-Hamid et al. (2024) used exome sequencing to identify a c.1231C-T transition [passage identical to curator text removed] ⚠︎
 
 **.0009 MITOCHONDRIAL MYOPATHY WITH LACTIC ACIDOSIS**  
 PNPLA8, VAL520ASP [c.1559T>A; p.V520D; p.Val520Asp]

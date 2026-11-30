@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that developmental
 
 ### Description
 
-Developmental and epileptic encephalopathy-123 (DEE123) is an autosomal recessive neurodevelopmental disorder. Reported features include developmental delay, intellectual disability, hypotonia, and seizures, which may be drug-resistant. Some patients have microcephaly, failure to thrive, and cerebral and cerebellar atrophy on brain MRI (Krami et al., 2022; Rodriguez-Garcia et al., 2022; Dehghanzad et al., 2025).
+[passage identical to curator text removed]n autosomal recessive neurodevelopmental disorder. Reported features include developmental delay, intellectual disability, hypotonia, and seizures, which may be drug-resistant. Some patients have microcephaly, failure to thrive, and cerebral and cerebellar atrophy on brain MRI (Krami et al., 2022; Rodriguez-Garcia et al., 2022; Dehghanzad et al., 2025).
 
 ### Clinical Features
 
@@ -81,7 +81,7 @@ Rodriguez-Garcia et al. (2022) studied a Caucasian girl with a severe neurodevel
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 123**  
 HECW2, 1-BP INS, 3601T [c.3601_3602inst; p.Y1201Lfs; p.Y1201fs]
 
-Dehghanzad et al. (2025) studied a 6-year-old Afghan girl born to consanguineous parents. She had severe microcephaly, hypotonia, failure to thrive, recurrent seizures, global neurodevelopmental delay, and cerebral and cerebellar atrophy. Using whole-exome sequencing, they identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602insT), resulting in a frameshift and premature termination (Tyr1201LeufsTer7). The mutation was confirmed by Sanger sequencing. Both parents were unaffected heterozygous carriers. The authors suggested that the mutation likely causes nonsense-mediated mRNA decay and loss of function.
+Dehghanzad et al. (2025) studied a 6-year-old Afghan girl born to consanguineous parents. She had severe microcephaly, hypotonia, failure to thrive, recurrent seizures, global neurodevelopmental delay, and cerebral and cerebellar atrophy. Using whole-exome sequencing, they identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602ins[passage identical to curator text removed]201LeufsTer7). The mutation was confirmed by Sanger sequencing. Both parents were unaffected heterozygous carriers. The authors suggested that the mutation likely causes nonsense-mediated mRNA decay and loss of function.
 
 ### REFERENCES
 

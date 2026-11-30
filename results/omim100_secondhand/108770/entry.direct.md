@@ -68,7 +68,7 @@ In 3 living affected members of a large family with atrial standstill, Groeneweg
 **.0002 ATRIAL STANDSTILL 1**  
 SCN5A, LEU212PRO [L212P]
 
-In an 11-year-old boy with atrial standstill, who had no P waves on surface ECG and whose right atrium could not be captured by pacing, Makita et al. (2005) identified a leu212-to-pro (L212P) mutation in the SCN5A gene. His father, who also carried the mutation, was in normal sinus rhythm. The recombinant mutant channel showed large hyperpolarizing shifts in the voltage dependence of activation and inactivation and delayed recovery from inactivation. The proband, but not his father, also carried Cx40 polymorphisms inherited from his asymptomatic mother.
+In an 11-year-old boy with atrial standstill, who had no P waves on surface ECG and whose right atrium could not be captured by pacing, Makita et al. (2005) identified a leu212-to-pro (L212P) mutation in the SCN5A gene. His father, who also carried the mutation, was in normal sinus rhythm. The recombinant mutant channel showed large hyperpolarizing [passage identical to curator text removed]. The proband, but not his father, also carried Cx40 polymorphisms inherited from his asymptomatic mother.
 
 ### REFERENCES
 

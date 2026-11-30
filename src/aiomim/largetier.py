@@ -771,9 +771,11 @@ def analyze(root: Path, old_run: Path, new_run: Path, old_entries: Path, new_ent
     if by_avail.exists():
         result["by_availability_new_run"] = _load(by_avail)
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "large_tier.json").write_text(json.dumps(result, indent=1))
+    from .redact import write_redacted, write_result_json   # passages identical to curator text are removed
+
+    write_result_json(out_dir / "large_tier.json", result, indent=1, ensure_ascii=True, default=None)
     md = markdown(result)
-    (out_dir / "large_tier.md").write_text(md)
+    write_redacted(out_dir / "large_tier.md", md)
     result["markdown_path"] = str(out_dir / "large_tier.md")
     return result
 

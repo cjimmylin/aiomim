@@ -23,7 +23,7 @@ Intermediate junctional epidermolysis bullosa-5A (JEB5A) is an autosomal recessi
 
 ### Nomenclature
 
-Has et al. (2020) published an updated consensus reclassification of inherited epidermolysis bullosa and other disorders with skin fragility, which reviewed clinical and genetic features, genotype-phenotype correlations, disease-modifying factors, and the natural history of EB.
+Has et al. (2020) published an updated consensus reclassification of inherited epidermolysis bullosa and other disorders with skin fragility, which reviewed clinical and genetic feature[passage identical to curator text removed] the natural history of EB.
 
 ### Clinical Features
 
@@ -31,7 +31,7 @@ Mellerio et al. (1998) reported 2 unrelated patients with junctional epidermolys
 
 Inoue et al. (2000) described non-Herlitz junctional epidermolysis bullosa without pyloric atresia in a patient with a homozygous missense mutation in the cytoplasmic tail of integrin beta-4.
 
-Jonkman et al. (2002) reported a 49-year-old woman who had had mild blistering of the hands and feet from birth, nail dystrophy with onychogryposis, and enamel hypoplasia. She did not have alopecia and had no history of pyloric atresia. The clinical picture was predominantly that of epidermolysis bullosa simplex. Electron microscopy and antigen mapping of a skin blister showed intraepidermal separation low in the basal keratinocytes, through the attachment plaque of the hemidesmosome. Immunofluorescence microscopy showed absent binding of monoclonal antibody 450-11A, which recognizes the third fibronectin type III repeat in the intracellular domain of integrin beta-4, and reduced binding of antibodies recognizing epitopes at the amino- and carboxy-terminal ends of the protein.
+Jonkman et al. (2002) reported a 49-year-old woman who had had mild blistering of the hands and feet from birth, nail dystrophy with onychogryposis, and enamel hypoplasia. She did not have alopecia and had no history of pyloric atresia. The clinical picture was predominantly that of epidermolysis bullosa simplex. Electron microscopy and antigen mapping of a skin blister showed intraepidermal separation low in the basal keratinocytes, [passage identical to curator text removed] showed absent binding of monoclonal antibody 450-11A, which recognizes the third fibronectin type III repeat in the intracellular domain of integrin beta-4, and reduced binding of antibodies recognizing epitopes at the amino- and carboxy-terminal ends of the protein.
 
 ### Inheritance
 
@@ -43,7 +43,7 @@ In 2 unrelated patients with mild EB-PA who survived into early childhood, Melle
 
 In a patient with non-Herlitz junctional epidermolysis bullosa without pyloric atresia, Inoue et al. (2000) identified a homozygous missense mutation in the ITGB4 gene that changed glycine-931 to aspartic acid (G931D) in the cytoplasmic tail of integrin beta-4. They reported that this mutation disrupted hemidesmosome assembly.
 
-In a 49-year-old woman with a mild phenotype that mainly resembled epidermolysis bullosa simplex, Jonkman et al. (2002) found a heterozygous 2-bp deletion in the ITGB4 gene (4733delCT). This deletion caused in-frame skipping of exon 36 and was predicted to delete 50 amino acids (residues 1450-1499) within the third fibronectin type III repeat of the cytoplasmic domain. Immunoblot analysis showed a beta-4 polypeptide that was 5 kD shorter than normal. Because no full-size protein was detected in vitro and the 450-11A epitope was absent in vivo, the patient was also expected to be heterozygous for a null allele. The authors concluded that deleting the third fibronectin type III repeat, which is thought to interact with BP180/type XVII collagen, is pathogenic.
+In a 49-year-old woman with a mild phenotype that mainly resembled epidermolysis bullosa simplex, Jonkman et al. (2002) found a heterozygous 2-bp deletion in the ITGB4 gene (4733delCT). This deletion caused in-frame skipping of exon 36 and was predicted to delete 50 amino acids (residues 1450-1499) within the third fibronectin type III repeat of the cytoplasmic domain. Immunoblot analysis showed a beta-4 polypeptide that was 5 kD shorter than normal. Because no full-size protein was detected in vitro and the 450-11A epitope was absent in vivo, [passage identical to curator text removed]. The authors concluded that deleting the third fibronectin type III repeat[passage identical to curator text removed], is pathogenic.
 
 ### Genotype/Phenotype Correlations
 

@@ -190,7 +190,7 @@ Because weaver mice show progressive postnatal loss of mesencephalic dopaminergi
 
 Polymeropoulos et al. (1997) identified a mutation in the alpha-synuclein gene (SNCA) in the large Italian kindred with linkage to 4q and in 3 unrelated families of Greek origin with autosomal dominant PD.
 
-In a case-control study of 224 Taiwanese PD patients and 197 matched controls genotyped by PCR-RFLP, Wu et al. (2001) found that the MAOB intron 13 G genotype (G in men and G/G in women) was associated with a 2.07-fold increased relative risk of PD. The COMT (116790) Val158Met polymorphism alone was not associated with risk, but risk was synergistically increased in carriers of both the COMT L (low-activity) and MAOB G genotypes; the authors noted that these combined genotypes were rare and the finding needed confirmation.
+In a case-control study of 224 Taiwanese PD patients and 197 matched controls genotyped by PCR-RFLP, Wu et al. (2001) found that the MAOB intron 13 G genotype (G in men and [passage identical to curator text removed] of PD. The COMT (116790) Val158Met polymorphism alone was not associated with risk, but risk was synergistically increased in carriers of both the COMT L (low-activity) and MAOB G genotypes; the authors noted that these combined genotypes were rare and the finding needed confirmation.
 
 In a patient with mild Gaucher disease and parkinsonism, Tayebi et al. (2001) found 2 GBA1 mutations, L444P and D409H, as well as a duplication on the maternal allele including the glucocerebrosidase pseudogene, the metaxin gene, and a pseudometaxin/metaxin fusion, which they suggested could contribute to the atypical phenotype.
 

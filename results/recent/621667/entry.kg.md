@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that complex cortical dysplasia with other brain malformations-17 (CDCBM17) is caused by homozygous mutation in the DMRTA2 gene (614804) on chromosome 1p32.3.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the DMRTA2 gene (614804) on chromosome 1p32.3.
 
 ### Description
 
-Complex cortical dysplasia with other brain malformations-17 (CDCBM17) is a severe neurodevelopmental disorder that begins before birth. Its features include fronto-parietal pachygyria, agenesis of the corpus callosum, and progressive severe microcephaly (Urquhart et al., 2016).
+[passage identical to curator text removed] that begins before birth. Its features include fronto-parietal pachygyria, agenesis of the corpus callosum, and progressive severe microcephaly (Urquhart et al., 2016).
 
 ### Clinical Features
 

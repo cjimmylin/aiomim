@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that developmental
 
 ### Description
 
-Developmental and epileptic encephalopathy-42B (DEE42B) is a severe autosomal recessive neurologic disorder. Seizures begin in early infancy and are hard to treat. Affected children have profound global developmental delay, hypotonia, and poor or absent visual contact. Brain imaging has shown progressive cerebral and cerebellar atrophy, and optic atrophy has been reported. The disorder is the biallelic, usually loss-of-function, counterpart of the CACNA1A-related disorders caused by heterozygous mutation, including DEE42 (DEE42A), episodic ataxia type 2, familial hemiplegic migraine, and spinocerebellar ataxia type 6.
+[passage identical to curator text removed] severe autosomal recessive neurologic disorder. Seizures begin in early infancy and are hard to treat. Affected children have profound global developmental delay, hypotonia, and poor or absent visual contact. Brain imaging has shown progressive cerebral and cerebellar atrophy, and optic atrophy has been reported. The disorder is the biallelic, usually loss-of-function, counterpart of the CACNA1A-related disorders caused by heterozygous mutation, including DEE42 (DEE42A), episodic ataxia type 2, familial hemiplegic migraine, and spinocerebellar ataxia type 6.
 
 ### Nomenclature
 

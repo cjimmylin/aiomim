@@ -135,7 +135,7 @@ Moreno-De-Luca et al. (2011) noted that their family with the AP4E1 deletion clo
 **.0001 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, 192-KB DEL
 
-In 2 sibs from a consanguineous Palestinian-Jordanian family with SPG51, Moreno-De-Luca et al. (2011) identified a homozygous 192-kb deletion of chromosome 15q21.2 (chr15:48835480-49028171, hg18) that removed the 5-prime ends of the AP4E1 and SPPL2A genes. The sibs had microcephaly, spastic tetraplegia, severe to profound intellectual disability and seizures. The deletion was defined by high-resolution arrays and confirmed by FISH. The mother and an older sister were heterozygous carriers, and the father was inferred to be a carrier. The authors could not completely exclude a contribution from the loss of SPPL2A, but they proposed that AP4E1 deficiency was the main mechanism.
+In 2 sibs from a consanguineous Palestinian-Jordanian family with SPG51, Moreno-De-Luca et al. (2011) [passage identical to curator text removed]f chromosome 15q21.2 (chr15:48835480-49028171, hg18) that removed the 5-prime ends of the AP4E1 and SPPL2A genes. The sibs had microcephaly, spastic tetraplegia, severe to profound intellectual disability and seizures. The deletion was defined by high-resolution arrays and confirmed by FISH. The mother and an older sister were heterozygous carriers, and the father was inferred to be a carrier. The authors could not completely exclude a contribution from the loss of SPPL2A, but they proposed that AP4E1 deficiency was the main mechanism.
 
 **.0002 SPASTIC PARAPLEGIA 51, AUTOSOMAL RECESSIVE**  
 AP4E1, 4-BP DEL, NT542+1 [c.542+1_542+4delgtaa; p.E181Gfs; p.E181fs]

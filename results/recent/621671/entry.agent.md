@@ -48,7 +48,7 @@ Fei et al. (2026) reported that P1 and P2 were treated with antibiotics and IVIG
 
 ### Population Genetics
 
-Fei et al. (2026) noted that the IRAK2 exon 2 deletion is recorded in gnomAD SVs v4.1.0 at a total population frequency of 0.0005631. It is more frequent in East Asians, with a frequency of 0.01431 and 2 homozygous individuals. The authors noted that the genomic region is a recognized hotspot for Alu-mediated homologous recombination.
+Fei et al. (2026) noted that the IRAK2 exon 2 deletion is recorded in gnomAD SVs v4.1.0 at a total population frequency of 0.0005631. It is more frequent in East Asians, with a frequency of 0.01431 and 2 homozygous individuals. The authors noted that the genomic region is [passage identical to curator text removed].
 
 ### Animal Model
 
@@ -97,7 +97,7 @@ Fei et al. (2026) generated knockin mice homozygous for deletion of Irak2 exon 2
 **.0001 IMMUNE DYSREGULATION WITH AUTOIMMUNITY, AUTOINFLAMMATION, AND IMMUNODEFICIENCY**  
 IRAK2, EX2DEL [NC_000003.12:g.10176864_10180995delinsTGGA; NM_001570.4:c.95_277del; p.Ala32_Trp93delinsGly]
 
-In 12 patients with IDAAI from 11 unrelated, nonconsanguineous Chinese families, Fei et al. (2026) identified a homozygous copy number variant in the IRAK2 gene. The variant is a 4-bp insertion combined with a deletion that removes exon 2 and parts of the flanking introns (g.10176864_10180995delinsTGGA, NC_000003.12). At the transcript level this is c.95_277del (NM_001570.4), an in-frame deletion predicted to replace ala32 through trp93 with glycine (p.Ala32_Trp93delinsGly). The mutation was found by whole-exome or whole-genome sequencing and confirmed by Sanger sequencing. It segregated with the disease in all pedigrees, and heterozygous carriers were unaffected. The mutant protein did not interact with IRAK4 and failed to activate NF-kappa-B and MAPK signaling. The variant is recorded in gnomAD SVs at a frequency of 0.01431 in the East Asian population.
+In 12 patients with IDAAI from 11 unrelated, nonconsanguineous Chinese families, Fei et al. (2026) identified a homozygous copy number variant in the IRAK2 gene. The variant is a 4-bp insertion combined with a deletion that removes exon 2 and parts of the flanking introns (g.10176864_10180995delinsTGGA, NC_000003.12). At the transcript level this is c.95_277del (NM_001570.4), an in-frame deletion predicted to replace ala32 through trp93 with glycine (p.Ala32_Trp93delinsGly). The mutation [passage identical to curator text removed]ease in all pedigrees, and heterozygous carriers were unaffected. The mutant protein did not interact with IRAK4 and failed to activate NF-kappa-B and MAPK signaling. The variant is recorded in gnomAD SVs at a frequency of 0.01431 in the East Asian population.
 
 ### REFERENCES
 

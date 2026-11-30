@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that oocyte/zygote
 
 ### Description
 
-Oocyte/zygote/embryo maturation arrest-29 (OZEMA29) is an autosomal recessive form of female infertility. It is characterized by defective oocyte maturation, with oocyte maturation arrest and degeneration. Impaired ovarian folliculogenesis and failed superovulation have also been reported (Yang et al., 2021; Wang et al., 2021; Du et al., 2023). ⚠︎
+[passage identical to curator text removed] form of female infertility. It is characterized by defective oocyte maturation, with oocyte maturation arrest and degeneration. Impaired ovarian folliculogenesis and failed superovulation have also been reported (Yang et al., 2021; Wang et al., 2021; Du et al., 2023). ⚠︎
 
 ### Clinical Features
 
@@ -73,17 +73,17 @@ TBPL2, 788+3A-G [c.3A>G; c.788+3A>G; p.R233*]
 
 In affected women from 2 unrelated infertile families with oocyte maturation defects, Yang et al. (2021) identified a homozygous splicing variant (c.788+3A-G) in the TBPL2 gene. They found it by whole-exome sequencing. In a minigene assay, the variant disrupted the integrity of TBPL2 mRNA. Haplotype analysis indicated that the disease alleles in the 2 families arose independently.
 
-Du et al. (2023) studied a 32-year-old woman with 10 years of primary infertility, elevated basal FSH, and 2 failed oocyte collection attempts. In this patient they identified the c.788+3A-G variant, which they designated p.Arg233Ter, in compound heterozygosity with a nonsense mutation (R268X). The variants were found by whole-exome sequencing and confirmed by Sanger sequencing.
+Du et al. (2023) studied a 32-year-old woman with 10 years of primary infertility, elevated basal FSH, and 2 failed oocyte collection attempts. In this patient they identified the c.788+3A-G variant, which they designated p.Arg233Ter, in compound heterozygosity with a nonsense mutation (R268X). The variant[passage identical to curator text removed]
 
 **.0002 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, CYS299ARG [c.895T>C; p.C299R]
 
-In 2 infertile sisters from a consanguineous family who had oocyte maturation arrest and degeneration, Wang et al. (2021) identified a homozygous c.895T-C transition in the TBPL2 gene, resulting in a cys299-to-arg (C299R) substitution. They found it by whole-exome sequencing. The authors reported that the variant was rare and that it impaired the transcription initiation function of the protein.
+In 2 infertile sisters from a consanguineous family who had oocyte maturation arrest and degeneration, Wang et al. (2021) identified a homozygous c.895T-C transition in [passage identical to curator text removed]. They found it by whole-exome sequencing. The authors reported that the variant was rare and that it impaired the transcription initiation function of the protein.
 
 **.0003 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, ARG268TER [c.802C>T; p.R268*]
 
-In a 32-year-old woman with unexplained primary infertility, elevated basal FSH, impaired ovarian folliculogenesis, and 2 failed oocyte collection attempts, Du et al. (2023) identified compound heterozygous mutations in the TBPL2 gene. One was a novel c.802C-T transition resulting in an arg268-to-ter (R268X) substitution. The other was a splice variant (c.788+3A-G). The mutations were identified by whole-exome sequencing and confirmed by Sanger sequencing.
+In a 32-year-old woman with unexplained primary infertility, elevated basal FSH, impaired ovarian folliculogenesis, and 2 failed oocyte collection attempts, Du et al. (2023) [passage identical to curator text removed]BPL2 gene. One was a novel c.802C-T transition resulting in an arg268-to-ter (R268X) substitution. The other was a splice variant (c.788+3A-G[passage identical to curator text removed]
 
 **.0004 OOCYTE/ZYGOTE/EMBRYO MATURATION ARREST 29**  
 TBPL2, ARG299TER [c.895A>T; p.R299*]

@@ -183,12 +183,12 @@ In a boy with autosomal recessive Stickler syndrome born to consanguineous paren
 **.0003 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [c.268C>T; p.R90*]
 
-In a Russian boy with autosomal recessive Stickler syndrome, born to healthy nonconsanguineous parents, Markova et al. (2021) used targeted sequencing of 166 skeletal disorder genes to identify compound heterozygous nonsense mutations in the COL9A3 gene: a c.268C-T transition in exon 5, resulting in an arg90-to-ter (R90X) substitution, and a c.1729C-T transition in exon 30, resulting in an arg577-to-ter (R577X) substitution. Sanger sequencing of the parents showed that the variants were in trans, and the healthy sibs did not carry pathogenic variants. ⚠︎
+In a Russian boy with autosomal recessive Stickler syndrome, born to healthy nonconsanguineous parents, Markova et al. (2021) used targeted sequencing of 166 skeletal disorder genes to identify compound heterozygous [passage identical to curator text removed]) substitution. Sanger sequencing of the parents showed that the variants were in trans, and the healthy sibs did not carry pathogenic variants. ⚠︎
 
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [c.1729C>T; p.R577*]
 
-For discussion of the c.1729C-T transition in exon 30 of the COL9A3 gene, resulting in an arg577-to-ter (R577X) substitution, which Markova et al. (2021) found in compound heterozygous state with R90X in a Russian boy with Stickler syndrome type VI, see COL9A3, ARG90TER.
+For discussion of the c.1729C-T transition [passage identical to curator text removed] which Markova et al. (2021) found in compound heterozygous state with R90X in a Russian boy with Stickler syndrome type VI, see COL9A3, ARG90TER.
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DUP, 1587T [c.1587dupt; c.1587dupt:p.g530wfs*71; p.G530W]
@@ -203,7 +203,7 @@ In a 28-year-old Iranian woman with autosomal recessive Stickler syndrome born t
 **.0007 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG402TER [c.1204C>T; p.R402*]
 
-In 2 Iranian brothers, aged 65 and 57 years, with autosomal recessive Stickler syndrome born to first-cousin parents (family 2), Rad et al. (2022) used exome sequencing of the proband to identify a homozygous c.1204C-T transition in exon 23 of the COL9A3 gene, resulting in an arg402-to-ter (R402X) substitution. The mutation had not been reported in public databases.
+In 2 Iranian brothers, aged 65 and 57 years, with autosomal recessive Stickler syndrome born to first-cousin parents (family 2), Rad et al. (2022) used exome sequencing of the proband to identify a homozygous c.1204C-T transition [passage identical to curator text removed] The mutation had not been reported in public databases.
 
 **.0008 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DEL, 355C [c.355delc; p.L119S]

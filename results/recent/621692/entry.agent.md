@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that developmental
 
 ### Description
 
-Developmental and epileptic encephalopathy-42B (DEE42B) is a severe autosomal recessive neurologic disorder caused by biallelic CACNA1A mutations. Wong-Spracklen et al. (2022) listed its consistent features as infantile hypotonia, treatment-refractory seizures starting in the first 6 months of life, cerebral visual impairment, profound developmental delay with prominent, persistent motor impairment, and progressive cerebellar changes on MRI. Reinson et al. (2016) also reported progressive cerebral and optic nerve atrophy and reduced lifespan. Mammadova et al. (2024) described apneic spells, optic atrophy and early death. Heterozygous carriers in these families were either asymptomatic or had milder, variable neurologic features (Reinson et al., 2016; Wong-Spracklen et al., 2022; Mammadova et al., 2024). ⚠︎
+[passage identical to curator text removed] severe autosomal recessive neurologic disorder caused by biallelic CACNA1A mutations. Wong-Spracklen et al. (2022) listed its consistent features as infantile hypotonia, treatment-refractory seizures starting in the first 6 months of life, cerebral visual impairment, profound developmental delay with prominent, persistent motor impairment, and progressive cerebellar changes on MRI. Reinson et al. (2016) also reported progressive cerebral and optic nerve atrophy and reduced lifespan. Mammadova et al. (2024) described apneic spells, optic atrophy and early death. Heterozygous carriers in these families were either asymptomatic or had milder, variable neurologic features (Reinson et al., 2016; Wong-Spracklen et al., 2022; Mammadova et al., 2024). ⚠︎
 
 ### Clinical Features
 
@@ -42,7 +42,7 @@ Arteche-López et al. (2021) used whole-exome sequencing to identify patients ho
 
 In a girl with DEE42B, Wong-Spracklen et al. (2022) used a 105-gene epileptic encephalopathy panel to identify compound heterozygous variants in CACNA1A, confirmed by Sanger sequencing. The first was a maternally inherited 2-bp deletion, c.2042_2043delAG, predicted to cause a frameshift (Gln681ArgfsTer100). It had previously been reported in episodic ataxia type 2 and was classified as pathogenic. The second was a paternally inherited c.1693G-A transition causing a glu565-to-lys (E565K) substitution in an ion transport domain. This variant was absent from gnomAD, altered a highly conserved residue and was predicted to be deleterious, but by ACMG criteria it remained a variant of uncertain significance. Neither parent showed clear signs of a CACNA1A-associated syndrome.
 
-In 2 brothers with fatal early-onset DEE, Mammadova et al. (2024) used trio exome sequencing to identify compound heterozygous frameshift mutations in the CACNA1A gene. One was a maternally inherited 1-bp deletion, c.2602delG (Ala868ProfsTer24). The other was a paternally inherited 1-bp deletion, c.5476delC (His1826ThrfsTer30). The variants were found in the index patient and confirmed in material from his deceased brother (II-2). Material from the first affected brother was not available. Neither variant was in gnomAD or ClinVar, and both were predicted to cause loss of function. The mother and a maternal uncle with episodic ataxia type 2 carried c.2602delG, and the asymptomatic father carried c.5476delC. In the text, the third brother, who had generalized epilepsy and mild intellectual impairment, was heterozygous for the maternal c.2602delG variant, whereas Table 1 lists him as heterozygous for c.5476delC.
+In 2 brothers with fatal early-onset DEE, Mammadova et al. (2024) used trio exome sequencing to identify [passage identical to curator text removed]. One was a maternally inherited 1-bp deletion, c.2602delG (Ala868ProfsTer24). The other was a paternally inherited 1-bp deletion, c.5476delC (His1826ThrfsTer30). The variants were found in the index patient and confirmed in material from his deceased brother (II-2). Material from the first affected brother was not available. Neither variant was in gnomAD or ClinVar, and both were predicted to cause loss of function. The mother and a maternal uncle with episodic ataxia type 2 carried c.2602delG, and the asymptomatic father carried c.5476delC. In the text, the third brother, who had generalized epilepsy and mild intellectual impairment, was heterozygous for the maternal c.2602delG variant, whereas Table 1 lists him as heterozygous for c.5476delC.
 
 ### Genotype/Phenotype Correlations
 
@@ -93,12 +93,12 @@ Wong-Spracklen et al. (2022) suggested that calcium channel dysfunction has a do
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, TRP1439ARG [c.4315T>A; p.Trp1439Arg]
 
-In a sister and brother with early-onset epileptic encephalopathy and progressive cerebral, cerebellar and optic nerve atrophy, Reinson et al. (2016) used exome sequencing to identify compound heterozygous mutations in the CACNA1A gene. One was a c.4315T-A transition in exon 27, resulting in a trp1439-to-arg (W1439R) substitution. The other was a 7-bp deletion (c.472_478delGCCTTCC). The parents and 2 sibs were heterozygous for one of the mutations and had milder phenotypes. ⚠︎
+In a sister and brother with early-onset epileptic encephalopathy and progressive cerebral, cerebellar and optic nerve atrophy, Reinson et al. (2016) used exome sequencing to identify compound heterozygous mutations in the CACNA1A gene. One was a c.4315T-A transition [passage identical to curator text removed]. The other was a 7-bp deletion (c.472_478delGCCTTCC). The parents and 2 sibs were heterozygous for one of the mutations and had milder phenotypes. ⚠︎
 
 **.0002 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, 7-BP DEL, NT472 [c.472_478delGCCTTCC; p.Ala158Thrfs*6]
 
-In a sister and brother with early-onset epileptic encephalopathy, Reinson et al. (2016) identified compound heterozygous mutations in the CACNA1A gene. One was a 7-bp deletion (c.472_478delGCCTTCC) in exon 3, resulting in a frameshift (Ala158ThrfsTer6). The other was the W1439R mutation.
+In a sister and brother with early-onset epileptic encephalopathy, Reinson et al. (2016) [passage identical to curator text removed]. One was a 7-bp deletion (c.472_478delGCCTTCC) in exon 3, resulting in a frameshift (Ala158ThrfsTer6). The other was the W1439R mutation.
 
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, 2-BP DEL, 2042AG [NM_001127221.2:c.2042_2043delAG; p.Gln681ArgfsTer100]
@@ -113,7 +113,7 @@ In a girl with DEE42B, Wong-Spracklen et al. (2022) identified a paternally inhe
 **.0005 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, 1-BP DEL, 2602G [NM_001127222.1:c.2602delG; p.Ala868Profs*24]
 
-In 2 brothers with fatal early-onset DEE, Mammadova et al. (2024) used trio exome sequencing to identify compound heterozygous frameshift mutations in the CACNA1A gene. One was a maternally inherited 1-bp deletion, c.2602delG (Ala868ProfsTer24). The other was a 1-bp deletion, c.5476delC. The mother and a maternal uncle were heterozygous for c.2602delG and had been diagnosed with episodic ataxia type 2.
+In 2 brothers with fatal early-onset DEE, Mammadova et al. (2024) used trio exome sequencing to identify [passage identical to curator text removed]. One was a maternally inherited 1-bp deletion, c.2602delG (Ala868ProfsTer24). The other was a 1-bp deletion, c.5476delC. The mother and a maternal uncle were heterozygous for c.2602delG and had been diagnosed with episodic ataxia type 2.
 
 **.0006 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 42B**  
 CACNA1A, 1-BP DEL, 5476C [NM_001127222.1:c.5476delC; p.His1826Thrfs*30]

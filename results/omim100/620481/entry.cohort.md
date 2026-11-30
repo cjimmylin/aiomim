@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that congenital am
 
 ### Description
 
-Congenital amegakaryocytic thrombocytopenia-2 (CAMT2) is an autosomal recessive disorder. It presents in infancy or childhood with severe thrombocytopenia and reduced or absent bone marrow megakaryocytes, and it can progress to trilineage bone marrow failure. Serum thrombopoietin is absent or inappropriately normal. THPO is produced outside hematopoietic cells, so the marrow failure does not respond to hematopoietic stem cell transplantation, but it does respond to thrombopoietin receptor agonists (Seo et al., 2017; Pecci et al., 2018). ⚠︎
+[passage identical to curator text removed]. It presents in infancy or childhood with severe thrombocytopenia and reduced or absent bone marrow megakaryocytes, and it can progress to trilineage bone marrow failure. Serum thrombopoietin is absent or inappropriately normal. THPO is produced outside hematopoietic cells, so the marrow failure does not respond to hematopoietic stem cell transplantation, but it does respond to thrombopoietin receptor agonists (Seo et al., 2017; Pecci et al., 2018). ⚠︎
 
 ### Clinical Features
 
@@ -36,7 +36,7 @@ In 2 Micronesian sibs with autosomal recessive aplastic anemia, Dasouki et al. (
 
 In affected children from 3 unrelated families with severe thrombocytopenia progressing to trilineage bone marrow failure, Seo et al. (2017) identified homozygous mutations in the THPO gene. Affected children in 2 families were homozygous for an R99W mutation, and the affected child in the third family was homozygous for an R157X mutation. Both mutations led to a lack of THPO in the patients' serum. Seo et al. (2017) concluded that biallelic loss-of-function mutations in THPO cause bone marrow failure.
 
-In 3 sibs from a consanguineous Egyptian family with CAMT2, Pecci et al. (2018) found no variants in MPL and identified a homozygous c.355C-T mutation in the THPO gene, resulting in an arg119-to-cys (R119C) substitution. The parents were heterozygous for the mutation. Residue R119 lies in helix C of the MPL-binding domain and is conserved across species and in EPO. In transfected HEK293T cells, the mutant protein was expressed and stable, but its concentration in culture supernatants was about 23-fold lower than wildtype, suggesting impaired secretion. The previously reported R38C mutant behaved similarly. At equal concentrations, R119C THPO retained about 50% of wildtype activity in stimulating proliferation of UT7-TPO cells, and it caused defective activation of STAT5, ERK1/2, and AKT downstream of MPL. ⚠︎
+In 3 sibs from a consanguineous Egyptian family with CAMT2, Pecci et al. (2018) found no variants in MPL and identified a homozygous c.355C-T mutation [passage identical to curator text removed] Residue R119 lies in helix C of the MPL-binding domain and is conserved across species and in EPO. In transfected HEK293T cells, the mutant protein was expressed and stable, but its concentration in culture supernatants was about 23-fold lower than wildtype, suggesting impaired secretion. The previously reported R38C mutant behaved similarly. At equal concentrations, R119C THPO retained about 50% of wildtype activity in stimulating proliferation of UT7-TPO cells, and it caused defective activation of STAT5, ERK1/2, and AKT downstream of MPL. ⚠︎
 
 In a Muslim Palestinian boy with CAMT2 born to consanguineous parents, Capaci et al. (2023) identified a homozygous c.-323C-T variant (NM_000460.2; chr3:g.184096040G-A) in the promoter region of the THPO gene. The parents and a younger sib were heterozygous, and 2 healthy sibs were homozygous for the wildtype allele. The heterozygous mother and sib had asymptomatic mild thrombocytopenia. In HEK293T cells, the variant reduced promoter reporter activity by almost 80%. In chromatin immunoprecipitation assays, it impaired binding of the transcription factors ETS1 and STAT4 to the THPO promoter. Knockdown of ETS1 and STAT4 in HepG2 cells reduced THPO mRNA and protein, and the 2 factors were shown to interact by proximity ligation and coimmunoprecipitation.
 
@@ -102,7 +102,7 @@ Capaci et al. (2023) treated a boy with CAMT2 due to a homozygous THPO promoter 
 **.0001 AMEGAKARYOCYTIC THROMBOCYTOPENIA, CONGENITAL, 2**  
 THPO, ARG38CYS [c.112C>T; p.R17C; p.R38C]
 
-In 2 Micronesian sibs with autosomal recessive aplastic anemia, Dasouki et al. (2013) identified a homozygous c.112C-T transition in the THPO gene, resulting in an arginine-to-cysteine substitution, which they called R17C (residue 38). The mutation was found by whole-exome sequencing. Both parents and 1 heterozygous sib had reduced platelet counts, whereas a wildtype sib had a normal platelet count. Media containing the mutant THPO were 2- to 3-fold less able to sustain proliferation of THPO-dependent UT7-TPO cells.
+In 2 Micronesian sibs with autosomal recessive aplastic anemia, Dasouki et al. (2013) [passage identical to curator text removed]inine-to-cysteine substitution, which they called R17C (residue 38). The mutation was found by whole-exome sequencing. Both parents and 1 heterozygous sib had reduced platelet counts, whereas a wildtype sib had a normal platelet count. Media containing the mutant THPO were 2- to 3-fold less able to sustain proliferation of THPO-dependent UT7-TPO cells.
 
 **.0002 AMEGAKARYOCYTIC THROMBOCYTOPENIA, CONGENITAL, 2**  
 THPO, ARG99TRP [p.R99W]
@@ -117,7 +117,7 @@ In the affected child of a family with severe thrombocytopenia progressing to tr
 **.0004 AMEGAKARYOCYTIC THROMBOCYTOPENIA, CONGENITAL, 2**  
 THPO, ARG119CYS [c.355C>T; p.R119C]
 
-In 3 sibs with CAMT2 born to first-cousin parents of Egyptian origin, Pecci et al. (2018) identified a homozygous c.355C-T transition in the THPO gene, resulting in an arg119-to-cys (R119C) substitution. The parents were heterozygous. The mutant protein was expressed and stable in HEK293T cells, but its concentration in culture supernatants was about 23-fold lower than wildtype. At equal concentrations it retained about 50% of wildtype activity in stimulating proliferation of UT7-TPO cells, and it caused defective activation of STAT5, ERK1/2, and AKT.
+In 3 sibs with CAMT2 born to first-cousin parents of Egyptian origin, Pecci et al. (2018) [passage identical to curator text removed]. The parents were heterozygous. The mutant protein was expressed and stable in HEK293T cells, but its concentration in culture supernatants was about 23-fold lower than wildtype. At equal concentrations it retained about 50% of wildtype activity in stimulating proliferation of UT7-TPO cells, and it caused defective activation of STAT5, ERK1/2, and AKT.
 
 **.0005 AMEGAKARYOCYTIC THROMBOCYTOPENIA, CONGENITAL, 2**  
 THPO, -323C-T [c.-323C>T]

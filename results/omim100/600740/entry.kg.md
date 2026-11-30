@@ -146,14 +146,14 @@ Howles et al. (2016) identified a heterozygous R15C mutation in 1 of 3 unrelated
 **.0002 FAMILIAL HYPOCALCIURIC HYPERCALCEMIA TYPE III**  
 AP2S1, ARG15HIS [p.R15H]
 
-Nesbit et al. (2013) identified a heterozygous CGC-to-CAC change in the AP2S1 gene, resulting in an arg15-to-his (R15H) substitution, in 3 unrelated FHH probands who were negative for CASR mutations. The probands were 2 females aged 19 and 49 years and 1 male aged 73 years at diagnosis, with serum calcium levels of 2.62 to 2.85 mmol/l. In HEK293 cells expressing CaSR, the mutant shifted the calcium concentration-response curve to the right, indicating decreased sensitivity to extracellular calcium.
+Nesbit et al. (2013) identified a heterozygous CGC-to-CAC change in [passage identical to curator text removed], in 3 unrelated FHH probands who were negative for CASR mutations. The probands were 2 females aged 19 and 49 years and 1 male aged 73 years at diagnosis, with serum calcium levels of 2.62 to 2.85 mmol/l. In HEK293 cells expressing CaSR, the mutant shifted the calcium concentration-response curve to the right, indicating decreased sensitivity to extracellular calcium.
 
 Howles et al. (2016) identified a heterozygous R15H mutation in 1 of 3 unrelated probands with symptomatic FHH3.
 
 **.0003 FAMILIAL HYPOCALCIURIC HYPERCALCEMIA TYPE III**  
 AP2S1, ARG15LEU [p.R15L]
 
-Nesbit et al. (2013) identified a heterozygous CGC-to-CTC change in the AP2S1 gene, resulting in an arg15-to-leu (R15L) substitution, in 4 unrelated FHH probands or families who were negative for CASR mutations. In one of these, the diagnosis was made at 0.02 years of age. Serum calcium levels ranged from 3.03 to 3.3 mmol/l. In HEK293 cells expressing CaSR, the mutant shifted the calcium concentration-response curve to the right, indicating decreased sensitivity to extracellular calcium.
+Nesbit et al. (2013) identified a heterozygous CGC-to-CTC change in [passage identical to curator text removed], in 4 unrelated FHH probands or families who were negative for CASR mutations. In one of these, the diagnosis was made at 0.02 years of age. Serum calcium levels ranged from 3.03 to 3.3 mmol/l. In HEK293 cells expressing CaSR, the mutant shifted the calcium concentration-response curve to the right, indicating decreased sensitivity to extracellular calcium.
 
 Fujisawa et al. (2013) identified a heterozygous R15L mutation, described as presumably de novo, in a Japanese female infant with hypercalcemia and hypercalciuria. No pathologic mutation was found in CASR or GNA11.
 

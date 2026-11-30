@@ -47,7 +47,7 @@ Flatt et al. (2011) noted that the hereditary stomatocytoses, the group to which
 
 ### Molecular Genetics
 
-In the 2 patients with stomatin-deficient cryohydrocytosis previously reported by Fricke et al. (2004), Flatt et al. (2011) identified mutations in the SLC2A1 gene. Expression studies in Xenopus oocytes showed that the mutations caused both loss of glucose transport and a cation leak. Based on a 3-dimensional model of GLUT1, the authors proposed possible mechanisms for the phenotypes of the 2 mutations.
+In the 2 patients with stomatin-deficient cryohydrocytosis previously reported by Fricke et al. (2004), Flatt et al. (2011) identified mutations in the SLC2A1 gene. [passage identical to curator text removed]s caused both loss of glucose transport and a cation leak. Based on a 3-dimensional model of GLUT1, the authors proposed possible mechanisms for the phenotypes of the 2 mutations.
 
 In an infant with SDCHCN, Bawazir et al. (2012) identified a trinucleotide deletion in the SLC2A1 gene that deleted isoleucine 435 or 436 of GLUT1.
 

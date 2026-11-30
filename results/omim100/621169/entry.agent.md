@@ -18,7 +18,7 @@ Monilethrix is a rare dominant hair disease characterized by beaded or monilifor
 
 ### Clinical Features
 
-Winter et al. (1998) reported a French family with monilethrix in which affected members showed a particularly variable phenotype. The pedigree included 2 infants, one with pronounced dystrophic alopecia, follicular keratosis, and clear-cut moniliform hair, and the other with no hair loss at all and moniliform hair detectable only by electron microscopy. An adult family member had no clinically or electron microscopically detectable symptoms but had clear historical proof of the disease.
+Winter et al. (1998) reported a French family with monilethrix in which affected members showed a particularly variable phenotype. The pedigree included 2 infants, one [passage identical to curator text removed]-cut moniliform hair, and the other [passage identical to curator text removed] An adult family member had no clinically or electron microscopically detectable symptoms but had clear historical proof of the disease.
 
 ### Inheritance
 

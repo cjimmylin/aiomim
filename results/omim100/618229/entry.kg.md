@@ -38,7 +38,7 @@ Cameron et al. (2015) then screened 10 probands with complex I deficiency from d
 
 ### Genotype/Phenotype Correlations
 
-Cameron et al. (2015) noted that homozygosity for the c.IVS2+1delGTAA NDUFV2 mutation had previously been reported in 2 families with hypertrophic cardiomyopathy, truncal hypotonia, and encephalopathy. In contrast, their family with the same genotype had Leigh syndrome without cardiac involvement, which expanded the clinical phenotype associated with this mutation.
+Cameron et al. (2015) noted that homozygosity for the c.IVS2+1delGTAA NDUFV2 mutation had previously been reported in 2 families [passage identical to curator text removed] In contrast, their family with the same genotype had Leigh syndrome without cardiac involvement, which expanded the clinical phenotype associated with this mutation.
 
 ### Diagnosis
 
@@ -71,12 +71,12 @@ NDUFV2, 4-BP DEL, IVS2+5_+8GTAA
 
 In 3 sibs from a consanguineous family with complex I deficiency, early-onset hypertrophic cardiomyopathy, and trunk hypotonia, Bénit et al. (2003) identified a homozygous 4-bp deletion in intron 2 of the NDUFV2 gene (IVS2+5_+8delGTAA). The deletion altered the consensus splice-donor site of exon 2 and led to a 70% decrease in NDUFV2 protein and complex I deficiency.
 
-In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) identified compound heterozygosity for a previously reported intronic NDUFV2 splice mutation, which they designated c.IVS2+1delGTAA, and a 1-bp insertion (c.669_670insG). In a consanguineous family in which 3 sibs had Leigh syndrome without cardiac involvement, Cameron et al. (2015) identified homozygosity for the c.IVS2+1delGTAA mutation. They noted that homozygosity for this mutation had previously been reported in 2 families with hypertrophic cardiomyopathy, truncal hypotonia, and encephalopathy.
+In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) [passage identical to curator text removed] a previously reported intronic NDUFV2 splice mutation, which they designated c.IVS2+1delGTAA, and a 1-bp insertion (c.669_670insG). In a consanguineous family in which 3 sibs had Leigh syndrome without cardiac involvement, Cameron et al. (2015) identified homozygosity for the c.IVS2+1delGTAA mutation. They noted that homozygosity for this mutation had previously been reported in 2 families [passage identical to curator text removed]
 
 **.0002 MITOCHONDRIAL COMPLEX I DEFICIENCY, NUCLEAR TYPE 7**  
 NDUFV2, 1-BP INS, 669G [c.669_670insg; p.S224V]
 
-In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) identified compound heterozygous mutations in the NDUFV2 gene by whole-exome sequencing. One mutation was a novel 1-bp insertion (c.669_670insG), predicted to cause a frameshift (p.Ser224Valfs*3). The other was a previously reported intronic splice mutation (c.IVS2+1delGTAA).
+In 2 sibs with complex I deficiency, hypertrophic cardiomyopathy, and brain atrophy, Cameron et al. (2015) [passage identical to curator text removed] NDUFV2 gene by whole-exome sequencing. One mutation was a novel 1-bp insertion (c.669_670insG), predicted to cause a frameshift (p.Ser224Valfs*3). The other was a previously reported intronic splice mutation (c.IVS2+1delGTAA).
 
 ### REFERENCES
 

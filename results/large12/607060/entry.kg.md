@@ -106,7 +106,7 @@ Zimprich et al. (2004) studied 46 families with autosomal dominant, late-onset p
 
 Nichols et al. (2005) screened genomic DNA from 767 affected individuals in 358 multiplex families with familial Parkinson disease, as well as controls, for the LRRK2 G2019S mutation. Thirty-five affected individuals (5%) carried the mutation: 34 were heterozygous and 1 was homozygous. The authors suggested that this single LRRK2 mutation causes PD in 5% of individuals with familial disease.
 
-Di Fonzo et al. (2005) sequenced the coding region of LRRK2 in 61 unrelated families with autosomal dominant Parkinson disease. They found the heterozygous G2019S mutation in 4 families (6.6%), from Italy, Portugal, and Brazil, which showed that the mutation occurs in different populations. ⚠︎
+Di Fonzo et al. (2005) sequenced the coding region of LRRK2 in 61 [passage identical to curator text removed]. They found the heterozygous G2019S mutation in 4 families (6.6%), from Italy, Portugal, and Brazil, which showed that the mutation occurs in different populations. ⚠︎
 
 Gilks et al. (2005) directly sequenced exon 41 of LRRK2 in 482 patients with idiopathic Parkinson disease, 263 of whom had pathologically confirmed disease. Eight patients (1.6%) were heterozygous for the G2019S mutation. The authors concluded that a common single Mendelian mutation is implicated in sporadic PD.
 
@@ -251,7 +251,7 @@ LRRK2, GLY2019SER [c.2877510G>A; c.6055G>A; p.D1994A; p.G2019; p.G2019S]
 
 Nichols et al. (2005) screened 767 affected individuals from 358 multiplex families with familial Parkinson disease for the gly2019-to-ser (G2019S) mutation in LRRK2. Thirty-five affected individuals (5%) carried the mutation: 34 were heterozygous and 1 was homozygous.
 
-Di Fonzo et al. (2005) found the heterozygous G2019S mutation in 4 of 61 unrelated families with autosomal dominant Parkinson disease (6.6%), from Italy, Portugal, and Brazil.
+Di Fonzo et al. (2005) found the heterozygous G2019S mutation in 4 of 61 [passage identical to curator text removed]6.6%), from Italy, Portugal, and Brazil.
 
 Gilks et al. (2005) found a heterozygous 2877510G-A transition in exon 41 of LRRK2, resulting in a G2019S substitution, in 8 (1.6%) of 482 patients with idiopathic Parkinson disease.
 

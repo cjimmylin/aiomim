@@ -14,7 +14,7 @@ CHARCOT-MARIE-TOOTH NEUROPATHY, TYPE 2EE
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that autosomal recessive axonal Charcot-Marie-Tooth disease type 2EE (CMT2EE) is caused by homozygous mutation in the MPV17 gene (137960) on chromosome 2p23. ⚠︎
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed]EE (CMT2EE) is caused by homozygous mutation in the MPV17 gene (137960) on chromosome 2p23. ⚠︎
 
 ### Description
 
@@ -40,7 +40,7 @@ The transmission pattern of CMT2EE in the families reported by Choi et al. (2015
 
 Blakely et al. (2012) sequenced POLG, DGUOK, and MPV17 in a Pakistani man with axonal sensorimotor polyneuropathy, leukoencephalopathy, and liver involvement. They identified a homozygous pro98-to-leu (P98L) missense mutation in MPV17, which affects a residue conserved from human to yeast. The nucleotide change was reported as c.2898C-T in the text and as c.298C-T in a figure legend. The mutation had previously been reported as a recessive mutation associated with mtDNA depletion in liver. The parents were nonconsanguineous but of the same Asian ethnicity, and the authors considered a shared founder most likely. Parental samples were not available to confirm carrier status.
 
-In 2 unrelated Korean patients with CMT2EE, Choi et al. (2015) used whole-exome sequencing to identify a homozygous c.122G-A transition in the MPV17 gene, resulting in an arg41-to-gln (R41Q) substitution at a residue conserved across vertebrates. The mutation was confirmed by Sanger sequencing, and each parent was presumed to carry 1 mutant allele. It was not found in 300 controls, in-house exome data (n = 302), dbSNP142, or the 1000 Genomes Project database. It was present at very low frequency in the Exome Sequencing Project (0.00008) and ExAC (0.00002471) databases. Knockdown of Mpv17 with siRNA in NSC34 mouse motor neuronal cells significantly reduced proliferation and viability under H2O2 treatment and affected OXPHOS levels. Overexpression of the R41Q mutant significantly inhibited cell proliferation, as did the R50Q and L143* mutants. The authors suggested that both loss of normal MPV17 function and detrimental effects of the mutant protein might affect neuronal function.
+In 2 unrelated Korean patients with CMT2EE, Choi et al. (2015) used whole-exome sequencing to identify [passage identical to curator text removed] residue conserved across vertebrates. The mutation was confirmed by Sanger sequencing, and each parent was presumed to carry 1 mutant allele. It was not found in 300 controls, in-house exome data (n = 302), dbSNP142, or the 1000 Genomes Project database. It was present at very [passage identical to curator text removed] Knockdown of Mpv17 with siRNA in NSC34 mouse motor neuronal cells significantly reduced proliferation and viability under H2O2 treatment and affected OXPHOS levels. Overexpression of the R41Q mutant significantly inhibited cell proliferation, as did the R50Q and L143* mutants. The authors suggested that both loss of normal MPV17 function and detrimental effects of the mutant protein might affect neuronal function.
 
 In 5 patients from 2 unrelated families with sensorimotor axonal neuropathy, Baumann et al. (2019) identified homozygous mutations in the MPV17 gene. Affected members of the first family carried the previously reported c.122G-A (R41Q) mutation. Affected members of the second family carried a novel near-splice mutation, c.376-9T-G, which was shown to result in an in-frame deletion of 11 amino acids.
 
@@ -100,7 +100,7 @@ In a 21-year-old Pakistani man with axonal sensorimotor polyneuropathy, leukoenc
 **.0002 CHARCOT-MARIE-TOOTH DISEASE, AXONAL, TYPE 2EE**  
 MPV17, ARG41GLN [c.122G>A; p.R41Q; p.Arg41Gln]
 
-In 2 unrelated Korean patients with CMT2EE, Choi et al. (2015) identified a homozygous c.122G-A transition in the MPV17 gene, resulting in an arg41-to-gln (R41Q) substitution at a conserved residue. The mutation was found by whole-exome sequencing and confirmed by Sanger sequencing. It was not found in 300 controls or in dbSNP142 or 1000 Genomes, and it was present at very low frequency in ESP and ExAC. Overexpression of the mutant protein in NSC34 mouse motor neuronal cells significantly inhibited cell proliferation.
+In 2 unrelated Korean patients with CMT2EE, Choi et al. (2015) [passage identical to curator text removed] 300 controls or in dbSNP142 or 1000 Genomes, and it was present at very low frequency in ESP and ExAC. Overexpression of the mutant protein in NSC34 mouse motor neuronal cells significantly inhibited cell proliferation.
 
 Baumann et al. (2019) identified the R41Q mutation in homozygous state in affected members of a family with sensorimotor axonal neuropathy without hepatocerebral involvement.
 

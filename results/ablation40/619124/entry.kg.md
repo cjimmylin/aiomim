@@ -40,9 +40,9 @@ Chatron et al. (2020) found that GAD1 variants segregated with the disease in al
 
 ### Molecular Genetics
 
-Chatron et al. (2020) identified homozygous mutations in the GAD1 gene in 11 patients from 6 consanguineous families with DEE89. Four of the 6 families carried truncating variants, which the authors considered support for a loss-of-function mechanism. In 2 sibs from an Algerian family (Family A), exome sequencing found a homozygous splice site mutation (c.1414-1G-C). It was confirmed by Sanger sequencing and segregated with the disease. In the affected sibs of Egyptian Family B, the authors found a homozygous 3-bp deletion (c.695_697delAGA; Lys232del). In the affected sibs of Turkish Family C, whole-genome sequencing found a homozygous 5-bp deletion (c.812_816delTTAAG). The same homozygous nonsense mutation (R531X) was present in Persian Family D and Turkish Family E. A Brazilian patient (Family F) had a homozygous missense mutation (E509K).
+Chatron et al. (2020) identified homozygous mutations in the GAD1 gene in 11 patients from 6 consanguineous families with DEE89. Four of the 6 families carried truncating variants, which the authors considered support for a loss-of-function mechanism. In 2 sibs from an Algerian family (Family A), exome sequencing found a homozygous splice site mutation (c.1414-1G-C). It [passage identical to curator text removed]ease. In the affected sibs of Egyptian Family B, the authors found a homozygous 3-bp deletion (c.695_697delAGA; Lys232del). In the affected sibs of Turkish Family C, whole-genome sequencing found a homozygous 5-bp deletion (c.812_816delTTAAG). The same homozygous nonsense mutation (R531X) was present in Persian Family D and Turkish Family E. A Brazilian patient (Family F) had a homozygous missense mutation (E509K).
 
-Neuray et al. (2020) identified biallelic GAD1 mutations in 6 patients from 6 unrelated families with DEE89. Five patients were homozygous: 3 for missense mutations (N564S, F324C and T347M), 1 for a nonsense mutation (Y29X) and 1 for a frameshift mutation (c.568delC). An African American boy was compound heterozygous for a nonsense mutation (R531X) and a frameshift mutation (c.670delC). The variants were identified by exome sequencing and confirmed by Sanger sequencing. The authors noted that the missense variants lay in the PLP-binding and C-terminal catalytic domains.
+Neuray et al. (2020) identified biallelic GAD1 mutations in 6 patients from 6 unrelated families with DEE89. Five patients were homozygous: 3 for missense mutations (N564S, F324C and T347M), 1 for a nonsense mutation (Y29X) and 1 for a frameshift mutation (c.568delC). An African American boy was compound heterozygous for a nonsense mutation (R531X) and a frameshift mutation (c.670delC). The variants were [passage identical to curator text removed] authors noted that the missense variants lay in the PLP-binding and C-terminal catalytic domains.
 
 ### Genotype/Phenotype Correlations
 
@@ -150,7 +150,7 @@ Asada et al. (1997) generated mice lacking GAD67 by gene targeting. Gad67 -/- mi
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, IVS14AS, G-C, -1 [c.1414-1G>C]
 
-In 2 affected sibs from a consanguineous Algerian family (Family A) with DEE89, Chatron et al. (2020) used exome sequencing to identify a homozygous c.1414-1G-C transversion at the splice acceptor site of intron 14 of the GAD1 gene. The mutation was confirmed by Sanger sequencing and segregated with the disease. cDNA analysis of the parents' lymphoblastoid cells found no normal mRNA from the mutant allele. Instead there were 3 aberrant isoforms: one skipping exon 15, one retaining 76 bases of intron 14, and one lacking the first 7 bases of exon 15.
+In 2 affected sibs from a consanguineous Algerian family (Family A) with DEE89, Chatron et al. (2020) used exome sequencing to identify a homozygous c.1414-1G-C transversion at the splice acceptor site of intron 14 of the GAD1 gene. The mutation [passage identical to curator text removed]ease. cDNA analysis of the parents' lymphoblastoid cells found no normal mRNA from the mutant allele. Instead there were 3 aberrant isoforms: one skipping exon 15, one retaining 76 bases of intron 14, and one lacking the first 7 bases of exon 15.
 
 **.0002 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 3-BP DEL, 695AGA [c.695_697delaga; p.K232del]
@@ -165,14 +165,14 @@ In the affected sibs of a Turkish family (Family C) with DEE89, Chatron et al. (
 **.0004 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ARG531TER [c.1591C>T; g.171715383C>T; p.R531*]
 
-Chatron et al. (2020) found a homozygous c.1591C-T transition in the GAD1 gene, resulting in an arg531-to-ter (R531X) substitution, in affected members of a Persian family (Family D) and a Turkish family (Family E) with DEE89. Given the families' relative geographic proximity, they suggested that a common haplotype was possible. The phenotype differed between the 2 families: patients in Family D lacked pes equinovarus, joint contractures and cleft palate.
+Chatron et al. (2020) found a homozygous c.1591C-T transition in [passage identical to curator text removed], in affected members of a Persian family (Family D) and a Turkish family (Family E) with DEE89. Given the families' relative geographic proximity, they suggested that a common haplotype was possible. The phenotype differed between the 2 families: patients in Family D lacked pes equinovarus, joint contractures and cleft palate.
 
-In an African American boy with DEE89 (Family C), Neuray et al. (2020) identified compound heterozygous mutations in the GAD1 gene: the R531X mutation and a 1-bp deletion (c.670delC). The R531X variant had a CADD score of 43 and had been reported only in the heterozygous state in gnomAD. His mother carried the c.670delC variant. His father was not available for testing.
+In an African American boy with DEE89 (Family C), Neuray et al. (2020) [passage identical to curator text removed] the R531X mutation and a 1-bp deletion (c.670delC). The R531X variant had a CADD score of 43 and had been reported only in the heterozygous state in gnomAD. His mother carried the c.670delC variant. His father was not available for testing.
 
 **.0005 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, GLU509LYS [c.1525G>A; p.E509K]
 
-In a 7-year-old Brazilian girl with DEE89 born to first-cousin parents (Family F), Chatron et al. (2020) identified a homozygous c.1525G-A transition in the GAD1 gene, resulting in a glu509-to-lys (E509K) substitution. The mutation was absent from gnomAD and affects an extremely well-conserved residue in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that it disrupts salt bridges with arg316, lys318 and lys389 and that the mutant residue no longer fits into the domain core.
+In a 7-year-old Brazilian girl with DEE89 born to first-cousin parents (Family F), Chatron et al. (2020) [passage identical to curator text removed]. The mutation was absent from gnomAD and affects an extremely well-conserved residue in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that it disrupts salt bridges with arg316, lys318 and lys389 and that the mutant residue no longer fits into the domain core.
 
 **.0006 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ASN564SER [c.1691A>G; g.171716298A>G; p.N564S]
@@ -192,7 +192,7 @@ In a Sudanese boy with DEE89 whose parents were second cousins (Family D), Neura
 **.0009 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, TYR29TER [c.87C>G; g.171678601C>G; p.Y29*]
 
-In an Egyptian girl with DEE89 whose parents were first cousins (Family E), Neuray et al. (2020) identified a homozygous c.87C-G transversion in the GAD1 gene, resulting in a tyr29-to-ter (Y29X) substitution. She had cleft palate, congenital bilateral hip dislocation, talipes equinovarus, hearing impairment, severe hypotonia and global brain atrophy. The variant was absent from all population databases queried and had a CADD score of 35. The authors predicted that it causes nonsense-mediated mRNA decay and complete loss of function.
+In an Egyptian girl with DEE89 whose parents were first cousins (Family E), Neuray et al. (2020) identified a homozygous c.87C-G transversion [passage identical to curator text removed] She had cleft palate, congenital bilateral hip dislocation, talipes equinovarus, hearing impairment, severe hypotonia and global brain atrophy. The variant was absent from all population databases queried and had a CADD score of 35. The authors predicted that it causes nonsense-mediated mRNA decay and complete loss of function.
 
 **.0010 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 568C [c.568delc; g.171693323delc; p.Q190Sfs; p.Q190fs]
@@ -202,7 +202,7 @@ In a Turkish patient with DEE89 whose parents were first cousins (Family F), Neu
 **.0011 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 670C [c.670delc; g.171700586delc; p.L224Sfs; p.L224fs]
 
-In an African American boy with DEE89 (Family C), Neuray et al. (2020) identified compound heterozygous mutations in the GAD1 gene. One was a 1-bp deletion (c.670delC) causing a frameshift (Leu224SerfsTer5); the other was the R531X mutation. His mother carried the c.670delC variant. His father was not available for testing.
+In an African American boy with DEE89 (Family C), Neuray et al. (2020) [passage identical to curator text removed]. One was a 1-bp deletion (c.670delC) causing a frameshift (Leu224SerfsTer5); the other was the R531X mutation. His mother carried the c.670delC variant. His father was not available for testing.
 
 ### REFERENCES
 

@@ -77,17 +77,17 @@ Gilbert et al. (2009) reported that generalized dystonia improved markedly with 
 **.0001 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, ASN106LYS [c.318C>G; p.N106K]
 
-Zech et al. (2022) identified a de novo heterozygous c.318C-G transversion in the ATP5MC3 gene, resulting in an asn106-to-lys (N106K) substitution, in a previously reported 12-year-old boy (patient 8) with isolated upper-limb dystonia (DYTSPG). The variant was not present in gnomAD or local control exomes. The affected residue is stringently conserved. Fibroblasts from the patient showed a slight but significant decrease in ATPase activity and a reduced oxygen consumption rate. In 3-dimensional modeling, the residue lay next to a loop at the interaction site between the F(O) and F(1) subcomplexes.
+Zech et al. (2022) identified a de novo heterozygous c.318C-G transversion [passage identical to curator text removed], in a previously reported 12-year-old boy (patient 8) with isolated upper-limb dystonia (DYTSPG). The variant was not present in gnomAD or local control exomes. The affected residue is stringently conserved. Fibroblasts from the patient showed a slight but significant decrease in ATPase activity and a reduced oxygen consumption rate. In 3-dimensional modeling, the residue lay next to a loop at the interaction site between the F(O) and F(1) subcomplexes.
 
 **.0002 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, PRO107ALA [c.319C>G; p.P107A]
 
-Zech et al. (2022) identified a de novo heterozygous c.319C-G transversion in the ATP5MC3 gene, resulting in a pro107-to-ala (P107A) substitution, in a 15-year-old girl (patient 9) with DYTSPG. She had a history of milestone delay, pyramidal signs, and generalized dystonia with prominent upper-body involvement. The variant was not present in gnomAD or local control exomes, and it affects a stringently conserved residue. In 3-dimensional modeling, the residue lay next to a loop at the interaction site between the F(O) and F(1) subcomplexes.
+Zech et al. (2022) [passage identical to curator text removed], in a 15-year-old girl (patient 9) with DYTSPG. She had a history of milestone delay, pyramidal signs, and generalized dystonia with prominent upper-body involvement. The variant was not present in gnomAD or local control exomes, and it affects a stringently conserved residue. In 3-dimensional modeling, the residue lay next to a loop at the interaction site between the F(O) and F(1) subcomplexes.
 
 **.0003 DYSTONIA, EARLY-ONSET, AND/OR SPASTIC PARAPLEGIA**  
 ATP5MC3, GLY79VAL [c.236G>T; p.G79V]
 
-Zech et al. (2022) identified a de novo heterozygous c.236G-T transversion in the ATP5MC3 gene, resulting in a gly79-to-val (G79V) substitution, in a 6-year-old boy (patient 10) with DYTSPG. He had delayed psychomotor development, lower-extremity spasticity, and elevated blood lactate. The variant was not present in gnomAD or local control exomes. Fibroblasts from the patient showed deficient ATPase activity, and blue native PAGE showed a moderate decrease in assembled ATPase. The ATPase deficit was significantly greater than that caused by N106K. In 3-dimensional modeling, the residue lay at an interhelical contact site, and the substitution might disturb the integrity of the c-ring.
+Zech et al. (2022) [passage identical to curator text removed], in a 6-year-old boy (patient 10) with DYTSPG. He had delayed psychomotor development, lower-extremity spasticity, and elevated blood lactate. The variant was not present in gnomAD or local control exomes. Fibroblasts from the patient showed deficient ATPase activity, and blue native PAGE showed a moderate decrease in assembled ATPase. The ATPase deficit was significantly greater than that caused by N106K. In 3-dimensional modeling, the residue lay at an interhelical contact site, and the substitution might disturb the integrity of the c-ring.
 
 ### REFERENCES
 

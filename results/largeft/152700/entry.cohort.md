@@ -582,7 +582,7 @@ Sturfelt et al. (1990) found homozygous C4A deficiency in 13 of 80 (16%) patient
 **.0002 SYSTEMIC LUPUS ERYTHEMATOSUS, SUSCEPTIBILITY TO**  
 FASLG, 84-BP DEL, EX4
 
-Wu et al. (1996) screened 75 patients with SLE by SSCP analysis of the FasL extracellular domain. In 1 patient, who had lymphadenopathy, they identified a heterozygous 84-bp deletion within exon 4 of the FASLG gene, predicted to cause an in-frame deletion of 28 amino acids. The patient's peripheral blood mononuclear cells showed decreased FasL activity, decreased activation-induced cell death, and increased T-cell proliferation after activation.
+Wu et al. (1996) screened 75 patients with SLE by SSCP analysis of the FasL extracellular domain. In 1 patient, who had lymphadenopathy, they [passage identical to curator text removed]G gene, predicted to cause an in-frame deletion of 28 amino acids. The patient's peripheral blood mononuclear cells showed decreased FasL activity, decreased activation-induced cell death, and increased T-cell proliferation after activation.
 
 **.0003 SYSTEMIC LUPUS ERYTHEMATOSUS, SUSCEPTIBILITY TO**  
 DNASE1, EX2, NONSENSE

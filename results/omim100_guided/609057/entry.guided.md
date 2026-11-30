@@ -32,7 +32,7 @@ Karamatic Crew et al. (2004) found a homozygous mutation in affected patients, i
 
 ### Molecular Genetics
 
-Karamatic Crew et al. (2004) showed that CD151 expresses the MER2 blood group antigen and is present on erythrocytes. They studied 3 MER2-negative patients of Indian Jewish origin with end-stage kidney disease, 2 of whom were sibs. All 3 were homozygous for a 1-bp insertion (G383) in exon 5 of the CD151 gene. The insertion causes a frameshift and a premature stop signal at codon 140. The resulting truncated protein would lack its integrin-binding domain. The authors concluded that CD151 is essential for the correct assembly of the glomerular and tubular basement membranes in the kidney, that it has functional significance in the skin, and that it is probably a component of the inner ear.
+Karamatic Crew et al. (2004) showed that CD151 expresses the MER2 blood group antigen and is present on erythrocytes. They studied 3 MER2-negative patients of Indian Jewish origin with end-stage kidney disease, 2 of whom were sibs. All 3 were homozygous for a 1-bp insertion (G383) in exon 5 of the CD151 gene. The insertion causes a frameshift and a premature stop signal at codon 140. The resulting [passage identical to curator text removed] authors concluded that CD151 is essential for the correct assembly of the glomerular and tubular basement membranes in the kidney, that it has functional significance in the skin, and that it is probably a component of the inner ear.
 
 ### Clinical Synopsis
 

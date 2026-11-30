@@ -210,7 +210,7 @@ In Moroccan sibs (P3 and P4) born to first-cousin parents, Kreins et al. (2015) 
 **.0005 IMMUNODEFICIENCY 35**  
 TYK2, GLU154TER [c.462G>T; p.E154*]
 
-In Iranian sibs (P5 and P6) with BCG disease, born to consanguineous parents, Kreins et al. (2015) used whole-exome sequencing to identify a homozygous c.462G-T transversion in exon 5 of the TYK2 gene, resulting in a glu154-to-ter (E154X) substitution. TYK2 protein was undetectable in patient cells.
+In Iranian sibs (P5 and P6) with BCG disease, born to consanguineous parents, Kreins et al. (2015) used whole-exome sequencing to identify [passage identical to curator text removed]YK2 protein was undetectable in patient cells.
 
 **.0006 IMMUNODEFICIENCY 35**  
 TYK2, 1-BP DEL, 149C [c.149delc; p.S50H]
@@ -220,7 +220,7 @@ In an Iranian girl (P7) with miliary tuberculosis, born to consanguineous parent
 **.0007 IMMUNODEFICIENCY 35**  
 TYK2, ARG638TER [c.1912C>T; p.R638*]
 
-In an Argentinian boy (P8) with recurrent HSV disease, Kreins et al. (2015) used targeted next-generation sequencing to identify a homozygous c.1912C-T transition in exon 13 of the TYK2 gene, resulting in an arg638-to-ter (R638X) substitution. TYK2 protein was undetectable in patient cells.
+In an Argentinian boy (P8) with recurrent HSV disease, Kreins et al. (2015) used targeted next-generation sequencing to identify [passage identical to curator text removed]YK2 protein was undetectable in patient cells.
 
 **.0008 IMMUNODEFICIENCY 35**  
 TYK2, GLY799ARG [c.2395G>A; p.G799R]

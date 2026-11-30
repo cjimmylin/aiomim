@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that developmental
 
 ### Description
 
-Developmental and epileptic encephalopathy-123 (DEE123) is an autosomal recessive neurodevelopmental disorder. Features include global developmental delay, intellectual disability, hypotonia and seizures, which may be drug-resistant. Some patients also have microcephaly, failure to thrive, severe gastroesophageal reflux, and brain imaging abnormalities such as cerebral and cerebellar atrophy (Krami et al., 2022; Rodriguez-Garcia et al., 2022; Dehghanzad et al., 2025).
+[passage identical to curator text removed]n autosomal recessive neurodevelopmental disorder. Features include global developmental delay, intellectual disability, hypotonia and seizures, which may be drug-resistant. Some patients also have microcephaly, failure to thrive, severe gastroesophageal reflux, and brain imaging abnormalities such as cerebral and cerebellar atrophy (Krami et al., 2022; Rodriguez-Garcia et al., 2022; Dehghanzad et al., 2025).
 
 Krami et al. (2022), Rodriguez-Garcia et al. (2022), and Dehghanzad et al. (2025) noted that de novo heterozygous variants in HECW2, mostly missense variants, had earlier been associated with a neurodevelopmental disorder with hypotonia, seizures, and absent language (NDHSAL). That disorder is typically inherited in an autosomal dominant pattern. ⚠︎
 
@@ -36,7 +36,7 @@ Using whole-exome sequencing, Krami et al. (2022) identified a homozygous nonsen
 
 Using whole-exome sequencing, Rodriguez-Garcia et al. (2022) identified a homozygous deletion-insertion in the HECW2 gene (g.197092814_197092824delinsC) in a Caucasian girl with DEE123. The variant disrupted the splice donor site of intron 22. It caused skipping of exon 22 (r.3766_3917+1del), which led to an in-frame deletion in the protein (p.Leu1256_Trp1306del). In functional studies, RNA expression was increased twofold, but protein expression was reduced by 60%. The authors suggested a partial loss-of-function mechanism.
 
-Using whole-exome sequencing, Dehghanzad et al. (2025) identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602insT) in a girl of consanguineous Afghan descent with DEE123. The insertion was predicted to cause a frameshift and premature termination (Tyr1201LeufsTer7). Sanger sequencing confirmed the variant, and both unaffected parents were heterozygous carriers. In silico analyses supported pathogenicity. The authors suggested that the variant likely results in nonsense-mediated mRNA decay. This loss-of-function mechanism would be distinct from the one implicated for missense variants that cause the autosomal dominant disorder.
+Using whole-exome sequencing, Dehghanzad et al. (2025) identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602insT) in a girl of consanguineous Afghan descent with DEE123. The inser[passage identical to curator text removed]Tyr1201LeufsTer7). Sanger sequencing confirmed the variant, and both unaffected parents were heterozygous carriers. In silico analyses supported pathogenicity. The authors suggested that the variant likely results in nonsense-mediated mRNA decay. This loss-of-function mechanism would be distinct from the one implicated for missense variants that cause the autosomal dominant disorder.
 
 ### Clinical Synopsis
 
@@ -79,7 +79,7 @@ Rodriguez-Garcia et al. (2022) used whole-exome sequencing to study a Caucasian 
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 123**  
 HECW2, 1-BP INS, 3601T [c.3601_3602insT; p.Y1201Lfs*7]
 
-Dehghanzad et al. (2025) used whole-exome sequencing to study a 6-year-old girl of consanguineous Afghan descent with DEE123. They identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602insT), which was predicted to cause a frameshift and premature termination (Tyr1201LeufsTer7). Sanger sequencing confirmed the variant, and both unaffected parents were heterozygous carriers. The variant was predicted to lead to nonsense-mediated mRNA decay. The patient had severe microcephaly, hypotonia, failure to thrive, recurrent seizures, global developmental delay, and cerebral and cerebellar atrophy.
+Dehghanzad et al. (2025) used whole-exome sequencing to study a 6-year-old girl of consanguineous Afghan descent with DEE123. They identified a homozygous 1-bp insertion in the HECW2 gene (c.3601_3602insT), which [passage identical to curator text removed]Tyr1201LeufsTer7). Sanger sequencing confirmed the variant, and both unaffected parents were heterozygous carriers. The variant was predicted to lead to nonsense-mediated mRNA decay. The patient had severe microcephaly, hypotonia, failure to thrive, recurrent seizures, global developmental delay, and cerebral and cerebellar atrophy.
 
 ### REFERENCES
 

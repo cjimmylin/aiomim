@@ -44,7 +44,7 @@ In 2 affected sibs from a consanguineous Algerian family (Family A) with DEE89, 
 
 In the affected sibs of an Egyptian family (Family B), Chatron et al. (2020) identified a homozygous 3-bp deletion in exon 7 of the GAD1 gene (c.695_697delAGA). The deletion removes a highly conserved lysine (Lys232del). The mutant protein was expressed at wildtype levels in a cell-free assay. The authors noted that this assay bypasses splicing and could not formally show loss of function.
 
-In the affected sibs of a Turkish family (Family C), Chatron et al. (2020) used whole-genome sequencing to identify a homozygous 5-bp deletion in the GAD1 gene (c.812_816delTTAAG) that causes a frameshift. Sanger sequencing confirmed that the mutation segregated with the disease.
+In the affected sibs of a Turkish family (Family C), Chatron et al. (2020) used whole-genome sequencing to identify a homozygous 5-bp deletion in the GAD1 gene (c.812_816delTTAAG) that causes a frameshift[passage identical to curator text removed] the disease.
 
 In affected members of a Persian family (Family D) and a Turkish family (Family E), Chatron et al. (2020) identified the same homozygous nonsense mutation in the GAD1 gene (R531X). Given that the 2 families lived relatively close geographically, the authors suggested that they might share a common haplotype.
 
@@ -172,19 +172,19 @@ In the affected sibs of an Egyptian family (Family B) with DEE89, Chatron et al.
 **.0003 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 5-BP DEL, NT812 [c.812_816delttaag; p.V271D]
 
-In the affected sibs of a Turkish family (Family C) with DEE89, Chatron et al. (2020) used whole-genome sequencing to identify a homozygous 5-bp deletion in the GAD1 gene (c.812_816delTTAAG). The deletion causes a frameshift (Val271AspfsTer9). Sanger sequencing confirmed that the mutation segregated with the disease.
+In the affected sibs of a Turkish family (Family C) with DEE89, Chatron et al. (2020) used whole-genome sequencing to identify a homozygous 5-bp deletion in the GAD1 gene (c.812_816delTTAAG). The deletion causes a frameshift (Val271AspfsTer9[passage identical to curator text removed] the disease.
 
 **.0004 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ARG531TER [c.1591C>T; g.171715383C>T; p.R531*]
 
-In affected members of a Persian family (Family D) and a Turkish family (Family E) with DEE89, Chatron et al. (2020) identified a homozygous c.1591C-T transition in the GAD1 gene that results in an arg531-to-ter (R531X) substitution. Given that the 2 families lived relatively close geographically, the authors suggested that they might share a common haplotype. Phenotypes differed between the families: affected members of Family D lacked pes equinovarus, joint contractures and cleft palate.
+In affected members of a Persian family (Family D) and a Turkish family (Family E) with DEE89, Chatron et al. (2020) [passage identical to curator text removed] in the GAD1 gene that results in an arg531-to-ter (R531X) substitution. Given that the 2 families lived relatively close geographically, the authors suggested that they might share a common haplotype. Phenotypes differed between the families: affected members of Family D lacked pes equinovarus, joint contractures and cleft palate.
 
-In an African American boy (Family C) with DEE89, Neuray et al. (2020) identified compound heterozygous mutations in the GAD1 gene. One was the R531X mutation, which had a CADD score of 43 and had been reported only in the heterozygous state in gnomAD. The other was a 1-bp deletion (c.670delC). His father was not available for testing.
+In an African American boy [passage identical to curator text removed] Neuray et al. (2020) [passage identical to curator text removed]. One was the R531X mutation, which had a CADD score of 43 and had been reported only in the heterozygous state in gnomAD. The other was a 1-bp deletion (c.670delC). His father was not available for testing.
 
 **.0005 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, GLU509LYS [c.1525G>A; p.E509K]
 
-In a Brazilian girl (Family F) with DEE89 who was born to first-cousin parents, Chatron et al. (2020) identified a homozygous c.1525G-A transition in the GAD1 gene that results in a glu509-to-lys (E509K) substitution. The mutation was absent from gnomAD and affects an extremely well-conserved residue in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that the mutant residue disrupts salt bridges with arg316, lys318 and lys389 and no longer fits into the domain core.
+In a Brazilian girl (Family F) with DEE89 who was born to first-cousin parents, Chatron et al. (2020) [passage identical to curator text removed] in the GAD1 gene that results in a glu509-to-lys (E509K) substitution. The mutation was absent from gnomAD and affects an extremely well-conserved residue in the pyridoxal-dependent decarboxylase domain. Structural modeling predicted that the mutant residue disrupts salt bridges with arg316, lys318 and lys389 and no longer fits into the domain core.
 
 **.0006 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ASN564SER [c.1691A>G; g.171716298A>G; p.N564S]
@@ -199,7 +199,7 @@ In a Pakistani boy (Family B) with DEE89 from a consanguineous family, Neuray et
 **.0008 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 670C [c.670delc; g.171700586delc; p.L224S]
 
-In an African American boy (Family C) with DEE89 whose parents were not reported to be consanguineous, Neuray et al. (2020) identified compound heterozygous mutations in the GAD1 gene. One was a 1-bp deletion (c.670delC) causing a frameshift (Leu224SerfsTer5), and the other was the R531X mutation. His mother carried the c.670delC deletion, and his father was not available for testing.
+In an African American boy (Family C) with DEE89 whose parents were not reported to be consanguineous, Neuray et al. (2020) [passage identical to curator text removed]. One was a 1-bp deletion (c.670delC) causing a frameshift (Leu224SerfsTer5), and the other was the R531X mutation. His mother carried the c.670delC deletion, and his father was not available for testing.
 
 **.0009 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, THR347MET [c.1040C>T; g.171704223C>T; p.T347M]

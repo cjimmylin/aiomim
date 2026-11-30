@@ -24,7 +24,7 @@ Yao et al. (2010) studied 20 TMEM127 mutation carriers from 20 independent famil
 
 Takeichi et al. (2012) reported 2 unrelated Japanese patients with bilateral adrenal pheochromocytoma who carried the same germline TMEM127 deletion.
 
-Toledo et al. (2015) offered clinical and genetic screening to 151 individuals from a six-generation family carrying a germline TMEM127 mutation. Clinical data were available for 34 mutation carriers, who were followed for 8.7 +/- 8.1 years. Of these, 11 (32%) were diagnosed with pheochromocytoma at a median age of 43 years. In 9 patients, symptoms began at 29 years (range, 10-55 years); 2 patients were asymptomatic. Tumors were multicentric in 5 patients (45%) and bilateral in 5 (45%). Six patients (54%) had at least one adrenomedullary nodule smaller than 10 mm. No paragangliomas, distant metastases, or other manifestations were found.
+Toledo et al. (2015) offered clinical and genetic screening to 151 individuals from a six-generation family carrying a germline TMEM127 mutation. Clinical data were available for 34 mutation carriers, who were followed for 8.7 +/- 8.1 years. Of these, 11 (32%) were diagnosed with pheochromocytoma at a median age of 43 years. In 9 patients, symptoms began at 29 years (range, 10-55 years); 2 patients were asymptomatic. Tumors were multicentric in 5 patients (45%) and bilateral in 5 (45%). Six patients (54%) had at least one adrenomedullary nodule smaller [passage identical to curator text removed] found.
 
 Stütz et al. (2020) reported a 61-year-old woman with a 4 x 4 x 6 cm paraganglioma in the left supraclavicular fossa. The tumor showed MIBG uptake and was positive for synaptophysin and chromogranin on histology; plasma free metanephrines were normal. She also had acromegaly due to a 13-mm GH-secreting pituitary macroadenoma. She had paroxysmal hypertensive crises, which the authors attributed to the acromegaly, and a multinodular goiter. Her family history was unremarkable. Surgery cured both tumors, and she remained well after 10 years of follow-up. She carried a TMEM127 variant of uncertain significance (see MOLECULAR GENETICS).
 
@@ -137,12 +137,12 @@ In the index case of the original familial pheochromocytoma kindred (Family 1), 
 **.0002 PHEOCHROMOCYTOMA/PARAGANGLIOMA SYNDROME 8**  
 TMEM127, 1-BP INS, 150A [c.150insa; p.P51fs]
 
-In a patient with a unilateral adrenal pheochromocytoma at age 25, Qin et al. (2010) identified a heterozygous germline 1-bp insertion (c.150insA) in the TMEM127 gene, resulting in a frameshift (P51fs). The mutation was predicted to produce a 106-amino acid protein. The patient was adopted, so the family history was unknown.
+In a patient with a unilateral adrenal pheochromocytoma at age 25, Qin et al. (2010) [passage identical to curator text removed] (P51fs). The mutation was predicted to produce a 106-amino acid protein. The patient was adopted, so the family history was unknown.
 
 **.0003 PHEOCHROMOCYTOMA/PARAGANGLIOMA SYNDROME 8**  
 TMEM127, GLN159TER [c.475C>T; p.Q159*]
 
-In 2 affected members of a family (Family 3) with pheochromocytoma, Qin et al. (2010) identified a heterozygous c.475C-T transition in the TMEM127 gene, resulting in a gln159-to-ter (Q159X) substitution. Both patients had bilateral adrenal pheochromocytomas (4 tumors in total), with onset between ages 48 and 72.
+In 2 affected members of a family (Family 3) with pheochromocytoma, Qin et al. (2010) identified a heterozygous c.475C-T [passage identical to curator text removed] Both patients had bilateral adrenal pheochromocytomas (4 tumors in total), with onset between ages 48 and 72.
 
 **.0004 PHEOCHROMOCYTOMA/PARAGANGLIOMA SYNDROME 8**  
 TMEM127, 4-BP DEL, 264CAGA [c.264-267delcaga; c.267delcaga; p.T89fs]
@@ -152,7 +152,7 @@ In a patient with no family history of pheochromocytoma who developed bilateral 
 **.0005 PHEOCHROMOCYTOMA/PARAGANGLIOMA SYNDROME 8**  
 TMEM127, IVS2AS, G-T, -1 [p.F83fs]
 
-In 2 affected members of a family (Family 6), both with bilateral adrenal pheochromocytoma and onset between ages 54 and 66, Qin et al. (2010) identified a heterozygous splice site mutation (IVS2-1G-T) in the TMEM127 gene, resulting in a frameshift (F83fs). The mutation was predicted to produce a 99-amino acid protein.
+In 2 affected members of a family (Family 6), both with bilateral adrenal pheochromocytoma and onset between ages 54 and 66, Qin et al. (2010) [passage identical to curator text removed] (IVS2-1G-T) in the TMEM127 gene, resulting in a frameshift (F83fs). The mutation was predicted to produce a 99-amino acid protein.
 
 **.0006 PHEOCHROMOCYTOMA/PARAGANGLIOMA SYNDROME 8**  
 TMEM127, VAL90MET [c.268G>A; p.V90M]

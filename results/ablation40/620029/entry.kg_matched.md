@@ -128,7 +128,7 @@ Kosaki et al. (2018) studied a 5-year-old girl with cutaneous syndactyly, develo
 **.0002 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, VAL1363MET [c.4087G>A; p.V1363M]
 
-Bozarth et al. (2018) studied a girl (Patient 1) with neonatal-onset refractory epileptic encephalopathy, profound hypotonia, syndactyly, clubfeet, dysmorphic features and no developmental progress, who had no cardiac abnormalities. Trio exome sequencing identified a de novo heterozygous c.4087G-A transition in exon 33 of the CACNA1C gene, resulting in a val1363-to-met (V1363M) substitution. The residue is highly conserved, and the variant was absent from gnomAD, ExAC and 1000 Genomes. In silico tools predicted it to be damaging. Structural modeling placed the residue in the fifth transmembrane helix of domain IV, in direct contact with the residue of the Timothy syndrome-associated variant A1473G. The patient also carried a de novo terminal deletion of MSH2 exons 11-16.
+Bozarth et al. (2018) studied a girl (Patient 1) with neonatal-onset refractory epileptic encephalopathy, profound hypotonia, syndactyly, clubfeet, dysmorphic features and no developmental progress, who had no cardiac abnormalities. Trio exome sequencing identified a de novo heterozygous c.4087G-A transition in exon 33 of [passage identical to curator text removed]. The residue is highly conserved, and the variant was absent from gnomAD, ExAC and 1000 Genomes. In silico tools predicted it to be damaging. Structural modeling placed the residue in the fifth transmembrane helix of domain IV, in direct contact with the residue of the Timothy syndrome-associated variant A1473G. The patient also carried a de novo terminal deletion of MSH2 exons 11-16.
 
 **.0003 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, PHE166LEU [c.496T>C; p.F166L]
@@ -168,12 +168,12 @@ Rodan et al. (2021) studied a 2.5-year-old boy (P7) with severe developmental de
 **.0010 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, LEU614PRO [c.1841T>C; p.L614P]
 
-Rodan et al. (2021) studied a 24-year-old man (P8) with intellectual disability, autism, hypotonia, fever-sensitive generalized epilepsy from age 1 year, and kyphosis. They identified a de novo heterozygous c.1841T-C transition in the CACNA1C gene, resulting in a leu614-to-pro (L614P) substitution. In patch clamp studies with Cavbeta3 and Cavalpha2delta1, the variant produced modest current increases that were not statistically significant, together with a hyperpolarizing shift in activation. Protein levels were similar to wildtype.
+Rodan et al. (2021) studied a 24-year-old man (P8) with intellectual disability, autism, hypotonia, fever-sensitive generalized epilepsy from age 1 year, and kyphosis. They identified a de novo heterozygous c.1841T-C transition [passage identical to curator text removed] In patch clamp studies with Cavbeta3 and Cavalpha2delta1, the variant produced modest current increases that were not statistically significant, together with a hyperpolarizing shift in activation. Protein levels were similar to wildtype.
 
 **.0011 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, LEU657PHE [c.1969C>T; p.L657F]
 
-Rodan et al. (2021) studied a 15-year-old girl (P9) with moderate to severe intellectual disability and seizures from age 6 years. They identified a de novo heterozygous c.1969C-T transition in the CACNA1C gene, resulting in a leu657-to-phe (L657F) substitution in segment S5 of domain II. In HEK293 cells, the variant caused a statistically significant increase in calcium current with a hyperpolarizing shift in activation. It also raised protein levels about 2-fold, which the authors considered the most likely explanation for the gain of function.
+Rodan et al. (2021) studied a 15-year-old girl (P9) with moderate to severe intellectual disability and seizures from age 6 years. They identified a de novo heterozygous c.1969C-T transition [passage identical to curator text removed] in segment S5 of domain II. In HEK293 cells, the variant caused a statistically significant increase in calcium current with a hyperpolarizing shift in activation. It also raised protein levels about 2-fold, which the authors considered the most likely explanation for the gain of function.
 
 **.0012 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, 3-BP DEL, 2227ATC [c.2227_2229delatc; p.I743del]
@@ -188,7 +188,7 @@ Rodan et al. (2021) studied a 1.5-year-old boy (P11) with hypotonia and with fev
 **.0014 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, LEU1408VAL [c.4222C>G; p.L1408V]
 
-Rodan et al. (2021) studied a 6.8-year-old girl (P12) with severe intellectual disability, hypotonia, myoclonic seizures from 6 months that evolved into generalized epilepsy, kyphoscoliosis, coxa valga, strabismus and a possible ventricular conduction delay. They identified a de novo heterozygous c.4222C-G transversion in the CACNA1C gene, resulting in a leu1408-to-val (L1408V) substitution. In HEK293 cells, current density was reduced to about 30% of control, with unchanged activation kinetics and protein expression, indicating loss of function.
+Rodan et al. (2021) studied a 6.8-year-old girl (P12) with severe intellectual disability, hypotonia, myoclonic seizures from 6 months that evolved into generalized epilepsy, kyphoscoliosis, coxa valga, strabismus and a possible ventricular conduction delay. They identified a de novo heterozygous c.4222C-G transversion [passage identical to curator text removed] In HEK293 cells, current density was reduced to about 30% of control, with unchanged activation kinetics and protein expression, indicating loss of function.
 
 **.0015 NEURODEVELOPMENTAL DISORDER WITH HYPOTONIA, LANGUAGE DELAY, AND SKELETAL DEFECTS WITH OR WITHOUT SEIZURES**  
 CACNA1C, VAL1411LEU [c.4231G>C; c.4231G>T; p.V1411L]

@@ -18,7 +18,7 @@ A number sign (#) is used with this entry because of evidence that ABCD syndrome
 
 ### Description
 
-ABCD syndrome is an autosomal recessive neural crest disorder (neurocristopathy) (Gross et al., 1995; Verheij et al., 2002). The name, given by Gross et al. (1995), is an acronym for albinism, black lock, cell migration disorder of the neurocytes of the gut, and deafness. Verheij et al. (2002) suggested that ABCD syndrome is not a separate entity but an expression of Shah-Waardenburg syndrome (Waardenburg syndrome type 4), which is caused by EDNRB mutations.
+ABCD syndrome is an autosomal recessive neural crest disorder (neurocristopathy) (Gross et al., 1995; Verheij et al., 2002). The name, given by Gross et al. (1995), is an acronym for albinism, black lock, cell migration disorder of the neurocytes of the gut, and deafness. Verheij et al. (2002) [passage identical to curator text removed] ABCD syndrome [passage identical to curator text removed] but an expression of Shah-Waardenburg syndrome (Waardenburg syndrome type 4), which is caused by EDNRB mutations.
 
 ### Clinical Features
 

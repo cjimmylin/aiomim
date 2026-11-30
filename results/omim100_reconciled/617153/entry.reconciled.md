@@ -26,7 +26,7 @@ Epi4K Consortium et al. (2013) screened for de novo mutations in patients with 2
 
 Lien et al. (2016) reported a second patient with epileptic encephalopathy and a de novo GABRB1 mutation.
 
-Burgess et al. (2019) studied a cohort of patients with epilepsy of infancy with migrating focal seizures (EIMFS). One of them (patient 63) had a de novo GABRB1 variant. Seizures began at 4 months of age with focal seizures. The patient was last reported at 2 years of age and had profound to severe developmental impairment and hypotonia. Burgess et al. (2019) noted that this finding expanded the phenotypic spectrum of GABA receptor subunit genes, including GABRB1, to include EIMFS. They emphasized a role for GABA-related mechanisms in EIMFS.
+Burgess et al. (2019) studied a cohort of patient[passage identical to curator text removed]. One of them (patient 63) had a de novo GABRB1 variant. Seizures began at 4 months of age with focal seizures. The patient was last reported at 2 years of age and had profound to severe developmental impairment and hypotonia. Burgess et al. (2019) noted that this finding expanded the phenotypic spectrum of GABA receptor subunit genes, including GABRB1, to include EIMFS. They emphasized a role for GABA-related mechanisms in EIMFS.
 
 ### Inheritance
 
@@ -65,7 +65,7 @@ Janve et al. (2016) suggested that the faster rise time and slower deactivation 
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 45**  
 GABRB1, PHE246SER [p.F246S]
 
-Epi4K Consortium et al. (2013) performed trio exome sequencing in patients with infantile spasms or Lennox-Gastaut syndrome. In 1 patient they identified a de novo heterozygous mutation in the GABRB1 gene, which was confirmed by Sanger sequencing and was absent from both parents. ⚠︎
+Epi4K Consortium et al. (2013) performed trio exome sequencing in patients with infantile spasms or Lennox-Gastaut syndrome. In 1 patient they [passage identical to curator text removed] which was confirmed by Sanger sequencing and was absent from both parents. ⚠︎
 
 Janve et al. (2016) identified this de novo heterozygous mutation as a phe246-to-ser (F246S) substitution in a patient with infantile spasms. In HEK293T cells, the mutation caused a minor reduction (about 25%) in GABA-evoked peak current in the homozygous expression condition and no change in the heterozygous condition. It slowed current deactivation, increased single-channel mean open time and burst duration, and caused spontaneous channel opening, with a 4-fold increase in spontaneous open probability.
 

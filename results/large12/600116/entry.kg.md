@@ -282,7 +282,7 @@ Zhu et al. (2022) evaluated PRKN mutations, including SNVs and copy number varia
 **.0001 PARKINSON DISEASE 2, AUTOSOMAL RECESSIVE JUVENILE**  
 PRKN, EX4DEL
 
-Kitada et al. (1998) found a deletion affecting only exon 4 of the parkin gene in 4 patients with autosomal recessive juvenile parkinsonism (AR-JP) from 3 unrelated families. In brain tissue from 1 group of exon 4-deleted patients, the 4.5-kb parkin transcript was shorter.
+Kitada et al. (1998) found a deletion affecting only exon 4 of the parkin gene [passage identical to curator text removed]AR-JP) from 3 unrelated families. In brain tissue from 1 group of exon 4-deleted patients, the 4.5-kb parkin transcript was shorter.
 
 Hayashi et al. (2000) found a homozygous deletion of parkin exon 4 in a man with AR-JP who developed a dystonic gait at age 32 years and came to autopsy at age 70, and in his sibs. Autopsy showed loss of pigmented neurons with gliosis in the substantia nigra pars compacta and locus ceruleus, with no Lewy bodies. ⚠︎
 

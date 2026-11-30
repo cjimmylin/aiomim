@@ -31,7 +31,7 @@ Mellerio et al. (1998) reported 2 unrelated British boys with junctional epiderm
 
 Inoue et al. (2000) described a patient with non-Herlitz junctional epidermolysis bullosa without pyloric atresia. The patient had chronic skin fragility, nail dystrophy, hair loss, and recurrent urethral stenosis. The authors suggested that pyloric atresia is not necessarily a feature of integrin-associated junctional EB, whereas urologic problems are common. †
 
-Jonkman et al. (2002) reported a 49-year-old woman who had had mild blistering of the hands and feet since birth. She also had nail dystrophy with onychogryposis and enamel hypoplasia. She had no alopecia and no history of pyloric atresia. Electron microscopy and antigen mapping of a skin blister showed an intraepidermal split, low in the basal keratinocytes through the attachment plaque of the hemidesmosome. On immunofluorescence microscopy, monoclonal antibody 450-11A, which recognizes the third fibronectin type III repeat in the intracellular domain of integrin beta-4, did not bind. Binding of monoclonal antibodies against amino- and carboxy-terminal epitopes was reduced. The authors considered the phenotype to be mild, with predominant features of epidermolysis bullosa simplex.
+Jonkman et al. (2002) reported a 49-year-old woman who had had mild blistering of the hands and feet since birth. She also had nail dystrophy with onychogryposis and enamel hypoplasia. She had no alopecia and no history of pyloric atre[passage identical to curator text removed] showed an intraepidermal split[passage identical to curator text removed] On immunofluorescence microscopy, monoclonal antibody 450-11A, which recognizes the third fibronectin type III repeat in the intracellular domain of integrin beta-4, did not bind. Binding of monoclonal antibodies against amino- and carboxy-terminal epitopes was reduced. The authors considered the phenotype to be mild, with predominant features of epidermolysis bullosa simplex.
 
 ### Inheritance
 
@@ -43,7 +43,7 @@ In 2 unrelated patients with mild junctional epidermolysis bullosa with pyloric 
 
 In a patient with non-Herlitz junctional epidermolysis bullosa without pyloric atresia, Inoue et al. (2000) identified a homozygous missense mutation in the ITGB4 gene, gly931-to-asp (G931D), in exon 25. The mutation is located in the cytoplasmic tail of beta-4 integrin and disrupted hemidesmosome assembly. †
 
-In a 49-year-old woman with mild blistering and predominant features of epidermolysis bullosa simplex, Jonkman et al. (2002) identified a heterozygous 2-bp deletion in the ITGB4 gene (4733delCT). The deletion caused in-frame skipping of exon 36, predicted to remove 50 amino acids (residues 1450-1499) within the third fibronectin type III repeat of the cytoplasmic domain. Immunoblot analysis showed a beta-4 polypeptide that was 5 kD shorter than normal. No full-size protein was detected in vitro, and the 450-11A epitope was absent in vivo. The authors therefore expected the patient also to be heterozygous for a null allele. They concluded that deletion of the third fibronectin type III repeat, which is thought to interact with BP180/type XVII collagen, is pathogenic.
+In a 49-year-old woman with mild blistering and predominant features of epidermolysis bullosa simplex, Jonkman et al. (2002) identified a heterozygous 2-bp deletion in the ITGB4 gene (4733delCT). The deletion caused in-frame skipping of exon 36, predicted to remove 50 amino acids (residues 1450-1499) within the third fibronectin type III repeat of the cytoplasmic domain. Immunoblot analysis showed a beta-4 polypeptide that was 5 kD shorter than normal. No full-size protein was detected in vitro, and the 450-11A epitope was absent in vivo. The authors therefore expected the patient also to be heterozygous for a null allele. They concluded that deletion of the third fibronectin type III repeat[passage identical to curator text removed], is pathogenic.
 
 ### Genotype/Phenotype Correlations
 
@@ -85,7 +85,7 @@ Mellerio et al. (1998) reported a British boy with mild, nonlethal junctional ep
 **.0002 EPIDERMOLYSIS BULLOSA, JUNCTIONAL 5A, INTERMEDIATE**  
 ITGB4, TRP1478TER [W1478X; c.4643G>A; p.Trp1548*]
 
-In a patient with mild junctional epidermolysis bullosa with pyloric atresia, Mellerio et al. (1998) identified compound heterozygosity for 2 mutations in the ITGB4 gene. One was a nonsense mutation in exon 36 (W1478X), predicted to markedly reduce beta-4 integrin mRNA levels. The other was a splice site mutation (3793+1G-A).
+In a patient with mild junctional epidermolysis bullosa with pyloric atresia, Mellerio et al. (1998) [passage identical to curator text removed] ITGB4 gene. One was a nonsense mutation in exon 36 (W1478X), predicted to markedly reduce beta-4 integrin mRNA levels. The other was a splice site mutation (3793+1G-A).
 
 **.0003 EPIDERMOLYSIS BULLOSA, JUNCTIONAL 5A, INTERMEDIATE**  
 ITGB4, CYS38ARG [C38R; c.112T>C; p.Cys38Arg]
@@ -95,7 +95,7 @@ Mellerio et al. (1998) reported a British boy with mild junctional epidermolysis
 **.0004 EPIDERMOLYSIS BULLOSA, JUNCTIONAL 5A, INTERMEDIATE**  
 ITGB4, 1-BP DEL, 4776G [4776delG; c.4620del; p.Thr1542Hisfs*5]
 
-In a patient with mild junctional epidermolysis bullosa with pyloric atresia, Mellerio et al. (1998) identified compound heterozygosity for 2 mutations in the ITGB4 gene. One was a 1-bp deletion in exon 36 (4776delG), predicted to markedly reduce beta-4 integrin mRNA levels. The other was the C38R missense mutation. The patient had mild skin fragility. ⚠︎
+In a patient with mild junctional epidermolysis bullosa with pyloric atresia, Mellerio et al. (1998) [passage identical to curator text removed] ITGB4 gene. One was a 1-bp deletion in exon 36 (4776delG), predicted to markedly reduce beta-4 integrin mRNA levels. The other was the C38R missense mutation. The patient had mild skin fragility. ⚠︎
 
 **.0005 EPIDERMOLYSIS BULLOSA, JUNCTIONAL 5A, INTERMEDIATE**  
 ITGB4, GLY931ASP [G931D]
@@ -105,7 +105,7 @@ In a patient with non-Herlitz junctional epidermolysis bullosa without pyloric a
 **.0006 EPIDERMOLYSIS BULLOSA, JUNCTIONAL 5A, INTERMEDIATE**  
 ITGB4, 2-BP DEL, 4733CT [4733delCT]
 
-In a 49-year-old woman with mild blistering of the hands and feet, nail dystrophy, and enamel hypoplasia, with predominant features of epidermolysis bullosa simplex, Jonkman et al. (2002) identified a heterozygous 2-bp deletion in the ITGB4 gene (4733delCT). The deletion caused in-frame skipping of exon 36 and was predicted to delete 50 amino acids (residues 1450-1499) within the third fibronectin type III repeat of the cytoplasmic domain. Immunoblot analysis showed a beta-4 polypeptide shortened by 5 kD. Because no full-size protein was detected, the patient was also expected to be heterozygous for a null allele. ⚠︎
+In a 49-year-old woman with mild blistering of the hands and feet, nail dystrophy, and enamel hypoplasia, with predominant features of epidermolysis bullosa simplex, Jonkman et al. (2002) identified a heterozygous 2-bp deletion in the ITGB4 gene (4733delCT). The deletion caused in-frame skipping of exon 36 and was predicted to delete 50 amino acids (residues 1450-1499) within the third fibronectin type III repeat of the cytoplasmic domain. Immunoblot analysis showed a beta-4 polypeptide shortened by 5 kD. Because no full-size protein was detected, [passage identical to curator text removed]. ⚠︎
 
 ### REFERENCES
 

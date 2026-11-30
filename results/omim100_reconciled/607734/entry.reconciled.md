@@ -36,7 +36,7 @@ On electrophysiologic study, the patients of Yum et al. (2009) had motor nerve c
 
 ### Inheritance
 
-Both autosomal dominant and autosomal recessive inheritance have been reported for CMT1F. Jordanova et al. (2003) found a de novo heterozygous NEFL missense mutation in a CMT patient. Abe et al. (2009) found heterozygous missense mutations in 5 unrelated patients and a homozygous nonsense mutation in 1 patient. They concluded that nonsense NEFL mutations probably cause a recessive phenotype, whereas missense mutations cause a dominant phenotype. Yum et al. (2009) reported autosomal recessive inheritance in a consanguineous Palestinian family: the 4 affected sibs were homozygous for a nonsense mutation, and both parents were heterozygous. ⚠︎
+[passage identical to curator text removed]ve been reported for CMT1F. Jordanova et al. (2003) found a de novo heterozygous NEFL missense mutation in a CMT patient. Abe et al. (2009) found heterozygous missense mutations in 5 unrelated patients and a homozygous nonsense mutation in 1 patient. They concluded that nonsense NEFL mutations probably cause a recessive phenotype, whereas missense mutations cause a dominant phenotype. Yum et al. (2009) reported autosomal recessive inheritance in a consanguineous Palestinian family: the 4 affected sibs were homozygous for a nonsense mutation, and both parents were heterozygous. ⚠︎
 
 ### Molecular Genetics
 
@@ -44,7 +44,7 @@ Jordanova et al. (2003) screened 323 patients with CMT or related peripheral neu
 
 Abe et al. (2009) screened the NEFL gene in 223 Japanese CMT patients who were negative for mutations in other known CMT genes. They identified 4 heterozygous missense mutations (P8L, E90K, N98S, and E396K) in 5 unrelated patients. In 1 other patient, they found a homozygous nonsense mutation, glu140-to-ter (E140X). The authors stated that this was the first report of a homozygous NEFL nonsense mutation.
 
-In 4 affected sibs from a consanguineous Palestinian family with severe early-onset neuropathy, Yum et al. (2009) identified a homozygous c.628G-T transversion in the NEFL gene, resulting in a glu210-to-ter (E210X) substitution. Both parents were heterozygous for the mutation, and the unaffected sib did not carry it. The mutation was not found in more than 11,000 individuals analyzed at a diagnostic laboratory. Yum et al. (2009) expressed the mutant in SW-13 vim- cells. Unlike the dominant Q333P mutant, E210X did not form filaments, accumulated poorly, and did not disrupt filament assembly by wildtype NFL or the vimentin network. The authors concluded that E210X causes a simple loss of function. ⚠︎
+In 4 affected sibs from a consanguineous Palestinian family with severe early-onset neuropathy, Yum et al. (2009) identified a homozygous c.[passage identical to curator text removed] the unaffected sib did not carry it. The mutation was not found in more than 11,000 individuals analyzed at a diagnostic laboratory. Yum et al. (2009) expressed the mutant in SW-13 vim- cells. Unlike the dominant Q333P mutant, E210X did not form filaments, accumulated poorly, and did not disrupt filament assembly by wildtype NFL or the vimentin network. The authors concluded that E210X causes a simple loss of function. ⚠︎
 
 ### Genotype/Phenotype Correlations
 
@@ -119,7 +119,7 @@ In a Japanese CMT patient, Abe et al. (2009) identified a homozygous glu140-to-t
 **.0006 CHARCOT-MARIE-TOOTH DISEASE, DEMYELINATING, TYPE 1F**  
 NEFL, GLU210TER [c.628G>T; p.E210*]
 
-In 4 affected children of consanguineous Palestinian parents, Yum et al. (2009) identified a homozygous c.628G-T transversion in the NEFL gene, resulting in a glu210-to-ter (E210X) substitution. The children had a severe early-onset neuropathy with infantile hypotonia, distal weakness and sensory loss, and motor conduction velocities of 12 to 25 m/s. Both parents were heterozygous for the mutation, and the unaffected sib did not carry it. The mutation was not found in more than 11,000 individuals analyzed at a diagnostic laboratory. In SW-13 vim- cells, the E210X mutant did not form filaments, accumulated poorly, and did not disrupt filament assembly by wildtype NFL or the vimentin network. The authors concluded that E210X causes a simple loss of function. ⚠︎
+In 4 affected children of consanguineous Palestinian parents, Yum et al. (2009) identified a homozygous c.[passage identical to curator text removed] children had a severe early-onset neuropathy with infantile hypotonia, distal weakness and sensory loss, and motor conduction velocities of 12 to 25 m/s. Both parents were heterozygous for the mutation, and the unaffected sib did not carry it. The mutation was not found in more than 11,000 individuals analyzed at a diagnostic laboratory. In SW-13 vim- cells, the E210X mutant did not form filaments, accumulated poorly, and did not disrupt filament assembly by wildtype NFL or the vimentin network. The authors concluded that E210X causes a simple loss of function. ⚠︎
 
 ### REFERENCES
 

@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that early-onset d
 
 ### Description
 
-Early-onset dystonia and/or spastic paraplegia (DYTSPG) is an autosomal dominant neurologic disorder. Affected individuals have childhood-onset dystonia, which can become generalized, or a gradually progressive spastic paraplegia that usually begins in adulthood. Some family members have both. Expression varies, both within families and between unrelated patients, and some patients also have developmental delay (Gilbert et al., 2009; Neilson et al., 2022; Zech et al., 2022). ⚠︎
+[passage identical to curator text removed] disorder. Affected individuals have childhood-onset dystonia, which can become generalized, or a gradually progressive spastic paraplegia that usually begins in adulthood. Some family members have both. Expression varies, both within families and between unrelated patients, and some patients also have developmental delay (Gilbert et al., 2009; Neilson et al., 2022; Zech et al., 2022). ⚠︎
 
 ### Clinical Features
 

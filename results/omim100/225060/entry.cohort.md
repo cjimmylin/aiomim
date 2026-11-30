@@ -118,7 +118,7 @@ Sozen et al. (2001) found a highly significant association between sporadic nons
 **.0002 CLEFT LIP/PALATE-ECTODERMAL DYSPLASIA SYNDROME**  
 NECTIN1, ARG134TER [c.400C>T; p.R134*]
 
-In a 7-year-old Japanese boy with CLPED1 born to consanguineous parents, Yoshida et al. (2015) found a homozygous c.400C-T transition in exon 2 of the PVRL1 (NECTIN1) gene, resulting in an arg134-to-ter (R134X) substitution. Both parents were heterozygous for the mutation. The boy had hypohidrotic ectodermal dysplasia with sparse, brittle, fine, dry hair, as well as hypodontia, cleft lip/palate, cutaneous syndactyly of the fingers, and mild mental retardation. His hair showed pili torti and pili trianguli et canaliculi. The authors noted that the mutation is predicted to produce a truncated nectin-1 protein lacking the transmembrane and intracellular domains.
+In a 7-year-old Japanese boy with CLPED1 born to consanguineous parents, Yoshida et al. (2015) found a homozygous c.400C-T transition in exon 2 of the PVRL1 (NECTIN1) gene, resulting in an arg134-to-ter (R134[passage identical to curator text removed] boy had hypohidrotic ectodermal dysplasia with sparse, brittle, fine, dry hair, as well as hypodontia, cleft lip/palate, cutaneous syndactyly of the fingers, and mild mental retardation. His hair showed pili torti and pili trianguli et canaliculi. The authors noted that the mutation is predicted to produce a truncated nectin-1 protein lacking the transmembrane and intracellular domains.
 
 ### REFERENCES
 

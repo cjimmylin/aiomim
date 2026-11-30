@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that Wolfram syndr
 
 ### Description
 
-Wolfram syndrome-2 (WFS2) is an autosomal recessive neurodegenerative disorder. Like Wolfram syndrome-1, its diagnosis requires insulin-dependent diabetes mellitus and optic atrophy. In the families first described, WFS2 differed from WFS1 because diabetes insipidus was absent and patients had profound upper gastrointestinal ulceration and bleeding (El-Shanti et al., 2000). Defective platelet aggregation has also been reported (Mozzillo et al., 2014).
+[passage identical to curator text removed]. Like Wolfram syndrome-1, its diagnosis requires insulin-dependent diabetes mellitus and optic atrophy. In the families first described, WFS2 differed from WFS1 because diabetes insipidus was absent and patients had profound upper gastrointestinal ulceration and bleeding (El-Shanti et al., 2000). Defective platelet aggregation has also been reported (Mozzillo et al., 2014).
 
 ### Clinical Features
 
@@ -100,7 +100,7 @@ Chen et al. (2009) found that Cisd2 deficiency in mice caused mitochondrial brea
 **.0001 WOLFRAM SYNDROME 2**  
 CISD2, GLU37GLN [c.109G>C; p.Glu37Gln; E37Q]
 
-In affected members of 3 consanguineous Jordanian families with Wolfram syndrome-2, Amr et al. (2007) identified a homozygous G-to-C transversion at nucleotide 109 of the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing, causing loss of exon 2 and introducing a premature stop codon. Amr et al. (2007) considered this aberrant splicing to be the basis of the disorder.
+In affected members of 3 consanguineous Jordanian families with Wolfram syndrome-2, Amr et al. (2007) [passage identical to curator text removed] 109 of the ZCD2 (CISD2) gene, predicting a glu37-to-gln (E37Q) substitution at a conserved residue. The mutation disrupted mRNA splicing, causing loss of exon 2 and introducing a premature stop codon. Amr et al. (2007) considered this aberrant splicing to be the basis of the disorder.
 
 **.0002 WOLFRAM SYNDROME 2**  
 CISD2, EX2 DEL
@@ -110,7 +110,7 @@ In an Italian girl with Wolfram syndrome-2, Mozzillo et al. (2014) identified a 
 **.0003 WOLFRAM SYNDROME 2**  
 CISD2, IVS1DS, G-A, +1 [NM_001008388.4:c.103+1G>A]
 
-In 2 Italian sisters with Wolfram syndrome-2, Rondinelli et al. (2015) identified a homozygous G-to-A transition in the donor splice site of intron 1 of the CISD2 gene (c.103+1G-A). The mutation was predicted to cause skipping of exon 1. The parents were heterozygous. †
+In 2 Italian sisters with Wolfram syndrome-2, Rondinelli et al. (2015) [passage identical to curator text removed] of the CISD2 gene (c.103+1G-A). The mutation was predicted to cause skipping of exon 1. The parents were heterozygous. †
 
 ### REFERENCES
 

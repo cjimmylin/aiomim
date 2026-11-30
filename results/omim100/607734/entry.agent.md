@@ -38,7 +38,7 @@ Yum et al. (2009) examined a sural nerve biopsy taken from 1 patient at age 16 y
 
 ### Inheritance
 
-Both autosomal dominant and autosomal recessive inheritance have been reported. Jordanova et al. (2003) found NEFL mutations in patients with sporadic or dominantly inherited CMT, including a de novo missense mutation. Abe et al. (2009) concluded that NEFL missense mutations cause a dominant phenotype, whereas nonsense mutations probably cause a recessive phenotype. In the family reported by Yum et al. (2009), CMT segregated as an autosomal recessive trait. ⚠︎
+[passage identical to curator text removed]ve been reported. Jordanova et al. (2003) found NEFL mutations in patients with sporadic or dominantly inherited CMT, including a de novo missense mutation. Abe et al. (2009) concluded that NEFL missense mutations cause a dominant phenotype, whereas nonsense mutations probably cause a recessive phenotype. In the family reported by Yum et al. (2009), CMT segregated as an autosomal recessive trait. ⚠︎
 
 ### Molecular Genetics
 
@@ -46,7 +46,7 @@ Jordanova et al. (2003) screened the NEFL gene in 323 patients with CMT or relat
 
 Abe et al. (2009) analyzed the NEFL gene in 223 Japanese CMT patients. Those with the demyelinating form had tested negative for mutations in PMP22, MPZ, GJB1, LITAF, EGR2, GDAP1, MTMR2, and PRX. Those with the axonal form had tested negative for mutations in MFN2, MPZ, GJB1, HSP27, HSP22, and GARS. They identified 4 heterozygous missense mutations in 5 unrelated patients: pro8-to-leu (P8L), glu90-to-lys (E90K), asn98-to-ser (N98S), and glu396-to-lys (E396K). In 1 other patient, they found a homozygous nonsense mutation, glu140-to-ter (E140X; -style numbering not given), which was the first reported homozygous nonsense mutation of NEFL.
 
-In 4 affected sibs from a consanguineous Palestinian family with CMT, Yum et al. (2009) identified a homozygous c.628G-T transversion in the NEFL gene by sequencing, predicted to result in a glu210-to-ter (E210X) substitution. Both parents were heterozygous for the mutation, and the unaffected sib did not carry it. Sequencing of PMP22, GJB1, MPZ, EGR2, PRX, LMNA, GDAP1, and MFN2 in 1 or 2 patients showed no additional mutations, and PMP22 was neither duplicated nor deleted. The mutation was not found in more than 11,000 individuals analyzed at a diagnostic laboratory. In SW-13 vim- cells, the E210X mutant did not form an intermediate filament network, and it did not interfere with filament formation by wildtype NFL. In SW-13 vim+ cells, which express vimentin, it did not interfere with the endogenous vimentin network. By contrast, the dominant Q333P mutant formed aggregates. The authors concluded that E210X causes a simple loss of function.
+In 4 affected sibs from a consanguineous Palestinian family with CMT, Yum et al. (2009) identified a homozygous c.628G-T transversion in the NEFL gene by sequencing, predicted to result in a glu210-to-ter (E210[passage identical to curator text removed] the unaffected sib did not carry it. Sequencing of PMP22, GJB1, MPZ, EGR2, PRX, LMNA, GDAP1, and MFN2 in 1 or 2 patients showed no additional mutations, and PMP22 was neither duplicated nor deleted. The mutation was not found in more than 11,000 individuals analyzed at a diagnostic laboratory. In SW-13 vim- cells, the E210X mutant did not form an intermediate filament network, and it did not interfere with filament formation by wildtype NFL. In SW-13 vim+ cells, which express vimentin, it did not interfere with the endogenous vimentin network. By contrast, the dominant Q333P mutant formed aggregates. The authors concluded that E210X causes a simple loss of function.
 
 ### Genotype/Phenotype Correlations
 
@@ -102,7 +102,7 @@ Abe et al. (2009) found a homozygous glu140-to-ter (E140X) nonsense mutation in 
 **.0002 CHARCOT-MARIE-TOOTH DISEASE, TYPE 1F**  
 NEFL, GLU210TER [c.628G>T; p.Glu210Ter; E210X]
 
-In 4 affected children of consanguineous Palestinian parents with severe early-onset CMT and slowed nerve conduction, Yum et al. (2009) identified a homozygous c.628G-T transversion in the NEFL gene, resulting in a glu210-to-ter (E210X) substitution. Both parents were heterozygous, and the unaffected sib did not carry the mutation. The mutation was not found in more than 11,000 individuals tested at a diagnostic laboratory. In transfected SW-13 vim- cells, the mutant protein did not form filaments and did not interfere with filament assembly by wildtype NFL, consistent with a simple loss of function. A sural nerve biopsy from an affected patient showed reduced numbers of small myelinated axons that lacked intermediate filaments.
+In 4 affected children of consanguineous Palestinian parents with severe early-onset CMT and slowed nerve conduction, Yum et al. (2009) identified a homozygous c.[passage identical to curator text removed] Both parents were heterozygous, and the unaffected sib did not carry the mutation. The mutation was not found in more than 11,000 individuals tested at a diagnostic laboratory. In transfected SW-13 vim- cells, the mutant protein did not form filaments and did not interfere with filament assembly by wildtype NFL, consistent with a simple loss of function. A sural nerve biopsy from an affected patient showed reduced numbers of small myelinated axons that lacked intermediate filaments.
 
 ### REFERENCES
 

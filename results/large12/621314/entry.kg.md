@@ -100,7 +100,7 @@ Wokke et al. (1995) found that serum creatine kinase activity and alpha-glucosid
 
 ### Inheritance
 
-The transmission pattern of late-onset Pompe disease is consistent with autosomal recessive inheritance. Makos et al. (1987) reported 3 affected brothers born to healthy nonconsanguineous parents. Wokke et al. (1995) and Laforêt et al. (2000) found that affected individuals were compound heterozygous for GAA mutations, with 1 homozygous patient reported by Laforêt et al. (2000), and Huggins et al. (2022) found both homozygous and compound heterozygous infants identified by newborn screening. ⚠︎
+The transmission pattern of late-onset Pompe disease is consistent with autosomal recessive inheritance. Makos et al. (1987) reported 3 affected brothers born to healthy nonconsanguineous parents. Wokke et al. (1995) and Laforêt et al. (2000) [passage identical to curator text removed] GAA mutations, with 1 homozygous patient reported by Laforêt et al. (2000), and Huggins et al. (2022) found both homozygous and compound heterozygous infants identified by newborn screening. ⚠︎
 
 ### Heterogeneity
 
@@ -369,7 +369,7 @@ In a 16-year-old Chinese boy with juvenile-onset glycogen storage disease type I
 **.0005 POMPE DISEASE, LATE-ONSET**  
 GAA, ARG437CYS [p.R437C]
 
-For discussion of the arg437-to-cys (R437C) mutation in the GAA gene that was found in compound heterozygous state in a Chinese boy with juvenile-onset glycogen storage disease type II and in his asymptomatic brother by Lam et al. (2003), see GAA, PRO361LEU. ⚠︎
+For discussion of the arg437-to-cys (R437C[passage identical to curator text removed] juvenile-onset glycogen storage disease type II and in his asymptomatic brother by Lam et al. (2003), see GAA, PRO361LEU. ⚠︎
 
 **.0006 POMPE DISEASE, LATE-ONSET**  
 GAA, TRP746TER [c.2237G>A; p.W746*]

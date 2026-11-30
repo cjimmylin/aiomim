@@ -120,7 +120,7 @@ Asada et al. (1997) generated mice lacking Gad67. The mice were born at the expe
 **.0001 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, IVS14AS, G-C, -1 [c.1414-1G>C]
 
-Chatron et al. (2020) reported 2 sibs with DEE89 born to Algerian first-cousin parents (Family A). Both were homozygous for a G-to-C transversion in intron 14 of the GAD1 gene (c.1414-1G-C), which was predicted to abolish the acceptor splice site of exon 15. cDNA analysis of the parents' lymphoblastoid cells showed no normal mRNA product. Instead there were 3 aberrant isoforms: one with skipping of exon 15, one retaining 76 bases of intron 14, and one lacking the first 7 bases of exon 15.
+Chatron et al. (2020) reported 2 sibs with DEE89 born to Algerian first-cousin parents (Family A). Both were homozygous for a [passage identical to curator text removed]), which was predicted to abolish the acceptor splice site of exon 15. cDNA analysis of the parents' lymphoblastoid cells showed no normal mRNA product. Instead there were 3 aberrant isoforms: one with skipping of exon 15, one retaining 76 bases of intron 14, and one lacking the first 7 bases of exon 15.
 
 **.0002 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 3-BP DEL, 695AGA [c.695_697delAGA; p.Lys232del]
@@ -135,14 +135,14 @@ Chatron et al. (2020) reported 2 sibs with DEE89 and cleft palate born to Turkis
 **.0004 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ARG531TER [c.1591C>T; p.Arg531*]
 
-Chatron et al. (2020) found a homozygous c.1591C-T transition in the GAD1 gene, resulting in an arg531-to-ter (R531X) substitution, in affected members of 2 families with DEE89: an Iranian family (Family D) and a Turkish family (Family E). The authors suggested a common haplotype because the families came from nearby regions. Pes equinovarus, joint contractures, and cleft palate were absent in Family D but present in Family E.
+Chatron et al. (2020) found a homozygous c.1591C-T transition in [passage identical to curator text removed], in affected members of 2 families with DEE89: an Iranian family (Family D) and a Turkish family (Family E). The authors suggested a common haplotype because the families came from nearby regions. Pes equinovarus, joint contractures, and cleft palate were absent in Family D but present in Family E.
 
 Neuray et al. (2020) reported an African American patient with DEE89 (Family C) who was compound heterozygous for the R531X mutation and a 1-bp deletion (c.670delC). R531X was reported only in the heterozygous state in gnomAD.
 
 **.0005 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, GLU509LYS [c.1525G>A; p.Glu509Lys]
 
-Chatron et al. (2020) reported a Brazilian girl with DEE89 born to first-cousin parents (Family F). She was homozygous for a c.1525G-A transition in the GAD1 gene, resulting in a glu509-to-lys (E509K) substitution at an evolutionarily highly conserved residue in the pyridoxal-dependent decarboxylase domain. The variant was absent from gnomAD. Structural modeling predicted loss of salt bridges with arg316, lys318, and lys389.
+Chatron et al. (2020) reported a Brazilian girl with DEE89 born to first-cousin parents (Family F). She was homozygous for a c.1525G-A transition [passage identical to curator text removed]n evolutionarily highly conserved residue in the pyridoxal-dependent decarboxylase domain. The variant was absent from gnomAD. Structural modeling predicted loss of salt bridges with arg316, lys318, and lys389.
 
 **.0006 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, ASN564SER [c.1691A>G; p.Asn564Ser]
@@ -167,7 +167,7 @@ Neuray et al. (2020) reported a Sudanese boy with DEE89 born to second-cousin pa
 **.0010 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, TYR29TER [c.87C>G; p.Tyr29Ter]
 
-Neuray et al. (2020) reported an Egyptian girl with DEE89 born to first-cousin parents (Family E). She had cleft palate, congenital hip dislocation, and hearing impairment. She was homozygous for a c.87C-G transversion in the GAD1 gene, resulting in a tyr29-to-ter (Y29X) substitution. The variant was absent from all population datasets queried.
+Neuray et al. (2020) reported an Egyptian girl with DEE89 born to first-cousin parents (Family E). She had cleft palate, congenital hip dislocation, and hearing impairment. She was homozygous for a c.87C-G transversion [passage identical to curator text removed] variant was absent from all population datasets queried.
 
 **.0011 DEVELOPMENTAL AND EPILEPTIC ENCEPHALOPATHY 89**  
 GAD1, 1-BP DEL, 568C [c.568delC; p.Gln190SerfsTer11]

@@ -139,17 +139,17 @@ For discussion of the IVS1-12A-G mutation in the RFX6 gene (c.224-12A-G), which 
 **.0006 MITCHELL-RILEY SYNDROME**  
 RFX6, SER217PRO [c.649T>C; p.Ser217Pro; S217P]
 
-In proband 2 with Mitchell-Riley syndrome, a child of second-cousin parents, Smith et al. (2010) found a homozygous ser217-to-pro (S217P) mutation in the RFX6 gene. It was identified by unbiased deep sequencing of exons in shared homozygous regions and confirmed by direct sequencing. The mutation was inherited from carrier parents. It lies between the DNA-binding and dimerization domains; it only modestly reduced DNA binding and did not affect dimer formation. The patient was alive at age 4.5 years. Sansbury et al. (2015) designated the mutation c.649T-C and identified the patient as the case reported by Chappell et al. (2008).
+In proband 2 with Mitchell-Riley syndrome, a child of second-cousin parents, Smith et al. (2010) found a homozygous ser217-to-pro (S217P) mutation in the RFX6 gene. It was identified by unbiased deep sequencing of exons in shared homozygous regions and confirmed by direct sequencing. The mutation was inherited from carrier parents. It lies between the DNA-binding and dimerization domains; it [passage identical to curator text removed] was alive at age 4.5 years. Sansbury et al. (2015) designated the mutation c.649T-C and identified the patient as the case reported by Chappell et al. (2008).
 
 **.0007 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG726TER [c.2176C>T; p.Arg726X]
 
-In 2 Turkish double first cousins with Mitchell-Riley syndrome and childhood-onset diabetes, Sansbury et al. (2015) found compound heterozygosity for 2 nonsense mutations in the RFX6 gene. One was a c.2176C-T transition in exon 17, resulting in an arg726-to-ter (R726X) substitution; the other was a c.2596C-T transition in exon 18, resulting in an arg866-to-ter (R866X) substitution. The mutations were found by targeted next-generation sequencing and confirmed by Sanger sequencing. The fathers were heterozygous for R726X and the mothers for R866X, and both mutations had been inherited from the grandmothers. R726X was predicted to undergo nonsense-mediated decay. R866X, which lies within 50 nucleotides of the last exon-exon boundary, was predicted to escape it.
+In 2 Turkish double first cousins with Mitchell-Riley syndrome and childhood-onset diabetes, Sansbury et al. (2015) [passage identical to curator text removed] RFX6 gene. One was [passage identical to curator text removed]; the other was [passage identical to curator text removed]) substitution. The mutations were [passage identical to curator text removed] The fathers were heterozygous for R726X and the mothers for R866X, and both mutations had been inherited from the grandmothers. R726X was predicted to undergo nonsense-mediated decay. R866X, which lies within 50 nucleotides of the last exon-exon boundary, was predicted to escape it.
 
 **.0008 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG866TER [c.2596C>T; p.Arg866X]
 
-For discussion of the c.2596C-T transition in the RFX6 gene, resulting in an arg866-to-ter (R866X) substitution, which Sansbury et al. (2015) found in compound heterozygous state in 2 double first cousins with Mitchell-Riley syndrome, see RFX6, ARG726TER. Sansbury et al. (2015) predicted that the R866X transcript would escape nonsense-mediated decay and produce a partially truncated protein with a preserved DNA-binding domain that might retain some function.
+For discussion of the c.2596C-T transition in [passage identical to curator text removed] which Sansbury et al. (2015) found in compound heterozygous state in 2 double first cousins with Mitchell-Riley syndrome, see RFX6, ARG726TER. Sansbury et al. (2015) predicted that the R866X transcript would escape nonsense-mediated decay and produce a partially truncated protein with a preserved DNA-binding domain that might retain some function.
 
 ### REFERENCES
 

@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that hemorrhagic d
 
 ### Description
 
-Hemorrhagic destruction of the brain, subependymal calcification, and cataracts is a severe autosomal recessive disorder characterized by hemorrhagic destruction of the brain, subependymal calcification, and congenital cataracts (Mochida et al. (2010)). Akawi et al. (2013) described a distinctive and catastrophic neonatal presentation, with enlarged ventricles. Affected children have severe neurologic impairment and often die in infancy (Akawi et al. (2013)).
+Hemorrhagic destruction of the brain, subependymal calcification, and cataracts is a severe autosomal recessive disorder characterized by [passage identical to curator text removed]Mochida et al. (2010)). Akawi et al. (2013) described a distinctive and catastrophic neonatal presentation, with enlarged ventricles. Affected children have severe neurologic impairment and often die in infancy (Akawi et al. (2013)).
 
 ### Clinical Features
 
@@ -32,7 +32,7 @@ Mochida et al. (2010) used homozygosity mapping in the consanguineous family to 
 
 ### Molecular Genetics
 
-In affected members of the consanguineous family, Mochida et al. (2010) found a homozygous mutation in the JAM3 gene, which lies in the 11q25 candidate interval. JAM3 encodes a tight-junction protein that is present in vascular endothelium. The authors suggested that JAM3 is essential for maintaining the integrity of the cerebrovascular endothelium.
+In affected members of the consanguineous family, Mochida et al. (2010) found a homozygous mutation in the JAM3 gene, which lies in the 11q25 candidate interval. JAM3 encodes a tight-junction protein that is present in vascular endothelium. The authors suggested that JAM3 is essential [passage identical to curator text removed].
 
 Akawi et al. (2013) found further homozygous JAM3 mutations in additional families with the disorder and carried out cellular studies of the mutant proteins.
 
@@ -58,9 +58,9 @@ Akawi et al. (2013) found further homozygous JAM3 mutations in additional famili
 
 ### REFERENCES
 
-1. Akawi NA, Canpolat FE, White SM, Quilis-Esquerra J, Morales Sanchez M, Gamundi MJ, Mochida GH, Walsh CA, Ali BR, Al-Gazali L. Delineation of the clinical, molecular and cellular aspects of novel JAM3 mutations underlying the autosomal recessive hemorrhagic destruction of the brain, subependymal calcification, and congenital cataracts. Hum Mutat 34: 498-505, 2013. [PubMed: 23255084]
+1. Akawi NA, Canpolat FE, White SM, Quilis-Esquerra J, Morales Sanchez M, Gamundi MJ, Mochida GH, Walsh CA, Ali BR, Al-Gazali L. Delineation of the clinical, molecular and cellular aspects of novel JAM3 mutations underlying the autosomal recessive [passage identical to curator text removed] Hum Mutat 34: 498-505, 2013. [PubMed: 23255084]
 
-2. Mochida GH, Ganesh VS, Felie JM, Gleason D, Hill RS, Clapham KR, Rakiec D, Tan WH, Akawi N, Al-Saffar M, and others. A homozygous mutation in the tight-junction protein JAM3 causes hemorrhagic destruction of the brain, subependymal calcification, and congenital cataracts. Am J Hum Genet 87: 882-9, 2010. [PubMed: 21109224]
+2. Mochida GH, Ganesh VS, Felie JM, Gleason D, Hill RS, Clapham KR, Rakiec D, Tan WH, Akawi N, Al-Saffar M, and others. A homozygous mutation in the tight-junction protein JAM3 causes [passage identical to curator text removed]m J Hum Genet 87: 882-9, 2010. [PubMed: 21109224]
 
 ---
 *Generated automatically from the cited literature. ⚠︎ marks a paragraph with a claim the audit found only partly supported by its source; ✗ marks one with an unsupported or contradicted claim. Not reviewed by a curator.*

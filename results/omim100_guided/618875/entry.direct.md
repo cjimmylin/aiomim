@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is caused by homozygous or other biallelic mutation in the NRROS gene.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous or other biallelic mutation in the NRROS gene.
 
 ### Description
 
-Early-onset seizures with neurodegeneration and brain calcifications (SENEBAC) is a severe neurodegenerative disorder. Development is normal or mildly delayed at first. Refractory seizures begin in infancy or the second year of life and are followed by developmental regression. Brain imaging shows intracranial calcification, white matter abnormalities, and progressive cerebral atrophy, and death in early childhood has been reported (Smith et al., 2020; Dong et al., 2020). ⚠︎
+[passage identical to curator text removed] severe neurodegenerative disorder. Development is normal or mildly delayed at first. Refractory seizures begin in infancy or the second year of life and are followed by developmental regression. Brain imaging shows intracranial calcification, white matter abnormalities, and progressive cerebral atrophy, and death in early childhood has been reported (Smith et al., 2020; Dong et al., 2020). ⚠︎
 
 ### Clinical Features
 

@@ -22,7 +22,7 @@ Rienhoff et al. (2013) noted that the features of Loeys-Dietz syndrome-5 overlap
 
 ### Clinical Features
 
-Rienhoff et al. (2013) described a girl with a syndrome that combined low muscle mass, growth retardation, and distal arthrogryposis with clinical features overlapping those of Marfan syndrome and Loeys-Dietz syndrome. These included hypertelorism, a bifid uvula with an intact hard palate, and skeletal findings.
+Rienhoff et al. (2013) described a girl with a syndrome that combined [passage identical to curator text removed] with clinical features overlapping those of Marfan syndrome and Loeys-Dietz syndrome. These included hypertelorism, a bifid uvula with an intact hard palate, and skeletal findings.
 
 Bertoli-Avella et al. (2015) reported a series of patients from several families with heterozygous TGFB3 mutations. The patients had syndromic thoracic aortic aneurysm and dissection, and some had abdominal aortic or other arterial aneurysms. Other features included skeletal overgrowth, joint hypermobility, hypertelorism, bifid uvula and cleft palate, and other features of Loeys-Dietz syndrome. The authors observed striking intrafamilial and interfamilial clinical variability: typical Loeys-Dietz syndrome features were present in some patients and completely absent in others.
 

@@ -86,7 +86,7 @@ Babbs et al. (2013) reported that the haplotype around the c.281A-G (Y94C) mutat
 **.0001 ANEMIA, CONGENITAL DYSERYTHROPOIETIC, TYPE IB**  
 CDIN1, LEU178GLN [c.533T>A; p.L178Q]
 
-In affected members of a consanguineous family of Middle Eastern origin with congenital dyserythropoietic anemia type Ib, Babbs et al. (2013) identified a homozygous c.533T-A transversion in the C15ORF41 gene, predicted to result in a leu178-to-gln (L178Q) substitution. The mutation was found by whole genome sequencing and segregation analysis; no likely pathogenic CDAN1 mutation had been found in this family.
+In affected members of a consanguineous family of Middle Eastern origin with congenital dyserythropoietic anemia type Ib, Babbs et al. (2013) [passage identical to curator text removed] the C15ORF41 gene, predicted to result in a leu178-to-gln (L178Q) substitution. The mutation was found by whole genome sequencing and segregation analysis; no likely pathogenic CDAN1 mutation had been found in this family.
 
 **.0002 ANEMIA, CONGENITAL DYSERYTHROPOIETIC, TYPE IB**  
 CDIN1, TYR94CYS [c.281A>G; p.Y94C]

@@ -20,7 +20,7 @@ A number sign (#) is used with this entry because of evidence that Noonan syndro
 
 ### Description
 
-Noonan syndrome-like disorder with loose anagen hair is characterized by facial features that resemble but are not completely typical of Noonan syndrome, together with a behavioral phenotype, growth hormone (GH) deficiency, and a distinctive combination of ectodermal abnormalities, including darkly pigmented, hairless skin and loose anagen hair (Mazzanti et al., 2003). Affected individuals show reduced growth, often associated with proven GH deficiency, cognitive deficits, distinctive hyperactive behavior, hypernasal voice, cardiac anomalies, and easily pluckable, sparse, thin, slow-growing hair (Cordeddu et al., 2009).
+[passage identical to curator text removed] that resemble but are not completely typical of Noonan syndrome, together with a behavioral phenotype, growth hormone (GH) deficiency, and a distinctive combination of ectodermal abnormalities, including darkly pigmented, hairless skin and loose anagen hair (Mazzanti et al., 2003). Affected individuals show reduced growth, often associated with proven GH deficiency, cognitive deficits, distinctive hyperactive behavior, hypernasal voice, cardiac anomalies, and easily pluckable, sparse, thin, slow-growing hair (Cordeddu et al., 2009).
 
 ### Nomenclature
 
@@ -68,9 +68,9 @@ In a premature male infant with fatal hypertrophic cardiomyopathy, Hoban et al. 
 
 Gripp et al. (2013) identified the heterozygous SHOC2 S2G (c.4A-G) mutation in 5 patients. In patient 1, the mutation was found by postmortem research testing of stored buccal cell-derived DNA and was not present in either parent; in patient 2, it was also de novo.
 
-In a 5-year-old girl with a RASopathy phenotype, Hannig et al. (2014) identified a heterozygous c.519G-A transition in the SHOC2 gene, resulting in a met173-to-ile (M173I) substitution. The variant was inherited from her father, who also had mild features. In SHOC2-depleted Cos1 cells, the M173I variant restored EGF-induced ERK1/2 phosphorylation only about 10% above the basal level, whereas wildtype SHOC2 rescued it fully. The variant did not affect protein half-life, subcellular localization, or binding to MRAS and RAF1, but the mutant failed to precipitate endogenous PP1c effectively and supported only a mild increase in RAF1 ser338 phosphorylation after EGF stimulation. The authors concluded that reduced binding of SHOC2 to PP1c caused ERK1/2 pathway dysregulation, making the variant loss-of-function.
+In a 5-year-old girl with a RASopathy phenotype, Hannig et al. (2014) identified a heterozygous c.519G-A transition [passage identical to curator text removed]. The variant was inherited from her father, who also had mild features. In SHOC2-depleted Cos1 cells, the M173I variant restored EGF-induced ERK1/2 phosphorylation only about 10% above the basal level, whereas wildtype SHOC2 rescued it fully. The variant did not affect protein half-life, subcellular localization, or binding to MRAS and RAF1, but the mutant failed to precipitate endogenous PP1c effectively and supported only a mild increase in RAF1 ser338 phosphorylation after EGF stimulation. The authors concluded that reduced binding of SHOC2 to PP1c caused ERK1/2 pathway dysregulation, making the variant loss-of-function.
 
-In a patient with prenatal-onset hypertrophic cardiomyopathy, Motta et al. (2019) identified a c.807_808delinsTT mutation in the SHOC2 gene, resulting in a gln269_his270delinsHisTyr substitution. The mutant protein showed enhanced binding to MRAS and PPP1CB and increased signaling through the MAPK cascade, indicating that the mutation was activating. Structural analyses suggested a possible effect on the relative orientation of the 2 leucine-rich repeat domains of SHOC2.
+In a patient with prenatal-onset hypertrophic cardiomyopathy, Motta et al. (2019) identified a c.807_808delinsTT mutation [passage identical to curator text removed]. The mutant protein showed enhanced binding to MRAS and PPP1CB and increased signaling through the MAPK cascade, indicating that the mutation was activating. Structural analyses suggested a possible effect on the relative orientation of the 2 leucine-rich repeat domains of SHOC2.
 
 ### Genotype/Phenotype Correlations
 
@@ -269,7 +269,7 @@ Cordeddu et al. (2009) found that in C. elegans, human wildtype SHOC2, but not S
 **.0001 NOONAN SYNDROME-LIKE DISORDER WITH LOOSE ANAGEN HAIR 1**  
 SHOC2, SER2GLY [c.4A>G; p.S2G]
 
-In 25 unrelated, sporadic patients with Noonan syndrome-like disorder with loose anagen hair, Cordeddu et al. (2009) identified a heterozygous c.4A-G transition in the SHOC2 gene, resulting in a ser2-to-gly (S2G) substitution. The mutation was found in 4 of 96 mutation-negative Noonan syndrome patients and in 21 of 410 further mutation-negative subjects, and was de novo in 3 of the 4 subjects of the first cohort and in 12 families of the second cohort with available parental DNA. The substitution created an N-myristoylation site; the mutant incorporated [3H]-myristic acid, was constitutively targeted to the plasma membrane, and failed to translocate to the nucleus upon EGF stimulation. ⚠︎
+In 25 unrelated, sporadic patients with Noonan syndrome-like disorder with loose anagen hair, Cordeddu et al. (2009) identified a heterozygous c.4A-G transition in [passage identical to curator text removed] found in 4 of 96 mutation-negative Noonan syndrome patients and in 21 of 410 further mutation-negative subjects, and was de novo in 3 of the 4 subjects of the first cohort and in 12 families of the second cohort with available parental DNA. The substitution created an N-myristoylation site; the mutant incorporated [3H]-myristic acid, was constitutively targeted to the plasma membrane, and failed to translocate to the nucleus upon EGF stimulation. ⚠︎
 
 Komatsuzaki et al. (2010) found the S2G mutation in 8 of 92 patients with Noonan syndrome and related disorders who lacked mutations in other known genes. All 8 had short stature, sparse hair, and atopic skin, and 6 had severe mental retardation and easily pluckable hair.
 
@@ -280,12 +280,12 @@ Gripp et al. (2013) identified the heterozygous S2G mutation in 5 males with NSL
 **.0002 NOONAN SYNDROME-LIKE DISORDER WITH LOOSE ANAGEN HAIR 1**  
 SHOC2, MET173ILE [c.519G>A; p.M173I]
 
-In a 5-year-old girl of European descent with optic nerve hypoplasia, nystagmus, speech delay, sparse slow-growing hair, macrocephaly, and hyperactive behavior, but without short stature, cardiac anomaly, or loose anagen hair, Hannig et al. (2014) identified a heterozygous c.519G-A transition in the SHOC2 gene, resulting in a met173-to-ile (M173I) substitution. The variant was inherited from her father, who had intellectual disability, sparse hair, and clubbed nails. The mutant restored EGF-induced ERK1/2 phosphorylation only about 10% above basal level in SHOC2-depleted Cos1 cells and failed to precipitate endogenous PP1c effectively, and the authors considered it a loss-of-function variant.
+In a 5-year-old girl of European descent with optic nerve hypoplasia, nystagmus, speech delay, sparse slow-growing hair, macrocephaly, and hyperactive behavior, but without short stature, cardiac anomaly, or loose anagen hair, Hannig et al. (2014) identified a heterozygous c.519G-A transition [passage identical to curator text removed]. The variant was inherited from her father, who had intellectual disability, sparse hair, and clubbed nails. The mutant restored EGF-induced ERK1/2 phosphorylation only about 10% above basal level in SHOC2-depleted Cos1 cells and failed to precipitate endogenous PP1c effectively, and the authors considered it a loss-of-function variant.
 
 **.0003 NOONAN SYNDROME-LIKE DISORDER WITH LOOSE ANAGEN HAIR 1**  
 SHOC2, GLN269_HIS270DELINSHISTYR [c.807_808delinstt; p.Q269]
 
-In a patient with a RASopathy associated with prenatal-onset hypertrophic cardiomyopathy, Motta et al. (2019) identified a c.807_808delinsTT mutation in the SHOC2 gene, resulting in a gln269_his270delinsHisTyr substitution. The mutant protein showed enhanced binding to MRAS and PPP1CB and increased MAPK signaling, and, unlike S2G, was not constitutively targeted to the plasma membrane.
+In a patient with a RASopathy associated with prenatal-onset hypertrophic cardiomyopathy, Motta et al. (2019) identified a c.807_808delinsTT mutation [passage identical to curator text removed]. The mutant protein showed enhanced binding to MRAS and PPP1CB and increased MAPK signaling, and, unlike S2G, was not constitutively targeted to the plasma membrane.
 
 ### REFERENCES
 

@@ -20,7 +20,7 @@ A number sign (#) is used with this entry because of evidence that familial adul
 
 ### Description
 
-Familial adult myoclonic epilepsy-2 (FAME2) is an autosomal dominant disorder. Guerrini et al. (2001) described its main features as predominantly distal, semi-continuous rhythmic myoclonus and rare seizures, with generalized tonic-clonic seizures in all patients. Onset was between ages 12 and 50 years, which covers adolescence and adulthood. Electrophysiologic findings included high-amplitude (giant) somatosensory evoked potentials and an enhanced C reflex at rest (Guerrini et al., 2001), and Striano et al. (2005) confirmed cortical reflex myoclonus. Labauge et al. (2002) found a premyoclonus spike on jerk-locked EEG averaging and described a nonprogressive, generally benign course with infrequent seizures. ⚠︎
+[passage identical to curator text removed] disorder. Guerrini et al. (2001) described its main features as predominantly distal, semi-continuous rhythmic myoclonus and rare seizures, with generalized tonic-clonic seizures in all patients. Onset was between ages 12 and 50 years, which covers adolescence and adulthood. Electrophysiologic findings included high-amplitude (giant) somatosensory evoked potentials and an enhanced C reflex at rest (Guerrini et al., 2001), and Striano et al. (2005) confirmed cortical reflex myoclonus. Labauge et al. (2002) found a premyoclonus spike on jerk-locked EEG averaging and described a nonprogressive, generally benign course with infrequent seizures. ⚠︎
 
 ### Clinical Features
 

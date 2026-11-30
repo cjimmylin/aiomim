@@ -133,17 +133,17 @@ Smith et al. (2010) found this mutation, an A-to-G change that disrupts the intr
 **.0006 MITCHELL-RILEY SYNDROME**  
 RFX6, SER217PRO [c.649T>C; p.Ser217Pro]
 
-Smith et al. (2010) found a homozygous ser217-to-pro (S217P) mutation in the RFX6 gene in a proband with Mitchell-Riley syndrome whose parents were second cousins. The mutation was detected by unbiased sequencing of captured exons within the shared homozygous regions, where it was the only nonsynonymous novel variant, and was confirmed by direct sequencing. It lies between the DNA-binding and dimerization domains. In vitro, it modestly reduced DNA binding and did not affect dimer formation. The patient was alive at age 4.5 years. Sansbury et al. (2015) gave the nucleotide change as c.649T-C and identified the patient as the one reported by Chappell et al. (2008).
+Smith et al. (2010) found a homozygous ser217-to-pro (S217P) mutation in the RFX6 gene in a proband with Mitchell-Riley syndrome whose parents were second cousins. The mutation was detected by unbiased sequencing of captured exons within the shared homozygous regions, where it was the only nonsynonymous novel variant, and was confirmed by direct sequencing. It lies between the DNA-binding and dimerization domains. In vitro, it [passage identical to curator text removed] was alive at age 4.5 years. Sansbury et al. (2015) gave the nucleotide change as c.649T-C and identified the patient as the one reported by Chappell et al. (2008).
 
 **.0007 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG726TER [c.2176C>T; p.Arg726X]
 
-Sansbury et al. (2015) found a c.2176C-T transition in exon 17 of the RFX6 gene, resulting in an arg726-to-ter (R726X) substitution. It was present in compound heterozygous state with R866X in 2 Turkish double first cousins with Mitchell-Riley syndrome whose diabetes began at ages 3 and 6 years. The mutation was found by targeted next-generation sequencing and confirmed by Sanger sequencing. The fathers were heterozygous for it, and it was predicted to be subject to nonsense-mediated decay.
+Sansbury et al. (2015) found a c.2176C-T transition in exon 17 of the RFX6 gene, resulting in an arg726-to-ter (R726X) substitution. It was present in compound heterozygous state with R866X in 2 Turkish double first cousins with Mitchell-Riley syndrome whose diabetes began at ages 3 and 6 years. The mutation [passage identical to curator text removed] The fathers were heterozygous for it, and it was predicted to be subject to nonsense-mediated decay.
 
 **.0008 MITCHELL-RILEY SYNDROME**  
 RFX6, ARG866TER [c.2596C>T; p.Arg866X]
 
-Sansbury et al. (2015) found a c.2596C-T transition in exon 18 of the RFX6 gene, resulting in an arg866-to-ter (R866X) substitution. It was present in compound heterozygous state with R726X in 2 double first cousins with Mitchell-Riley syndrome and childhood-onset diabetes. The mothers were heterozygous for it. Because the mutation lies within 50 nucleotides of the last exon-exon boundary, it was predicted to escape nonsense-mediated decay and to produce a truncated protein that keeps the DNA-binding domain.
+Sansbury et al. (2015) found a [passage identical to curator text removed]. It was present in compound heterozygous state with R726X in 2 double first cousins with Mitchell-Riley syndrome and childhood-onset diabetes. The mothers were heterozygous for it. Because the mutation lies within 50 nucleotides of the last exon-exon boundary, it was predicted to escape nonsense-mediated decay and to produce a truncated protein that keeps the DNA-binding domain.
 
 ### REFERENCES
 

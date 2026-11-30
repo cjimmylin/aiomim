@@ -47,7 +47,7 @@ Zur Stadt et al. (2006) screened 63 unrelated patients with FHL for mutations in
 
 Rudd et al. (2006) directly sequenced STX11 in 28 FHL families without PRF1 mutations. They identified 2 different previously reported STX11 mutations, a nonsense mutation and a deletion, in 6 of 34 children from 4 of the 28 unrelated families. STX11 mutations accounted for 14% of the PRF1-negative FHL families in this cohort.
 
-Muller et al. (2014) sequenced UNC13D, STX11, and STXBP2 in 3 patients with FHL4 from unrelated consanguineous Pakistani families. All 3 carried a novel homozygous c.173T-C transition in the STX11 gene, resulting in a leu58-to-pro (L58P) substitution in an alpha-helix of the predicted Habc domain. The parents were heterozygous and had no history of inflammatory disease. Syntaxin-11 expression was greatly reduced in cells from 1 patient. In transfected cells, the L58P mutant failed to bind Munc18-2 (see PATHOGENESIS).
+Muller et al. (2014) sequenced UNC13D, STX11, and STXBP2 in 3 patients with FHL4 from unrelated consanguineous Pakistani families. All 3 carried a novel [passage identical to curator text removed] an alpha-helix of the predicted Habc domain. The parents were heterozygous and had no history of inflammatory disease. Syntaxin-11 expression was greatly reduced in cells from 1 patient. In transfected cells, the L58P mutant failed to bind Munc18-2 (see PATHOGENESIS).
 
 ### Genotype/Phenotype Correlations
 
@@ -118,7 +118,7 @@ In 2 consanguineous Turkish/Kurdish kindreds with FHL4, zur Stadt et al. (2005) 
 **.0004 HEMOPHAGOCYTIC LYMPHOHISTIOCYTOSIS, FAMILIAL, 4**  
 STX11, LEU58PRO [c.173T>C; p.L58P]
 
-In 3 patients with FHL4 from unrelated consanguineous Pakistani families, Muller et al. (2014) identified a homozygous c.173T-C transition in the STX11 gene, resulting in a leu58-to-pro (L58P) substitution in an alpha-helix of the predicted Habc domain. The parents were heterozygous and had no history of inflammatory disease. Cells from 1 patient showed greatly reduced syntaxin-11 expression with normal Munc18-2 levels. In transfected HEK293T cells, the L58P mutant was expressed at wildtype levels but failed to bind Munc18-2. The authors suggested that loss of this interaction destabilizes syntaxin-11 in patient cells.
+In 3 patients with FHL4 from unrelated consanguineous Pakistani familie[passage identical to curator text removed] Muller et al. (2014) [passage identical to curator text removed] an alpha-helix of the predicted Habc domain. The parents were heterozygous and had no history of inflammatory disease. Cells from 1 patient showed greatly reduced syntaxin-11 expression with normal Munc18-2 levels. In transfected HEK293T cells, the L58P mutant was expressed at wildtype levels but failed to bind Munc18-2. The authors suggested that loss of this interaction destabilizes syntaxin-11 in patient cells.
 
 ### REFERENCES
 

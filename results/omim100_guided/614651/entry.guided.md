@@ -14,7 +14,7 @@ A number sign (#) is used with this entry because of evidence that primary coenz
 
 ### Description
 
-Primary coenzyme Q10 deficiency-2 (COQ10D2) is an autosomal recessive disorder of CoQ10 biosynthesis that causes oxidative phosphorylation (OXPHOS) deficiency (Mollet et al., 2007). The phenotype varies widely. Some patients have sensorineural deafness followed by optic atrophy, with mild intellectual disability, muscle weakness, and cardiac valvulopathy. Others have a severe infantile multisystem disorder that includes encephalopathy, nephrotic syndrome or pulmonary hypertension, and early death (Nardecchia et al., 2021; Bellusci et al., 2021). ⚠︎
+Primary coenzyme [passage identical to curator text removed] of CoQ10 biosynthesis that causes oxidative phosphorylation (OXPHOS) deficiency (Mollet et al., 2007). The phenotype varies widely. Some patients have sensorineural deafness followed by optic atrophy, with mild intellectual disability, muscle weakness, and cardiac valvulopathy. Others have a severe infantile multisystem disorder that includes encephalopathy, nephrotic syndrome or pulmonary hypertension, and early death (Nardecchia et al., 2021; Bellusci et al., 2021). ⚠︎
 
 ### Clinical Features
 
@@ -46,7 +46,7 @@ Using targeted next-generation sequencing, Vasta et al. (2012) identified PDSS1 
 
 Whole-exome sequencing in 2 Egyptian sisters with COQ10D2 born to consanguineous parents identified a homozygous missense mutation in the PDSS1 gene (Q245H; Nardecchia et al., 2021). The mutation was absent from gnomAD and lay within a 12-Mb region of homozygosity. It segregated with the disorder in the family.
 
-In a boy with COQ10D2, Bellusci et al. (2021) identified compound heterozygous mutations in the PDSS1 gene, V239G and R395X.
+In a boy with COQ10D2, Bellusci et al. (2021) [passage identical to curator text removed] V239G and R395X.
 
 ### Clinical Management
 
@@ -134,12 +134,12 @@ In 2 sisters with COQ10D2 born to consanguineous Egyptian parents, Nardecchia et
 **.0003 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, VAL239GLY [NM_014317.3:c.716T>G; p.Val239Gly]
 
-In a boy with severe COQ10D2 who died at age 3 years, Bellusci et al. (2021) identified compound heterozygous mutations in the PDSS1 gene. One was a c.716T-G transversion (NM_014317.3) that results in a val239-to-gly (V239G) substitution. The other was a c.1183C-T transition that results in an arg395-to-ter (R395X) substitution.
+In a boy with severe COQ10D2 who died at age 3 years, Bellusci et al. (2021) [passage identical to curator text removed]. One was a c.716T-G transversion (NM_014317.3) that results in a val239-to-gly (V239G) substitution. The other was a c.1183C-T transition that results in an arg395-to-ter (R395X) substitution.
 
 **.0004 COENZYME Q10 DEFICIENCY, PRIMARY, 2**  
 PDSS1, ARG395TER [NM_014317.3:c.1183C>T; p.Arg395Ter]
 
-For discussion of the c.1183C-T transition (NM_014317.3) in the PDSS1 gene, which results in an arg395-to-ter (R395X) substitution and was found in compound heterozygous state in a patient with COQ10D2 by Bellusci et al. (2021), see the V239G entry.
+For discussion of the c.1183C-T transition (NM_014317.3) in the PDSS1 gene, which results in an arg395-to-ter (R395X) substitution and [passage identical to curator text removed]Q10D2 by Bellusci et al. (2021), see the V239G entry.
 
 ### REFERENCES
 

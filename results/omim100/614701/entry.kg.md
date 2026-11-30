@@ -196,7 +196,7 @@ Krab et al. (2020) reported a patient with the de novo c.1774_1776del (gln592del
 **.0005 CORNELIA DE LANGE SYNDROME 4 WITH OR WITHOUT MIDLINE BRAIN DEFECTS**  
 RAD21, CYS585ARG [c.1753T>C; p.C585R]
 
-Krab et al. (2020) found a heterozygous c.1753T-C transition in the RAD21 gene, resulting in a cys585-to-arg (C585R) substitution, in 2 families. It arose de novo in 1 patient and was present in 2 relatives in the other family, whose parents were not tested. Molecular dynamics modeling predicted that C585R causes the adjacent arg586 to lose its salt bridge with glu577, destabilizing the RAD21-SMC1A domain.
+Krab et al. (2020) found a heterozygous c.[passage identical to curator text removed], in 2 families. It arose de novo in 1 patient and was present in 2 relatives in the other family, whose parents were not tested. Molecular dynamics modeling predicted that C585R causes the adjacent arg586 to lose its salt bridge with glu577, destabilizing the RAD21-SMC1A domain.
 
 **.0006 CORNELIA DE LANGE SYNDROME 4 WITH OR WITHOUT MIDLINE BRAIN DEFECTS**  
 RAD21, ARG586TER [c.1756C>T; p.R586*]
@@ -221,7 +221,7 @@ Krab et al. (2020) reported a patient with a de novo c.1033T-C transition in the
 **.0010 CORNELIA DE LANGE SYNDROME 4 WITH OR WITHOUT MIDLINE BRAIN DEFECTS**  
 RAD21, PRO376ARG [c.1127C>G; p.P376R]
 
-In a previously reported patient, Krab et al. (2020) analyzed a de novo c.1127C-G transversion in the RAD21 gene, resulting in a pro376-to-arg (P376R) substitution. Modeling predicted that arg376 forms a new salt bridge with STAG2, over-stabilizing the interaction between the 2 proteins.
+In a previously reported patient, Krab et al. (2020) analyzed a de novo c.[passage identical to curator text removed]. Modeling predicted that arg376 forms a new salt bridge with STAG2, over-stabilizing the interaction between the 2 proteins.
 
 **.0011 CORNELIA DE LANGE SYNDROME 4 WITH OR WITHOUT MIDLINE BRAIN DEFECTS**  
 RAD21, ARG65GLN [c.194G>A; p.R65Q]

@@ -32,7 +32,7 @@ Ahmad et al. (1998) described a large inbred Pakistani kindred with a distinct f
 
 Noordam et al. (2009) reported a girl with premature pubarche and hyperandrogenism. She had very low DHEA sulfate (DHEAS) levels and increased androgen levels.
 
-Miyake et al. (2012) reported patients with autosomal recessive brachyolmia who had PAPSS2 mutations. The 6 patients had short-trunk short stature. Their radiographic features included rectangular vertebral bodies with irregular endplates and narrow intervertebral discs. Epiphyseal and metaphyseal changes of the tubular bones were variable.
+Miyake et al. (2012) reported patients with autosomal recessive brachyolmia who had PAPSS2 mutations. The 6 patients had short-trunk short stature. Their radiographic features included [passage identical to curator text removed]. Epiphyseal and metaphyseal changes of the tubular bones were variable.
 
 ### Biochemical Features
 

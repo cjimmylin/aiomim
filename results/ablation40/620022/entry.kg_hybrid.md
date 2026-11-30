@@ -30,7 +30,7 @@ Rad et al. (2022) reported 5 affected individuals from 3 unrelated consanguineou
 
 ### Inheritance
 
-Faletra et al. (2014) reported autosomal recessive inheritance of Stickler syndrome caused by COL9A3 mutation. In the family reported by Hanson-Kahn et al. (2018), the affected boy was homozygous and his parents, who were third cousins, and an unaffected sister were heterozygous for the mutation. Markova et al. (2021) showed that the 2 mutations in their patient were in trans. Rad et al. (2022) found homozygous variants in 3 families with first-cousin parents. They noted that Nixon et al. (2019) had observed mild Stickler features in carrier parents, but that they and others had not observed mild phenotypes in heterozygous individuals.
+Faletra et al. (2014) reported autosomal recessive inheritance of Stickler syndrome caused by COL9A3 mutation. In the family reported by Hanson-Kahn et al. (2018), the affected boy was homozygous and his parents, who were third cousins, [passage identical to curator text removed] Markova et al. (2021) showed that the 2 mutations in their patient were in trans. Rad et al. (2022) found homozygous variants in 3 families with first-cousin parents. They noted that Nixon et al. (2019) had observed mild Stickler features in carrier parents, but that they and others had not observed mild phenotypes in heterozygous individuals.
 
 ### Molecular Genetics
 
@@ -40,7 +40,7 @@ In a boy with autosomal recessive Stickler syndrome born to consanguineous India
 
 Nixon et al. (2019) found a homozygous COL9A3 variant in 2 affected members of 1 family with recessive Stickler syndrome. Rad et al. (2022) listed this variant as a homozygous c.1411C-T nonsense variant (R471X) in exon 28.
 
-In a boy with autosomal recessive Stickler syndrome, Markova et al. (2021) used targeted next-generation sequencing of 166 skeletal disorder genes to identify compound heterozygous nonsense mutations in the COL9A3 gene: R90X in exon 5 and R577X in exon 30. Sanger sequencing of the family showed that the variants were in trans, and the patient's healthy sibs did not carry pathogenic COL9A3 variants. The authors stated that this was the first reported case of COL9A3-related Stickler syndrome that was not caused by a homozygous mutation.
+In a boy with autosomal recessive Stickler syndrome, Markova et al. (2021) used targeted next-generation sequencing of 166 skeletal disorder genes to identify compound heterozygous nonsense mutations in the COL9A3 gene: R90X in exon 5 and R577X in exon 30. Sanger sequencing of the family showed that the variants were in trans, and the patient's healthy sibs did not carry pathogenic COL9A3 variant[passage identical to curator text removed] COL9A3-related Stickler syndrome that was not caused by a homozygous mutation.
 
 Rad et al. (2022) performed exome sequencing on the probands of 3 unrelated consanguineous Iranian families with Stickler syndrome. Each proband was homozygous for a different novel loss-of-function variant in the COL9A3 gene: a 10-bp deletion (c.107_116del) in exon 2, a nonsense variant (R402X) in exon 23, and a 1-bp deletion (c.355delC) in exon 7. Segregation was tested by Sanger sequencing in the family members who were available.
 
@@ -121,27 +121,27 @@ In a family with autosomal recessive Stickler syndrome, Faletra et al. (2014) id
 **.0002 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DUP, 650C [c.650dupc; c.650dupC]
 
-In a boy with autosomal recessive Stickler syndrome born to Indian parents who were third cousins, Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous 1-bp duplication (c.650dupC, NM_001853.3) in exon 13 of the COL9A3 gene. The frameshift was predicted to cause premature termination of translation and absence of the gene product. The variant was confirmed by Sanger sequencing and was not found in public SNP databases. Both parents and an unaffected sib were heterozygous.
+In a boy with autosomal recessive Stickler syndrome born to Indian parents who were third cousins, Hanson-Kahn et al. (2018) used exome sequencing to identify a homozygous [passage identical to curator text removed]. The frameshift was predicted to cause premature termination of translation and absence of the gene product. The variant was confirmed by Sanger sequencing and was not found in public SNP databases. Both parents and an unaffected sib were heterozygous.
 
 **.0003 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG90TER [c.268C>T; p.R90*; p.Arg90Ter]
 
-In a boy from a nonconsanguineous family with autosomal recessive Stickler syndrome, Markova et al. (2021) identified compound heterozygous mutations in the COL9A3 gene: a c.268C-T transition in exon 5, resulting in an arg90-to-ter (R90X) substitution, and R577X. The mutations were identified by targeted sequencing of 166 skeletal disorder genes. Sanger sequencing confirmed the variants and showed that they were in trans, and the healthy sibs did not carry pathogenic COL9A3 variants.
+In a boy from a nonconsanguineous family with autosomal recessive Stickler syndrome, Markova et al. (2021) [passage identical to curator text removed] COL9A3 gene: a c.268C-T transition [passage identical to curator text removed] R577X. The mutations were identified by targeted sequencing of 166 skeletal disorder genes. Sanger sequencing confirmed the variants and showed that they were in trans, and the healthy sibs did not carry pathogenic COL9A3 variants.
 
 **.0004 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG577TER [c.1729C>T; p.R577*; p.Arg577Ter]
 
-In a boy with autosomal recessive Stickler syndrome, Markova et al. (2021) identified compound heterozygous mutations in the COL9A3 gene: a c.1729C-T transition in exon 30, resulting in an arg577-to-ter (R577X) substitution, and R90X. Segregation analysis showed that the variants were in trans. After segregation analysis, the variants were classified as pathogenic under ACMG criteria (PVS1, PM2, PM3).
+In a boy with autosomal recessive Stickler syndrome, Markova et al. (2021) [passage identical to curator text removed] COL9A3 gene: [passage identical to curator text removed]) substitution, and R90X. Segregation analysis showed that the variants were in trans. After segregation analysis, the variants were classified as pathogenic under ACMG criteria (PVS1, PM2, PM3).
 
 **.0005 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 10-BP DEL, NT107 [c.107_116del; p.P36Rfs; p.P36fs; p.Pro36Argfs*49]
 
-In a 28-year-old Iranian woman with Stickler syndrome whose parents were first cousins (family 1), Rad et al. (2022) used exome sequencing to identify a homozygous 10-bp deletion (c.107_116del, NM_001853.3) in exon 2 of the COL9A3 gene, resulting in a frameshift (p.Pro36Argfs*49). The variant had an allele frequency of 0.00001390 in gnomAD, with 2 carriers, and was not reported in Iranome, GME, or 1000 Genomes.
+In a 28-year-old Iranian woman with Stickler syndrome whose parents were first cousins (family 1), Rad et al. (2022) used exome sequencing to identify a homozygous [passage identical to curator text removed] resulting in a frameshift (p.Pro36Argfs*49). The variant had an allele frequency of 0.00001390 in gnomAD, with 2 carriers, and was not reported in Iranome, GME, or 1000 Genomes.
 
 **.0006 STICKLER SYNDROME, TYPE VI**  
 COL9A3, ARG402TER [c.1204C>T; p.R402*; p.Arg402Ter]
 
-In 2 Iranian brothers, aged 65 and 57 years, with Stickler syndrome whose parents were first cousins (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition in exon 23 of the COL9A3 gene, resulting in an arg402-to-ter (R402X) substitution. The variant was found by exome sequencing of the proband and was not reported in public databases.
+In 2 Iranian brothers, aged 65 and 57 years, with Stickler syndrome whose parents were first cousins (family 2), Rad et al. (2022) identified a homozygous c.1204C-T transition [passage identical to curator text removed] The variant was found by exome sequencing of the proband and was not reported in public databases.
 
 **.0007 STICKLER SYNDROME, TYPE VI**  
 COL9A3, 1-BP DEL, 355C [c.355delc; p.L119Sfs; p.L119fs; c.355delC; p.Leu119Serfs*9]

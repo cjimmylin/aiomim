@@ -71,7 +71,7 @@ Martín et al. (1996) concluded that defects in the trafficking and function of 
 
 Abdullah et al. (1996) confirmed the diagnosis of glucose-galactose malabsorption in 8 Arab children with laboratory investigations that included small-bowel biopsy, histology, and small-bowel enzyme assay.
 
-Martín et al. (1996) performed prenatal screening for GGM in 2 subsequent pregnancies in a large consanguineous family. In this family, 2 proband sibs with GGM had been shown to carry the D28N mutation in SGLT1. The first exon of SGLT1 was PCR-amplified from genomic DNA and screened for D28N by EcoRV restriction digestion. The proband's sib was heterozygous for the mutation, and a cousin was not a carrier. Both children were healthy without diarrheal symptoms at 2 years of age.
+Martín et al. (1996) performed prenatal screening for GGM [passage identical to curator text removed]. In this family, 2 proband sibs with GGM had been shown to carry the D28N mutation in SGLT1. The first exon of SGLT1 was PCR-amplified from genomic DNA and screened for D28N by EcoRV restriction digestion. The proband's sib was heterozygous for the mutation, and a cousin was not a carrier. Both children were healthy without diarrheal symptoms at 2 years of age.
 
 Xin and Wang (2011) suggested that population-specific genetic testing is needed to pursue early diagnosis of GGM in the Amish, since early diagnosis is critical for a favorable outcome.
 

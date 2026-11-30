@@ -10,11 +10,11 @@
 
 ### TEXT
 
-A number sign (#) is used with this entry because of evidence that arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9) is caused by homozygous mutation in the SENP7 gene.
+A number sign (#) is used with this entry because of evidence that [passage identical to curator text removed] caused by homozygous mutation in the SENP7 gene.
 
 ### Description
 
-Arthrogryposis multiplex congenita-9 with immunodeficiency (AMC9) is an autosomal recessive lethal disorder characterized by congenital arthrogryposis, absent achievement of developmental milestones, early respiratory failure, and immunodeficiency with neutropenia, hypogammaglobulinemia, and recurrent infections, with death in infancy (Samra et al., 2023; Kobayashi et al., 2024). Prenatal presentation with multiple congenital anomalies, including central nervous system malformations, congenital heart disease, and renal anomalies, and fetal death has also been reported (Saad et al., 2025).
+[passage identical to curator text removed] lethal disorder characterized by congenital arthrogryposis, absent achievement of developmental milestones, early respiratory failure, and immunodeficiency with neutropenia, hypogammaglobulinemia, and recurrent infections, with death in infancy (Samra et al., 2023; Kobayashi et al., 2024). Prenatal presentation with multiple congenital anomalies, including central nervous system malformations, congenital heart disease, and renal anomalies, and fetal death has also been reported (Saad et al., 2025).
 
 ### Clinical Features
 
@@ -32,7 +32,7 @@ The transmission pattern of AMC9 in the families reported by Samra et al. (2023)
 
 ### Molecular Genetics
 
-In a kindred with 4 infants with AMC9, Samra et al. (2023) identified a homozygous c.1474C-T nonsense mutation in the SENP7 gene, resulting in a gln492-to-ter (Q492X) substitution, by exome sequencing and segregation studies. Fibroblasts from the proband showed decreased SENP7 mRNA expression, and protein expression studies showed significant protein dysregulation in total cell lysates and in the chromatin fraction. Levels of HP1-alpha, different histones, and H3K9me3 were reduced in patient fibroblasts. Samra et al. (2023) suggested that loss of SENP7 leads to reduced heterochromatin condensation and subsequent aberrant gene expression.
+In a kindred with 4 infants with AMC9, Samra et al. (2023) identified a homozygous c.1474C-T nonsense mutation in [passage identical to curator text removed], by exome sequencing and segregation studies. Fibroblasts from the proband showed decreased SENP7 mRNA expression, and protein expression studies showed significant protein dysregulation in total cell lysates and in the chromatin fraction. Levels of HP1-alpha, different histones, and H3K9me3 were reduced in patient fibroblasts. Samra et al. (2023) suggested that loss of SENP7 leads to reduced heterochromatin condensation and subsequent aberrant gene expression.
 
 In 4 children from 3 unrelated families with AMC9, Kobayashi et al. (2024) identified rare homozygous loss-of-function variants in the SENP7 gene. The patients were identified through international collaboration.
 
@@ -84,12 +84,12 @@ Pal et al. (2025) reported a novel missense variant in SENP7 in a patient with f
 **.0001 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, GLN492TER [c.1474C>T; p.Gln492Ter]
 
-In 4 affected infants from a kindred with AMC9, Samra et al. (2023) identified a homozygous c.1474C-T transition in the SENP7 gene, resulting in a gln492-to-ter (Q492X) substitution. The mutation was identified by exome sequencing and segregation studies. Patient fibroblasts showed decreased SENP7 mRNA expression and reduced levels of HP1-alpha, histones, and H3K9me3. ⚠︎
+In 4 affected infants from a kindred with AMC9, Samra et al. (2023) [passage identical to curator text removed] in [passage identical to curator text removed] mutation was identified by exome sequencing and segregation studies. Patient fibroblasts showed decreased SENP7 mRNA expression and reduced levels of HP1-alpha, histones, and H3K9me3. ⚠︎
 
 **.0002 ARTHROGRYPOSIS MULTIPLEX CONGENITA 9, WITH IMMUNODEFICIENCY**  
 SENP7, ARG249TER [c.745C>T; p.Arg249Ter]
 
-In a fetus from a consanguineous Egyptian family with a history of 3 fetal deaths with multiple congenital anomalies, Saad et al. (2025) identified a homozygous c.745C-T transition in the SENP7 gene, resulting in an arg249-to-ter (R249X) substitution, by singleton exome sequencing. The mutant mRNA was predicted to undergo nonsense-mediated decay.
+In a fetus from a consanguineous Egyptian family with a history of 3 fetal deaths with multiple congenital anomalies, Saad et al. (2025) [passage identical to curator text removed] in the SENP7 gene, resulting in an arg249-to-ter (R249X) substitution, by singleton exome sequencing. The mutant mRNA was predicted to undergo nonsense-mediated decay.
 
 ### REFERENCES
 
