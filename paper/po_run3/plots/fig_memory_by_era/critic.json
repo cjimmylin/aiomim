@@ -1,0 +1,12 @@
+[
+ {
+  "round": 1,
+  "critic_suggestions": "All plotted values match log Sec. 2.11, Sec. 18 band table and Sec. 10; no caption text in image; all text 7.5-8 pt. Fix: the line-style legend (upper right) runs across the dotted separator rule; move it to the upper left of the top panel and move the top-panel 'Direct reading' label above the lines at x = 2.6 so the two do not collide. Record in plan.md that the separator is dotted (not dashed, to avoid confusion with the fresh-entry dashes).",
+  "changed": true
+ },
+ {
+  "round": 2,
+  "critic_suggestions": "No changes needed.",
+  "changed": false
+ }
+]

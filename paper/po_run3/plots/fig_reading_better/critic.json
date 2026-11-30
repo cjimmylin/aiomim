@@ -1,0 +1,17 @@
+[
+ {
+  "round": 1,
+  "critic_suggestions": "All plotted values match log sections 15, 15.1 and 18. Presentation: panel (b) and (c) titles overlap, the single-row keys collide across panels (('lost entry = 0' runs into 'states'), and the long x labels of (a) and (b) collide with each other and with (c). The grey checklist row label was tinted #6E6E6E instead of its arm colour. Fix: widen spacing, stack keys vertically, shorten titles and x labels, use black row labels.",
+  "changed": true
+ },
+ {
+  "round": 2,
+  "critic_suggestions": "Values still correct. The thick 90% CI segment on the fresh row is not explained in the image; add a key item. The saved image is 7.67 in wide (row labels extend the tight bbox), so at 7 in print width text would fall below 7 pt; shrink the canvas so the saved image is at most 7 in wide. After shrinking, the (b) title still ran into the (c) title; shorten both.",
+  "changed": true
+ },
+ {
+  "round": 3,
+  "critic_suggestions": "No changes needed.",
+  "changed": false
+ }
+]

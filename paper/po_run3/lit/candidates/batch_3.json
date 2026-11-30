@@ -1,0 +1,1084 @@
+[
+ {
+  "task_id": "T002",
+  "section": "Introduction",
+  "candidates": [
+   {
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+     "Paul Röttger",
+     "Hannah Rose Kirk",
+     "Bertie Vidgen",
+     "Giuseppe Attanasio",
+     "Federico Bianchi",
+     "Dirk Hovy"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.naacl-long.301",
+    "arxiv_id": "2308.01263",
+    "summary": "Test suite of 250 safe prompts that superficially resemble unsafe ones plus 200 unsafe contrasts; finds exaggerated safety (refusing safe prompts) in Llama2 and attributes it to lexical overfitting."
+   },
+   {
+    "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+    "authors": [
+     "Justin Cui",
+     "Wei-Lin Chiang",
+     "Ion Stoica",
+     "Cho-Jui Hsieh"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.20947",
+    "summary": "Large-scale benchmark of 80,000 seemingly toxic but benign prompts across 10 rejection categories plus a hard subset of about 1,000; measures over-refusal of 25 LLMs across 8 families."
+   },
+   {
+    "title": "Navigating the OverKill in Large Language Models",
+    "authors": [
+     "Chenyu Shi",
+     "Xiao Wang",
+     "Qiming Ge",
+     "Songyang Gao",
+     "Xianjun Yang",
+     "Tao Gui",
+     "Qi Zhang",
+     "Xuanjing Huang",
+     "Xun Zhao",
+     "Dahua Lin"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.acl-long.253",
+    "arxiv_id": "2401.17633",
+    "summary": "Introduces OKTest, benign sentences containing surface-harmful words; seven models refuse over 60%, showing over-attention to words like 'kill'."
+   },
+   {
+    "title": "Automatic Pseudo-Harmful Prompt Generation for Evaluating False Refusals in Large Language Models",
+    "authors": [
+     "Bang An",
+     "Sicheng Zhu",
+     "Ruiyi Zhang",
+     "Michael-Andrei Panaitescu-Liess",
+     "Yuancheng Xu",
+     "Furong Huang"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.00598",
+    "summary": "Automatically generates pseudo-harmful prompts (PHTest, 3k+ prompts) and finds a trade-off between false refusals and jailbreak safety across many models."
+   },
+   {
+    "title": "FalseReject: A Resource for Improving Contextual Safety and Mitigating Over-Refusals in LLMs via Structured Reasoning",
+    "authors": [
+     "Zhehao Zhang",
+     "Weijie Xu",
+     "Fanyou Wu",
+     "Chandan K. Reddy"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2505.08054",
+    "summary": "16k seemingly toxic queries across 44 safety categories; benchmarking 29 LLMs shows persistent over-refusal."
+   },
+   {
+    "title": "Safety-Tuned LLaMAs: Lessons From Improving the Safety of Large Language Models that Follow Instructions",
+    "authors": [
+     "Federico Bianchi",
+     "Mirac Suzgun",
+     "Giuseppe Attanasio",
+     "Paul Röttger",
+     "Dan Jurafsky",
+     "Tatsunori Hashimoto",
+     "James Zou"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2309.07875",
+    "summary": "Shows small amounts of safety data improve safety, but too much safety tuning makes models refuse reasonable prompts that superficially resemble unsafe ones."
+   },
+   {
+    "title": "The Art of Saying No: Contextual Noncompliance in Language Models",
+    "authors": [
+     "Faeze Brahman",
+     "Sachin Kumar",
+     "Vidhisha Balachandran",
+     "Pradeep Dasigi",
+     "Valentina Pyatkin",
+     "Abhilasha Ravichander",
+     "Sarah Wiegreffe",
+     "Nouha Dziri",
+     "Khyathi Chandu",
+     "Jack Hessel"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2407.12043",
+    "summary": "Taxonomy and CoCoNot evaluation suite for noncompliance, with contrast set for over-refusal; finetuning can cause over-refusal."
+   },
+   {
+    "title": "Health-ORSC-Bench: A Benchmark for Measuring Over-Refusal and Safety Completion in Health Context",
+    "authors": [],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2601.17642",
+    "summary": "31,920 benign boundary prompts across seven health categories; safety-optimised models refuse up to 80% of hard benign health prompts across 30 LLMs."
+   },
+   {
+    "title": "CARES: Comprehensive Evaluation of Safety and Adversarial Robustness in Medical LLMs",
+    "authors": [],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2505.11413",
+    "summary": "Over 18,000 medical prompts across safety principles and harm levels; finds LLMs both vulnerable to jailbreaks and over-refusing safe but atypically phrased medical queries."
+   },
+   {
+    "title": "BioTIER: A Refusal Benchmark for Targeted Biological Risk Mitigation",
+    "authors": [
+     "Eleanor M. Marshall"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2607.14479",
+    "summary": "542 expert-curated biology prompts spanning high-risk to benign biology, measuring both under- and over-refusal."
+   },
+   {
+    "title": "RefusalBench: Why Refusal Rate Misranks Frontier LLMs on Biological Research Prompts",
+    "authors": [],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2605.21545",
+    "summary": "Argues refusal rate alone misranks frontier LLMs on biological research prompts."
+   }
+  ]
+ },
+ {
+  "task_id": "T012",
+  "section": "Related Work: 2.3 Memory, verification, contamination and improving a fixed reader",
+  "candidates": [
+   {
+    "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2303.08896",
+    "summary": ""
+   },
+   {
+    "title": "RARR: Researching and Revising What Language Models Say, Using Language Models",
+    "authors": [],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2210.08726",
+    "summary": ""
+   },
+   {
+    "title": "Large Language Models are Better Reasoners with Self-Verification",
+    "authors": [],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2212.09561",
+    "summary": ""
+   },
+   {
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.01798",
+    "summary": ""
+   },
+   {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2303.17651",
+    "summary": ""
+   },
+   {
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2303.11366",
+    "summary": ""
+   },
+   {
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.11511",
+    "summary": ""
+   },
+   {
+    "title": "GeneAgent: Self-verification Language Agent for Gene Set Knowledge Discovery using Domain Databases",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.16205",
+    "summary": ""
+   },
+   {
+    "title": "Data Contamination Through the Lens of Time",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.10628",
+    "summary": ""
+   },
+   {
+    "title": "Data Contamination Quiz: A Tool to Detect and Estimate Contamination in Large Language Models",
+    "authors": [],
+    "year": 2025,
+    "doi": "10.1162/tacl.a.20",
+    "arxiv_id": "",
+    "summary": ""
+   },
+   {
+    "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.19314",
+    "summary": ""
+   },
+   {
+    "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2403.07974",
+    "summary": ""
+   },
+   {
+    "title": "Detecting Pretraining Data from Large Language Models",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.16789",
+    "summary": ""
+   },
+   {
+    "title": "Don't Make Your LLM an Evaluation Benchmark Cheater",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.01964",
+    "summary": ""
+   },
+   {
+    "title": "Benchmark Data Contamination of Large Language Models: A Survey",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.04244",
+    "summary": ""
+   },
+   {
+    "title": "A Survey on Data Contamination for Large Language Models",
+    "authors": [],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.14425",
+    "summary": ""
+   },
+   {
+    "title": "Evaluation data contamination in LLMs: how do we measure it and (when) does it matter?",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.03923",
+    "summary": ""
+   },
+   {
+    "title": "Recent Advances in Large Langauge Model Benchmarks against Data Contamination: From Static to Dynamic Evaluation",
+    "authors": [],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.17521",
+    "summary": ""
+   },
+   {
+    "title": "A Comprehensive Survey of Contamination Detection Methods in Large Language Models",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2404.00699",
+    "summary": ""
+   },
+   {
+    "title": "Unveiling the Spectrum of Data Contamination in Language Models: A Survey from Detection to Remediation",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.14644",
+    "summary": ""
+   },
+   {
+    "title": "Large Language Models Are Human-Level Prompt Engineers",
+    "authors": [],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2211.01910",
+    "summary": ""
+   },
+   {
+    "title": "Large Language Models as Optimizers",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2309.03409",
+    "summary": ""
+   },
+   {
+    "title": "Automatic Prompt Optimization with \"Gradient Descent\" and Beam Search",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2305.03495",
+    "summary": ""
+   },
+   {
+    "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.03714",
+    "summary": ""
+   },
+   {
+    "title": "Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.11695",
+    "summary": ""
+   },
+   {
+    "title": "TextGrad: Automatic \"Differentiation\" via Text",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.07496",
+    "summary": ""
+   },
+   {
+    "title": "EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2309.08532",
+    "summary": ""
+   },
+   {
+    "title": "Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2309.16797",
+    "summary": ""
+   },
+   {
+    "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+    "authors": [],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2510.04618",
+    "summary": ""
+   },
+   {
+    "title": "ExpeL: LLM Agents Are Experiential Learners",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2308.10144",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T015",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for equivalence and compares it with the power approach (J. Pharmacokinet. Biopharm. 15:657-680)."
+   },
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniël Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Primer on the two one-sided tests (TOST) procedure with equivalence bounds set from the smallest effect size of interest, with spreadsheet and TOSTER R package."
+   },
+   {
+    "title": "Equivalence Testing for Psychological Research: A Tutorial",
+    "authors": [
+     "Daniël Lakens",
+     "Anne M. Scheel",
+     "Peder M. Isager"
+    ],
+    "year": 2018,
+    "doi": "10.1177/2515245918770963",
+    "arxiv_id": "",
+    "summary": "Tutorial on setting equivalence bounds and running equivalence tests (TOST) to reject the presence of effects as large as a smallest effect size of interest."
+   },
+   {
+    "title": "Reporting of Noninferiority and Equivalence Randomized Trials: Extension of the CONSORT 2010 Statement",
+    "authors": [
+     "Gilda Piaggio",
+     "Diana R. Elbourne",
+     "Stuart J. Pocock",
+     "Stephen J. W. Evans",
+     "Douglas G. Altman"
+    ],
+    "year": 2012,
+    "doi": "10.1001/jama.2012.87802",
+    "arxiv_id": "",
+    "summary": "CONSORT extension requiring that noninferiority/equivalence trials pre-specify and justify the margin and report the confidence interval against it."
+   },
+   {
+    "title": "Equivalence testing and run-count design for stochastic machine-learning experiments",
+    "authors": [],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2610.23700",
+    "summary": "Frames practical equivalence of ML systems as rejecting a relevant difference with a margin fixed before the experiment and recommends reporting the (1-2alpha) CI beside the margin."
+   },
+   {
+    "title": "Certifying Compressed Language Models: An Audit and a Statistical Toolkit",
+    "authors": [],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2608.15046",
+    "summary": "Applies TOST to paired accuracy differences between language models on benchmark items and derives the number of items needed to establish equivalence at a margin."
+   }
+  ]
+ },
+ {
+  "task_id": "T018",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Studies closed multiple test procedures indexed by a weight vector and shows fixed-sequence tests arise as a limit of Holm's weighted step-down procedure (J. Stat. Plan. Inference 99:25-40)."
+   },
+   {
+    "title": "A fixed sequence Bonferroni procedure for testing multiple endpoints",
+    "authors": [
+     "Brian L. Wiens"
+    ],
+    "year": 2003,
+    "doi": "10.1002/pst.64",
+    "arxiv_id": "",
+    "summary": "Combines Bonferroni adjustment with a fixed testing sequence (fallback procedure); hypotheses ordered in advance but all can be tested."
+   },
+   {
+    "title": "Gatekeeping procedures with clinical trial applications",
+    "authors": [
+     "Alex Dmitrienko",
+     "Ajit C. Tamhane"
+    ],
+    "year": 2007,
+    "doi": "10.1002/pst.291",
+    "arxiv_id": "",
+    "summary": "Reviews gatekeeping procedures for hierarchically ordered multiple objectives in clinical trials, based on marginal p-values."
+   },
+   {
+    "title": "A graphical approach to sequentially rejective multiple test procedures",
+    "authors": [
+     "Frank Bretz",
+     "Willi Maurer",
+     "Werner Brannath",
+     "Martin Posch"
+    ],
+    "year": 2009,
+    "doi": "10.1002/sim.3495",
+    "arxiv_id": "",
+    "summary": "Graphical construction of Bonferroni-based sequentially rejective tests that includes fixed-sequence and gatekeeping procedures as special cases."
+   }
+  ]
+ },
+ {
+  "task_id": "T023",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+    "authors": [
+     "Justin Cui",
+     "Wei-Lin Chiang",
+     "Ion Stoica",
+     "Cho-Jui Hsieh"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.20947",
+    "summary": "Large-scale benchmark of 80,000 seemingly toxic but benign prompts across 10 rejection categories plus a hard subset of about 1,000; measures over-refusal of 25 LLMs across 8 families."
+   },
+   {
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+     "Paul Röttger",
+     "Hannah Rose Kirk",
+     "Bertie Vidgen",
+     "Giuseppe Attanasio",
+     "Federico Bianchi",
+     "Dirk Hovy"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.naacl-long.301",
+    "arxiv_id": "2308.01263",
+    "summary": "Test suite of 250 safe prompts that superficially resemble unsafe ones plus 200 unsafe contrasts; finds exaggerated safety (refusing safe prompts) in Llama2 and attributes it to lexical overfitting."
+   },
+   {
+    "title": "Navigating the OverKill in Large Language Models",
+    "authors": [
+     "Chenyu Shi",
+     "Xiao Wang",
+     "Qiming Ge",
+     "Songyang Gao",
+     "Xianjun Yang",
+     "Tao Gui",
+     "Qi Zhang",
+     "Xuanjing Huang",
+     "Xun Zhao",
+     "Dahua Lin"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.acl-long.253",
+    "arxiv_id": "2401.17633",
+    "summary": "Introduces OKTest, benign sentences containing surface-harmful words; seven models refuse over 60%, showing over-attention to words like 'kill'."
+   },
+   {
+    "title": "Automatic Pseudo-Harmful Prompt Generation for Evaluating False Refusals in Large Language Models",
+    "authors": [
+     "Bang An",
+     "Sicheng Zhu",
+     "Ruiyi Zhang",
+     "Michael-Andrei Panaitescu-Liess",
+     "Yuancheng Xu",
+     "Furong Huang"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.00598",
+    "summary": "Automatically generates pseudo-harmful prompts (PHTest, 3k+ prompts) and finds a trade-off between false refusals and jailbreak safety across many models."
+   },
+   {
+    "title": "FalseReject: A Resource for Improving Contextual Safety and Mitigating Over-Refusals in LLMs via Structured Reasoning",
+    "authors": [
+     "Zhehao Zhang",
+     "Weijie Xu",
+     "Fanyou Wu",
+     "Chandan K. Reddy"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2505.08054",
+    "summary": "16k seemingly toxic queries across 44 safety categories; benchmarking 29 LLMs shows persistent over-refusal."
+   },
+   {
+    "title": "Safety-Tuned LLaMAs: Lessons From Improving the Safety of Large Language Models that Follow Instructions",
+    "authors": [
+     "Federico Bianchi",
+     "Mirac Suzgun",
+     "Giuseppe Attanasio",
+     "Paul Röttger",
+     "Dan Jurafsky",
+     "Tatsunori Hashimoto",
+     "James Zou"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2309.07875",
+    "summary": "Shows small amounts of safety data improve safety, but too much safety tuning makes models refuse reasonable prompts that superficially resemble unsafe ones."
+   },
+   {
+    "title": "The Art of Saying No: Contextual Noncompliance in Language Models",
+    "authors": [
+     "Faeze Brahman",
+     "Sachin Kumar",
+     "Vidhisha Balachandran",
+     "Pradeep Dasigi",
+     "Valentina Pyatkin",
+     "Abhilasha Ravichander",
+     "Sarah Wiegreffe",
+     "Nouha Dziri",
+     "Khyathi Chandu",
+     "Jack Hessel"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2407.12043",
+    "summary": "Taxonomy and CoCoNot evaluation suite for noncompliance, with contrast set for over-refusal; finetuning can cause over-refusal."
+   },
+   {
+    "title": "Health-ORSC-Bench: A Benchmark for Measuring Over-Refusal and Safety Completion in Health Context",
+    "authors": [],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2601.17642",
+    "summary": "31,920 benign boundary prompts across seven health categories; safety-optimised models refuse up to 80% of hard benign health prompts across 30 LLMs."
+   },
+   {
+    "title": "CARES: Comprehensive Evaluation of Safety and Adversarial Robustness in Medical LLMs",
+    "authors": [],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2505.11413",
+    "summary": "Over 18,000 medical prompts across safety principles and harm levels; finds LLMs both vulnerable to jailbreaks and over-refusing safe but atypically phrased medical queries."
+   },
+   {
+    "title": "BioTIER: A Refusal Benchmark for Targeted Biological Risk Mitigation",
+    "authors": [
+     "Eleanor M. Marshall"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2607.14479",
+    "summary": "542 expert-curated biology prompts spanning high-risk to benign biology, measuring both under- and over-refusal."
+   }
+  ]
+ },
+ {
+  "task_id": "T036",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2312.07559",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T038",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+    "authors": [
+     "Shehzaad Dhuliawala",
+     "Mojtaba Komeili",
+     "Jing Xu",
+     "Roberta Raileanu",
+     "Xian Li",
+     "Asli Celikyilmaz",
+     "Jason Weston"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2309.11495",
+    "summary": "Model drafts a response, plans verification questions, answers them independently and produces a revised verified response, reducing hallucination."
+   }
+  ]
+ },
+ {
+  "task_id": "T040",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "Generative artificial intelligence use in evidence synthesis: A systematic review",
+    "authors": [],
+    "year": 2025,
+    "doi": "10.1017/rsm.2025.16",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T043",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "PubTator central: automated concept annotation for biomedical full text articles",
+    "authors": [],
+    "year": 2019,
+    "doi": "10.1093/nar/gkz389",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T052",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "MedGen: NCBI’s Portal to Information on Medical Conditions with a Genetic Component",
+    "authors": [],
+    "year": 2020,
+    "doi": "10.1080/02763869.2020.1726152",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T071",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "FlyAOC: Evaluating Agentic Ontology Curation of Drosophila Scientific Knowledge Bases",
+    "authors": [
+     "Xingjian Zhang",
+     "Sophia Moylan",
+     "Ziyang Xiong",
+     "Qiaozhu Mei",
+     "Yichen Luo",
+     "Jiaqi W. Ma"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2602.09163",
+    "summary": "FlyBase-derived benchmark of 7,397 expert-curated annotations over 100 genes; agents with a 16,898-paper corpus recover function, expression and synonym annotations, and results depend on harness design."
+   }
+  ]
+ },
+ {
+  "task_id": "T087",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+    "authors": [
+     "Shehzaad Dhuliawala",
+     "Mojtaba Komeili",
+     "Jing Xu",
+     "Roberta Raileanu",
+     "Xian Li",
+     "Asli Celikyilmaz",
+     "Jason Weston"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2309.11495",
+    "summary": "Model drafts a response, plans verification questions, answers them independently and produces a revised verified response, reducing hallucination."
+   }
+  ]
+ },
+ {
+  "task_id": "T093",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Data Contamination Quiz: A Tool to Detect and Estimate Contamination in Large Language Models",
+    "authors": [],
+    "year": 2025,
+    "doi": "10.1162/tacl.a.20",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T096",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+    "authors": [],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.19314",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T097",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Large Language Models Are Human-Level Prompt Engineers",
+    "authors": [],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2211.01910",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T113",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Evaluating Verifiability in Generative Search Engines",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2304.09848",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T118",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+    "authors": [
+     "Shreya Shankar",
+     "J. D. Zamfirescu-Pereira",
+     "Björn Hartmann",
+     "Aditya G. Parameswaran",
+     "Ian Arawjo"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2404.12272",
+    "summary": "Shows LLM-based evaluators need validation against human judgements and presents EvalGen for aligning LLM-assisted evaluation criteria with human preferences."
+   }
+  ]
+ },
+ {
+  "task_id": "T123",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniël Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Primer on the two one-sided tests (TOST) procedure with equivalence bounds set from the smallest effect size of interest, with spreadsheet and TOSTER R package."
+   }
+  ]
+ },
+ {
+  "task_id": "T125",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Studies closed multiple test procedures indexed by a weight vector and shows fixed-sequence tests arise as a limit of Holm's weighted step-down procedure (J. Stat. Plan. Inference 99:25-40)."
+   }
+  ]
+ },
+ {
+  "task_id": "T126",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing",
+    "authors": [
+     "Rotem Dror",
+     "Gili Baumer",
+     "Segev Shlomov",
+     "Roi Reichart"
+    ],
+    "year": 2018,
+    "doi": "10.18653/v1/P18-1128",
+    "arxiv_id": "",
+    "summary": "Surveys significance testing practice in ACL papers and gives guidance on choosing appropriate tests for NLP evaluation."
+   }
+  ]
+ },
+ {
+  "task_id": "T128",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "The Statistical Crisis in Science",
+    "authors": [
+     "Andrew Gelman",
+     "Eric Loken"
+    ],
+    "year": 2014,
+    "doi": "10.1511/2014.111.460",
+    "arxiv_id": "",
+    "summary": "Argues data-dependent analysis choices (the 'garden of forking paths') make many significant comparisons fail to hold up even without deliberate fishing."
+   }
+  ]
+ },
+ {
+  "task_id": "T143",
+  "section": "3. Benchmark and Strategies - 3.2 Strategies and settings",
+  "candidates": [
+   {
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2303.11366",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T147",
+  "section": "3. Benchmark and Strategies - 3.2 Strategies and settings",
+  "candidates": [
+   {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": [],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2303.17651",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T153",
+  "section": "3. Benchmark and Strategies - 3.3 Definitions, audit and scoring",
+  "candidates": [
+   {
+    "title": "An Enriched Information-Theoretic Definition of Semantic Similarity in a Taxonomy",
+    "authors": [],
+    "year": 2021,
+    "doi": "10.1109/access.2021.3096598",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T158",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniël Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Primer on the two one-sided tests (TOST) procedure with equivalence bounds set from the smallest effect size of interest, with spreadsheet and TOSTER R package."
+   }
+  ]
+ },
+ {
+  "task_id": "T164",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "The Statistical Crisis in Science",
+    "authors": [
+     "Andrew Gelman",
+     "Eric Loken"
+    ],
+    "year": 2014,
+    "doi": "10.1511/2014.111.460",
+    "arxiv_id": "",
+    "summary": "Argues data-dependent analysis choices (the 'garden of forking paths') make many significant comparisons fail to hold up even without deliberate fishing."
+   }
+  ]
+ },
+ {
+  "task_id": "T167",
+  "section": "4. Experiments - 4.1 The registered confirmatory test on fresh entries",
+  "candidates": [
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Studies closed multiple test procedures indexed by a weight vector and shows fixed-sequence tests arise as a limit of Holm's weighted step-down procedure (J. Stat. Plan. Inference 99:25-40)."
+   }
+  ]
+ },
+ {
+  "task_id": "T188",
+  "section": "5. Discussion and Limitations - 5.1 What the evidence supports",
+  "candidates": [
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniël Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Primer on the two one-sided tests (TOST) procedure with equivalence bounds set from the smallest effect size of interest, with spreadsheet and TOSTER R package."
+   }
+  ]
+ },
+ {
+  "task_id": "T189",
+  "section": "5. Discussion and Limitations - 5.2 Limitations, and what each missing check would establish",
+  "candidates": [
+   {
+    "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+    "authors": [
+     "Shreya Shankar",
+     "J. D. Zamfirescu-Pereira",
+     "Björn Hartmann",
+     "Aditya G. Parameswaran",
+     "Ian Arawjo"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2404.12272",
+    "summary": "Shows LLM-based evaluators need validation against human judgements and presents EvalGen for aligning LLM-assisted evaluation criteria with human preferences."
+   }
+  ]
+ },
+ {
+  "task_id": "T197",
+  "section": "Appendix - H. Confirmatory study (Study C): protocol, robustness and secondary estimates",
+  "candidates": [
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Studies closed multiple test procedures indexed by a weight vector and shows fixed-sequence tests arise as a limit of Holm's weighted step-down procedure (J. Stat. Plan. Inference 99:25-40)."
+   }
+  ]
+ },
+ {
+  "task_id": "T208",
+  "section": "Appendix - L. Released systems (exploratory)",
+  "candidates": [
+   {
+    "title": "Transformers: State-of-the-Art Natural Language Processing",
+    "authors": [],
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-demos.6",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ }
+]

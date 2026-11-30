@@ -1,0 +1,1090 @@
+[
+ {
+  "task_id": "T003",
+  "section": "Introduction",
+  "candidates": [
+   {
+    "title": "Generative artificial intelligence use in evidence synthesis: A systematic review",
+    "authors": [
+     "Justin Clark",
+     "Belinda Barton",
+     "Loai Albarqouni"
+    ],
+    "year": 2025,
+    "doi": "10.1017/rsm.2025.16",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded survey of generative AI in evidence synthesis."
+   },
+   {
+    "title": "Graph Retrieval-Augmented Generation: A Survey",
+    "authors": [
+     "Boci Peng",
+     "Yun Zhu",
+     "Yongchao Liu"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2408.08921",
+    "summary": "",
+    "reason": "Seeded survey of graph RAG designs."
+   },
+   {
+    "title": "A Comprehensive Survey of Contamination Detection Methods in Large Language Models",
+    "authors": [
+     "Mathieu Ravaut",
+     "Bosheng Ding",
+     "Fangkai Jiao"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2404.00699",
+    "summary": "",
+    "reason": "Seeded contamination survey."
+   },
+   {
+    "title": "A Survey on Data Contamination for Large Language Models",
+    "authors": [
+     "Yuxing Cheng",
+     "Yi Chang",
+     "Yuan Wu"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.14425",
+    "summary": "",
+    "reason": "Seeded contamination survey."
+   },
+   {
+    "title": "Benchmark Data Contamination of Large Language Models: A Survey",
+    "authors": [
+     "Cheng Xu",
+     "Shuhao Guan",
+     "Derek Greene"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.04244",
+    "summary": "",
+    "reason": "Seeded contamination survey."
+   },
+   {
+    "title": "Unveiling the Spectrum of Data Contamination in Language Models: A Survey from Detection to Remediation",
+    "authors": [
+     "Chunyuan Deng",
+     "Yilun Zhao",
+     "Yuzhao Heng"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.14644",
+    "summary": "",
+    "reason": "Seeded contamination survey."
+   },
+   {
+    "title": "Recent Advances in Large Langauge Model Benchmarks against Data Contamination: From Static to Dynamic Evaluation",
+    "authors": [
+     "Simin Chen",
+     "Yiming Chen",
+     "Zexin Li"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.17521",
+    "summary": "",
+    "reason": "Seeded contamination survey."
+   },
+   {
+    "title": "The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing",
+    "authors": [
+     "Rotem Dror",
+     "Gili Baumer",
+     "Segev Shlomov",
+     "Roi Reichart"
+    ],
+    "year": 2018,
+    "doi": "10.18653/v1/P18-1128",
+    "arxiv_id": "",
+    "summary": "Surveys significance-testing practice in ACL/TACL papers, finds it is often missing or misapplied, and gives a protocol for choosing tests in NLP.",
+    "reason": "Survey of statistical-testing practice in NLP evaluation."
+   },
+   {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": [
+     "Evan Miller"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00640",
+    "summary": "Treats LLM evals as experiments and gives formulas for standard errors, clustered errors, paired model comparisons and power analysis.",
+    "reason": "Error bars and paired comparisons for language-model evals."
+   }
+  ]
+ },
+ {
+  "task_id": "T007",
+  "section": "Related Work: 2.1 Language models for curation in genetics and biology",
+  "candidates": [
+   {
+    "title": "Reframing AI for Rare Disease Recognition",
+    "authors": [
+     "Wei-Qi Wei",
+     "Chao Yan",
+     "Wu-Chen Su"
+    ],
+    "year": 2026,
+    "doi": "10.21203/rs.3.rs-9036259/v1",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded GEN-KnowRD record (rare-disease knowledge base generation)."
+   },
+   {
+    "title": "GEN-KnowRD: Reframing AI for Rare Disease Recognition",
+    "authors": [
+     "Yan"
+    ],
+    "year": 2026,
+    "doi": "10.64898/2026.03.02.26347469",
+    "arxiv_id": "",
+    "summary": "Generates rare-disease knowledge profiles with LLMs and evaluates them (medRxiv version listed in extra_references.bib).",
+    "reason": "Closest neighbour named in notes; medRxiv version from extra_references.bib."
+   },
+   {
+    "title": "FlyAOC: Evaluating Agentic Ontology Curation of Drosophila Scientific Knowledge Bases",
+    "authors": [
+     "Zhang"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2602.09163",
+    "summary": "Benchmark evaluating LLM agents curating Drosophila ontology annotations from literature.",
+    "reason": "Closest neighbour named in notes (extra_references.bib)."
+   },
+   {
+    "title": "A systematic assessment of large language models' knowledge of rare diseases: How much do large language models know about rare disease?",
+    "authors": [
+     "Tudor Groza"
+    ],
+    "year": 2026,
+    "doi": "10.1016/j.xhgg.2025.100558",
+    "arxiv_id": "",
+    "summary": "Systematically assesses what LLMs know about rare diseases from memory.",
+    "reason": "Groza et al. 2026, a closest neighbour (extra_references.bib)."
+   },
+   {
+    "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+    "authors": [
+     "Michael D. Skarlinski",
+     "Sam Cox",
+     "Jon M. Laurent"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.13740",
+    "summary": "Introduces PaperQA2 and WikiCrow, generating cited Wikipedia-style gene articles and evaluating them against human-written text.",
+    "reason": "PaperQA2/WikiCrow neighbour (extra_references.bib)."
+   }
+  ]
+ },
+ {
+  "task_id": "T008",
+  "section": "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents",
+  "candidates": [
+   {
+    "title": "More Documents, Same Length: Isolating the Challenge of Multiple Documents in RAG",
+    "authors": [
+     "Shahar Levy",
+     "Nir Mazor",
+     "Lihi Shalmon",
+     "Michael Hassid",
+     "Gabriel Stanovsky"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2503.04388",
+    "summary": "Holds context length and position of relevant information fixed while varying the number of documents; more documents lowers performance for most LLMs (up to about 20%).",
+    "reason": "Directly isolates the number of documents from total length."
+   },
+   {
+    "title": "Leave No Document Behind: Benchmarking Long-Context LLMs with Extended Multi-Doc QA",
+    "authors": [
+     "Minzheng Wang",
+     "Longze Chen",
+     "Cheng Fu"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.emnlp-main.322",
+    "arxiv_id": "2406.17419",
+    "summary": "Loong benchmark of multi-document QA where every document is needed; long-context models leave much room and RAG performs poorly.",
+    "reason": "Multi-document benchmark scaling the number and size of real documents."
+   },
+   {
+    "title": "Summary of a Haystack: A Challenge to Long-Context LLMs and RAG Systems",
+    "authors": [
+     "Philippe Laban",
+     "Alexander R. Fabbri",
+     "Caiming Xiong",
+     "Chien-Sheng Wu"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2407.01370",
+    "summary": "SummHay: query-focused summarisation with citations over large document haystacks; long-context LLMs and RAG systems score far below humans on coverage and citation.",
+    "reason": "Cited multi-document synthesis with coverage scoring, close to the task."
+   },
+   {
+    "title": "Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models",
+    "authors": [
+     "Mosh Levy",
+     "Alon Jacoby",
+     "Yoav Goldberg"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.acl-long.818",
+    "arxiv_id": "2402.14848",
+    "summary": "Holding the task fixed and padding inputs, reasoning accuracy degrades at lengths far below advertised context windows.",
+    "reason": "Contrast: varies total length rather than number of documents."
+   },
+   {
+    "title": "Context Length Alone Hurts LLM Performance Despite Perfect Retrieval",
+    "authors": [
+     "Yufeng Du",
+     "Minyang Tian",
+     "Hao Peng"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2510.05381",
+    "summary": "Shows performance degrades 13.9-85% with input length even when all evidence is retrieved and irrelevant tokens are masked.",
+    "reason": "Separates length effects from retrieval, context for document-count effects."
+   },
+   {
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "authors": [
+     "Nelson F. Liu",
+     "Kevin Lin",
+     "John Hewitt"
+    ],
+    "year": 2023,
+    "doi": "10.1162/tacl_a_00638",
+    "arxiv_id": "2307.03172",
+    "summary": "Multi-document QA accuracy depends on the position of the relevant document and drops as more documents are added.",
+    "reason": "Classic multi-document QA analysis varying position and document count."
+   },
+   {
+    "title": "Chain of Agents: Large Language Models Collaborating on Long-Context Tasks",
+    "authors": [
+     "Yusen Zhang",
+     "Ruoxi Sun",
+     "Yanfei Chen"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.02818",
+    "summary": "",
+    "reason": "Seeded: per-chunk agent processing versus single-prompt long-context reading."
+   },
+   {
+    "title": "LLM×MapReduce: Simplified Long-Sequence Processing using Large Language Models",
+    "authors": [
+     "Zihan Zhou",
+     "Chong Li",
+     "Xinyi Chen"
+    ],
+    "year": 2025,
+    "doi": "10.18653/v1/2025.acl-long.1341",
+    "arxiv_id": "2410.09342",
+    "summary": "Training-free map-collapse-reduce framework that splits long inputs into chunks and aggregates, reported to outperform long-context LLMs.",
+    "reason": "Divide-and-conquer processing compared with single-prompt reading."
+   },
+   {
+    "title": "Long Context vs. RAG for LLMs: An Evaluation and Revisits",
+    "authors": [
+     "Xinze Li",
+     "Yixin Cao",
+     "Yubo Ma"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2501.01880",
+    "summary": "",
+    "reason": "Seeded: long-context reading vs retrieval."
+   },
+   {
+    "title": "LaRA: Benchmarking Retrieval-Augmented Generation and Long-Context LLMs -- No Silver Bullet for LC or RAG Routing",
+    "authors": [
+     "Kuan Li",
+     "Liwen Zhang",
+     "Yong Jiang"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.09977",
+    "summary": "",
+    "reason": "Seeded: LC vs RAG benchmark."
+   },
+   {
+    "title": "Holistic Reasoning with Long-Context LMs: A Benchmark for Database Operations on Massive Textual Data",
+    "authors": [
+     "Seiji Maekawa",
+     "Hayate Iso",
+     "Nikita Bhutani"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2410.11996",
+    "summary": "HoloBench tests aggregation and reasoning across many documents, varying the amount and density of relevant information.",
+    "reason": "Varies information spread across documents, distinct from position."
+   }
+  ]
+ },
+ {
+  "task_id": "T016",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistration, specifying the analysis plan before observing outcomes, distinguishes confirmatory from exploratory research and reduces bias from data-dependent analysis.",
+    "reason": "Canonical source for preregistration requested by the task."
+   },
+   {
+    "title": "Preregistering NLP research",
+    "authors": [
+     "Emiel van Miltenburg",
+     "Chris van der Lee",
+     "Emiel Krahmer"
+    ],
+    "year": 2021,
+    "doi": "10.18653/v1/2021.naacl-main.51",
+    "arxiv_id": "2103.06944",
+    "summary": "Introduces preregistration to NLP, proposes preregistration questions per study type and argues for registered reports.",
+    "reason": "Uptake of preregistration in NLP."
+   },
+   {
+    "title": "A Two-Sided Discussion of Preregistration of NLP Research",
+    "authors": [
+     "Anders Søgaard",
+     "Daniel Hershcovich",
+     "Miryam de Lhoneux"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2302.10086",
+    "summary": "Critically examines the case for preregistration in NLP, discussing benefits and limitations.",
+    "reason": "Further NLP preregistration discussion."
+   },
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for establishing equivalence of means within a pre-specified margin and compares it with the power approach.",
+    "reason": "Primary source for the TOST equivalence procedure."
+   },
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniel Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Practical guide to TOST equivalence testing for t tests, correlations and meta-analyses, with the TOSTER R package and advice on setting equivalence bounds.",
+    "reason": "Lakens's equivalence-testing primer requested by the task."
+   },
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Develops closed weighted multiple-testing procedures including fixed-sequence and gatekeeper methods.",
+    "reason": "Canonical fixed-sequence testing source."
+   },
+   {
+    "title": "The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing",
+    "authors": [
+     "Rotem Dror",
+     "Gili Baumer",
+     "Segev Shlomov",
+     "Roi Reichart"
+    ],
+    "year": 2018,
+    "doi": "10.18653/v1/P18-1128",
+    "arxiv_id": "",
+    "summary": "Surveys significance-testing practice in ACL/TACL papers, finds it is often missing or misapplied, and gives a protocol for choosing tests in NLP.",
+    "reason": "Survey of statistical-testing practice in NLP evaluation."
+   },
+   {
+    "title": "With Little Power Comes Great Responsibility",
+    "authors": [
+     "Dallas Card",
+     "Peter Henderson",
+     "Urvashi Khandelwal",
+     "Robin Jia",
+     "Kyle Mahowald",
+     "Dan Jurafsky"
+    ],
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-main.745",
+    "arxiv_id": "2010.06595",
+    "summary": "Meta-analyses NLP experiments and shows many comparisons (e.g. on GLUE, MT, human ratings) are underpowered, so small reported gains are unreliable.",
+    "reason": "Statistical power and reliability of NLP model comparisons."
+   },
+   {
+    "title": "Accounting for Variance in Machine Learning Benchmarks",
+    "authors": [
+     "Xavier Bouthillier",
+     "Pierre Delaunay",
+     "Mirko Bronzi"
+    ],
+    "year": 2021,
+    "doi": "",
+    "arxiv_id": "2103.03098",
+    "summary": "Shows variance from data sampling, initialisation and hyperparameter choice markedly changes benchmark conclusions and recommends accounting for these sources when comparing algorithms.",
+    "reason": "Run-to-run variance in ML benchmark comparisons."
+   },
+   {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": [
+     "Evan Miller"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00640",
+    "summary": "Treats LLM evals as experiments and gives formulas for standard errors, clustered errors, paired model comparisons and power analysis.",
+    "reason": "Error bars and paired comparisons for language-model evals."
+   },
+   {
+    "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+    "authors": [
+     "Joseph P. Simmons",
+     "Leif D. Nelson",
+     "Uri Simonsohn"
+    ],
+    "year": 2011,
+    "doi": "10.1177/0956797611417632",
+    "arxiv_id": "",
+    "summary": "Shows researcher degrees of freedom in data collection and analysis inflate false-positive rates far above nominal levels.",
+    "reason": "Researcher degrees of freedom."
+   },
+   {
+    "title": "The Statistical Crisis in Science",
+    "authors": [
+     "Andrew Gelman",
+     "Eric Loken"
+    ],
+    "year": 2014,
+    "doi": "10.1511/2014.111.460",
+    "arxiv_id": "",
+    "summary": "Argues data-dependent analysis choices (the garden of forking paths) make many significant comparisons fail to replicate even without deliberate p-hacking.",
+    "reason": "Forking paths source."
+   },
+   {
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+     "Paul Röttger",
+     "Hannah Rose Kirk",
+     "Bertie Vidgen"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.naacl-long.301",
+    "arxiv_id": "2308.01263",
+    "summary": "Test suite of safe prompts that resemble unsafe ones, revealing exaggerated refusal in LLMs.",
+    "reason": "Over-refusal benchmark."
+   },
+   {
+    "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+    "authors": [
+     "Justin Cui",
+     "Wei-Lin Chiang",
+     "Ion Stoica",
+     "Cho-Jui Hsieh"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.20947",
+    "summary": "Large-scale benchmark of 80,000 seemingly toxic but benign prompts measuring over-refusal across model families.",
+    "reason": "Over-refusal benchmark."
+   },
+   {
+    "title": "Can We Hide Machines in the Crowd? Quantifying Equivalence in LLM-in-the-loop Annotation Tasks",
+    "authors": [],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2510.06658",
+    "summary": "Applies equivalence testing to LLM annotations, deriving the equivalence margin from human-human annotator variability.",
+    "reason": "ML/NLP application of equivalence testing with a margin."
+   },
+   {
+    "title": "Equivalence testing and run-count design for stochastic machine-learning experiments",
+    "authors": [],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2610.23700",
+    "summary": "Frames ML comparisons with a null of relevant difference and uses TOST with Welch-style statistics and run-count planning.",
+    "reason": "ML application of TOST equivalence margins."
+   }
+  ]
+ },
+ {
+  "task_id": "T041",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "PubTator 3.0: an AI-powered literature resource for unlocking biomedical knowledge",
+    "authors": [
+     "Chih-Hsuan Wei",
+     "Alexis Allot"
+    ],
+    "year": 2024,
+    "doi": "10.1093/nar/gkae235",
+    "arxiv_id": "",
+    "summary": "Describes PubTator 3.0, providing AI-based entity and relation annotations over PubMed abstracts and PMC full text.",
+    "reason": "extra_references.bib wei2024pubtator."
+   }
+  ]
+ },
+ {
+  "task_id": "T048",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistration, specifying the analysis plan before observing outcomes, distinguishes confirmatory from exploratory research and reduces bias from data-dependent analysis.",
+    "reason": "Canonical source for preregistration requested by the task."
+   }
+  ]
+ },
+ {
+  "task_id": "T058",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "GeneWhisperer: Enhancing manual genome annotation with large language models",
+    "authors": [
+     "Xiaomei Li",
+     "Alex Whan",
+     "Meredith McNeil"
+    ],
+    "year": 2025,
+    "doi": "10.1101/2025.03.30.646211",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded GeneWhisperer."
+   }
+  ]
+ },
+ {
+  "task_id": "T078",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Chain of Agents: Large Language Models Collaborating on Long-Context Tasks",
+    "authors": [
+     "Yusen Zhang",
+     "Ruoxi Sun",
+     "Yanfei Chen"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.02818",
+    "summary": "",
+    "reason": "Seeded Chain of Agents."
+   }
+  ]
+ },
+ {
+  "task_id": "T082",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation",
+    "authors": [
+     "Zhishang Xiang"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2506.05690",
+    "summary": "Benchmark analysing when graph-based RAG outperforms vanilla RAG.",
+    "reason": "extra_references.bib xiang2025use."
+   }
+  ]
+ },
+ {
+  "task_id": "T084",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Ai2 Scholar QA: Organized Literature Synthesis with Attribution",
+    "authors": [
+     "Amanpreet Singh"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2504.10861",
+    "summary": "Open system that produces organised, attributed literature syntheses for scientific questions.",
+    "reason": "extra_references.bib singh2025ai2."
+   }
+  ]
+ },
+ {
+  "task_id": "T092",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Time Travel in LLMs: Tracing Data Contamination in Large Language Models",
+    "authors": [
+     "Shahriar Golchin",
+     "Mihai Surdeanu"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2308.08493",
+    "summary": "Detects test-set contamination by prompting models to complete dataset instances and comparing with references.",
+    "reason": "extra_references.bib golchin2024time."
+   }
+  ]
+ },
+ {
+  "task_id": "T103",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "authors": [
+     "Omar Khattab",
+     "Arnav Singhvi",
+     "Paridhi Maheshwari"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.03714",
+    "summary": "",
+    "reason": "Seeded DSPy."
+   }
+  ]
+ },
+ {
+  "task_id": "T104",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs",
+    "authors": [
+     "Krista Opsahl-Ong",
+     "Michael J Ryan",
+     "Josh Purtell"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.11695",
+    "summary": "",
+    "reason": "Seeded MIPRO."
+   }
+  ]
+ },
+ {
+  "task_id": "T105",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": [
+     "Aman Madaan",
+     "Niket Tandon",
+     "Prakhar Gupta"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2303.17651",
+    "summary": "",
+    "reason": "Seeded Self-Refine."
+   }
+  ]
+ },
+ {
+  "task_id": "T121",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistration, specifying the analysis plan before observing outcomes, distinguishes confirmatory from exploratory research and reduces bias from data-dependent analysis.",
+    "reason": "Canonical source for preregistration requested by the task."
+   }
+  ]
+ },
+ {
+  "task_id": "T124",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for establishing equivalence of means within a pre-specified margin and compares it with the power approach.",
+    "reason": "Primary source for the TOST equivalence procedure."
+   }
+  ]
+ },
+ {
+  "task_id": "T135",
+  "section": "3. Benchmark and Strategies - 3.1 Task, entries and reference",
+  "candidates": [
+   {
+    "title": "MedGen: NCBI’s Portal to Information on Medical Conditions with a Genetic Component",
+    "authors": [
+     "Diana Nelson Louden"
+    ],
+    "year": 2020,
+    "doi": "10.1080/02763869.2020.1726152",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded MedGen."
+   }
+  ]
+ },
+ {
+  "task_id": "T140",
+  "section": "3. Benchmark and Strategies - 3.2 Strategies and settings",
+  "candidates": [
+   {
+    "title": "Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems",
+    "authors": [
+     "Jiacheng Liu",
+     "Xiaohan Zhao",
+     "Xinyi Shang",
+     "Zhiqiang Shen"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2604.14228",
+    "summary": "Analyses Claude Code's public source and compares it with other agent systems, describing its core loop, permissions, context management and extensibility.",
+    "reason": "No Anthropic paper introduces Claude Code; this third-party analysis is the only citable paper found (otherwise cite the product documentation)."
+   }
+  ]
+ },
+ {
+  "task_id": "T148",
+  "section": "3. Benchmark and Strategies - 3.3 Definitions, audit and scoring",
+  "candidates": [
+   {
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+    "authors": [
+     "Sewon Min",
+     "Kalpesh Krishna",
+     "Xinxi Lyu"
+    ],
+    "year": 2023,
+    "doi": "10.18653/v1/2023.emnlp-main.741",
+    "arxiv_id": "2305.14251",
+    "summary": "Decomposes long-form generations into atomic facts and scores the fraction supported by a knowledge source.",
+    "reason": "extra_references.bib min2023factscore."
+   }
+  ]
+ },
+ {
+  "task_id": "T155",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "The Statistical Sign Test",
+    "authors": [
+     "W. J. Dixon",
+     "A. M. Mood"
+    ],
+    "year": 1946,
+    "doi": "10.1080/01621459.1946.10501898",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded Dixon and Mood sign test."
+   }
+  ]
+ },
+ {
+  "task_id": "T157",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for establishing equivalence of means within a pre-specified margin and compares it with the power approach.",
+    "reason": "Primary source for the TOST equivalence procedure."
+   }
+  ]
+ },
+ {
+  "task_id": "T162",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistration, specifying the analysis plan before observing outcomes, distinguishes confirmatory from exploratory research and reduces bias from data-dependent analysis.",
+    "reason": "Canonical source for preregistration requested by the task."
+   }
+  ]
+ },
+ {
+  "task_id": "T166",
+  "section": "4. Experiments - 4.1 The registered confirmatory test on fresh entries",
+  "candidates": [
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for establishing equivalence of means within a pre-specified margin and compares it with the power approach.",
+    "reason": "Primary source for the TOST equivalence procedure."
+   }
+  ]
+ },
+ {
+  "task_id": "T169",
+  "section": "4. Experiments - 4.1 The registered confirmatory test on fresh entries",
+  "candidates": [
+   {
+    "title": "The Statistical Sign Test",
+    "authors": [
+     "W. J. Dixon",
+     "A. M. Mood"
+    ],
+    "year": 1946,
+    "doi": "10.1080/01621459.1946.10501898",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded Dixon and Mood sign test."
+   }
+  ]
+ },
+ {
+  "task_id": "T171",
+  "section": "4. Experiments - 4.2 Access to the source bounds agreement",
+  "candidates": [
+   {
+    "title": "Europe PMC in 2023",
+    "authors": [
+     "Maria Rosonovski"
+    ],
+    "year": 2024,
+    "doi": "10.1093/nar/gkad1085",
+    "arxiv_id": "",
+    "summary": "Describes Europe PMC's literature database, full-text and annotation services as of 2023.",
+    "reason": "extra_references.bib rosonovski2024europe."
+   }
+  ]
+ },
+ {
+  "task_id": "T174",
+  "section": "4. Experiments - 4.3 Designs with few references",
+  "candidates": [
+   {
+    "title": "The Statistical Sign Test",
+    "authors": [
+     "W. J. Dixon",
+     "A. M. Mood"
+    ],
+    "year": 1946,
+    "doi": "10.1080/01621459.1946.10501898",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded Dixon and Mood sign test."
+   }
+  ]
+ },
+ {
+  "task_id": "T175",
+  "section": "4. Experiments - 4.4 Designs with many references",
+  "candidates": [
+   {
+    "title": "More Documents, Same Length: Isolating the Challenge of Multiple Documents in RAG",
+    "authors": [
+     "Shahar Levy",
+     "Nir Mazor",
+     "Lihi Shalmon",
+     "Michael Hassid",
+     "Gabriel Stanovsky"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2503.04388",
+    "summary": "Holds context length and position of relevant information fixed while varying the number of documents; more documents lowers performance for most LLMs (up to about 20%).",
+    "reason": "Directly isolates the number of documents from total length."
+   }
+  ]
+ },
+ {
+  "task_id": "T176",
+  "section": "4. Experiments - 4.5 Reading better within what access allows",
+  "candidates": [
+   {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": [
+     "Aman Madaan",
+     "Niket Tandon",
+     "Prakhar Gupta"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2303.17651",
+    "summary": "",
+    "reason": "Seeded Self-Refine."
+   }
+  ]
+ },
+ {
+  "task_id": "T186",
+  "section": "4. Experiments - 4.6 Memory, add-ons, the audit and small runs",
+  "candidates": [
+   {
+    "title": "Time Travel in LLMs: Tracing Data Contamination in Large Language Models",
+    "authors": [
+     "Shahriar Golchin",
+     "Mihai Surdeanu"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2308.08493",
+    "summary": "Detects test-set contamination by prompting models to complete dataset instances and comparing with references.",
+    "reason": "extra_references.bib golchin2024time."
+   }
+  ]
+ },
+ {
+  "task_id": "T187",
+  "section": "5. Discussion and Limitations - 5.1 What the evidence supports",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistration, specifying the analysis plan before observing outcomes, distinguishes confirmatory from exploratory research and reduces bias from data-dependent analysis.",
+    "reason": "Canonical source for preregistration requested by the task."
+   }
+  ]
+ },
+ {
+  "task_id": "T194",
+  "section": "Appendix - C. Main comparison: full results",
+  "candidates": [
+   {
+    "title": "The Statistical Sign Test",
+    "authors": [
+     "W. J. Dixon",
+     "A. M. Mood"
+    ],
+    "year": 1946,
+    "doi": "10.1080/01621459.1946.10501898",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded Dixon and Mood sign test."
+   }
+  ]
+ },
+ {
+  "task_id": "T196",
+  "section": "Appendix - H. Confirmatory study (Study C): protocol, robustness and secondary estimates",
+  "candidates": [
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for establishing equivalence of means within a pre-specified margin and compares it with the power approach.",
+    "reason": "Primary source for the TOST equivalence procedure."
+   }
+  ]
+ },
+ {
+  "task_id": "T201",
+  "section": "Appendix - J. Reconciled case database and learned curation guide",
+  "candidates": [
+   {
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": [
+     "Noah Shinn",
+     "Federico Cassano",
+     "Edward Berman"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2303.11366",
+    "summary": "",
+    "reason": "Seeded Reflexion."
+   }
+  ]
+ },
+ {
+  "task_id": "T211",
+  "section": "Appendix - L. Released systems (exploratory)",
+  "candidates": []
+ },
+ {
+  "task_id": "T212",
+  "section": "Appendix - L. Released systems (exploratory)",
+  "candidates": []
+ }
+]

@@ -1,0 +1,1119 @@
+[
+ {
+  "task_id": "T001",
+  "section": "Introduction",
+  "candidates": [
+   {
+    "title": "OMIM.org: Online Mendelian Inheritance in Man (OMIM®), an online catalog of human genes and genetic disorders",
+    "authors": [
+     "Joanna S. Amberger",
+     "Carol A. Bocchini",
+     "François Schiettecatte",
+     "Alan F. Scott",
+     "Ada Hamosh"
+    ],
+    "year": 2014,
+    "doi": "10.1093/nar/gku1205",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "OMIM as the reference catalogue."
+   },
+   {
+    "title": "ClinVar: improving access to variant interpretations and supporting evidence",
+    "authors": [
+     "Melissa J Landrum",
+     "Jennifer M Lee",
+     "Mark Benson",
+     "Garth R Brown",
+     "Chen Chao",
+     "Shanmuga Chitipiralla"
+    ],
+    "year": 2017,
+    "doi": "10.1093/nar/gkx1153",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "ClinVar archives variant interpretations."
+   },
+   {
+    "title": "PubTator central: automated concept annotation for biomedical full text articles",
+    "authors": [
+     "Chih-Hsuan Wei",
+     "Alexis Allot",
+     "Robert Leaman",
+     "Zhiyong Lu"
+    ],
+    "year": 2019,
+    "doi": "10.1093/nar/gkz389",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Literature text-mining resource."
+   },
+   {
+    "title": "LitSumm: Large language models for literature summarisation of non-coding RNAs",
+    "authors": [
+     "Andrew Green",
+     "Carlos Ribas",
+     "Nancy Ontiveros-Palacios",
+     "Sam Griffiths-Jones",
+     "Anton I. Petrov",
+     "Alex Bateman"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.03056",
+    "summary": "",
+    "reason": "LLM curation of literature summaries."
+   },
+   {
+    "title": "A comprehensive and quantitative comparison of text-mining in 15 million full-text articles versus their corresponding abstracts",
+    "authors": [
+     "David Westergaard",
+     "Hans-Henrik Stærfeldt",
+     "Christian Tønsberg",
+     "Lars Juhl Jensen",
+     "Søren Brunak"
+    ],
+    "year": 2018,
+    "doi": "10.1371/journal.pcbi.1005962",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Access: full text vs abstracts."
+   },
+   {
+    "title": "The state of OA: a large-scale analysis of the prevalence and impact of Open Access articles",
+    "authors": [
+     "Heather Piwowar",
+     "Jason Priem",
+     "Vincent Larivière",
+     "Juan Pablo Alperin",
+     "Lisa Matthias",
+     "Bree Norlander"
+    ],
+    "year": 2018,
+    "doi": "10.7717/peerj.4375",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Access: open access prevalence."
+   },
+   {
+    "title": "The structural and content aspects of abstracts versus bodies of full text journal articles are different",
+    "authors": [
+     "K Bretonnel Cohen",
+     "Helen L Johnson",
+     "Karin Verspoor",
+     "Christophe Roeder",
+     "Lawrence E Hunter"
+    ],
+    "year": 2010,
+    "doi": "10.1186/1471-2105-11-492",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Access: abstracts differ from full text."
+   },
+   {
+    "title": "Evaluating the Clinical Validity of Gene-Disease Associations: An Evidence-Based Framework Developed by the Clinical Genome Resource",
+    "authors": [
+     "Natasha T. Strande",
+     "Erin Rooney Riggs",
+     "Adam H. Buchanan"
+    ],
+    "year": 2017,
+    "doi": "10.1016/j.ajhg.2017.04.015",
+    "arxiv_id": "",
+    "summary": "ClinGen's evidence-based framework for classifying the clinical validity of gene-disease relationships.",
+    "reason": "ClinGen framework (extra_references.bib strande2017evaluating)."
+   },
+   {
+    "title": "CurateGPT: A flexible language-model assisted biocuration tool",
+    "authors": [
+     "Harry Caufield",
+     "Carlo Kroll",
+     "Shawn T. O'Neil"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00046",
+    "summary": "LLM-assisted biocuration tool combining retrieval over knowledge bases and literature with generation for curators.",
+    "reason": "CurateGPT (extra_references.bib caufield2024curategpt)."
+   },
+   {
+    "title": "PubTator 3.0: an AI-powered literature resource for unlocking biomedical knowledge",
+    "authors": [
+     "Chih-Hsuan Wei",
+     "Alexis Allot",
+     "Po-Ting Lai"
+    ],
+    "year": 2024,
+    "doi": "10.1093/nar/gkae235",
+    "arxiv_id": "",
+    "summary": "AI-powered resource providing entity and relation annotations across PubMed abstracts and PMC full texts.",
+    "reason": "PubTator 3.0 (extra_references.bib wei2024pubtator)."
+   }
+  ]
+ },
+ {
+  "task_id": "T013",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistering analysis plans distinguishes confirmatory (prediction) from exploratory (postdiction) research and reduces overconfidence in post hoc findings.",
+    "reason": "Canonical source for preregistration separating confirmatory from exploratory claims."
+   },
+   {
+    "title": "A manifesto for reproducible science",
+    "authors": [
+     "Marcus R. Munafò",
+     "Brian A. Nosek",
+     "Dorothy V. M. Bishop"
+    ],
+    "year": 2017,
+    "doi": "10.1038/s41562-016-0021",
+    "arxiv_id": "",
+    "summary": "Lays out measures (including preregistration and registered reports) to improve the reliability and efficiency of scientific research.",
+    "reason": "Canonical reproducibility source motivating preregistration and protection against analytic flexibility."
+   },
+   {
+    "title": "Registered Reports: A new publishing initiative at Cortex",
+    "authors": [
+     "Christopher D. Chambers"
+    ],
+    "year": 2013,
+    "doi": "10.1016/j.cortex.2012.12.016",
+    "arxiv_id": "",
+    "summary": "Introduces the Registered Reports format, in which study protocols are peer reviewed and accepted before results are known.",
+    "reason": "Origin of the registered-report format referenced for confirmatory evaluation."
+   },
+   {
+    "title": "Pre-registration for Predictive Modeling",
+    "authors": [
+     "Jake M. Hofman",
+     "Angelos Chatzimparmpas",
+     "Amit Sharma"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.18807",
+    "summary": "Proposes a pre-registration protocol for predictive modelling/ML studies to separate confirmatory from exploratory analysis and limit researcher degrees of freedom.",
+    "reason": "Uptake of preregistration in machine learning."
+   },
+   {
+    "title": "Preregistering NLP research",
+    "authors": [
+     "Emiel van Miltenburg",
+     "Chris van der Lee",
+     "Emiel Krahmer"
+    ],
+    "year": 2021,
+    "doi": "10.18653/v1/2021.naacl-main.51",
+    "arxiv_id": "2103.06944",
+    "summary": "Discusses how NLP researchers could preregister studies, proposes preregistration questions for different study types and argues for registered reports in NLP (NAACL 2021).",
+    "reason": "Primary source on preregistration in NLP."
+   },
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for establishing equivalence within a pre-specified margin and compares it with the power approach.",
+    "reason": "Canonical TOST paper for equivalence within a margin fixed in advance."
+   },
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniël Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Primer explaining how to set equivalence bounds and use TOST to reject effects as large as or larger than a smallest effect size of interest.",
+    "reason": "Lakens's equivalence-testing primer."
+   },
+   {
+    "title": "Equivalence Testing for Psychological Research: A Tutorial",
+    "authors": [
+     "Daniël Lakens",
+     "Anne M. Scheel",
+     "Peder M. Isager"
+    ],
+    "year": 2018,
+    "doi": "10.1177/2515245918770963",
+    "arxiv_id": "",
+    "summary": "Tutorial on justifying equivalence margins and performing equivalence tests instead of interpreting non-significant results as absence of an effect.",
+    "reason": "Supports the rule that equivalence needs a margin fixed in advance."
+   },
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Describes closed multiple testing procedures including fixed-sequence (a priori ordered) testing and gatekeeper procedures that control familywise error.",
+    "reason": "Canonical source for fixed-sequence testing of ordered hypotheses."
+   },
+   {
+    "title": "A fixed sequence Bonferroni procedure for testing multiple endpoints",
+    "authors": [
+     "Brian L. Wiens"
+    ],
+    "year": 2003,
+    "doi": "10.1002/pst.64",
+    "arxiv_id": "",
+    "summary": "Proposes a fixed-sequence Bonferroni procedure that tests ordered endpoints while controlling familywise error.",
+    "reason": "Further source for fixed-sequence multiple testing."
+   },
+   {
+    "title": "Safety Under Scaffolding: How Evaluation Conditions Shape Measured Safety",
+    "authors": [
+     "David Gringras"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2603.10044",
+    "summary": "LLM safety evaluation that uses a fixed equivalence margin of plus or minus 2 percentage points to test whether evaluation conditions change measured safety.",
+    "reason": "An ML/LLM evaluation applying an equivalence margin to compare conditions."
+   },
+   {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": [
+     "Evan Miller"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00640",
+    "summary": "Recommends treating eval questions as samples, reporting standard errors, using paired-difference tests and power analysis when comparing language models.",
+    "reason": "Statistical practice for LLM evaluation; paired comparisons."
+   }
+  ]
+ },
+ {
+  "task_id": "T014",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "Preregistering NLP research",
+    "authors": [
+     "Emiel van Miltenburg",
+     "Chris van der Lee",
+     "Emiel Krahmer"
+    ],
+    "year": 2021,
+    "doi": "10.18653/v1/2021.naacl-main.51",
+    "arxiv_id": "2103.06944",
+    "summary": "Discusses how NLP researchers could preregister studies, proposes preregistration questions for different study types and argues for registered reports in NLP (NAACL 2021).",
+    "reason": "Primary source on preregistration in NLP."
+   },
+   {
+    "title": "The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing",
+    "authors": [
+     "Rotem Dror",
+     "Gili Baumer",
+     "Segev Shlomov",
+     "Roi Reichart"
+    ],
+    "year": 2018,
+    "doi": "10.18653/v1/P18-1128",
+    "arxiv_id": "",
+    "summary": "Surveys significance-testing practice in ACL papers, finds it often missing or misapplied and gives a protocol for choosing tests.",
+    "reason": "Statistical-practice paper for NLP evaluation."
+   },
+   {
+    "title": "With Little Power Comes Great Responsibility",
+    "authors": [
+     "Dallas Card",
+     "Peter Henderson",
+     "Urvashi Khandelwal",
+     "Robin Jia",
+     "Kyle Mahowald",
+     "Dan Jurafsky"
+    ],
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-main.745",
+    "arxiv_id": "2010.06595",
+    "summary": "Shows many NLP experiments are underpowered to detect the differences they claim and recommends power analyses.",
+    "reason": "Statistical power in NLP comparisons."
+   },
+   {
+    "title": "Accounting for Variance in Machine Learning Benchmarks",
+    "authors": [
+     "Xavier Bouthillier",
+     "Pierre Delaunay",
+     "Mirko Bronzi"
+    ],
+    "year": 2021,
+    "doi": "",
+    "arxiv_id": "2103.03098",
+    "summary": "Quantifies sources of variance in ML benchmarks and shows that ignoring them leads to unreliable conclusions about which method is better.",
+    "reason": "Run-to-run variation and reliable comparison in ML."
+   },
+   {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": [
+     "Evan Miller"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00640",
+    "summary": "Recommends treating eval questions as samples, reporting standard errors, using paired-difference tests and power analysis when comparing language models.",
+    "reason": "Statistical practice for LLM evaluation; paired comparisons."
+   },
+   {
+    "title": "Show Your Work: Improved Reporting of Experimental Results",
+    "authors": [
+     "Jesse Dodge",
+     "Suchin Gururangan",
+     "Dallas Card",
+     "Roy Schwartz",
+     "Noah A. Smith"
+    ],
+    "year": 2019,
+    "doi": "",
+    "arxiv_id": "1909.03004",
+    "summary": "Shows that conclusions about model superiority depend on tuning budget and proposes expected validation performance reporting.",
+    "reason": "Reporting practice in NLP comparisons."
+   },
+   {
+    "title": "Experimental Standards for Deep Learning in Natural Language Processing Research",
+    "authors": [
+     "Dennis Ulmer",
+     "Elisa Bassignana",
+     "Max Müller-Eberstein"
+    ],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2204.06251",
+    "summary": "Proposes experimental standards for deep-learning NLP research covering data, codebase, models, evaluation and significance testing.",
+    "reason": "NLP experimental standards related to confirmatory evaluation."
+   },
+   {
+    "title": "Deep Dominance - How to Properly Compare Deep Neural Models",
+    "authors": [
+     "Rotem Dror",
+     "Segev Shlomov",
+     "Roi Reichart"
+    ],
+    "year": 2019,
+    "doi": "10.18653/v1/P19-1266",
+    "arxiv_id": "",
+    "summary": "Proposes almost stochastic dominance testing to compare deep models across random seeds.",
+    "reason": "Statistically sound comparison of NLP systems."
+   },
+   {
+    "title": "Lessons from the Trenches on Reproducible Evaluation of Language Models",
+    "authors": [
+     "Stella Biderman",
+     "Hailey Schoelkopf",
+     "Lintang Sutawika"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.14782",
+    "summary": "Describes common pitfalls in LM evaluation (prompt sensitivity, implementation details, lack of uncertainty reporting) and best practices.",
+    "reason": "LLM evaluation reporting practice."
+   },
+   {
+    "title": "State of the Art: Reproducibility in Artificial Intelligence",
+    "authors": [
+     "Odd Erik Gundersen",
+     "Sigbjørn Kjensmo"
+    ],
+    "year": 2018,
+    "doi": "10.1609/aaai.v32i1.11503",
+    "arxiv_id": "",
+    "summary": "Surveys 400 AI papers and finds that few document methods, data and experiments well enough to be reproduced.",
+    "reason": "Evidence that ML papers rarely document analysis plans."
+   },
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistering analysis plans distinguishes confirmatory (prediction) from exploratory (postdiction) research and reduces overconfidence in post hoc findings.",
+    "reason": "Canonical source for preregistration separating confirmatory from exploratory claims."
+   },
+   {
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+     "Paul Röttger",
+     "Hannah Rose Kirk",
+     "Bertie Vidgen",
+     "Giuseppe Attanasio",
+     "Federico Bianchi",
+     "Dirk Hovy"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.naacl-long.301",
+    "arxiv_id": "2308.01263",
+    "summary": "Test suite of safe prompts across ten prompt types (with contrasting unsafe prompts) showing that LLMs refuse many clearly safe requests.",
+    "reason": "Evidence that refusals of benign prompts occur."
+   },
+   {
+    "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+    "authors": [
+     "Justin Cui",
+     "Wei-Lin Chiang",
+     "Ion Stoica",
+     "Cho-Jui Hsieh"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.20947",
+    "summary": "Large-scale over-refusal benchmark (80,000 seemingly toxic but benign prompts) showing most LLMs trade safety for over-refusal (ICML 2025).",
+    "reason": "Evidence that over-refusal of benign prompts is common."
+   }
+  ]
+ },
+ {
+  "task_id": "T021",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "The Statistical Crisis in Science",
+    "authors": [
+     "Andrew Gelman",
+     "Eric Loken"
+    ],
+    "year": 2014,
+    "doi": "10.1511/2014.111.460",
+    "arxiv_id": "",
+    "summary": "Explains the 'garden of forking paths': data-dependent analysis choices make many statistically significant comparisons fail to replicate even without deliberate p-hacking.",
+    "reason": "Canonical forking-paths source."
+   },
+   {
+    "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+    "authors": [
+     "Joseph P. Simmons",
+     "Leif D. Nelson",
+     "Uri Simonsohn"
+    ],
+    "year": 2011,
+    "doi": "10.1177/0956797611417632",
+    "arxiv_id": "",
+    "summary": "Shows that researcher degrees of freedom in data collection and analysis inflate false-positive rates far above nominal levels.",
+    "reason": "Canonical source on researcher degrees of freedom."
+   },
+   {
+    "title": "Degrees of Freedom in Planning, Running, Analyzing, and Reporting Psychological Studies: A Checklist to Avoid p-Hacking",
+    "authors": [
+     "Jelte M. Wicherts",
+     "Coosje L. S. Veldkamp",
+     "Hilde E. M. Augusteijn"
+    ],
+    "year": 2016,
+    "doi": "10.3389/fpsyg.2016.01832",
+    "arxiv_id": "",
+    "summary": "Catalogues 34 researcher degrees of freedom and offers a checklist to avoid p-hacking, supporting preregistration.",
+    "reason": "Researcher degrees of freedom; status of post hoc choices."
+   },
+   {
+    "title": "Increasing Transparency Through a Multiverse Analysis",
+    "authors": [
+     "Sara Steegen",
+     "Francis Tuerlinckx",
+     "Andrew Gelman",
+     "Wolf Vanpaemel"
+    ],
+    "year": 2016,
+    "doi": "10.1177/1745691616658637",
+    "arxiv_id": "",
+    "summary": "Proposes multiverse analysis: reporting results across all reasonable data-processing choices to show how fragile a finding is.",
+    "reason": "Response to forking paths; robustness across analysis choices."
+   },
+   {
+    "title": "Many Analysts, One Data Set: Making Transparent How Variations in Analytic Choices Affect Results",
+    "authors": [
+     "Raphael Silberzahn",
+     "Eric L. Uhlmann",
+     "Dan P. Martin"
+    ],
+    "year": 2018,
+    "doi": "10.1177/2515245917747646",
+    "arxiv_id": "",
+    "summary": "29 teams analysing the same data reached varied conclusions, showing analytic choices substantially affect results.",
+    "reason": "Empirical evidence that analysis choices change conclusions."
+   },
+   {
+    "title": "Modeling the Machine Learning Multiverse",
+    "authors": [
+     "Samuel J. Bell",
+     "Onno P. Kampman",
+     "Jesse Dodge",
+     "Neil D. Lawrence"
+    ],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2206.05985",
+    "summary": "Applies multiverse analysis to ML research, showing that conclusions depend on often-unreported design and hyperparameter choices (NeurIPS 2022).",
+    "reason": "Forking paths in machine learning."
+   },
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistering analysis plans distinguishes confirmatory (prediction) from exploratory (postdiction) research and reduces overconfidence in post hoc findings.",
+    "reason": "Canonical source for preregistration separating confirmatory from exploratory claims."
+   },
+   {
+    "title": "A manifesto for reproducible science",
+    "authors": [
+     "Marcus R. Munafò",
+     "Brian A. Nosek",
+     "Dorothy V. M. Bishop"
+    ],
+    "year": 2017,
+    "doi": "10.1038/s41562-016-0021",
+    "arxiv_id": "",
+    "summary": "Lays out measures (including preregistration and registered reports) to improve the reliability and efficiency of scientific research.",
+    "reason": "Canonical reproducibility source motivating preregistration and protection against analytic flexibility."
+   },
+   {
+    "title": "Why Most Published Research Findings Are False",
+    "authors": [
+     "John P. A. Ioannidis"
+    ],
+    "year": 2005,
+    "doi": "10.1371/journal.pmed.0020124",
+    "arxiv_id": "",
+    "summary": "Argues that flexibility in designs and analyses, small effects and bias make most published findings likely false.",
+    "reason": "Classic motivation for confirmatory protocols."
+   }
+  ]
+ },
+ {
+  "task_id": "T027",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "ClinVar: improving access to variant interpretations and supporting evidence",
+    "authors": [
+     "Melissa J Landrum",
+     "Jennifer M Lee",
+     "Mark Benson",
+     "Garth R Brown",
+     "Chen Chao",
+     "Shanmuga Chitipiralla"
+    ],
+    "year": 2017,
+    "doi": "10.1093/nar/gkx1153",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Requested Landrum et al. ClinVar paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T035",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "SLIDERS: Evidence Synthesis with Autonomous Database Reconciliation for Systematic Reviews",
+    "authors": [
+     "Harshit Joshi",
+     "Priyank Shethia",
+     "Jadelynn Dao",
+     "Monica S. Lam"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2604.22294",
+    "summary": "Extracts structured records from document chunks into a database, reconciles them with an agent (deduplication, conflict resolution, aggregation) and answers questions from the curated database; reports near-90% accuracy on 6M-11M-token corpora.",
+    "reason": "SLIDERS primary paper (extra_references.bib joshi2026sliders)."
+   }
+  ]
+ },
+ {
+  "task_id": "T062",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Harnessing generative AI to annotate the severity of all phenotypic abnormalities within the Human Phenotype Ontology",
+    "authors": [
+     "Kitty B Murphy",
+     "Brian M Schilder",
+     "Nathan G Skene"
+    ],
+    "year": 2024,
+    "doi": "10.1101/2024.06.10.24308475",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded paper requested by exact title."
+   }
+  ]
+ },
+ {
+  "task_id": "T063",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "AutoPM3: enhancing variant interpretation via LLM-driven PM3 evidence extraction from scientific literature",
+    "authors": [
+     "S. Li",
+     "Y. Wang",
+     "C. M. Liu",
+     "Y. Huang",
+     "T. W. Lam",
+     "R. Luo"
+    ],
+    "year": 2025,
+    "doi": "10.1093/bioinformatics/btaf382",
+    "arxiv_id": "",
+    "summary": "LLM-driven pipeline that extracts ACMG PM3 (in trans) evidence for variant interpretation from scientific literature.",
+    "reason": "AutoPM3 primary paper (extra_references.bib li2025autopm3)."
+   }
+  ]
+ },
+ {
+  "task_id": "T070",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Reframing AI for Rare Disease Recognition",
+    "authors": [
+     "Wei-Qi Wei",
+     "Chao Yan",
+     "Wu-Chen Su",
+     "Yi Xin",
+     "Monika Grabowska",
+     "Vern Kerchberger"
+    ],
+    "year": 2026,
+    "doi": "10.21203/rs.3.rs-9036259/v1",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Seeded GEN-KnowRD paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T073",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Frontier LLM-based agents can overcome the ontology curation bottleneck for natural phenotypes",
+    "authors": [
+     "James P. Balhoff",
+     "Hilmar Lapp"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2605.28965",
+    "summary": "Five frontier LLM agents given source PDFs, annotation guide, ontologies and a validator produced phenotype annotations within the range of variability of three human curators on the Dahdul et al. benchmark, beating Semantic CharaParser.",
+    "reason": "Balhoff and Lapp agentic ontology curation study (extra_references.bib balhoff2026frontier)."
+   }
+  ]
+ },
+ {
+  "task_id": "T074",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+    "authors": [
+     "Michael D. Skarlinski",
+     "Sam Cox",
+     "Jon M. Laurent",
+     "James D. Braza",
+     "Michaela Hinks",
+     "Andrew D. White"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.13740",
+    "summary": "Introduces PaperQA2, a literature agent that matches or exceeds experts on retrieval and summarisation tasks, and WikiCrow, which writes cited Wikipedia-style gene articles.",
+    "reason": "PaperQA2 primary paper (extra_references.bib skarlinski2024language)."
+   }
+  ]
+ },
+ {
+  "task_id": "T094",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Data Contamination Through the Lens of Time",
+    "authors": [
+     "Manley Roberts",
+     "Himanshu Thakur",
+     "Christine Herlihy",
+     "Colin White",
+     "Samuel Dooley"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.10628",
+    "summary": "",
+    "reason": "Seeded paper requested by exact title."
+   }
+  ]
+ },
+ {
+  "task_id": "T095",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+    "authors": [
+     "Naman Jain",
+     "King Han",
+     "Alex Gu",
+     "Wen-Ding Li",
+     "Fanjia Yan",
+     "Tianjun Zhang"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2403.07974",
+    "summary": "",
+    "reason": "Seeded LiveCodeBench paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T100",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+    "authors": [
+     "Qingyan Guo",
+     "Rui Wang",
+     "Junliang Guo",
+     "Bei Li",
+     "Kaitao Song",
+     "Xu Tan"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2309.08532",
+    "summary": "",
+    "reason": "Seeded EvoPrompt paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T106",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "authors": [
+     "Jie Huang",
+     "Xinyun Chen",
+     "Swaroop Mishra",
+     "Huaixiu Steven Zheng",
+     "Adams Wei Yu",
+     "Xinying Song"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.01798",
+    "summary": "",
+    "reason": "Seeded paper requested by exact title."
+   }
+  ]
+ },
+ {
+  "task_id": "T108",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Universal Self-Consistency for Large Language Model Generation",
+    "authors": [
+     "Xinyun Chen",
+     "Renat Aksitov",
+     "Uri Alon",
+     "Jie Ren",
+     "Kefan Xiao",
+     "Pengcheng Yin"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.17311",
+    "summary": "",
+    "reason": "Seeded paper requested by exact title."
+   }
+  ]
+ },
+ {
+  "task_id": "T129",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+     "Paul Röttger",
+     "Hannah Rose Kirk",
+     "Bertie Vidgen",
+     "Giuseppe Attanasio",
+     "Federico Bianchi",
+     "Dirk Hovy"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.naacl-long.301",
+    "arxiv_id": "2308.01263",
+    "summary": "Test suite of safe prompts across ten prompt types (with contrasting unsafe prompts) showing that LLMs refuse many clearly safe requests.",
+    "reason": "Evidence that refusals of benign prompts occur."
+   }
+  ]
+ },
+ {
+  "task_id": "T130",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+    "authors": [
+     "Justin Cui",
+     "Wei-Lin Chiang",
+     "Ion Stoica",
+     "Cho-Jui Hsieh"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.20947",
+    "summary": "Large-scale over-refusal benchmark (80,000 seemingly toxic but benign prompts) showing most LLMs trade safety for over-refusal (ICML 2025).",
+    "reason": "Evidence that over-refusal of benign prompts is common."
+   }
+  ]
+ },
+ {
+  "task_id": "T139",
+  "section": "3. Benchmark and Strategies - 3.2 Strategies and settings",
+  "candidates": [
+   {
+    "title": "Claude Opus 5.5 System Card",
+    "authors": [
+     "Anthropic"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "",
+    "summary": "Anthropic's system card for Claude Opus 5.5 (released 22 September 2026), reporting capability and safety evaluations of the model.",
+    "reason": "Model card for the single model used in all strategies."
+   }
+  ]
+ },
+ {
+  "task_id": "T154",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "Bootstrap Methods: Another Look at the Jackknife",
+    "authors": [
+     "B. Efron"
+    ],
+    "year": 1979,
+    "doi": "10.1214/aos/1176344552",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Efron 1979 bootstrap."
+   }
+  ]
+ },
+ {
+  "task_id": "T159",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Describes closed multiple testing procedures including fixed-sequence (a priori ordered) testing and gatekeeper procedures that control familywise error.",
+    "reason": "Canonical source for fixed-sequence testing of ordered hypotheses."
+   }
+  ]
+ },
+ {
+  "task_id": "T168",
+  "section": "4. Experiments - 4.1 The registered confirmatory test on fresh entries",
+  "candidates": [
+   {
+    "title": "Bootstrap Methods: Another Look at the Jackknife",
+    "authors": [
+     "B. Efron"
+    ],
+    "year": 1979,
+    "doi": "10.1214/aos/1176344552",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Efron 1979 bootstrap."
+   }
+  ]
+ },
+ {
+  "task_id": "T178",
+  "section": "4. Experiments - 4.5 Reading better within what access allows",
+  "candidates": [
+   {
+    "title": "Universal Self-Consistency for Large Language Model Generation",
+    "authors": [
+     "Xinyun Chen",
+     "Renat Aksitov",
+     "Uri Alon",
+     "Jie Ren",
+     "Kefan Xiao",
+     "Pengcheng Yin"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.17311",
+    "summary": "",
+    "reason": "Seeded paper; multi-draft merge relates to USC."
+   }
+  ]
+ },
+ {
+  "task_id": "T182",
+  "section": "4. Experiments - 4.6 Memory, add-ons, the audit and small runs",
+  "candidates": [
+   {
+    "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+    "authors": [
+     "Michael D. Skarlinski",
+     "Sam Cox",
+     "Jon M. Laurent",
+     "James D. Braza",
+     "Michaela Hinks",
+     "Andrew D. White"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.13740",
+    "summary": "Introduces PaperQA2, a literature agent that matches or exceeds experts on retrieval and summarisation tasks, and WikiCrow, which writes cited Wikipedia-style gene articles.",
+    "reason": "PaperQA2 primary paper (extra_references.bib skarlinski2024language)."
+   }
+  ]
+ },
+ {
+  "task_id": "T185",
+  "section": "4. Experiments - 4.6 Memory, add-ons, the audit and small runs",
+  "candidates": [
+   {
+    "title": "Data Contamination Through the Lens of Time",
+    "authors": [
+     "Manley Roberts",
+     "Himanshu Thakur",
+     "Christine Herlihy",
+     "Colin White",
+     "Samuel Dooley"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.10628",
+    "summary": "",
+    "reason": "Seeded paper requested by exact title."
+   }
+  ]
+ },
+ {
+  "task_id": "T191",
+  "section": "Appendix - B. Strategies, model settings and guards",
+  "candidates": [
+   {
+    "title": "Claude Opus 5.5 System Card",
+    "authors": [
+     "Anthropic"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "",
+    "summary": "Anthropic's system card for Claude Opus 5.5 (released 22 September 2026), reporting capability and safety evaluations of the model.",
+    "reason": "Model card for the single model used in all strategies."
+   }
+  ]
+ },
+ {
+  "task_id": "T203",
+  "section": "Appendix - L. Released systems (exploratory)",
+  "candidates": [
+   {
+    "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+    "authors": [
+     "Michael D. Skarlinski",
+     "Sam Cox",
+     "Jon M. Laurent",
+     "James D. Braza",
+     "Michaela Hinks",
+     "Andrew D. White"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.13740",
+    "summary": "Introduces PaperQA2, a literature agent that matches or exceeds experts on retrieval and summarisation tasks, and WikiCrow, which writes cited Wikipedia-style gene articles.",
+    "reason": "PaperQA2 primary paper (extra_references.bib skarlinski2024language)."
+   }
+  ]
+ },
+ {
+  "task_id": "T207",
+  "section": "Appendix - L. Released systems (exploratory)",
+  "candidates": [
+   {
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "authors": [
+     "Nils Reimers",
+     "Iryna Gurevych"
+    ],
+    "year": 2019,
+    "doi": "",
+    "arxiv_id": "1908.10084",
+    "summary": "",
+    "reason": "Seeded Sentence-BERT paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T209",
+  "section": "Appendix - L. Released systems (exploratory)",
+  "candidates": [
+   {
+    "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+    "authors": [
+     "Adam Paszke",
+     "Sam Gross",
+     "Francisco Massa",
+     "Adam Lerer",
+     "James Bradbury",
+     "Gregory Chanan"
+    ],
+    "year": 2019,
+    "doi": "",
+    "arxiv_id": "1912.01703",
+    "summary": "",
+    "reason": "Seeded PyTorch paper."
+   }
+  ]
+ }
+]

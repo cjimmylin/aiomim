@@ -39,7 +39,9 @@
     "year": 2010,
     "abstract": "[Summary from web search, not the published abstract] Shows abstracts and article bodies differ structurally and in content, affecting text-mining performance.",
     "citation_count": 108,
-    "sections": [],
+    "sections": [
+      "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)"
+    ],
     "reason": "Abstract-only vs full-text consequences.",
     "journal": "BMC Bioinformatics",
     "volume": "11",
@@ -196,7 +198,9 @@
     "year": 2025,
     "abstract": "Recent advancements in Large Language Models (LLMs) have demonstrated significant progress in various areas, such as text generation and code synthesis. However, the reliability of performance evaluation has come under scrutiny due to data contamination-the unintended overlap between training and test datasets. This overlap has the potential to artificially inflate model performance, as LLMs are typically trained on extensive datasets scraped from publicly available sources. These datasets often inadvertently overlap with the benchmarks used for evaluation, leading to an overestimation of the models' true generalization capabilities. In this paper, we first examine the definition and impacts of data contamination. Secondly, we review methods for contamination-free evaluation, focusing on three strategies: data updating-based methods, data rewriting-based methods, and prevention-based methods. Specifically, we highlight dynamic benchmarks and LLM-driven evaluation methods. Finally, we categorize contamination detecting methods based on model information dependency: white-Box, gray-Box, and black-Box detection approaches. Our survey highlights the requirements for more rigorous evaluation protocols and proposes future directions for addressing data contamination challenges.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Survey.",
     "journal": null,
     "volume": null,
@@ -256,7 +260,9 @@
     "year": 2025,
     "abstract": "Data contamination has received increasing attention in the era of large language models (LLMs) due to their reliance on vast Internet-derived training corpora. To mitigate the risk of potential data contamination, LLM benchmarking has undergone a transformation from static to dynamic benchmarking. In this work, we conduct an in-depth analysis of existing static to dynamic benchmarking methods aimed at reducing data contamination risks. We first examine methods that enhance static benchmarks and identify their inherent limitations. We then highlight a critical gap-the lack of standardized criteria for evaluating dynamic benchmarks. Based on this observation, we propose a series of optimal design principles for dynamic benchmarking and analyze the limitations of existing dynamic benchmarks. This survey provides a concise yet comprehensive overview of recent advancements in data contamination research, offering valuable insights and a clear guide for future research efforts. We maintain a GitHub repository to continuously collect both static and dynamic benchmarking methods for LLMs. The repository can be found at this link.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Contamination and dynamic benchmarks.",
     "journal": null,
     "volume": null,
@@ -334,7 +340,9 @@
     "year": 2024,
     "abstract": "Language Model Programs, i.e. sophisticated pipelines of modular language model (LM) calls, are increasingly advancing NLP tasks, but they require crafting prompts that are jointly effective for all modules. We study prompt optimization for LM programs, i.e. how to update these prompts to maximize a downstream metric without access to module-level labels or gradients. To make this tractable, we factorize our problem into optimizing the free-form instructions and few-shot demonstrations of every module and introduce several strategies to craft task-grounded instructions and navigate credit assignment across modules. Our strategies include (i) program- and data-aware techniques for proposing effective instructions, (ii) a stochastic mini-batch evaluation function for learning a surrogate model of our objective, and (iii) a meta-optimization procedure in which we refine how LMs construct proposals over time. Using these insights we develop MIPRO, a novel algorithm for optimizing LM programs. MIPRO outperforms baseline optimizers on five of seven diverse multi-stage LM programs using a best-in-class open-source model (Llama-3-8B), by as high as 13% accuracy. We have released our new optimizers and benchmark in DSPy at http://dspy.ai",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
     "reason": "Prompt optimiser with search budget.",
     "journal": null,
     "volume": null,
@@ -452,7 +460,9 @@
     "year": 2023,
     "abstract": "The ML community is rapidly exploring techniques for prompting language models (LMs) and for stacking them into pipelines that solve complex tasks. Unfortunately, existing LM pipelines are typically implemented using hard-coded \"prompt templates\", i.e. lengthy strings discovered via trial and error. Toward a more systematic approach for developing and optimizing LM pipelines, we introduce DSPy, a programming model that abstracts LM pipelines as text transformation graphs, i.e. imperative computational graphs where LMs are invoked through declarative modules. DSPy modules are parameterized, meaning they can learn (by creating and collecting demonstrations) how to apply compositions of prompting, finetuning, augmentation, and reasoning techniques. We design a compiler that will optimize any DSPy pipeline to maximize a given metric. We conduct two case studies, showing that succinct DSPy programs can express and optimize sophisticated LM pipelines that reason about math word problems, tackle multi-hop retrieval, answer complex questions, and control agent loops. Within minutes of compiling, a few lines of DSPy allow GPT-3.5 and llama2-13b-chat to self-bootstrap pipelines that outperform standard few-shot prompting (generally by over 25% and 65%, respectively) and pipelines with expert-created demonstrations (by up to 5-46% and 16-40%, respectively). On top of that, DSPy programs compiled to open and relatively small LMs like 770M-parameter T5 and llama2-13b-chat are competitive ... [Truncated]",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
     "reason": "Framework for prompt optimisation.",
     "journal": null,
     "volume": null,
@@ -479,7 +489,9 @@
     "year": 2023,
     "abstract": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. Reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning). For example, Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80%. We also conduct ablation and analysis studies using different feedback signals, feedback incorporation methods, and agent types, and provide insights into how they affect performance.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Appendix - J. Reconciled case database and learned curation guide"
+    ],
     "reason": "Verbal feedback learning.",
     "journal": null,
     "volume": null,
@@ -550,7 +562,10 @@
     "year": 2024,
     "abstract": "Existing metrics for evaluating the factuality of long-form text, such as FACTSCORE (Min et al., 2023) and SAFE (Wei et al., 2024), decompose an input text into \"atomic claims\" and verify each against a knowledge base like Wikipedia. These metrics are not suitable for most generation tasks because they assume that every claim is verifiable (i.e., can plausibly be proven true or false). We address this issue with VERISCORE, a metric for diverse long-form generation tasks that contain both verifiable and unverifiable content. VERISCORE can be effectively implemented with either closed or fine-tuned open-weight language models, and human evaluation confirms that VERISCORE's extracted claims are more sensible than those from competing methods across eight different long-form tasks. We use VERISCORE to evaluate generations from 16 different models across multiple long-form tasks and find that while GPT-4o is the best-performing model overall, open-weight models such as Mixtral-8x22 are closing the gap. We show that an LM's VERISCORE on one task (e.g., biography generation) does not necessarily correlate to its VERISCORE on a different task (e.g., long-form QA), highlighting the need for expanding factuality evaluation across tasks with varying fact density.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction",
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
     "reason": "Claim-level factuality metric for long-form text",
     "journal": null,
     "volume": null,
@@ -583,7 +598,9 @@
     "year": 2020,
     "abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we f... [Truncated]",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Foundational RAG",
     "journal": null,
     "volume": null,
@@ -614,7 +631,10 @@
     "year": 2021,
     "abstract": "With recent improvements in natural language generation (NLG) models for various applications, it has become imperative to have the means to identify and evaluate whether NLG output is only sharing verifiable information about the external world. In this work, we present a new evaluation framework entitled Attributable to Identified Sources (AIS) for assessing the output of natural language generation models, when such output pertains to the external world. We first define AIS and introduce a two-stage annotation pipeline for allowing annotators to appropriately evaluate model output according to AIS guidelines. We empirically validate this approach on generation datasets spanning three tasks (two conversational QA datasets, a summarization dataset, and a table-to-text dataset) via human evaluation studies that suggest that AIS could serve as a common framework for measuring whether model-generated statements are supported by underlying sources. We release guidelines for the human evaluation studies.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction",
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
     "reason": "Attribution evaluation of generated text against sources",
     "journal": null,
     "volume": null,
@@ -638,7 +658,9 @@
     "year": 2023,
     "abstract": "Generative search engines directly generate responses to user queries, along with in-line citations. A prerequisite trait of a trustworthy generative search engine is verifiability, i.e., systems should cite comprehensively (high citation recall; all statements are fully supported by citations) and accurately (high citation precision; every cite supports its associated statement). We conduct human evaluation to audit four popular generative search engines -- Bing Chat, NeevaAI, perplexity.ai, and YouChat -- across a diverse set of queries from a variety of sources (e.g., historical Google user queries, dynamically-collected open-ended questions on Reddit, etc.). We find that responses from existing generative search engines are fluent and appear informative, but frequently contain unsupported statements and inaccurate citations: on average, a mere 51.5% of generated sentences are fully supported by citations and only 74.5% of citations support their associated sentence. We believe that these results are concerningly low for systems that may serve as a primary tool for information-seeking users, especially given their facade of trustworthiness. We hope that our results further motivate the development of trustworthy generative search engines and help researchers and users better understand the shortcomings of existing commercial systems.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Audit of whether cited sources support generated claims",
     "journal": null,
     "volume": null,
@@ -703,7 +725,9 @@
     "year": 2023,
     "abstract": "Despite their remarkable capabilities, large language models (LLMs) often produce responses containing factual inaccuracies due to their sole reliance on the parametric knowledge they encapsulate. Retrieval-Augmented Generation (RAG), an ad hoc approach that augments LMs with retrieval of relevant knowledge, decreases such issues. However, indiscriminately retrieving and incorporating a fixed number of retrieved passages, regardless of whether retrieval is necessary, or passages are relevant, diminishes LM versatility or can lead to unhelpful response generation. We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (Self-RAG) that enhances an LM's quality and factuality through retrieval and self-reflection. Our framework trains a single arbitrary LM that adaptively retrieves passages on-demand, and generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens. Generating reflection tokens makes the LM controllable during the inference phase, enabling it to tailor its behavior to diverse task requirements. Experiments show that Self-RAG (7B and 13B parameters) significantly outperforms state-of-the-art LLMs and retrieval-augmented models on a diverse set of tasks. Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form gener... [Truncated]",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Retrieval-augmented generation with critique",
     "journal": null,
     "volume": null,
@@ -775,7 +799,9 @@
     "year": 2026,
     "abstract": "Abstract Rare diseases affect over 300 million people worldwide, yet patients often endure years-long diagnostic delays that limit timely intervention and trial opportunities. Computational rare disease recognition (RDR) remains constrained by knowledge resources that are often incomplete, heterogeneous, and dependent on extensive multi-disciplinary expert curation that cannot scale. Large language models (LLMs) applied directly for end-to-end diagnosis or disease discrimination face similar knowledge bottlenecks while also raising concerns around cost, reproducibility, and data governance. Here, we introduce GEN-KnowRD, a knowledge-layer-first framework that leverages LLMs to generate schema-guided rare disease profiles, systematically assesses their quality, and constructs a computable knowledge base (PheMAP-RD) for local deployment. GEN-KnowRD integrates this knowledge into lightweight inference pipelines for both general-purpose disease screening and specialized early discrimination from longitudinal electronic health records. In tests using six public benchmarks for general-purpose screening (9,290 patients spanning 798 rare diseases), GEN-KnowRD substantially improved disease ranking versus 1) a state-of-the-art, HPO-centered diagnostic framework (up to 345.8% improvement in top-1 success), 2) advanced end-to-end LLM reasoning (up to 129.1% improvement), and 3) a variant of GEN-KnowRD instantiated with expert-curated knowledge rather than LLM-generated profiles. In two ... [Truncated]",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Related Work: 2.1 Language models for curation in genetics and biology"
+    ],
     "reason": "GEN-KnowRD named in notes",
     "journal": null,
     "volume": null,
@@ -804,7 +830,9 @@
     "year": 2025,
     "abstract": "Genome annotation is critical for understanding functional elements within genomes. Manual curation is a common practice for identifying the functions of genes, particularly those missed by automated annotation pipelines. However, this process is notoriously labour-intensive and time-consuming. In response to these challenges, we present GeneWhisperer, an innovative assistant system designed to facilitate the manual gene functional annotation process. Utilizing a large language model (LLM) agent, GeneWhisperer provides users access to tools appropriate for specific curation tasks in genome annotation. Featuring a conversational interface, GeneWhisperer fosters effective collaboration between human experts and AI. By synergizing the capabilities of AI with human expertise, GeneWhisperer offers a promising approach to advancing our understanding of gene functions and streamlining the gene annotation process.",
     "citation_count": 2,
-    "sections": [],
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
     "reason": "LLM-assisted genome annotation curation",
     "journal": null,
     "volume": null,
@@ -880,7 +908,10 @@
     "year": 2024,
     "abstract": "Extending context windows (i.e., Long Context, LC) and using retrievers to selectively access relevant information (i.e., Retrieval-Augmented Generation, RAG) are the two main strategies to enable LLMs to incorporate extremely long external contexts. This paper revisits recent studies on this topic, highlighting their key insights and discrepancies. We then provide a more comprehensive evaluation by filtering out questions answerable without external context, identifying the most effective retrieval methods, and expanding the datasets. We show that LC generally outperforms RAG in question-answering benchmarks, especially for Wikipedia-based questions. Summarization-based retrieval performs comparably to LC, while chunk-based retrieval lags behind. However, RAG has advantages in dialogue-based and general question queries. These insights underscore the trade-offs between RAG and LC strategies, offering guidance for future optimization of LLMs with external knowledge sources. We also provide an in-depth discussion on this topic, highlighting the overlooked importance of context relevance in existing studies.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction",
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
     "reason": "RAG vs long-context comparison",
     "journal": null,
     "volume": null,
@@ -908,7 +939,11 @@
     "year": 2025,
     "abstract": "Effectively incorporating external knowledge into Large Language Models (LLMs) is crucial for enhancing their capabilities and addressing real-world needs. Retrieval-Augmented Generation (RAG) offers an effective method for achieving this by retrieving the most relevant fragments into LLMs. However, the advancements in context window size for LLMs offer an alternative approach, raising the question of whether RAG remains necessary for effectively handling external knowledge. Several existing studies provide inconclusive comparisons between RAG and long-context (LC) LLMs, largely due to limitations in the benchmark designs. In this paper, we present LaRA, a novel benchmark specifically designed to rigorously compare RAG and LC LLMs. LaRA encompasses 2326 test cases across four practical QA task categories and three types of naturally occurring long texts. Through systematic evaluation of seven open-source and four proprietary LLMs, we find that the optimal choice between RAG and LC depends on a complex interplay of factors, including the model's parameter size, long-text capabilities, context length, task type, and the characteristics of the retrieved chunks. Our findings provide actionable guidelines for practitioners to effectively leverage both RAG and LC approaches in developing and deploying LLM applications. Our code and dataset is provided at: \\href{https://github.com/Alibaba-NLP/LaRA}{\\textbf{https://github.com/Alibaba-NLP/LaRA}}.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction",
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents",
+      "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)"
+    ],
     "reason": "Benchmark comparing RAG and long context",
     "journal": null,
     "volume": null,
@@ -932,7 +967,9 @@
     "year": 2024,
     "abstract": "Overcoming the limited context limitations in early-generation LLMs, retrieval-augmented generation (RAG) has been a reliable solution for context-based answer generation in the past. Recently, the emergence of long-context LLMs allows the models to incorporate much longer text sequences, making RAG less attractive. Recent studies show that long-context LLMs significantly outperform RAG in long-context applications. Unlike the existing works favoring the long-context LLM over RAG, we argue that the extremely long context in LLMs suffers from a diminished focus on relevant information and leads to potential degradation in answer quality. This paper revisits the RAG in long-context answer generation. We propose an order-preserve retrieval-augmented generation (OP-RAG) mechanism, which significantly improves the performance of RAG for long-context question-answer applications. With OP-RAG, as the number of retrieved chunks increases, the answer quality initially rises, and then declines, forming an inverted U-shaped curve. There exist sweet points where OP-RAG could achieve higher answer quality with much less tokens than long-context LLM taking the whole context as input. Extensive experiments on public benchmark demonstrate the superiority of our OP-RAG.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
     "reason": "RAG vs long-context",
     "journal": null,
     "volume": null,
@@ -978,7 +1015,10 @@
     "year": 2024,
     "abstract": "Scientific progress depends on researchers' ability to synthesize the growing body of literature. Can large language models (LMs) assist scientists in this task? We introduce OpenScholar, a specialized retrieval-augmented LM that answers scientific queries by identifying relevant passages from 45 million open-access papers and synthesizing citation-backed responses. To evaluate OpenScholar, we develop ScholarQABench, the first large-scale multi-domain benchmark for literature search, comprising 2,967 expert-written queries and 208 long-form answers across computer science, physics, neuroscience, and biomedicine. On ScholarQABench, OpenScholar-8B outperforms GPT-4o by 5% and PaperQA2 by 7% in correctness, despite being a smaller, open model. While GPT4o hallucinates citations 78 to 90% of the time, OpenScholar achieves citation accuracy on par with human experts. OpenScholar's datastore, retriever, and self-feedback inference loop also improves off-the-shelf LMs: for instance, OpenScholar-GPT4o improves GPT-4o's correctness by 12%. In human evaluations, experts preferred OpenScholar-8B and OpenScholar-GPT4o responses over expert-written ones 51% and 70% of the time, respectively, compared to GPT4o's 32%. We open-source all of our code, models, datastore, data and a public demo.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction",
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
     "reason": "Literature synthesis with citations",
     "journal": null,
     "volume": null,
@@ -1031,7 +1071,10 @@
     "year": 2024,
     "abstract": "Addressing the challenge of effectively processing long contexts has become a critical issue for Large Language Models (LLMs). Two common strategies have emerged: 1) reducing the input length, such as retrieving relevant chunks by Retrieval-Augmented Generation (RAG), and 2) expanding the context window limit of LLMs. However, both strategies have drawbacks: input reduction has no guarantee of covering the part with needed information, while window extension struggles with focusing on the pertinent information for solving the task. To mitigate these limitations, we propose Chain-of-Agents (CoA), a novel framework that harnesses multi-agent collaboration through natural language to enable information aggregation and context reasoning across various LLMs over long-context tasks. CoA consists of multiple worker agents who sequentially communicate to handle different segmented portions of the text, followed by a manager agent who synthesizes these contributions into a coherent final output. CoA processes the entire input by interleaving reading and reasoning, and it mitigates long context focus issues by assigning each agent a short context. We perform comprehensive evaluation of CoA on a wide range of long-context tasks in question answering, summarization, and code completion, demonstrating significant improvements by up to 10% over strong baselines of RAG, Full-Context, and multi-agent LLMs.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents",
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
     "reason": "Multi-agent long-context reading",
     "journal": null,
     "volume": null,
@@ -1184,7 +1227,9 @@
     "year": 2024,
     "abstract": "The rapid development of Large Language Models (LLMs) like GPT-4, Claude-3, and Gemini has transformed the field of natural language processing. However, it has also resulted in a significant issue known as Benchmark Data Contamination (BDC). This occurs when language models inadvertently incorporate evaluation benchmark information from their training data, leading to inaccurate or unreliable performance during the evaluation phase of the process. This paper reviews the complex challenge of BDC in LLM evaluation and explores alternative assessment methods to mitigate the risks associated with traditional benchmarks. The paper also examines challenges and future directions in mitigating BDC risks, highlighting the complexity of the issue and the need for innovative solutions to ensure the reliability of LLM evaluation in real-world applications.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Contamination survey",
     "journal": null,
     "volume": null,
@@ -1280,7 +1325,10 @@
     "year": 2023,
     "abstract": "Like humans, large language models (LLMs) do not always generate the best output on their first try. Motivated by how humans refine their written text, we introduce Self-Refine, an approach for improving initial outputs from LLMs through iterative feedback and refinement. The main idea is to generate an initial output using an LLMs; then, the same LLMs provides feedback for its output and uses it to refine itself, iteratively. Self-Refine does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider. We evaluate Self-Refine across 7 diverse tasks, ranging from dialog response generation to mathematical reasoning, using state-of-the-art (GPT-3.5, ChatGPT, and GPT-4) LLMs. Across all evaluated tasks, outputs generated with Self-Refine are preferred by humans and automatic metrics over those generated with the same LLM using conventional one-step generation, improving by ~20% absolute on average in task performance. Our work demonstrates that even state-of-the-art LLMs like GPT-4 can be further improved at test time using our simple, standalone approach.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+      "4. Experiments - 4.5 Reading better within what access allows"
+    ],
     "reason": "Iterative revision after generation",
     "journal": null,
     "volume": null,
@@ -1370,7 +1418,9 @@
     "year": 2025,
     "abstract": "Large language model (LLM) applications such as agents and domain-specific reasoning increasingly rely on context adaptation: modifying inputs with instructions, strategies, or evidence, rather than weight updates. Prior approaches improve usability but often suffer from brevity bias, which drops domain insights for concise summaries, and from context collapse, where iterative rewriting erodes details over time. We introduce ACE (Agentic Context Engineering), a framework that treats contexts as evolving playbooks that accumulate, refine, and organize strategies through a modular process of generation, reflection, and curation. ACE prevents collapse with structured, incremental updates that preserve detailed knowledge and scale with long-context models. Across agent and domain-specific benchmarks, ACE optimizes contexts both offline (e.g., system prompts) and online (e.g., agent memory), consistently outperforming strong baselines: +10.6% on agents and +8.6% on finance, while significantly reducing adaptation latency and rollout cost. Notably, ACE could adapt effectively without labeled supervision and instead by leveraging natural execution feedback. On the AppWorld leaderboard, ACE matches the top-ranked production-level agent on the overall average and surpasses it on the harder test-challenge split, despite using a smaller open-source model. These results show that comprehensive, evolving contexts enable scalable, efficient, and self-improving LLM systems with low overhead... [Truncated]",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "3. Benchmark and Strategies - 3.2 Strategies and settings"
+    ],
     "reason": "Learned playbooks/contexts from reflection",
     "journal": null,
     "volume": null,
@@ -1423,7 +1473,10 @@
     "year": 2014,
     "abstract": "[Summary from web search, not the published abstract] Describes OMIM.org, MIM-numbered gene and phenotype entries, the Morbid Map, and data access.",
     "citation_count": 2608,
-    "sections": [],
+    "sections": [
+      "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+      "3. Benchmark and Strategies - 3.1 Task, entries and reference"
+    ],
     "reason": "Describes OMIM, the expert-curated knowledge base.",
     "journal": "Nucleic Acids Research",
     "volume": "43",
@@ -1595,7 +1648,9 @@
     "year": 2020,
     "abstract": "[Summary from web search, not the published abstract] Overview of MedGen, NCBI's portal to medical conditions with a genetic component.",
     "citation_count": 32,
-    "sections": [],
+    "sections": [
+      "3. Benchmark and Strategies - 3.1 Task, entries and reference"
+    ],
     "reason": "Primary MedGen description.",
     "journal": "Medical Reference Services Quarterly",
     "volume": "39",
@@ -1657,7 +1712,9 @@
     "year": 2025,
     "abstract": "With the increasing accessibility of tools such as ChatGPT, Copilot, DeepSeek, Dall-E, and Gemini, generative artificial intelligence (GenAI) has been poised as a potential, research timesaving tool, especially for synthesising evidence. Our objective was to determine whether GenAI can assist with evidence synthesis by assessing its performance using its accuracy, error rates, and time savings compared to the traditional expert-driven approach. To systematically review the evidence, we searched five databases on 17 January 2025, synthesised outcomes reporting on the accuracy, error rates, or time taken, and appraised the risk-of-bias using a modified version of QUADAS-2. We identified 3,071 unique records, 19 of which were included in our review. Most studies had a high or unclear risk-of-bias in Domain 1A: review selection, Domain 2A: GenAI conduct, and Domain 1B: applicability of results. When used for (1) searching GenAI missed 68% to 96% (median = 91%) of studies, (2) screening made incorrect inclusion decisions ranging from 0% to 29% (median = 10%); and incorrect exclusion decisions ranging from 1% to 83% (median = 28%), (3) incorrect data extractions ranging from 4% to 31% (median = 14%), (4) incorrect risk-of-bias assessments ranging from 10% to 56% (median = 27%). Our review shows that the current evidence does not support GenAI use in evidence synthesis without human involvement or oversight. However, for most tasks other than searching, GenAI may have a role in assi... [Truncated]",
     "citation_count": 102,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Review of LLMs for evidence synthesis.",
     "journal": "Research Synthesis Methods",
     "volume": "16",
@@ -1708,7 +1765,9 @@
     "year": 2023,
     "abstract": "Large Language Models (LLMs) generalize well across language tasks, but suffer from hallucinations and uninterpretability, making it difficult to assess their accuracy without ground-truth. Retrieval-Augmented Generation (RAG) models have been proposed to reduce hallucinations and provide provenance for how an answer was generated. Applying such models to the scientific literature may enable large-scale, systematic processing of scientific knowledge. We present PaperQA, a RAG agent for answering questions over the scientific literature. PaperQA is an agent that performs information retrieval across full-text scientific articles, assesses the relevance of sources and passages, and uses RAG to provide answers. Viewing this agent as a question answering model, we find it exceeds performance of existing LLMs and LLM agents on current science QA benchmarks. To push the field closer to how humans perform research on scientific literature, we also introduce LitQA, a more complex benchmark that requires retrieval and synthesis of information from full-text scientific papers across the literature. Finally, we demonstrate PaperQA's matches expert human researchers on LitQA.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Underlies WikiCrow.",
     "journal": null,
     "volume": null,
@@ -1793,7 +1852,9 @@
     "year": 2024,
     "abstract": "With the rise of Large Language Models (LLMs) in recent years, abundant new opportunities are emerging, but also new challenges, among which contamination is quickly becoming critical. Business applications and fundraising in Artificial Intelligence (AI) have reached a scale at which a few percentage points gained on popular question-answering benchmarks could translate into dozens of millions of dollars, placing high pressure on model integrity. At the same time, it is becoming harder and harder to keep track of the data that LLMs have seen; if not impossible with closed-source models like GPT-4 and Claude-3 not divulging any information on the training set. As a result, contamination becomes a major issue: LLMs' performance may not be reliable anymore, as the high performance may be at least partly due to their previous exposure to the data. This limitation jeopardizes real capability improvement in the field of NLP, yet, there remains a lack of methods on how to efficiently detect contamination. In this paper, we survey all recent work on contamination detection with LLMs, analyzing their methodologies and use cases to shed light on the appropriate usage of contamination detection methods. Our work calls the NLP research community's attention into systematically taking into account contamination bias in LLM evaluation.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Contamination survey.",
     "journal": null,
     "volume": null,
@@ -1821,7 +1882,9 @@
     "year": 2024,
     "abstract": "Data contamination has garnered increased attention in the era of large language models (LLMs) due to the reliance on extensive internet-derived training corpora. The issue of training corpus overlap with evaluation benchmarks--referred to as contamination--has been the focus of significant recent research. This body of work aims to identify contamination, understand its impacts, and explore mitigation strategies from diverse perspectives. However, comprehensive studies that provide a clear pathway from foundational concepts to advanced insights are lacking in this nascent field. Therefore, we present a comprehensive survey in the field of data contamination, laying out the key issues, methodologies, and findings to date, and highlighting areas in need of further research and development. In particular, we begin by examining the effects of data contamination across various stages and forms. We then provide a detailed analysis of current contamination detection methods, categorizing them to highlight their focus, assumptions, strengths, and limitations. We also discuss mitigation strategies, offering a clear guide for future research. This survey serves as a succinct overview of the most recent advancements in data contamination research, providing a straightforward guide for the benefit of future research endeavors.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Survey.",
     "journal": null,
     "volume": null,
@@ -1844,7 +1907,12 @@
     "year": 1946,
     "abstract": "[Summary from web search, not the published abstract] Presents the sign test for paired observations using signs of differences, with significance tables.",
     "citation_count": 327,
-    "sections": [],
+    "sections": [
+      "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+      "4. Experiments - 4.1 The registered confirmatory test on fresh entries",
+      "4. Experiments - 4.3 Designs with few references",
+      "Appendix - C. Main comparison: full results"
+    ],
     "reason": "Primary source for sign test.",
     "journal": "Journal of the American Statistical Association",
     "volume": "41",
@@ -1873,7 +1941,9 @@
     "year": 2024,
     "abstract": "Recently, Retrieval-Augmented Generation (RAG) has achieved remarkable success in addressing the challenges of Large Language Models (LLMs) without necessitating retraining. By referencing an external knowledge base, RAG refines LLM outputs, effectively mitigating issues such as ``hallucination'', lack of domain-specific knowledge, and outdated information. However, the complex structure of relationships among different entities in databases presents challenges for RAG systems. In response, GraphRAG leverages structural information across entities to enable more precise and comprehensive retrieval, capturing relational knowledge and facilitating more accurate, context-aware responses. Given the novelty and potential of GraphRAG, a systematic review of current technologies is imperative. This paper provides the first comprehensive overview of GraphRAG methodologies. We formalize the GraphRAG workflow, encompassing Graph-Based Indexing, Graph-Guided Retrieval, and Graph-Enhanced Generation. We then outline the core technologies and training methods at each stage. Additionally, we examine downstream tasks, application domains, evaluation methodologies, and industrial use cases of GraphRAG. Finally, we explore future research directions to inspire further inquiries and advance progress in the field. In order to track recent progress in this field, we set up a repository at \\url{https://github.com/pengboci/GraphRAG-Survey}.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction"
+    ],
     "reason": "Survey of graph-based retrieval designs.",
     "journal": null,
     "volume": null,
@@ -1901,7 +1971,9 @@
     "year": 2023,
     "abstract": "Curation of literature in life sciences is a growing challenge. The continued increase in the rate of publication, coupled with the relatively fixed number of curators worldwide presents a major challenge to developers of biomedical knowledgebases. Very few knowledgebases have resources to scale to the whole relevant literature and all have to prioritise their efforts. In this work, we take a first step to alleviating the lack of curator time in RNA science by generating summaries of literature for non-coding RNAs using large language models (LLMs). We demonstrate that high-quality, factually accurate summaries with accurate references can be automatically generated from the literature using a commercial LLM and a chain of prompts and checks. Manual assessment was carried out for a subset of summaries, with the majority being rated extremely high quality. We apply our tool to a selection of over 4,600 ncRNAs and make the generated summaries available via the RNAcentral resource. We conclude that automated literature summarization is feasible with the current generation of LLMs, provided careful prompting and automated checking are applied.",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)"
+    ],
     "reason": "LLM literature summaries scored against curated resources.",
     "journal": null,
     "volume": null,
@@ -1961,7 +2033,10 @@
     "year": 2022,
     "abstract": "Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks. In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting. It first samples a diverse set of reasoning paths instead of only taking the greedy one, and then selects the most consistent answer by marginalizing out the sampled reasoning paths. Self-consistency leverages the intuition that a complex reasoning problem typically admits multiple different ways of thinking leading to its unique correct answer. Our extensive empirical evaluation shows that self-consistency boosts the performance of chain-of-thought prompting with a striking margin on a range of popular arithmetic and commonsense reasoning benchmarks, including GSM8K (+17.9%), SVAMP (+11.0%), AQuA (+12.2%), StrategyQA (+6.4%) and ARC-challenge (+3.9%).",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+      "4. Experiments - 4.5 Reading better within what access allows"
+    ],
     "reason": "Primary self-consistency paper.",
     "journal": null,
     "volume": null,
@@ -1989,7 +2064,10 @@
     "year": 2022,
     "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human interpretability and trustworthiness over methods without reasoning or acting components. Concretely, on question answering (HotpotQA) and fact verification (Fever), ReAct overcomes issues of hallucination and error propagation prevalent in chain-of-thought reasoning by interacting with a simple Wikipedia API, and generates human-like task-solving trajectories that are more interpretable than baselines without reasoning traces. On two interactive decision making benchmarks (ALFWorld and WebShop), ReAct outperforms imitation and reinforcement learning methods by an absolute success rate of 34% and 1... [Truncated]",
     "citation_count": 0,
-    "sections": [],
+    "sections": [
+      "Introduction",
+      "3. Benchmark and Strategies - 3.2 Strategies and settings"
+    ],
     "reason": "Primary ReAct paper.",
     "journal": null,
     "volume": null,
@@ -2012,7 +2090,9 @@
     "year": 2021,
     "abstract": "[Summary from web search, not the published abstract] Derives an information-theoretic similarity measure applicable wherever a probabilistic model exists (ICML 1998, pp. 296-304).",
     "citation_count": 14,
-    "sections": [],
+    "sections": [
+      "3. Benchmark and Strategies - 3.3 Definitions, audit and scoring"
+    ],
     "reason": "Primary Lin similarity paper.",
     "journal": "IEEE Access",
     "volume": "9",
@@ -2772,6 +2852,1655 @@
     "publication_date": "2024-10-25",
     "external_ids": {
       "ArXiv": "2410.21276"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "factscorefinegrainedatomicevaluationoffactualprecisioninlongformtextgeneration": {
+    "citation_key": "Min2023FactscoreFinegrained",
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+    "authors": [
+      "Sewon Min",
+      "Kalpesh Krishna",
+      "Xinxi Lyu",
+      "Mike Lewis",
+      "Wen-tau Yih",
+      "Pang Wei Koh",
+      "Mohit Iyyer",
+      "Luke Zettlemoyer",
+      "Hannaneh Hajishirzi"
+    ],
+    "venue": "arXiv preprint arXiv:2305.14251",
+    "year": 2023,
+    "abstract": "Evaluating the factuality of long-form text generated by large language models (LMs) is non-trivial because (1) generations often contain a mixture of supported and unsupported pieces of information, making binary judgments of quality inadequate, and (2) human evaluation is time-consuming and costly. In this paper, we introduce FACTSCORE, a new evaluation that breaks a generation into a series of atomic facts and computes the percentage of atomic facts supported by a reliable knowledge source. We conduct an extensive human evaluation to obtain FACTSCOREs of people biographies generated by several state-of-the-art commercial LMs -- InstructGPT, ChatGPT, and the retrieval-augmented PerplexityAI -- and report new analysis demonstrating the need for such a fine-grained score (e.g., ChatGPT only achieves 58%). Since human evaluation is costly, we also introduce an automated model that estimates FACTSCORE using retrieval and a strong language model, with less than a 2% error rate. Finally, we use this automated metric to evaluate 6,500 generations from a new set of 13 recent LMs that would have cost $26K if evaluated by humans, with various findings: GPT-4 and ChatGPT are more factual than public models, and Vicuna and Alpaca are some of the best public models. FACTSCORE is available for public use via `pip install factscore`.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction",
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+      "3. Benchmark and Strategies - 3.3 Definitions, audit and scoring"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2023-05-23",
+    "external_ids": {
+      "ArXiv": "2305.14251"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "enablinglargelanguagemodelstogeneratetextwithcitations": {
+    "citation_key": "Gao2023EnablingLarge",
+    "title": "Enabling Large Language Models to Generate Text with Citations",
+    "authors": [
+      "Tianyu Gao",
+      "Howard Yen",
+      "Jiatong Yu",
+      "Danqi Chen"
+    ],
+    "venue": "arXiv preprint arXiv:2305.14627",
+    "year": 2023,
+    "abstract": "Large language models (LLMs) have emerged as a widely-used tool for information seeking, but their generated outputs are prone to hallucination. In this work, our aim is to allow LLMs to generate text with citations, improving their factual correctness and verifiability. Existing work mainly relies on commercial search engines and human evaluation, making it challenging to reproduce and compare different modeling approaches. We propose ALCE, the first benchmark for Automatic LLMs' Citation Evaluation. ALCE collects a diverse set of questions and retrieval corpora and requires building end-to-end systems to retrieve supporting evidence and generate answers with citations. We develop automatic metrics along three dimensions -- fluency, correctness, and citation quality -- and demonstrate their strong correlation with human judgements. Our experiments with state-of-the-art LLMs and novel prompting strategies show that current systems have considerable room for improvement -- For example, on the ELI5 dataset, even the best models lack complete citation support 50% of the time. Our analyses further highlight promising future directions, including developing better retrievers, advancing long-context LLMs, and improving the ability to synthesize information from multiple sources.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2023-05-24",
+    "external_ids": {
+      "ArXiv": "2305.14627"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "fromlocaltoglobalagraphragapproachtoqueryfocusedsummarization": {
+    "citation_key": "Edge2024FromLocal",
+    "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+    "authors": [
+      "Darren Edge",
+      "Ha Trinh",
+      "Newman Cheng",
+      "Joshua Bradley",
+      "Alex Chao",
+      "Apurva Mody",
+      "Steven Truitt",
+      "Dasha Metropolitansky",
+      "Robert Osazuwa Ness",
+      "Jonathan Larson"
+    ],
+    "venue": "arXiv preprint arXiv:2404.16130",
+    "year": 2024,
+    "abstract": "The use of retrieval-augmented generation (RAG) to retrieve relevant information from an external knowledge source enables large language models (LLMs) to answer questions over private and/or previously unseen document collections. However, RAG fails on global questions directed at an entire text corpus, such as \"What are the main themes in the dataset?\", since this is inherently a query-focused summarization (QFS) task, rather than an explicit retrieval task. Prior QFS methods, meanwhile, do not scale to the quantities of text indexed by typical RAG systems. To combine the strengths of these contrasting methods, we propose GraphRAG, a graph-based approach to question answering over private text corpora that scales with both the generality of user questions and the quantity of source text. Our approach uses an LLM to build a graph index in two stages: first, to derive an entity knowledge graph from the source documents, then to pregenerate community summaries for all groups of closely related entities. Given a question, each community summary is used to generate a partial response, before all partial responses are again summarized in a final response to the user. For a class of global sensemaking questions over datasets in the 1 million token range, we show that GraphRAG leads to substantial improvements over a conventional RAG baseline for both the comprehensiveness and diversity of generated answers.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-04-24",
+    "external_ids": {
+      "ArXiv": "2404.16130"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "languageagentsachievesuperhumansynthesisofscientificknowledge": {
+    "citation_key": "Skarlinski2024LanguageAgents",
+    "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+    "authors": [
+      "Michael D. Skarlinski",
+      "Sam Cox",
+      "Jon M. Laurent",
+      "James D. Braza",
+      "Michaela Hinks",
+      "Michael J. Hammerling",
+      "Manvitha Ponnapati",
+      "Samuel G. Rodriques",
+      "Andrew D. White"
+    ],
+    "venue": "arXiv preprint arXiv:2409.13740",
+    "year": 2024,
+    "abstract": "Language models are known to hallucinate incorrect information, and it is unclear if they are sufficiently accurate and reliable for use in scientific research. We developed a rigorous human-AI comparison methodology to evaluate language model agents on real-world literature search tasks covering information retrieval, summarization, and contradiction detection tasks. We show that PaperQA2, a frontier language model agent optimized for improved factuality, matches or exceeds subject matter expert performance on three realistic literature research tasks without any restrictions on humans (i.e., full access to internet, search tools, and time). PaperQA2 writes cited, Wikipedia-style summaries of scientific topics that are significantly more accurate than existing, human-written Wikipedia articles. We also introduce a hard benchmark for scientific literature research called LitQA2 that guided design of PaperQA2, leading to it exceeding human performance. Finally, we apply PaperQA2 to identify contradictions within the scientific literature, an important scientific task that is challenging for humans. PaperQA2 identifies 2.34 +/- 1.99 contradictions per paper in a random subset of biology papers, of which 70% are validated by human experts. These results demonstrate that language model agents are now capable of exceeding domain experts across meaningful tasks on scientific literature.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction",
+      "Related Work: 2.1 Language models for curation in genetics and biology"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-09-10",
+    "external_ids": {
+      "ArXiv": "2409.13740"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "assistinginwritingwikipedialikearticlesfromscratchwithlargelanguagemodels": {
+    "citation_key": "Shao2024AssistingWriting",
+    "title": "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models",
+    "authors": [
+      "Yijia Shao",
+      "Yucheng Jiang",
+      "Theodore A. Kanell",
+      "Peter Xu",
+      "Omar Khattab",
+      "Monica S. Lam"
+    ],
+    "venue": "arXiv preprint arXiv:2402.14207",
+    "year": 2024,
+    "abstract": "We study how to apply large language models to write grounded and organized long-form articles from scratch, with comparable breadth and depth to Wikipedia pages. This underexplored problem poses new challenges at the pre-writing stage, including how to research the topic and prepare an outline prior to writing. We propose STORM, a writing system for the Synthesis of Topic Outlines through Retrieval and Multi-perspective Question Asking. STORM models the pre-writing stage by (1) discovering diverse perspectives in researching the given topic, (2) simulating conversations where writers carrying different perspectives pose questions to a topic expert grounded on trusted Internet sources, (3) curating the collected information to create an outline. For evaluation, we curate FreshWiki, a dataset of recent high-quality Wikipedia articles, and formulate outline assessments to evaluate the pre-writing stage. We further gather feedback from experienced Wikipedia editors. Compared to articles generated by an outline-driven retrieval-augmented baseline, more of STORM's articles are deemed to be organized (by a 25% absolute increase) and broad in coverage (by 10%). The expert feedback also helps identify new challenges for generating grounded long articles, such as source bias transfer and over-association of unrelated facts.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-02-22",
+    "external_ids": {
+      "ArXiv": "2402.14207"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "moredocumentssamelengthisolatingthechallengeofmultipledocumentsinrag": {
+    "citation_key": "Levy2025MoreDocuments",
+    "title": "More Documents, Same Length: Isolating the Challenge of Multiple Documents in RAG",
+    "authors": [
+      "Shahar Levy",
+      "Nir Mazor",
+      "Lihi Shalmon",
+      "Michael Hassid",
+      "Gabriel Stanovsky"
+    ],
+    "venue": "arXiv preprint arXiv:2503.04388",
+    "year": 2025,
+    "abstract": "Retrieval-Augmented Generation (RAG) enhances the accuracy of Large Language Model (LLM) responses by leveraging relevant external documents during generation. Although previous studies noted that retrieving many documents can degrade performance, they did not isolate how the quantity of documents affects performance while controlling for context length. We evaluate various language models on custom datasets derived from a multi-hop QA task. We keep the context length and position of relevant information constant while varying the number of documents, and find that increasing the document count in RAG settings poses significant challenges for most LLMs, reducing performance by up to 20%. However, Qwen2.5 maintained consistent results across increasing document counts, indicating better multi-document handling capability. Finally, our results indicate that processing multiple documents is a separate challenge from handling long contexts. We also make the datasets and code available: https://github.com/shaharl6000/MoreDocsSameLen .",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents",
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+      "4. Experiments - 4.4 Designs with many references"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-03-06",
+    "external_ids": {
+      "ArXiv": "2503.04388"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "longcontextllmsmeetragovercomingchallengesforlonginputsinrag": {
+    "citation_key": "Jin2024LongcontextLlms",
+    "title": "Long-Context LLMs Meet RAG: Overcoming Challenges for Long Inputs in RAG",
+    "authors": [
+      "Bowen Jin",
+      "Jinsung Yoon",
+      "Jiawei Han",
+      "Sercan O. Arik"
+    ],
+    "venue": "arXiv preprint arXiv:2410.05983",
+    "year": 2024,
+    "abstract": "Retrieval-augmented generation (RAG) empowers large language models (LLMs) to utilize external knowledge sources. The increasing capacity of LLMs to process longer input sequences opens up avenues for providing more retrieved information, to potentially enhance the quality of generated outputs. It is plausible to assume that a larger retrieval set would contain more relevant information (higher recall), that might result in improved performance. However, our empirical findings demonstrate that for many long-context LLMs, the quality of generated output initially improves first, but then subsequently declines as the number of retrieved passages increases. This paper investigates this phenomenon, identifying the detrimental impact of retrieved \"hard negatives\" as a key contributor. To mitigate this and enhance the robustness of long-context LLM-based RAG, we propose both training-free and training-based approaches. We first showcase the effectiveness of retrieval reordering as a simple yet powerful training-free optimization. Furthermore, we explore training-based methods, specifically RAG-specific implicit LLM fine-tuning and RAG-oriented fine-tuning with intermediate reasoning, demonstrating their capacity for substantial performance gains. Finally, we conduct a systematic analysis of design choices for these training-based methods, including data distribution, retriever selection, and training context length.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-10-08",
+    "external_ids": {
+      "ArXiv": "2410.05983"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "leavenodocumentbehindbenchmarkinglongcontextllmswithextendedmultidocqa": {
+    "citation_key": "Wang2024LeaveNo",
+    "title": "Leave No Document Behind: Benchmarking Long-Context LLMs with Extended Multi-Doc QA",
+    "authors": [
+      "Minzheng Wang",
+      "Longze Chen",
+      "Cheng Fu",
+      "Shengyi Liao",
+      "Xinghua Zhang",
+      "Bingli Wu",
+      "Haiyang Yu",
+      "Nan Xu",
+      "Lei Zhang",
+      "Run Luo",
+      "Yunshui Li",
+      "Min Yang",
+      "Fei Huang",
+      "Yongbin Li"
+    ],
+    "venue": "arXiv preprint arXiv:2406.17419",
+    "year": 2024,
+    "abstract": "Long-context modeling capabilities have garnered widespread attention, leading to the emergence of Large Language Models (LLMs) with ultra-context windows. Meanwhile, benchmarks for evaluating long-context LLMs are gradually catching up. However, existing benchmarks employ irrelevant noise texts to artificially extend the length of test cases, diverging from the real-world scenarios of long-context applications. To bridge this gap, we propose a novel long-context benchmark, Loong, aligning with realistic scenarios through extended multi-document question answering (QA). Unlike typical document QA, in Loong's test cases, each document is relevant to the final answer, ignoring any document will lead to the failure of the answer. Furthermore, Loong introduces four types of tasks with a range of context lengths: Spotlight Locating, Comparison, Clustering, and Chain of Reasoning, to facilitate a more realistic and comprehensive evaluation of long-context understanding. Extensive experiments indicate that existing long-context language models still exhibit considerable potential for enhancement. Retrieval augmented generation (RAG) achieves poor performance, demonstrating that Loong can reliably assess the model's long-context modeling capabilities.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-06-25",
+    "external_ids": {
+      "ArXiv": "2406.17419"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "llmtimesmapreducesimplifiedlongsequenceprocessingusinglargelanguagemodels": {
+    "citation_key": "Zhou2024LlmtimesmapreduceSimplified",
+    "title": "LLM$\\times$MapReduce: Simplified Long-Sequence Processing using Large Language Models",
+    "authors": [
+      "Zihan Zhou",
+      "Chong Li",
+      "Xinyi Chen",
+      "Shuo Wang",
+      "Yu Chao",
+      "Zhili Li",
+      "Haoyu Wang",
+      "Rongqiao An",
+      "Qi Shi",
+      "Zhixing Tan",
+      "Xu Han",
+      "Xiaodong Shi",
+      "Zhiyuan Liu",
+      "Maosong Sun"
+    ],
+    "venue": "arXiv preprint arXiv:2410.09342",
+    "year": 2024,
+    "abstract": "Enlarging the context window of large language models (LLMs) has become a crucial research area, particularly for applications involving extremely long texts. In this work, we propose a novel training-free framework for processing long texts, utilizing a divide-and-conquer strategy to achieve comprehensive document understanding. The proposed LLM$\\times$MapReduce framework splits the entire document into several chunks for LLMs to read and then aggregates the intermediate answers to produce the final output. The main challenge for divide-and-conquer long text processing frameworks lies in the risk of losing essential long-range information when splitting the document, which can lead the model to produce incomplete or incorrect answers based on the segmented texts. Disrupted long-range information can be classified into two categories: inter-chunk dependency and inter-chunk conflict. We design a structured information protocol to better cope with inter-chunk dependency and an in-context confidence calibration mechanism to resolve inter-chunk conflicts. Experimental results demonstrate that LLM$\\times$MapReduce can outperform representative open-source and commercial long-context LLMs, and is applicable to several different models.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-10-12",
+    "external_ids": {
+      "ArXiv": "2410.09342"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "whendoesdivideandconquerworkforlongcontextllmanoisedecompositionframework": {
+    "citation_key": "Xu2025WhenDoes",
+    "title": "When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework",
+    "authors": [
+      "Zhen Xu",
+      "Shang Zhu",
+      "Jue Wang",
+      "Junlin Wang",
+      "Ben Athiwaratkun",
+      "Chi Wang",
+      "James Zou",
+      "Ce Zhang"
+    ],
+    "venue": "arXiv preprint arXiv:2506.16411",
+    "year": 2025,
+    "abstract": "We investigate the challenge of applying Large Language Models (LLMs) to long texts. We propose a theoretical framework that distinguishes the failure modes of long context tasks into three categories: cross-chunk dependence (task noise), confusion that grows with context size (model noise), and the imperfect integration of partial results (aggregator noise). Under this view, we analyze when it is effective to use multi-agent chunking, i.e., dividing a lengthy sequence into smaller chunks and aggregating the processed results of each chunk. Our experiments on tasks such as retrieval, question answering, and summarization confirm both the theoretical analysis and the conditions that favor multi-agent chunking. By exploring the accelerated decay of model fidelity with input length, we also explain why, for large inputs, a weaker model configured with chunk-based processing can surpass a more advanced model like GPT4o applied in a single shot. Overall, we present a principled understanding framework and our results highlight a direct pathway to handling long contexts in LLMs with carefully managed chunking and aggregator strategies.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-06-19",
+    "external_ids": {
+      "ArXiv": "2506.16411"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "scalingmultidocumenteventsummarizationevaluatingcompressionvsfulltextapproaches": {
+    "citation_key": "Pratapa2025ScalingMultidocument",
+    "title": "Scaling Multi-Document Event Summarization: Evaluating Compression vs. Full-Text Approaches",
+    "authors": [
+      "Adithya Pratapa",
+      "Teruko Mitamura"
+    ],
+    "venue": "arXiv preprint arXiv:2502.06617",
+    "year": 2025,
+    "abstract": "Automatically summarizing large text collections is a valuable tool for document research, with applications in journalism, academic research, legal work, and many other fields. In this work, we contrast two classes of systems for large-scale multi-document summarization (MDS): compression and full-text. Compression-based methods use a multi-stage pipeline and often lead to lossy summaries. Full-text methods promise a lossless summary by relying on recent advances in long-context reasoning. To understand their utility on large-scale MDS, we evaluated them on three datasets, each containing approximately one hundred documents per summary. Our experiments cover a diverse set of long-context transformers (Llama-3.1, Command-R, Jamba-1.5-Mini) and compression methods (retrieval-augmented, hierarchical, incremental). Overall, we find that full-text and retrieval methods perform the best in most settings. With further analysis into the salient information retention patterns, we show that compression-based methods show strong promise at intermediate stages, even outperforming full-context. However, they suffer information loss due to their multi-stage pipeline and lack of global context. Our results highlight the need to develop hybrid approaches that combine compression and full-text approaches for optimal performance on large-scale multi-document summarization.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-02-10",
+    "external_ids": {
+      "ArXiv": "2502.06617"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "summaryofahaystackachallengetolongcontextllmsandragsystems": {
+    "citation_key": "Laban2024SummaryHaystack",
+    "title": "Summary of a Haystack: A Challenge to Long-Context LLMs and RAG Systems",
+    "authors": [
+      "Philippe Laban",
+      "Alexander Fabbri",
+      "Caiming Xiong",
+      "Chien-Sheng Wu"
+    ],
+    "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+    "year": 2024,
+    "abstract": "[Summary from web search, not the published abstract] SummHay requires cited, query-focused summaries over large document haystacks; long-context LLMs and RAG systems fall well short of humans; EMNLP 2024.",
+    "citation_count": 24,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.18653/v1/2024.emnlp-main.552"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "lostinthemiddlehowlanguagemodelsuselongcontexts": {
+    "citation_key": "Liu2023LostMiddle",
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "authors": [
+      "Nelson F. Liu",
+      "Kevin Lin",
+      "John Hewitt",
+      "Ashwin Paranjape",
+      "Michele Bevilacqua",
+      "Fabio Petroni",
+      "Percy Liang"
+    ],
+    "venue": "arXiv preprint arXiv:2307.03172",
+    "year": 2023,
+    "abstract": "While recent language models have the ability to take long contexts as input, relatively little is known about how well they use longer context. We analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-document question answering and key-value retrieval. We find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts. In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models. Our analysis provides a better understanding of how language models use their input context and provides new evaluation protocols for future long-context language models.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2023-07-06",
+    "external_ids": {
+      "ArXiv": "2307.03172"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "sametaskmoretokenstheimpactofinputlengthonthereasoningperformanceoflargelanguagemodels": {
+    "citation_key": "Levy2024SameTask",
+    "title": "Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models",
+    "authors": [
+      "Mosh Levy",
+      "Alon Jacoby",
+      "Yoav Goldberg"
+    ],
+    "venue": "arXiv preprint arXiv:2402.14848",
+    "year": 2024,
+    "abstract": "This paper explores the impact of extending input lengths on the capabilities of Large Language Models (LLMs). Despite LLMs advancements in recent times, their performance consistency across different input lengths is not well understood. We investigate this aspect by introducing a novel QA reasoning framework, specifically designed to assess the impact of input length. We isolate the effect of input length using multiple versions of the same sample, each being extended with padding of different lengths, types and locations. Our findings show a notable degradation in LLMs' reasoning performance at much shorter input lengths than their technical maximum. We show that the degradation trend appears in every version of our dataset, although at different intensities. Additionally, our study reveals that the traditional metric of next word prediction correlates negatively with performance of LLMs' on our reasoning dataset. We analyse our results and identify failure modes that can serve as useful guides for future research, potentially informing strategies to address the limitations observed in LLMs.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-02-19",
+    "external_ids": {
+      "ArXiv": "2402.14848"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "rulerwhatstherealcontextsizeofyourlongcontextlanguagemodels": {
+    "citation_key": "Hsieh2024RulerWhats",
+    "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "authors": [
+      "Cheng-Ping Hsieh",
+      "Simeng Sun",
+      "Samuel Kriman",
+      "Shantanu Acharya",
+      "Dima Rekesh",
+      "Fei Jia",
+      "Yang Zhang",
+      "Boris Ginsburg"
+    ],
+    "venue": "arXiv preprint arXiv:2404.06654",
+    "year": 2024,
+    "abstract": "The needle-in-a-haystack (NIAH) test, which examines the ability to retrieve a piece of information (the \"needle\") from long distractor texts (the \"haystack\"), has been widely adopted to evaluate long-context language models (LMs). However, this simple retrieval-based test is indicative of only a superficial form of long-context understanding. To provide a more comprehensive evaluation of long-context LMs, we create a new synthetic benchmark RULER with flexible configurations for customized sequence length and task complexity. RULER expands upon the vanilla NIAH test to encompass variations with diverse types and quantities of needles. Moreover, RULER introduces new task categories multi-hop tracing and aggregation to test behaviors beyond searching from context. We evaluate 17 long-context LMs with 13 representative tasks in RULER. Despite achieving nearly perfect accuracy in the vanilla NIAH test, almost all models exhibit large performance drops as the context length increases. While these models all claim context sizes of 32K tokens or greater, only half of them can maintain satisfactory performance at the length of 32K. Our analysis of Yi-34B, which supports context length of 200K, reveals large room for improvement as we increase input length and task complexity. We open source RULER to spur comprehensive evaluation of long-context LMs.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-04-09",
+    "external_ids": {
+      "ArXiv": "2404.06654"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "thepreregistrationrevolution": {
+    "citation_key": "Nosek2018PreregistrationRevolution",
+    "title": "The preregistration revolution",
+    "authors": [
+      "Brian A. Nosek",
+      "Charles R. Ebersole",
+      "Alexander C. DeHaven",
+      "David T. Mellor"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "year": 2018,
+    "abstract": "Progress in science relies in part on generating hypotheses with existing observations and testing hypotheses with new observations. This distinction between postdiction and prediction is appreciated conceptually but is not respected in practice. Mistaking generation of postdictions with testing of predictions reduces the credibility of research findings. However, ordinary biases in human reasoning, such as hindsight bias, make it hard to avoid this mistake. An effective solution is to define the research questions and analysis plan before observing the research outcomes—a process called preregistration. Preregistration distinguishes analyses and outcomes that result from predictions from those that result from postdictions. A variety of practical strategies are available to make the best possible use of preregistration in circumstances that fall short of the ideal application, such as when the data are preexisting. Services are now available for preregistration across all disciplines, facilitating a rapid increase in the practice. Widespread adoption of preregistration will increase distinctiveness between hypothesis generation and hypothesis testing and will improve the credibility of research findings.",
+    "citation_count": 1655,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+      "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+      "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+      "5. Discussion and Limitations - 5.1 What the evidence supports"
+    ],
+    "reason": "",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "115",
+    "pages": "2600-2606",
+    "publication_date": "2018-03-12",
+    "external_ids": {
+      "DOI": "10.1073/pnas.1708274114"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "index"
+  },
+  "preregisteringnlpresearch": {
+    "citation_key": "Miltenburg2021PreregisteringNlp",
+    "title": "Preregistering NLP research",
+    "authors": [
+      "Emiel van Miltenburg",
+      "Chris van der Lee",
+      "Emiel Krahmer"
+    ],
+    "venue": "Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+    "year": 2021,
+    "abstract": "[Summary from web search, not the published abstract] Explains preregistration, proposes preregistration questions for different types of NLP studies, and argues for registered reports in NLP; NAACL 2021.",
+    "citation_count": 11,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.18653/v1/2021.naacl-main.51"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "atwosideddiscussionofpreregistrationofnlpresearch": {
+    "citation_key": "Sgaard2023TwosidedDiscussion",
+    "title": "A Two-Sided Discussion of Preregistration of NLP Research",
+    "authors": [
+      "Anders Søgaard",
+      "Daniel Hershcovich",
+      "Miryam de Lhoneux"
+    ],
+    "venue": "arXiv preprint arXiv:2302.10086",
+    "year": 2023,
+    "abstract": "Van Miltenburg et al. (2021) suggest NLP research should adopt preregistration to prevent fishing expeditions and to promote publication of negative results. At face value, this is a very reasonable suggestion, seemingly solving many methodological problems with NLP research. We discuss pros and cons -- some old, some new: a) Preregistration is challenged by the practice of retrieving hypotheses after the results are known; b) preregistration may bias NLP toward confirmatory research; c) preregistration must allow for reclassification of research as exploratory; d) preregistration may increase publication bias; e) preregistration may increase flag-planting; f) preregistration may increase p-hacking; and finally, g) preregistration may make us less risk tolerant. We cast our discussion as a dialogue, presenting both sides of the debate.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2023-02-20",
+    "external_ids": {
+      "ArXiv": "2302.10086"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "acomparisonofthetwoonesidedtestsprocedureandthepowerapproachforassessingtheequivalenceofaveragebioavailability": {
+    "citation_key": "Schuirmann1987ComparisonTwo",
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+      "Donald J. Schuirmann"
+    ],
+    "venue": "Journal of Pharmacokinetics and Biopharmaceutics",
+    "year": 1987,
+    "abstract": "[Summary from web search, not the published abstract] Introduces the two one-sided tests (TOST) procedure for equivalence and shows it is superior to the power approach; J. Pharmacokinet. Biopharm. 15:657-680.",
+    "citation_count": 2413,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+      "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+      "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+      "4. Experiments - 4.1 The registered confirmatory test on fresh entries",
+      "Appendix - H. Confirmatory study (Study C): protocol, robustness and secondary estimates"
+    ],
+    "reason": "",
+    "journal": "Journal of Pharmacokinetics and Biopharmaceutics",
+    "volume": "15",
+    "pages": "657-680",
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.1007/bf01068419"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "equivalencetestsapracticalprimerforttestscorrelationsandmetaanalyses": {
+    "citation_key": "Lakens2016EquivalenceTests",
+    "title": "Equivalence Tests: A Practical Primer for t-Tests, Correlations, and Meta-Analyses",
+    "authors": [
+      "Daniel Lakens"
+    ],
+    "venue": "Center for Open Science",
+    "year": 2016,
+    "abstract": "Scientists should be able to provide support for the absence of a meaningful effect. Currently researchers often incorrectly conclude an effect is absent based a non-significant result. A widely recommended approach within a Frequentist framework is to test for equivalence. In equivalence tests, such as the Two One-Sided Tests (TOST) procedure discussed in this article, an upper and lower equivalence bound is specified based on the smallest effect size of interest. The TOST procedure can be used to statistically reject the presence of effects large enough to be considered worthwhile. This practical primer with accompanying spreadsheet and R package enables psychologists to easily perform equivalence tests (and power analyses) by setting equivalence bounds based on standardized effect sizes, and provides recommendations to pre-specify equivalence bounds. Extending your statistical toolkit with equivalence tests might very well be the easiest way for psychologists to improve their statistical and theoretical inferences.",
+    "citation_count": 2,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2016-12-07",
+    "external_ids": {
+      "DOI": "10.31234/osf.io/97gpc_v1"
+    },
+    "verified_by": "crossref_match_99",
+    "abstract_source": "index"
+  },
+  "optimallyweightedfixedsequenceandgatekeepermultipletestingprocedures": {
+    "citation_key": "Westfall2001OptimallyWeighted",
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+      "Peter H. Westfall",
+      "Alok Krishen"
+    ],
+    "venue": "Journal of Statistical Planning and Inference",
+    "year": 2001,
+    "abstract": "[Summary from web search, not the published abstract] Develops weighted, fixed-sequence and gatekeeper procedures that control familywise error over a priori ordered hypotheses; J. Stat. Plan. Inference 99:25-40.",
+    "citation_count": 227,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation"
+    ],
+    "reason": "",
+    "journal": "Journal of Statistical Planning and Inference",
+    "volume": "99",
+    "pages": "25-40",
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.1016/s0378-3758(01)00077-5"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "thehitchhikersguidetotestingstatisticalsignificanceinnaturallanguageprocessing": {
+    "citation_key": "Dror2018HitchhikersGuide",
+    "title": "The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing",
+    "authors": [
+      "Rotem Dror",
+      "Gili Baumer",
+      "Segev Shlomov",
+      "Roi Reichart"
+    ],
+    "venue": "Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "year": 2018,
+    "abstract": "[Summary from web search, not the published abstract] Surveys significance testing practice in NLP and gives guidance on choosing appropriate tests for comparing systems; ACL 2018.",
+    "citation_count": 221,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.18653/v1/p18-1128"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "withlittlepowercomesgreatresponsibility": {
+    "citation_key": "Card2020LittlePower",
+    "title": "With Little Power Comes Great Responsibility",
+    "authors": [
+      "Dallas Card",
+      "Peter Henderson",
+      "Urvashi Khandelwal",
+      "Robin Jia",
+      "Kyle Mahowald",
+      "Dan Jurafsky"
+    ],
+    "venue": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "year": 2020,
+    "abstract": "[Summary from web search, not the published abstract] Shows many NLP comparisons are underpowered and offers power-analysis tools for evaluation design; EMNLP 2020.",
+    "citation_count": 21,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.18653/v1/2020.emnlp-main.745"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "accountingforvarianceinmachinelearningbenchmarks": {
+    "citation_key": "Bouthillier2021AccountingVariance",
+    "title": "Accounting for Variance in Machine Learning Benchmarks",
+    "authors": [
+      "Xavier Bouthillier",
+      "Pierre Delaunay",
+      "Mirko Bronzi",
+      "Assya Trofimov",
+      "Brennan Nichyporuk",
+      "Justin Szeto",
+      "Naz Sepah",
+      "Edward Raff",
+      "Kanika Madan",
+      "Vikram Voleti",
+      "Samira Ebrahimi Kahou",
+      "Vincent Michalski",
+      "Dmitriy Serdyuk",
+      "Tal Arbel",
+      "Chris Pal",
+      "Gaël Varoquaux",
+      "Pascal Vincent"
+    ],
+    "venue": "arXiv preprint arXiv:2103.03098",
+    "year": 2021,
+    "abstract": "Strong empirical evidence that one machine-learning algorithm A outperforms another one B ideally calls for multiple trials optimizing the learning pipeline over sources of variation such as data sampling, data augmentation, parameter initialization, and hyperparameters choices. This is prohibitively expensive, and corners are cut to reach conclusions. We model the whole benchmarking process, revealing that variance due to data sampling, parameter initialization and hyperparameter choice impact markedly the results. We analyze the predominant comparison methods used today in the light of this variance. We show a counter-intuitive result that adding more sources of variation to an imperfect estimator approaches better the ideal estimator at a 51 times reduction in compute cost. Building on these results, we study the error rate of detecting improvements, on five different deep-learning tasks/architectures. This study leads us to propose recommendations for performance comparisons.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2021-03-01",
+    "external_ids": {
+      "ArXiv": "2103.03098"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "addingerrorbarstoevalsastatisticalapproachtolanguagemodelevaluations": {
+    "citation_key": "Miller2024AddingError",
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": [
+      "Evan Miller"
+    ],
+    "venue": "arXiv preprint arXiv:2411.00640",
+    "year": 2024,
+    "abstract": "Evaluations are critical for understanding the capabilities of large language models (LLMs). Fundamentally, evaluations are experiments; but the literature on evaluations has largely ignored the literature from other sciences on experiment analysis and planning. This article shows researchers with some training in statistics how to think about and analyze data from language model evaluations. Conceptualizing evaluation questions as having been drawn from an unseen super-population, we present formulas for analyzing evaluation data, measuring differences between two models, and planning an evaluation experiment. We make a number of specific recommendations for running language model evaluations and reporting experiment results in a way that minimizes statistical noise and maximizes informativeness.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-11-01",
+    "external_ids": {
+      "ArXiv": "2411.00640"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "thestatisticalcrisisinscience": {
+    "citation_key": "Gelman2014StatisticalCrisis",
+    "title": "The Statistical Crisis in Science",
+    "authors": [
+      "Andrew Gelman",
+      "Eric Loken"
+    ],
+    "venue": "American Scientist",
+    "year": 2014,
+    "abstract": "[Summary from web search, not the published abstract] Explains how data-dependent analysis choices (the garden of forking paths) yield spurious significant results even without deliberate p-hacking; American Scientist.",
+    "citation_count": 738,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation"
+    ],
+    "reason": "",
+    "journal": "American Scientist",
+    "volume": "102",
+    "pages": "460",
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.1511/2014.111.460"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "falsepositivepsychologyundisclosedflexibilityindatacollectionandanalysisallowspresentinganythingassignificant": {
+    "citation_key": "Simmons2011FalsepositivePsychology",
+    "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+    "authors": [
+      "Joseph Simmons",
+      "Leif Nelson",
+      "Uri Simonsohn"
+    ],
+    "venue": "PsycEXTRA Dataset",
+    "year": 2011,
+    "abstract": "[Summary from web search, not the published abstract] Shows researcher degrees of freedom inflate false-positive rates far above nominal levels and proposes disclosure requirements; Psychological Science.",
+    "citation_count": 23,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.1037/e519702015-014"
+    },
+    "verified_by": "crossref_match_110",
+    "abstract_source": "web_summary"
+  },
+  "canwehidemachinesinthecrowdquantifyingequivalenceinllmintheloopannotationtasks": {
+    "citation_key": "He2025CanWe",
+    "title": "Can We Hide Machines in the Crowd? Quantifying Equivalence in LLM-in-the-loop Annotation Tasks",
+    "authors": [
+      "Jiaman He",
+      "Zikang Leng",
+      "Dana McKay",
+      "Damiano Spina",
+      "Johanne R Trippas"
+    ],
+    "venue": "Proceedings of the 2025 Annual International ACM SIGIR Conference on Research and Development in Information Retrieval in the Asia Pacific Region",
+    "year": 2025,
+    "abstract": "[Summary from web search, not the published abstract] Applies TOST equivalence testing with margins derived from human annotator variability to test whether LLM labels are statistically indistinguishable from humans.",
+    "citation_count": 5,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-12-06",
+    "external_ids": {
+      "DOI": "10.1145/3767695.3769508"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "xstestatestsuiteforidentifyingexaggeratedsafetybehavioursinlargelanguagemodels": {
+    "citation_key": "Rttger2023XstestTest",
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+      "Paul Röttger",
+      "Hannah Rose Kirk",
+      "Bertie Vidgen",
+      "Giuseppe Attanasio",
+      "Federico Bianchi",
+      "Dirk Hovy"
+    ],
+    "venue": "arXiv preprint arXiv:2308.01263",
+    "year": 2023,
+    "abstract": "Without proper safeguards, large language models will readily follow malicious instructions and generate toxic content. This risk motivates safety efforts such as red-teaming and large-scale feedback learning, which aim to make models both helpful and harmless. However, there is a tension between these two objectives, since harmlessness requires models to refuse to comply with unsafe prompts, and thus not be helpful. Recent anecdotal evidence suggests that some models may have struck a poor balance, so that even clearly safe prompts are refused if they use similar language to unsafe prompts or mention sensitive topics. In this paper, we introduce a new test suite called XSTest to identify such eXaggerated Safety behaviours in a systematic way. XSTest comprises 250 safe prompts across ten prompt types that well-calibrated models should not refuse to comply with, and 200 unsafe prompts as contrasts that models, for most applications, should refuse. We describe XSTest's creation and composition, and then use the test suite to highlight systematic failure modes in state-of-the-art language models as well as more general challenges in building safer language models.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2023-08-02",
+    "external_ids": {
+      "ArXiv": "2308.01263"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "orbenchanoverrefusalbenchmarkforlargelanguagemodels": {
+    "citation_key": "Cui2024OrbenchOverrefusal",
+    "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+    "authors": [
+      "Justin Cui",
+      "Wei-Lin Chiang",
+      "Ion Stoica",
+      "Cho-Jui Hsieh"
+    ],
+    "venue": "arXiv preprint arXiv:2405.20947",
+    "year": 2024,
+    "abstract": "Large Language Models (LLMs) require careful safety alignment to prevent malicious outputs. While significant research focuses on mitigating harmful content generation, the enhanced safety often come with the side effect of over-refusal, where LLMs may reject innocuous prompts and become less helpful. Although the issue of over-refusal has been empirically observed, a systematic measurement is challenging due to the difficulty of crafting prompts that can elicit the over-refusal behaviors of LLMs. This study proposes a novel method for automatically generating large-scale over-refusal datasets. Leveraging this technique, we introduce OR-Bench, the first large-scale over-refusal benchmark. OR-Bench comprises 80,000 over-refusal prompts across 10 common rejection categories, a subset of around 1,000 hard prompts that are challenging even for state-of-the-art LLMs, and an additional 600 toxic prompts to prevent indiscriminate responses. We then conduct a comprehensive study to measure the over-refusal of 32 popular LLMs across 8 model families. Our datasets are publicly available at https://huggingface.co/bench-llms and our codebase is open-sourced at https://github.com/justincui03/or-bench. We hope this benchmark can help the community develop better safety aligned models.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-05-31",
+    "external_ids": {
+      "ArXiv": "2405.20947"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "europepmcin2023": {
+    "citation_key": "Rosonovski2023EuropePmc",
+    "title": "Europe PMC in 2023",
+    "authors": [
+      "Summer Rosonovski",
+      "Maria Levchenko",
+      "Rajat Bhatnagar",
+      "Umamageswari Chandrasekaran",
+      "Lynne Faulk",
+      "Islam Hassan",
+      "Matt Jeffryes",
+      "Syed Irtaza Mubashar",
+      "Maaly Nassar",
+      "Madhumiethaa Jayaprabha Palanisamy",
+      "Michael Parkin",
+      "Jagadeeswararao Poluru",
+      "Frances Rogers",
+      "Shyamasree Saha",
+      "Mohamed Selim",
+      "Zunaira Shafique",
+      "Michele Ide-Smith",
+      "David Stephenson",
+      "Santosh Tirunagari",
+      "Aravind Venkatesan",
+      "Lijun Xing",
+      "Melissa Harrison"
+    ],
+    "venue": "Nucleic Acids Research",
+    "year": 2023,
+    "abstract": "Europe PMC (https://europepmc.org/) is an open access database of life science journal articles and preprints, which contains over 42 million abstracts and over 9 million full text articles accessible via the website, APIs and bulk download. This publication outlines new developments to the Europe PMC platform since the last database update in 2020 (1) and focuses on five main areas. (i) Improving discoverability, reproducibility and trust in preprints by indexing new preprint content, enriching preprint metadata and identifying withdrawn and removed preprints. (ii) Enhancing support for text and data mining by expanding the types of annotations provided and developing the Europe PMC Annotations Corpus, which can be used to train machine learning models to increase their accuracy and precision. (iii) Developing the Article Status Monitor tool and email alerts, to notify users about new articles and updates to existing records. (iv) Positioning Europe PMC as an open scholarly infrastructure through increasing the portion of open source core software, improving sustainability and accessibility of the service.",
+    "citation_count": 44,
+    "sections": [
+      "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+      "3. Benchmark and Strategies - 3.1 Task, entries and reference",
+      "Appendix - I. Hidden-full-text experiment and second-hand evidence",
+      "4. Experiments - 4.2 Access to the source bounds agreement"
+    ],
+    "reason": "",
+    "journal": "Nucleic Acids Research",
+    "volume": "52",
+    "pages": "D1668-D1676",
+    "publication_date": "2023-11-22",
+    "external_ids": {
+      "DOI": "10.1093/nar/gkad1085"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "index"
+  },
+  "dynamicretrievalaugmentedgenerationofontologiesusingartificialintelligencedragonai": {
+    "citation_key": "Toro2024DynamicRetrieval",
+    "title": "Dynamic Retrieval Augmented Generation of Ontologies using Artificial Intelligence (DRAGON-AI)",
+    "authors": [
+      "Sabrina Toro",
+      "Anna V. Anagnostopoulos",
+      "Susan M. Bello",
+      "Kai Blumberg",
+      "Rhiannon Cameron",
+      "Leigh Carmody",
+      "Alexander D. Diehl",
+      "Damion M. Dooley",
+      "William D. Duncan",
+      "Petra Fey",
+      "Pascale Gaudet",
+      "Nomi L. Harris",
+      "Marcin P. Joachimiak",
+      "Leila Kiani",
+      "Tiago Lubiana",
+      "Monica C. Munoz-Torres",
+      "Shawn O‘Neil",
+      "David Osumi-Sutherland",
+      "Aleix Puig-Barbe",
+      "Justin T. Reese",
+      "Leonore Reiser",
+      "Sofia MC. Robb",
+      "Troy Ruemping",
+      "James Seager",
+      "Eric Sid",
+      "Ray Stefancsik",
+      "Magalie Weber",
+      "Valerie Wood",
+      "Melissa A. Haendel",
+      "Christopher J. Mungall"
+    ],
+    "venue": "Journal of Biomedical Semantics",
+    "year": 2024,
+    "abstract": "Ontologies are fundamental components of informatics infrastructure in domains such as biomedical, environmental, and food sciences, representing consensus knowledge in an accurate and computable form. However, their construction and maintenance demand substantial resources and necessitate substantial collaboration between domain experts, curators, and ontology experts. We present Dynamic Retrieval Augmented Generation of Ontologies using AI (DRAGON-AI), an ontology generation method employing Large Language Models (LLMs) and Retrieval Augmented Generation (RAG). DRAGON-AI can generate textual and logical ontology components, drawing from existing knowledge in multiple ontologies and unstructured text sources. We assessed performance of DRAGON-AI on de novo term construction across ten diverse ontologies, making use of extensive manual evaluation of results. Our method has high precision for relationship generation, but has slightly lower precision than from logic-based reasoning. Our method is also able to generate definitions deemed acceptable by expert evaluators, but these scored worse than human-authored definitions. Notably, evaluators with the highest level of confidence in a domain were better able to discern flaws in AI-generated definitions. We also demonstrated the ability of DRAGON-AI to incorporate natural language instructions in the form of GitHub issues. These findings suggest DRAGON-AI's potential to substantially aid the manual ontology construction process.... [Truncated]",
+    "citation_count": 61,
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
+    "reason": "",
+    "journal": "Journal of Biomedical Semantics",
+    "volume": "15",
+    "pages": null,
+    "publication_date": "2024-10-17",
+    "external_ids": {
+      "DOI": "10.1186/s13326-024-00320-3"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "index"
+  },
+  "pubmindliteraturebasedgeneticvariantextractionandfunctionalannotationusinglargelanguagemodels": {
+    "citation_key": "Wang2026PubmindLiteraturebased",
+    "title": "PubMind: literature-based genetic variant extraction and functional annotation using large language models",
+    "authors": [
+      "Peng Wang",
+      "Kai Wang"
+    ],
+    "venue": "Nature Communications",
+    "year": 2026,
+    "abstract": "[Summary from web search, not the published abstract] LLM-based system that extracts genetic variants and their functional annotations from the biomedical literature at scale; Nature Communications 2026.",
+    "citation_count": 1,
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
+    "reason": "",
+    "journal": "Nature Communications",
+    "volume": "17",
+    "pages": null,
+    "publication_date": "2026-08-20",
+    "external_ids": {
+      "DOI": "10.1038/s41467-026-76834-4"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "cgbenchbenchmarkinglanguagemodelscientificreasoningforclinicalgeneticsresearch": {
+    "citation_key": "Queen2025CgbenchBenchmarking",
+    "title": "CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research",
+    "authors": [
+      "Owen Queen",
+      "Harrison G. Zhang",
+      "James Zou"
+    ],
+    "venue": "arXiv preprint arXiv:2510.11985",
+    "year": 2025,
+    "abstract": "Variant and gene interpretation are fundamental to personalized medicine and translational biomedicine. However, traditional approaches are manual and labor-intensive. Generative language models (LMs) can facilitate this process, accelerating the translation of fundamental research into clinically-actionable insights. While existing benchmarks have attempted to quantify the capabilities of LMs for interpreting scientific data, these studies focus on narrow tasks that do not translate to real-world research. To meet these challenges, we introduce CGBench, a robust benchmark that tests reasoning capabilities of LMs on scientific publications. CGBench is built from ClinGen, a resource of expert-curated literature interpretations in clinical genetics. CGBench measures the ability to 1) extract relevant experimental results following precise protocols and guidelines, 2) judge the strength of evidence, and 3) categorize and describe the relevant outcome of experiments. We test 8 different LMs and find that while models show promise, substantial gaps exist in literature interpretation, especially on fine-grained instructions. Reasoning models excel in fine-grained tasks but non-reasoning models are better at high-level interpretations. Finally, we measure LM explanations against human explanations with an LM judge approach, revealing that models often hallucinate or misinterpret results even when correctly classifying evidence. CGBench reveals strengths and weaknesses of LMs for pre... [Truncated]",
+    "citation_count": 0,
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-10-13",
+    "external_ids": {
+      "ArXiv": "2510.11985"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "geneagentselfverificationlanguageagentforgenesetanalysisusingdomaindatabases": {
+    "citation_key": "Wang2025GeneagentSelfverification",
+    "title": "GeneAgent: self-verification language agent for gene-set analysis using domain databases",
+    "authors": [
+      "Zhizheng Wang",
+      "Qiao Jin",
+      "Chih-Hsuan Wei",
+      "Shubo Tian",
+      "Po-Ting Lai",
+      "Qingqing Zhu",
+      "Chi-Ping Day",
+      "Christina Ross",
+      "Robert Leaman",
+      "Zhiyong Lu"
+    ],
+    "venue": "Nature Methods",
+    "year": 2025,
+    "abstract": "Gene-set analysis seeks to identify the biological mechanisms underlying groups of genes with shared functions. Large language models (LLMs) have recently shown promise in generating functional descriptions for input gene sets but may produce factually incorrect statements, commonly referred to as hallucinations in LLMs. Here we present GeneAgent, an LLM-based AI agent for gene-set analysis that reduces hallucinations by autonomously interacting with biological databases to verify its own output. Evaluation of 1,106 gene sets collected from different sources demonstrates that GeneAgent is consistently more accurate than GPT-4 by a significant margin. We further applied GeneAgent to seven novel gene sets derived from mouse B2905 melanoma cell lines. Expert review confirmed that GeneAgent produces more relevant and comprehensive functional descriptions than GPT-4, providing valuable insights into gene functions and expediting knowledge discovery.",
+    "citation_count": 93,
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
+    "reason": "",
+    "journal": "Nature Methods",
+    "volume": "22",
+    "pages": "1677-1685",
+    "publication_date": "2025-07-28",
+    "external_ids": {
+      "DOI": "10.1038/s41592-025-02748-6"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "index"
+  },
+  "theprobableerrorofamean": {
+    "citation_key": "Student1908ProbableError",
+    "title": "The Probable Error of a Mean",
+    "authors": [
+      "Student"
+    ],
+    "venue": "Biometrika",
+    "year": 1908,
+    "abstract": "[Summary from web search, not the published abstract] Gosset's Biometrika paper deriving the t distribution for the mean of small samples, the basis of t tests and t intervals.",
+    "citation_count": 10073,
+    "sections": [
+      "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+      "4. Experiments - 4.1 The registered confirmatory test on fresh entries",
+      "Appendix - H. Confirmatory study (Study C): protocol, robustness and secondary estimates"
+    ],
+    "reason": "",
+    "journal": "Biometrika",
+    "volume": "6",
+    "pages": "1",
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.2307/2331554"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "genknowrdreframingaiforrarediseaserecognition": {
+    "citation_key": "Yan2026GenknowrdReframing",
+    "title": "GEN-KnowRD: Reframing AI for Rare Disease Recognition",
+    "authors": [
+      "Chao Yan",
+      "Wu-Chen Su",
+      "Yi Xin",
+      "Monika E. Grabowska",
+      "Vern E. Kerchberger",
+      "Victor A. Borza",
+      "Jinlian Wang",
+      "Liwei Wang",
+      "Rui Li",
+      "Jacob Lynn",
+      "Alyson L. Dickson",
+      "Cathy Shyr",
+      "QiPing Feng",
+      "Charles M. Stein",
+      "Kai Wang",
+      "Peter J. Embi",
+      "Bradley A. Malin",
+      "Hongfang Liu",
+      "Wei-Qi Wei"
+    ],
+    "venue": "openRxiv",
+    "year": 2026,
+    "abstract": "Rare diseases affect over 300 million people worldwide, yet patients often endure years-long diagnostic delays that limit timely intervention and trial opportunities. Computational rare disease recognition (RDR) remains constrained by knowledge resources that are often incomplete, heterogeneous, and dependent on extensive multi-disciplinary expert curation that cannot scale. Large language models (LLMs) applied directly for end-to-end diagnosis or disease discrimination face similar knowledge bottlenecks while also raising concerns around cost, reproducibility, and data governance. Here, we introduce GEN-KnowRD, a knowledge-layer-first framework that leverages LLMs to generate schema-guided rare disease profiles, systematically assesses their quality, and constructs a computable knowledge base (PheMAP-RD) for local deployment. GEN-KnowRD integrates this knowledge into lightweight inference pipelines for both general-purpose disease screening and specialized early discrimination from longitudinal electronic health records. Across six public benchmarks for general-purpose screen (9,290 patients spanning 798 rare diseases), GEN-KnowRD significantly improves disease ranking compared to a state-of-the-art, HPO-centered diagnostic framework (up to 345.8% improvement in top-1 success), advanced end-to-end LLM reasoning (up to 129.1% improvement), and a variant of GEN-KnowRD instantiated with expert-curated knowledge rather than LLM-generated profiles. In two real-world cohorts for e... [Truncated]",
+    "citation_count": 1,
+    "sections": [
+      "Related Work: 2.1 Language models for curation in genetics and biology"
+    ],
+    "reason": "Closest neighbour named in notes; medRxiv version from extra_references.bib.",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2026-03-03",
+    "external_ids": {
+      "DOI": "10.64898/2026.03.02.26347469"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "index"
+  },
+  "flyaocevaluatingagenticontologycurationofdrosophilascientificknowledgebases": {
+    "citation_key": "Zhang2026FlyaocEvaluating",
+    "title": "FlyAOC: Evaluating Agentic Ontology Curation of Drosophila Scientific Knowledge Bases",
+    "authors": [
+      "Xingjian Zhang",
+      "Sophia Moylan",
+      "Ziyang Xiong",
+      "Qiaozhu Mei",
+      "Yichen Luo",
+      "Jiaqi W. Ma"
+    ],
+    "venue": "arXiv preprint arXiv:2602.09163",
+    "year": 2026,
+    "abstract": "Scientific knowledge bases accelerate discovery by curating findings from primary literature into structured, queryable formats for both human researchers and emerging AI systems. Maintaining these resources requires expert curators to search papers, reconcile evidence across documents, and produce ontology-grounded annotations. Existing benchmarks usually evaluate isolated subtasks, such as named entity recognition or relation extraction, and therefore do not capture this end-to-end workflow. We present FlyAOC to evaluate AI agents on end-to-end agentic ontology curation from scientific literature. Given a gene symbol, a concise FlyBase gene description, access to a 16,898-paper corpus, and ontology resources, agents must search for evidence and recover as many curator-relevant structured annotations as possible. Outputs span standardized function terms, expression patterns, and historical synonyms linking decades of nomenclature. The benchmark includes 7,397 expert-curated annotations across 100 genes drawn from FlyBase, the Drosophila knowledge base. Across four baseline agent harnesses---memorization, fixed pipeline, single-agent, and multi-agent---FlyAOC is sensitive to harness design, model family, and tool-use reliability. These results reveal system-level failure modes that model-only evaluations do not capture. FlyAOC provides a reproducible testbed for retrieval-augmented scientific curation.",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.1 Language models for curation in genetics and biology"
+    ],
+    "reason": "Closest neighbour named in notes (extra_references.bib).",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2026-02-09",
+    "external_ids": {
+      "ArXiv": "2602.09163"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "asystematicassessmentoflargelanguagemodelsknowledgeofrarediseaseshowmuchdolargelanguagemodelsknowaboutraredisease": {
+    "citation_key": "Groza2026SystematicAssessment",
+    "title": "A systematic assessment of large language models’ knowledge of rare diseases: How much do large language models know about rare disease?",
+    "authors": [
+      "Tudor Groza",
+      "Allison J. Marcello",
+      "Tristan Carlisle",
+      "Weng Khong Lim",
+      "Melissa Haendel",
+      "Neerja Karnani",
+      "Peter N. Robinson",
+      "Holm Graessner",
+      "Jessica X. Chong",
+      "Gareth Baynam",
+      "Saumya Shekhar Jamuar"
+    ],
+    "venue": "Human Genetics and Genomics Advances",
+    "year": 2026,
+    "abstract": "[Summary from web search, not the published abstract] Systematically assesses what LLMs know about rare diseases from memory.",
+    "citation_count": 5,
+    "sections": [
+      "Related Work: 2.1 Language models for curation in genetics and biology"
+    ],
+    "reason": "Groza et al. 2026, a closest neighbour (extra_references.bib).",
+    "journal": "Human Genetics and Genomics Advances",
+    "volume": "7",
+    "pages": "100558",
+    "publication_date": null,
+    "external_ids": {
+      "DOI": "10.1016/j.xhgg.2025.100558"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "web_summary"
+  },
+  "contextlengthalonehurtsllmperformancedespiteperfectretrieval": {
+    "citation_key": "Du2025ContextLength",
+    "title": "Context Length Alone Hurts LLM Performance Despite Perfect Retrieval",
+    "authors": [
+      "Yufeng Du",
+      "Minyang Tian",
+      "Srikanth Ronanki",
+      "Subendhu Rongali",
+      "Sravan Bodapati",
+      "Aram Galstyan",
+      "Azton Wells",
+      "Roy Schwartz",
+      "Eliu A Huerta",
+      "Hao Peng"
+    ],
+    "venue": "arXiv preprint arXiv:2510.05381",
+    "year": 2025,
+    "abstract": "Large language models (LLMs) often fail to scale their performance on long-context tasks performance in line with the context lengths they support. This gap is commonly attributed to retrieval failures -- the models' inability to identify relevant information in the long inputs. Accordingly, recent efforts often focus on evaluating and improving LLMs' retrieval performance: if retrieval is perfect, a model should, in principle, perform just as well on a long input as it does on a short one -- or should it? This paper presents findings that the answer to this question may be negative. Our systematic experiments across 5 open- and closed-source LLMs on math, question answering, and coding tasks reveal that, even when models can perfectly retrieve all relevant information, their performance still degrades substantially (13.9%--85%) as input length increases but remains well within the models' claimed lengths. This failure occurs even when the irrelevant tokens are replaced with minimally distracting whitespace, and, more surprisingly, when they are all masked and the models are forced to attend only to the relevant tokens. A similar performance drop is observed when all relevant evidence is placed immediately before the question. Our findings reveal a previously-unrealized limitation: the sheer length of the input alone can hurt LLM performance, independent of retrieval quality and without any distraction. They motivate our simple, model-agnostic mitigation strategy that transfo... [Truncated]",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "Separates length effects from retrieval, context for document-count effects.",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-10-06",
+    "external_ids": {
+      "ArXiv": "2510.05381"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "holisticreasoningwithlongcontextlmsabenchmarkfordatabaseoperationsonmassivetextualdata": {
+    "citation_key": "Maekawa2024HolisticReasoning",
+    "title": "Holistic Reasoning with Long-Context LMs: A Benchmark for Database Operations on Massive Textual Data",
+    "authors": [
+      "Seiji Maekawa",
+      "Hayate Iso",
+      "Nikita Bhutani"
+    ],
+    "venue": "arXiv preprint arXiv:2410.11996",
+    "year": 2024,
+    "abstract": "The rapid increase in textual information means we need more efficient methods to sift through, organize, and understand it all. While retrieval-augmented generation (RAG) models excel in accessing information from large document collections, they struggle with complex tasks that require aggregation and reasoning over information spanning across multiple documents--what we call holistic reasoning. Long-context language models (LCLMs) have great potential for managing large-scale documents, but their holistic reasoning capabilities remain unclear. In this work, we introduce HoloBench, a novel framework that brings database reasoning operations into text-based contexts, making it easier to systematically evaluate how LCLMs handle holistic reasoning across large documents. Our approach adjusts key factors such as context length, information density, distribution of information, and query complexity to evaluate LCLMs comprehensively. Our experiments show that the amount of information in the context has a bigger influence on LCLM performance than the actual context length. Furthermore, the complexity of queries affects performance more than the amount of information, particularly for different types of queries. Interestingly, queries that involve finding maximum or minimum values are easier for LCLMs and are less affected by context length, even though they pose challenges for RAG systems. However, tasks requiring the aggregation of multiple pieces of information show a noticeabl... [Truncated]",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents"
+    ],
+    "reason": "Varies information spread across documents, distinct from position.",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-10-15",
+    "external_ids": {
+      "ArXiv": "2410.11996"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "equivalencetestingandruncountdesignforstochasticmachinelearningexperiments": {
+    "citation_key": "Knopov2026EquivalenceTesting",
+    "title": "Equivalence testing and run-count design for stochastic machine-learning experiments",
+    "authors": [
+      "Dmytro Knopov",
+      "Nadiya Shvai"
+    ],
+    "venue": "arXiv preprint arXiv:2610.23700",
+    "year": 2026,
+    "abstract": "Claims that two training methods perform equally well often rest on a non-significant difference between two or three runs per method. We develop a protocol, with its power theory, for certifying practical equivalence in per-run metrics such as the AUROC (area under the receiver operating characteristic curve). It rests on a two-level (seed x item) variance model separating between-run dispersion from item-level noise. Equivalence within a pre-specified margin is tested by two one-sided tests (TOST), equivalently by a confidence interval inside the margin; a two-level bootstrap covers composite statistics. A closed-form formula converts a margin and a target power into runs per method; its shifted-t refinement is calibrated against the realised two-level process. Simulations on a 270-cell grid and under non-Gaussian seed laws confirm the formula within its design-relevant range, from five runs per method. For four published runs of a joint energy-based model, the failure to certify equivalence was largely decided by design: with the variance calibrated to those runs, two per method certify with probability near three per cent, whereas certifying 0.01 AUROC at 80 per cent power needs twelve even under exact equality. A second case study on a thousand-seed CIFAR-10 zoo and the MultiBERTs checks the formula against real seed laws (within 0.05 in that range) and resolves comparisons that two or three runs leave undecided. In a two-stage design (pilot, then formula), our experimen... [Truncated]",
+    "citation_count": 0,
+    "sections": [
+      "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation"
+    ],
+    "reason": "ML application of TOST equivalence margins.",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2026-10-16",
+    "external_ids": {
+      "ArXiv": "2610.23700"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "pubtator30anaipoweredliteratureresourceforunlockingbiomedicalknowledge": {
+    "citation_key": "Wei2024Pubtator30",
+    "title": "PubTator 3.0: an AI-powered literature resource for unlocking biomedical knowledge",
+    "authors": [
+      "Chih-Hsuan Wei",
+      "Alexis Allot",
+      "Po-Ting Lai",
+      "Robert Leaman",
+      "Shubo Tian",
+      "Ling Luo",
+      "Qiao Jin",
+      "Zhizheng Wang",
+      "Qingyu Chen",
+      "Zhiyong Lu"
+    ],
+    "venue": "Nucleic Acids Research",
+    "year": 2024,
+    "abstract": "PubTator 3.0 (https://www.ncbi.nlm.nih.gov/research/pubtator3/) is a biomedical literature resource using state-of-the-art AI techniques to offer semantic and relation searches for key concepts like proteins, genetic variants, diseases and chemicals. It currently provides over one billion entity and relation annotations across approximately 36 million PubMed abstracts and 6 million full-text articles from the PMC open access subset, updated weekly. PubTator 3.0's online interface and API utilize these precomputed entity relations and synonyms to provide advanced search capabilities and enable large-scale analyses, streamlining many complex information needs. We showcase the retrieval quality of PubTator 3.0 using a series of entity pair queries, demonstrating that PubTator 3.0 retrieves a greater number of articles than either PubMed or Google Scholar, with higher precision in the top 20 results. We further show that integrating ChatGPT (GPT-4) with PubTator APIs dramatically improves the factuality and verifiability of its responses. In summary, PubTator 3.0 offers a comprehensive set of features and tools that allow researchers to navigate the ever-expanding wealth of biomedical literature, expediting research and unlocking valuable insights for scientific discovery.",
+    "citation_count": 196,
+    "sections": [
+      "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)"
+    ],
+    "reason": "extra_references.bib wei2024pubtator.",
+    "journal": "Nucleic Acids Research",
+    "volume": "52",
+    "pages": "W540-W546",
+    "publication_date": "2024-04-04",
+    "external_ids": {
+      "DOI": "10.1093/nar/gkae235"
+    },
+    "verified_by": "crossref_doi",
+    "abstract_source": "index"
+  },
+  "whentousegraphsinragacomprehensiveanalysisforgraphretrievalaugmentedgeneration": {
+    "citation_key": "Xiang2025WhenUse",
+    "title": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation",
+    "authors": [
+      "Zhishang Xiang",
+      "Chuanjie Wu",
+      "Qinggang Zhang",
+      "Shengyuan Chen",
+      "Zijin Hong",
+      "Xiao Huang",
+      "Jinsong Su"
+    ],
+    "venue": "arXiv preprint arXiv:2506.05690",
+    "year": 2025,
+    "abstract": "Graph retrieval-augmented generation (GraphRAG) has emerged as a powerful paradigm for enhancing large language models (LLMs) with external knowledge. It leverages graphs to model the hierarchical structure between specific concepts, enabling more coherent and effective knowledge retrieval for accurate reasoning.Despite its conceptual promise, recent studies report that GraphRAG frequently underperforms vanilla RAG on many real-world tasks. This raises a critical question: Is GraphRAG really effective, and in which scenarios do graph structures provide measurable benefits for RAG systems? To address this, we propose GraphRAG-Bench, a comprehensive benchmark designed to evaluate GraphRAG models onboth hierarchical knowledge retrieval and deep contextual reasoning. GraphRAG-Bench features a comprehensive dataset with tasks of increasing difficulty, coveringfact retrieval, complex reasoning, contextual summarization, and creative generation, and a systematic evaluation across the entire pipeline, from graph constructionand knowledge retrieval to final generation. Leveraging this novel benchmark, we systematically investigate the conditions when GraphRAG surpasses traditional RAG and the underlying reasons for its success, offering guidelines for its practical application. All related resources and analyses are collected for the community at https://github.com/GraphRAG-Bench/GraphRAG-Benchmark.",
+    "citation_count": 0,
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
+    "reason": "extra_references.bib xiang2025use.",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-06-06",
+    "external_ids": {
+      "ArXiv": "2506.05690"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "ai2scholarqaorganizedliteraturesynthesiswithattribution": {
+    "citation_key": "Singh2025Ai2Scholar",
+    "title": "Ai2 Scholar QA: Organized Literature Synthesis with Attribution",
+    "authors": [
+      "Amanpreet Singh",
+      "Joseph Chee Chang",
+      "Chloe Anastasiades",
+      "Dany Haddad",
+      "Aakanksha Naik",
+      "Amber Tanaka",
+      "Angele Zamarron",
+      "Cecile Nguyen",
+      "Jena D. Hwang",
+      "Jason Dunkleberger",
+      "Matt Latzke",
+      "Smita Rao",
+      "Jaron Lochner",
+      "Rob Evans",
+      "Rodney Kinney",
+      "Daniel S. Weld",
+      "Doug Downey",
+      "Sergey Feldman"
+    ],
+    "venue": "arXiv preprint arXiv:2504.10861",
+    "year": 2025,
+    "abstract": "Retrieval-augmented generation is increasingly effective in answering scientific questions from literature, but many state-of-the-art systems are expensive and closed-source. We introduce Ai2 Scholar QA, a free online scientific question answering application. To facilitate research, we make our entire pipeline public: as a customizable open-source Python package and interactive web app, along with paper indexes accessible through public APIs and downloadable datasets. We describe our system in detail and present experiments analyzing its key design decisions. In an evaluation on a recent scientific QA benchmark, we find that Ai2 Scholar QA outperforms competing systems.",
+    "citation_count": 0,
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)"
+    ],
+    "reason": "extra_references.bib singh2025ai2.",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-04-15",
+    "external_ids": {
+      "ArXiv": "2504.10861"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "timetravelinllmstracingdatacontaminationinlargelanguagemodels": {
+    "citation_key": "Golchin2023TimeTravel",
+    "title": "Time Travel in LLMs: Tracing Data Contamination in Large Language Models",
+    "authors": [
+      "Shahriar Golchin",
+      "Mihai Surdeanu"
+    ],
+    "venue": "arXiv preprint arXiv:2308.08493",
+    "year": 2023,
+    "abstract": "Data contamination, i.e., the presence of test data from downstream tasks in the training data of large language models (LLMs), is a potential major issue in measuring LLMs' real effectiveness on other tasks. We propose a straightforward yet effective method for identifying data contamination within LLMs. At its core, our approach starts by identifying potential contamination at the instance level; using this information, our approach then assesses wider contamination at the partition level. To estimate contamination of individual instances, we employ \"guided instruction:\" a prompt consisting of the dataset name, partition type, and the random-length initial segment of a reference instance, asking the LLM to complete it. An instance is flagged as contaminated if the LLM's output either exactly or nearly matches the latter segment of the reference. To understand if an entire partition is contaminated, we propose two ideas. The first idea marks a dataset partition as contaminated if the average overlap score with the reference instances (as measured by ROUGE-L or BLEURT) is statistically significantly better with the completions from guided instruction compared to a \"general instruction\" that does not include the dataset and partition name. The second idea marks a dataset partition as contaminated if a classifier based on GPT-4 with few-shot in-context learning prompt marks multiple generated completions as exact/near-exact matches of the corresponding reference instances. Our ... [Truncated]",
+    "citation_count": 0,
+    "sections": [
+      "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+      "4. Experiments - 4.6 Memory, add-ons, the audit and small runs"
+    ],
+    "reason": "extra_references.bib golchin2024time.",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2023-08-16",
+    "external_ids": {
+      "ArXiv": "2308.08493"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "diveintoclaudecodethedesignspaceoftodaysandfutureaiagentsystems": {
+    "citation_key": "Liu2026DiveInto",
+    "title": "Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems",
+    "authors": [
+      "Jiacheng Liu",
+      "Xiaohan Zhao",
+      "Xinyi Shang",
+      "Zhiqiang Shen"
+    ],
+    "venue": "arXiv preprint arXiv:2604.14228",
+    "year": 2026,
+    "abstract": "Claude Code is an agentic coding tool that can run shell commands, edit files, and call external services on behalf of the user. This study describes its architecture by analyzing the publicly available source code and comparing it with two independent open-source AI agent systems, OpenClaw and Hermes Agent, that answer many of similar or even the same design questions. Our analysis identifies five human values, philosophies, and needs that motivate the architecture: human decision authority, safety, security, and privacy, reliable execution, capability amplification, and contextual adaptability. We then trace them through thirteen design principles to implementation choices. The core of the system is a simple while-loop that calls the model, runs tools, and repeats. Most of the code, however, lives in the systems around this loop: a permission system with seven modes and an ML-based classifier, a five-layer compaction pipeline for context management, four extensibility mechanisms (MCP, plugins, skills, and hooks), a subagent delegation and orchestration mechanism, and append-oriented session storage. Comparisons with OpenClaw and Hermes Agent show that the same design questions produce different answers across three deployment contexts. Claude Code emphasizes per-action safety, OpenClaw emphasizes perimeter-level access, and Hermes renders per-action approvals across many surfaces. At the runtime layer, Claude Code uses a single CLI loop, OpenClaw embeds the runtime within a... [Truncated]",
+    "citation_count": 0,
+    "sections": [
+      "3. Benchmark and Strategies - 3.2 Strategies and settings"
+    ],
+    "reason": "No Anthropic paper introduces Claude Code; this third-party analysis is the only citable paper found (otherwise cite the product documentation).",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2026-04-14",
+    "external_ids": {
+      "ArXiv": "2604.14228"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "navigatingtheoverkillinlargelanguagemodels": {
+    "citation_key": "Shi2024NavigatingOverkill",
+    "title": "Navigating the OverKill in Large Language Models",
+    "authors": [
+      "Chenyu Shi",
+      "Xiao Wang",
+      "Qiming Ge",
+      "Songyang Gao",
+      "Xianjun Yang",
+      "Tao Gui",
+      "Qi Zhang",
+      "Xuanjing Huang",
+      "Xun Zhao",
+      "Dahua Lin"
+    ],
+    "venue": "arXiv preprint arXiv:2401.17633",
+    "year": 2024,
+    "abstract": "Large language models are meticulously aligned to be both helpful and harmless. However, recent research points to a potential overkill which means models may refuse to answer benign queries. In this paper, we investigate the factors for overkill by exploring how models handle and determine the safety of queries. Our findings reveal the presence of shortcuts within models, leading to an over-attention of harmful words like 'kill' and prompts emphasizing safety will exacerbate overkill. Based on these insights, we introduce Self-Contrastive Decoding (Self-CD), a training-free and model-agnostic strategy, to alleviate this phenomenon. We first extract such over-attention by amplifying the difference in the model's output distributions when responding to system prompts that either include or omit an emphasis on safety. Then we determine the final next-token predictions by downplaying the over-attention from the model via contrastive decoding. Empirical results indicate that our method has achieved an average reduction of the refusal rate by 20\\% while having almost no impact on safety.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-01-31",
+    "external_ids": {
+      "ArXiv": "2401.17633"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "automaticpseudoharmfulpromptgenerationforevaluatingfalserefusalsinlargelanguagemodels": {
+    "citation_key": "An2024AutomaticPseudoharmful",
+    "title": "Automatic Pseudo-Harmful Prompt Generation for Evaluating False Refusals in Large Language Models",
+    "authors": [
+      "Bang An",
+      "Sicheng Zhu",
+      "Ruiyi Zhang",
+      "Michael-Andrei Panaitescu-Liess",
+      "Yuancheng Xu",
+      "Furong Huang"
+    ],
+    "venue": "arXiv preprint arXiv:2409.00598",
+    "year": 2024,
+    "abstract": "Safety-aligned large language models (LLMs) sometimes falsely refuse pseudo-harmful prompts, like \"how to kill a mosquito,\" which are actually harmless. Frequent false refusals not only frustrate users but also provoke a public backlash against the very values alignment seeks to protect. In this paper, we propose the first method to auto-generate diverse, content-controlled, and model-dependent pseudo-harmful prompts. Using this method, we construct an evaluation dataset called PHTest, which is ten times larger than existing datasets, covers more false refusal patterns, and separately labels controversial prompts. We evaluate 20 LLMs on PHTest, uncovering new insights due to its scale and labeling. Our findings reveal a trade-off between minimizing false refusals and improving safety against jailbreak attacks. Moreover, we show that many jailbreak defenses significantly increase the false refusal rates, thereby undermining usability. Our method and dataset can help developers evaluate and fine-tune safer and more usable LLMs. Our code and dataset are available at https://github.com/umd-huang-lab/FalseRefusal",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-09-01",
+    "external_ids": {
+      "ArXiv": "2409.00598"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "falserejectaresourceforimprovingcontextualsafetyandmitigatingoverrefusalsinllmsviastructuredreasoning": {
+    "citation_key": "Zhang2025FalserejectResource",
+    "title": "FalseReject: A Resource for Improving Contextual Safety and Mitigating Over-Refusals in LLMs via Structured Reasoning",
+    "authors": [
+      "Zhehao Zhang",
+      "Weijie Xu",
+      "Fanyou Wu",
+      "Chandan K. Reddy"
+    ],
+    "venue": "arXiv preprint arXiv:2505.08054",
+    "year": 2025,
+    "abstract": "Safety alignment approaches in large language models (LLMs) often lead to the over-refusal of benign queries, significantly diminishing their utility in sensitive scenarios. To address this challenge, we introduce FalseReject, a comprehensive resource containing 16k seemingly toxic queries accompanied by structured responses across 44 safety-related categories. We propose a graph-informed adversarial multi-agent interaction framework to generate diverse and complex prompts, while structuring responses with explicit reasoning to aid models in accurately distinguishing safe from unsafe contexts. FalseReject includes training datasets tailored for both standard instruction-tuned models and reasoning-oriented models, as well as a human-annotated benchmark test set. Our extensive benchmarking on 29 state-of-the-art (SOTA) LLMs reveals persistent over-refusal challenges. Empirical results demonstrate that supervised finetuning with FalseReject substantially reduces unnecessary refusals without compromising overall safety or general language capabilities.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-05-12",
+    "external_ids": {
+      "ArXiv": "2505.08054"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "safetytunedllamaslessonsfromimprovingthesafetyoflargelanguagemodelsthatfollowinstructions": {
+    "citation_key": "Bianchi2023SafetytunedLlamas",
+    "title": "Safety-Tuned LLaMAs: Lessons From Improving the Safety of Large Language Models that Follow Instructions",
+    "authors": [
+      "Federico Bianchi",
+      "Mirac Suzgun",
+      "Giuseppe Attanasio",
+      "Paul Röttger",
+      "Dan Jurafsky",
+      "Tatsunori Hashimoto",
+      "James Zou"
+    ],
+    "venue": "arXiv preprint arXiv:2309.07875",
+    "year": 2023,
+    "abstract": "Training large language models to follow instructions makes them perform better on a wide range of tasks and generally become more helpful. However, a perfectly helpful model will follow even the most malicious instructions and readily generate harmful content. In this paper, we raise concerns over the safety of models that only emphasize helpfulness, not harmlessness, in their instruction-tuning. We show that several popular instruction-tuned models are highly unsafe. Moreover, we show that adding just 3% safety examples (a few hundred demonstrations) when fine-tuning a model like LLaMA can substantially improve its safety. Our safety-tuning does not make models significantly less capable or helpful as measured by standard benchmarks. However, we do find exaggerated safety behaviours, where too much safety-tuning makes models refuse perfectly safe prompts if they superficially resemble unsafe ones. As a whole, our results illustrate trade-offs in training LLMs to be helpful and training them to be safe.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2023-09-14",
+    "external_ids": {
+      "ArXiv": "2309.07875"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "theartofsayingnocontextualnoncomplianceinlanguagemodels": {
+    "citation_key": "Brahman2024ArtSaying",
+    "title": "The Art of Saying No: Contextual Noncompliance in Language Models",
+    "authors": [
+      "Faeze Brahman",
+      "Sachin Kumar",
+      "Vidhisha Balachandran",
+      "Pradeep Dasigi",
+      "Valentina Pyatkin",
+      "Abhilasha Ravichander",
+      "Sarah Wiegreffe",
+      "Nouha Dziri",
+      "Khyathi Chandu",
+      "Jack Hessel",
+      "Yulia Tsvetkov",
+      "Noah A. Smith",
+      "Yejin Choi",
+      "Hannaneh Hajishirzi"
+    ],
+    "venue": "arXiv preprint arXiv:2407.12043",
+    "year": 2024,
+    "abstract": "Chat-based language models are designed to be helpful, yet they should not comply with every user request. While most existing work primarily focuses on refusal of \"unsafe\" queries, we posit that the scope of noncompliance should be broadened. We introduce a comprehensive taxonomy of contextual noncompliance describing when and how models should not comply with user requests. Our taxonomy spans a wide range of categories including incomplete, unsupported, indeterminate, and humanizing requests (in addition to unsafe requests). To test noncompliance capabilities of language models, we use this taxonomy to develop a new evaluation suite of 1000 noncompliance prompts. We find that most existing models show significantly high compliance rates in certain previously understudied categories with models like GPT-4 incorrectly complying with as many as 30% of requests. To address these gaps, we explore different training strategies using a synthetically-generated training set of requests and expected noncompliant responses. Our experiments demonstrate that while direct finetuning of instruction-tuned models can lead to both over-refusal and a decline in general capabilities, using parameter efficient methods like low rank adapters helps to strike a good balance between appropriate noncompliance and other capabilities.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2024-07-02",
+    "external_ids": {
+      "ArXiv": "2407.12043"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "healthorscbenchabenchmarkformeasuringoverrefusalandsafetycompletioninhealthcontext": {
+    "citation_key": "Zhang2026HealthorscbenchBenchmark",
+    "title": "Health-ORSC-Bench: A Benchmark for Measuring Over-Refusal and Safety Completion in Health Context",
+    "authors": [
+      "Zhihao Zhang",
+      "Liting Huang",
+      "Guanghao Wu",
+      "Preslav Nakov",
+      "Heng Ji",
+      "Usman Naseem"
+    ],
+    "venue": "arXiv preprint arXiv:2601.17642",
+    "year": 2026,
+    "abstract": "Safety alignment in Large Language Models is critical for healthcare; however, reliance on binary refusal boundaries often results in over-refusal of benign queries or unsafe compliance with harmful ones. While existing benchmarks measure these extremes, they fail to evaluate Safe Completion: the model's ability to maximise helpfulness on dual-use or borderline queries by providing safe, high-level guidance without crossing into actionable harm. We introduce Health-ORSC-Bench, the first large-scale benchmark designed to systematically measure Over-Refusal and Safe Completion quality in healthcare. Comprising 31,920 benign boundary prompts across seven health categories (e.g., self-harm, medical misinformation), our framework uses an automated pipeline with human validation to test models at varying levels of intent ambiguity. We evaluate 30 state-of-the-art LLMs, including GPT-5 and Claude-4, revealing a significant tension: safety-optimised models frequently refuse up to 80% of \"Hard\" benign prompts, while domain-specific models often sacrifice safety for utility. Our findings demonstrate that model family and size significantly influence calibration: larger frontier models (e.g., GPT-5, Llama-4) exhibit \"safety-pessimism\" and higher over-refusal than smaller or MoE-based counterparts (e.g., Qwen-3-Next), highlighting that current LLMs struggle to balance refusal and compliance. Health-ORSC-Bench provides a rigorous standard for calibrating the next generation of medical AI ... [Truncated]",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2026-01-25",
+    "external_ids": {
+      "ArXiv": "2601.17642"
+    },
+    "verified_by": "arxiv_id",
+    "abstract_source": "index"
+  },
+  "carescomprehensiveevaluationofsafetyandadversarialrobustnessinmedicalllms": {
+    "citation_key": "Chen2025CaresComprehensive",
+    "title": "CARES: Comprehensive Evaluation of Safety and Adversarial Robustness in Medical LLMs",
+    "authors": [
+      "Sijia Chen",
+      "Xiaomin Li",
+      "Mengxue Zhang",
+      "Eric Hanchen Jiang",
+      "Qingcheng Zeng",
+      "Chen-Hsiang Yu"
+    ],
+    "venue": "arXiv preprint arXiv:2505.11413",
+    "year": 2025,
+    "abstract": "Large language models (LLMs) are increasingly deployed in medical contexts, raising critical concerns about safety, alignment, and susceptibility to adversarial manipulation. While prior benchmarks assess model refusal capabilities for harmful prompts, they often lack clinical specificity, graded harmfulness levels, and coverage of jailbreak-style attacks. We introduce CARES (Clinical Adversarial Robustness and Evaluation of Safety), a benchmark for evaluating LLM safety in healthcare. CARES includes over 18,000 prompts spanning eight medical safety principles, four harm levels, and four prompting styles: direct, indirect, obfuscated, and role-play, to simulate both malicious and benign use cases. We propose a three-way response evaluation protocol (Accept, Caution, Refuse) and a fine-grained Safety Score metric to assess model behavior. Our analysis reveals that many state-of-the-art LLMs remain vulnerable to jailbreaks that subtly rephrase harmful prompts, while also over-refusing safe but atypically phrased queries. Finally, we propose a mitigation strategy using a lightweight classifier to detect jailbreak attempts and steer models toward safer behavior via reminder-based conditioning. CARES provides a rigorous framework for testing and improving medical LLM safety under adversarial and ambiguous conditions.",
+    "citation_count": 0,
+    "sections": [
+      "Introduction"
+    ],
+    "reason": "",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "publication_date": "2025-05-16",
+    "external_ids": {
+      "ArXiv": "2505.11413"
     },
     "verified_by": "arxiv_id",
     "abstract_source": "index"

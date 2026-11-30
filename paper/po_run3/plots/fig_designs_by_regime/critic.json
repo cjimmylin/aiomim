@@ -1,0 +1,17 @@
+[
+ {
+  "round": 1,
+  "critic_suggestions": "Content: all 21 points and intervals match log 2.3, 16, 17 and 18; no outcome words; no caption in image. Presentation: edge tick labels '+4' and '-8' of neighbouring panels collide; header '(b) 2-12 refs, matched' nearly touches header (c); 'not compared' runs into the zero line of panel (b); key handle for '90% CI (c)' touches its text. Fix: label ticks at -6, -3, 0, +3 only, widen inter-panel gap, move the note, add handle padding.",
+  "changed": true
+ },
+ {
+  "round": 2,
+  "critic_suggestions": "Tick collision and header crowding fixed. 'not compared' still ends on the zero line of panel (b); centre it at -2 on a white box so the zero line is cleanly interrupted.",
+  "changed": true
+ },
+ {
+  "round": 3,
+  "critic_suggestions": "No changes needed.",
+  "changed": false
+ }
+]

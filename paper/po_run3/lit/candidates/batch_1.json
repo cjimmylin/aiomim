@@ -1,0 +1,1022 @@
+[
+ {
+  "task_id": "T004",
+  "section": "Introduction",
+  "candidates": [
+   {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "authors": [
+     "Patrick Lewis",
+     "Ethan Perez",
+     "Aleksandra Piktus"
+    ],
+    "year": 2020,
+    "doi": "",
+    "arxiv_id": "2005.11401",
+    "summary": ""
+   },
+   {
+    "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+    "authors": [
+     "Jakub Lála",
+     "Odhran O'Donoghue",
+     "Aleksandar Shtedritski"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2312.07559",
+    "summary": ""
+   },
+   {
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+    "authors": [
+     "Sewon Min",
+     "Kalpesh Krishna",
+     "Xinxi Lyu"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2305.14251",
+    "summary": "Breaks long-form generations into atomic facts and scores the fraction supported by a knowledge source; EMNLP 2023."
+   },
+   {
+    "title": "Enabling Large Language Models to Generate Text with Citations",
+    "authors": [
+     "Tianyu Gao",
+     "Howard Yen",
+     "Jiatong Yu",
+     "Danqi Chen"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2305.14627",
+    "summary": "Introduces ALCE, a benchmark and automatic metrics for fluency, correctness and citation quality of LLM answers with citations; EMNLP 2023."
+   },
+   {
+    "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+    "authors": [
+     "Darren Edge",
+     "Ha Trinh",
+     "Newman Cheng"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2404.16130",
+    "summary": "GraphRAG builds an entity knowledge graph and community summaries from a corpus to answer global, query-focused summarization questions."
+   },
+   {
+    "title": "OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs",
+    "authors": [
+     "Akari Asai",
+     "Jacqueline He",
+     "Rulin Shao"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.14199",
+    "summary": ""
+   },
+   {
+    "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+    "authors": [
+     "Michael D. Skarlinski",
+     "Sam Cox",
+     "Jon M. Laurent"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.13740",
+    "summary": "PaperQA2 agent writes cited Wikipedia-style gene summaries (WikiCrow) and is evaluated against human experts on literature synthesis."
+   },
+   {
+    "title": "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models",
+    "authors": [
+     "Yijia Shao",
+     "Yucheng Jiang",
+     "Theodore A. Kanell"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2402.14207",
+    "summary": "STORM researches a topic via multi-perspective question asking and writes grounded, cited Wikipedia-like articles; NAACL 2024."
+   },
+   {
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "authors": [
+     "Akari Asai",
+     "Zeqiu Wu",
+     "Yizhong Wang"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.11511",
+    "summary": ""
+   },
+   {
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": [
+     "Shunyu Yao",
+     "Jeffrey Zhao",
+     "Dian Yu"
+    ],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2210.03629",
+    "summary": ""
+   },
+   {
+    "title": "VERISCORE: Evaluating the factuality of verifiable claims in long-form text generation",
+    "authors": [
+     "Yixiao Song",
+     "Yekyung Kim",
+     "Mohit Iyyer"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.19276",
+    "summary": ""
+   },
+   {
+    "title": "Measuring Attribution in Natural Language Generation Models",
+    "authors": [
+     "Hannah Rashkin",
+     "Vitaly Nikolaev",
+     "Matthew Lamm"
+    ],
+    "year": 2021,
+    "doi": "",
+    "arxiv_id": "2112.12870",
+    "summary": ""
+   },
+   {
+    "title": "Evaluating Verifiability in Generative Search Engines",
+    "authors": [
+     "Nelson F. Liu",
+     "Tianyi Zhang",
+     "Percy Liang"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2304.09848",
+    "summary": ""
+   },
+   {
+    "title": "LaRA: Benchmarking Retrieval-Augmented Generation and Long-Context LLMs -- No Silver Bullet for LC or RAG Routing",
+    "authors": [
+     "Kuan Li",
+     "Liwen Zhang",
+     "Yong Jiang"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.09977",
+    "summary": ""
+   },
+   {
+    "title": "Long Context vs. RAG for LLMs: An Evaluation and Revisits",
+    "authors": [
+     "Xinze Li",
+     "Yixin Cao",
+     "Yubo Ma"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2501.01880",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T010",
+  "section": "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents",
+  "candidates": [
+   {
+    "title": "More Documents, Same Length: Isolating the Challenge of Multiple Documents in RAG",
+    "authors": [
+     "Shahar Levy",
+     "Nir Mazor",
+     "Lihi Shalmon"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2503.04388",
+    "summary": "Holds context length and position of relevant information fixed while varying the number of documents in multi-hop QA; most LLMs degrade as the document count grows (Findings of EMNLP 2025)."
+   },
+   {
+    "title": "Long-Context LLMs Meet RAG: Overcoming Challenges for Long Inputs in RAG",
+    "authors": [
+     "Bowen Jin",
+     "Jinsung Yoon",
+     "Jiawei Han",
+     "Sercan O. Arik"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2410.05983",
+    "summary": "For many long-context LLMs, output quality first improves then declines as the number of retrieved passages grows, driven by hard negatives; ICLR 2025."
+   },
+   {
+    "title": "Leave No Document Behind: Benchmarking Long-Context LLMs with Extended Multi-Doc QA",
+    "authors": [
+     "Minzheng Wang",
+     "Longze Chen",
+     "Cheng Fu"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.17419",
+    "summary": "Loong benchmark of multi-document QA (about 11 documents per instance) where every document is relevant to the answer; EMNLP 2024."
+   },
+   {
+    "title": "LLM×MapReduce: Simplified Long-Sequence Processing using Large Language Models",
+    "authors": [
+     "Zihan Zhou",
+     "Chong Li",
+     "Xinyi Chen"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2410.09342",
+    "summary": "Training-free map-collapse-reduce framework that processes chunks separately and aggregates, outperforming long-context LLMs; ACL 2025."
+   },
+   {
+    "title": "Chain of Agents: Large Language Models Collaborating on Long-Context Tasks",
+    "authors": [
+     "Yusen Zhang",
+     "Ruoxi Sun",
+     "Yanfei Chen"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.02818",
+    "summary": ""
+   },
+   {
+    "title": "When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework",
+    "authors": [
+     "Zhen Xu",
+     "Shang Zhu",
+     "Jue Wang"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2506.16411",
+    "summary": "Decomposes long-context failure into task, model and aggregator noise to explain when chunked multi-agent processing beats a single long-context pass."
+   },
+   {
+    "title": "Scaling Multi-Document Event Summarization: Evaluating Compression vs. Full-Text Approaches",
+    "authors": [
+     "Adithya Pratapa",
+     "Teruko Mitamura"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.06617",
+    "summary": "Compares full-context prompting with iterative and hierarchical compression on large multi-document summarization sets; full-context is suboptimal at scale."
+   },
+   {
+    "title": "Summary of a Haystack: A Challenge to Long-Context LLMs and RAG Systems",
+    "authors": [
+     "Philippe Laban",
+     "Alexander R. Fabbri",
+     "Caiming Xiong",
+     "Chien-Sheng Wu"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.emnlp-main.552",
+    "arxiv_id": "2407.01370",
+    "summary": "SummHay requires cited, query-focused summaries over large document haystacks; long-context LLMs and RAG systems fall well short of humans; EMNLP 2024."
+   },
+   {
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "authors": [
+     "Nelson F. Liu",
+     "Kevin Lin",
+     "John Hewitt"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2307.03172",
+    "summary": "Multi-document QA performance depends on the position of the relevant document and degrades as more documents are added; TACL 2024."
+   },
+   {
+    "title": "Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models",
+    "authors": [
+     "Mosh Levy",
+     "Alon Jacoby",
+     "Yoav Goldberg"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2402.14848",
+    "summary": "Reasoning accuracy of LLMs drops as input length is increased with padding, well below their nominal context limits; ACL 2024."
+   },
+   {
+    "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "authors": [
+     "Cheng-Ping Hsieh",
+     "Simeng Sun",
+     "Samuel Kriman"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2404.06654",
+    "summary": "Synthetic benchmark showing effective context length of long-context models is much shorter than claimed as length and task complexity grow."
+   },
+   {
+    "title": "In Defense of RAG in the Era of Long-Context Language Models",
+    "authors": [
+     "Tan Yu",
+     "Anbang Xu",
+     "Rama Akkiraju"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.01666",
+    "summary": ""
+   },
+   {
+    "title": "LaRA: Benchmarking Retrieval-Augmented Generation and Long-Context LLMs -- No Silver Bullet for LC or RAG Routing",
+    "authors": [
+     "Kuan Li",
+     "Liwen Zhang",
+     "Yong Jiang"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.09977",
+    "summary": ""
+   },
+   {
+    "title": "Long Context vs. RAG for LLMs: An Evaluation and Revisits",
+    "authors": [
+     "Xinze Li",
+     "Yixin Cao",
+     "Yubo Ma"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2501.01880",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T017",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistration distinguishes confirmatory (prediction) from exploratory (postdiction) research and describes how to adopt it; PNAS 2018."
+   },
+   {
+    "title": "Preregistering NLP research",
+    "authors": [
+     "Emiel van Miltenburg",
+     "Chris van der Lee",
+     "Emiel Krahmer"
+    ],
+    "year": 2021,
+    "doi": "10.18653/v1/2021.naacl-main.51",
+    "arxiv_id": "2103.06944",
+    "summary": "Explains preregistration, proposes preregistration questions for different types of NLP studies, and argues for registered reports in NLP; NAACL 2021."
+   },
+   {
+    "title": "A Two-Sided Discussion of Preregistration of NLP Research",
+    "authors": [
+     "Anders Søgaard",
+     "Daniel Hershcovich",
+     "Miryam de Lhoneux"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2302.10086",
+    "summary": "Weighs arguments for and against preregistration in NLP and proposes how it could be adapted to the field; EACL 2023."
+   },
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for equivalence and shows it is superior to the power approach; J. Pharmacokinet. Biopharm. 15:657-680."
+   },
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniël Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Practical primer on equivalence testing with TOST and how to set smallest effect sizes of interest; Social Psychological and Personality Science."
+   },
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Develops weighted, fixed-sequence and gatekeeper procedures that control familywise error over a priori ordered hypotheses; J. Stat. Plan. Inference 99:25-40."
+   },
+   {
+    "title": "The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing",
+    "authors": [
+     "Rotem Dror",
+     "Gili Baumer",
+     "Segev Shlomov",
+     "Roi Reichart"
+    ],
+    "year": 2018,
+    "doi": "10.18653/v1/P18-1128",
+    "arxiv_id": "",
+    "summary": "Surveys significance testing practice in NLP and gives guidance on choosing appropriate tests for comparing systems; ACL 2018."
+   },
+   {
+    "title": "With Little Power Comes Great Responsibility",
+    "authors": [
+     "Dallas Card",
+     "Peter Henderson",
+     "Urvashi Khandelwal"
+    ],
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-main.745",
+    "arxiv_id": "",
+    "summary": "Shows many NLP comparisons are underpowered and offers power-analysis tools for evaluation design; EMNLP 2020."
+   },
+   {
+    "title": "Accounting for Variance in Machine Learning Benchmarks",
+    "authors": [
+     "Xavier Bouthillier",
+     "Pierre Delaunay",
+     "Mirko Bronzi"
+    ],
+    "year": 2021,
+    "doi": "",
+    "arxiv_id": "2103.03098",
+    "summary": "Models sources of variance in ML benchmarks (data sampling, initialization, hyperparameters) and recommends procedures for reliable comparisons; MLSys 2021."
+   },
+   {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": [
+     "Evan Miller"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00640",
+    "summary": "Treats eval questions as samples from a population and gives formulas for standard errors, paired model comparisons and power planning in LLM evals."
+   },
+   {
+    "title": "The Statistical Crisis in Science",
+    "authors": [
+     "Andrew Gelman",
+     "Eric Loken"
+    ],
+    "year": 2014,
+    "doi": "10.1511/2014.111.460",
+    "arxiv_id": "",
+    "summary": "Explains how data-dependent analysis choices (the garden of forking paths) yield spurious significant results even without deliberate p-hacking; American Scientist."
+   },
+   {
+    "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+    "authors": [
+     "Joseph P. Simmons",
+     "Leif D. Nelson",
+     "Uri Simonsohn"
+    ],
+    "year": 2011,
+    "doi": "10.1177/0956797611417632",
+    "arxiv_id": "",
+    "summary": "Shows researcher degrees of freedom inflate false-positive rates far above nominal levels and proposes disclosure requirements; Psychological Science."
+   },
+   {
+    "title": "Can We Hide Machines in the Crowd? Quantifying Equivalence in LLM-in-the-loop Annotation Tasks",
+    "authors": [
+     "Jiaman He",
+     "Zikang Leng",
+     "Dana McKay",
+     "Damiano Spina",
+     "Johanne R. Trippas"
+    ],
+    "year": 2025,
+    "doi": "10.1145/3767695.3769508",
+    "arxiv_id": "2510.06658",
+    "summary": "Applies TOST equivalence testing with margins derived from human annotator variability to test whether LLM labels are statistically indistinguishable from humans."
+   },
+   {
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+     "Paul Röttger",
+     "Hannah Rose Kirk",
+     "Bertie Vidgen"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2308.01263",
+    "summary": "Test suite of safe prompts that well-calibrated models should not refuse, revealing exaggerated refusal in LLMs; NAACL 2024."
+   },
+   {
+    "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+    "authors": [
+     "Justin Cui",
+     "Wei-Lin Chiang",
+     "Ion Stoica",
+     "Cho-Jui Hsieh"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.20947",
+    "summary": "Large-scale benchmark of seemingly toxic but benign prompts measuring over-refusal across many LLMs."
+   }
+  ]
+ },
+ {
+  "task_id": "T024",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "OMIM.org: Online Mendelian Inheritance in Man (OMIM®), an online catalog of human genes and genetic disorders",
+    "authors": [
+     "Joanna S. Amberger",
+     "Carol A. Bocchini",
+     "François Schiettecatte"
+    ],
+    "year": 2014,
+    "doi": "10.1093/nar/gku1205",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T031",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "LitSumm: Large language models for literature summarisation of non-coding RNAs",
+    "authors": [
+     "Andrew Green",
+     "Carlos Ribas",
+     "Nancy Ontiveros-Palacios"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.03056",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T044",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "The structural and content aspects of abstracts versus bodies of full text journal articles are different",
+    "authors": [
+     "K Bretonnel Cohen",
+     "Helen L Johnson",
+     "Karin Verspoor"
+    ],
+    "year": 2010,
+    "doi": "10.1186/1471-2105-11-492",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T046",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "LaRA: Benchmarking Retrieval-Augmented Generation and Long-Context LLMs -- No Silver Bullet for LC or RAG Routing",
+    "authors": [
+     "Kuan Li",
+     "Liwen Zhang",
+     "Yong Jiang"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.09977",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T049",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for equivalence and shows it is superior to the power approach; J. Pharmacokinet. Biopharm. 15:657-680."
+   }
+  ]
+ },
+ {
+  "task_id": "T053",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "Europe PMC in 2023",
+    "authors": [
+     "S. Rosonovski",
+     "M. Levchenko",
+     "R. Bhatnagar"
+    ],
+    "year": 2024,
+    "doi": "10.1093/nar/gkad1085",
+    "arxiv_id": "",
+    "summary": "Nucleic Acids Research database-issue update describing Europe PMC's open-access full-text literature resource and services in 2023."
+   }
+  ]
+ },
+ {
+  "task_id": "T057",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Dynamic Retrieval Augmented Generation of Ontologies using Artificial Intelligence (DRAGON-AI)",
+    "authors": [
+     "Sabrina Toro",
+     "Anna V. Anagnostopoulos",
+     "Susan M. Bello"
+    ],
+    "year": 2024,
+    "doi": "10.1186/s13326-024-00320-3",
+    "arxiv_id": "",
+    "summary": "DRAGON-AI uses LLMs with retrieval-augmented generation to draft ontology terms (definitions, relationships) evaluated by ontology curators; J. Biomed. Semantics."
+   }
+  ]
+ },
+ {
+  "task_id": "T065",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "PubMind: literature-based genetic variant extraction and functional annotation using large language models",
+    "authors": [
+     "P. Wang",
+     "K. Wang"
+    ],
+    "year": 2026,
+    "doi": "10.1038/s41467-026-76834-4",
+    "arxiv_id": "",
+    "summary": "LLM-based system that extracts genetic variants and their functional annotations from the biomedical literature at scale; Nature Communications 2026."
+   }
+  ]
+ },
+ {
+  "task_id": "T072",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research",
+    "authors": [
+     "Owen Queen",
+     "Harrison G. Zhang",
+     "James Zou"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2510.11985",
+    "summary": "Benchmark built from ClinGen curation that tests LMs on extracting and judging variant and gene-disease evidence from literature; NeurIPS 2025."
+   }
+  ]
+ },
+ {
+  "task_id": "T083",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs",
+    "authors": [
+     "Akari Asai",
+     "Jacqueline He",
+     "Rulin Shao"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.14199",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T086",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "More Documents, Same Length: Isolating the Challenge of Multiple Documents in RAG",
+    "authors": [
+     "Shahar Levy",
+     "Nir Mazor",
+     "Lihi Shalmon"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2503.04388",
+    "summary": "Holds context length and position of relevant information fixed while varying the number of documents in multi-hop QA; most LLMs degrade as the document count grows (Findings of EMNLP 2025)."
+   }
+  ]
+ },
+ {
+  "task_id": "T089",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "GeneAgent: self-verification language agent for gene-set analysis using domain databases",
+    "authors": [
+     "Z. Wang",
+     "Q. Jin",
+     "C. H. Wei"
+    ],
+    "year": 2025,
+    "doi": "10.1038/s41592-025-02748-6",
+    "arxiv_id": "",
+    "summary": "LLM agent that self-verifies its gene-set function claims against domain databases, reducing hallucination; Nature Methods 2025 (preprint arXiv 2405.16205)."
+   }
+  ]
+ },
+ {
+  "task_id": "T107",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+    "authors": [
+     "Xuezhi Wang",
+     "Jason Wei",
+     "Dale Schuurmans"
+    ],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2203.11171",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T109",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+    "authors": [
+     "Sewon Min",
+     "Kalpesh Krishna",
+     "Xinxi Lyu"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2305.14251",
+    "summary": "Breaks long-form generations into atomic facts and scores the fraction supported by a knowledge source; EMNLP 2023."
+   }
+  ]
+ },
+ {
+  "task_id": "T111",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "VERISCORE: Evaluating the factuality of verifiable claims in long-form text generation",
+    "authors": [
+     "Yixiao Song",
+     "Yekyung Kim",
+     "Mohit Iyyer"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.19276",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T112",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Measuring Attribution in Natural Language Generation Models",
+    "authors": [
+     "Hannah Rashkin",
+     "Vitaly Nikolaev",
+     "Matthew Lamm"
+    ],
+    "year": 2021,
+    "doi": "",
+    "arxiv_id": "2112.12870",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T122",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Preregistering NLP research",
+    "authors": [
+     "Emiel van Miltenburg",
+     "Chris van der Lee",
+     "Emiel Krahmer"
+    ],
+    "year": 2021,
+    "doi": "10.18653/v1/2021.naacl-main.51",
+    "arxiv_id": "2103.06944",
+    "summary": "Explains preregistration, proposes preregistration questions for different types of NLP studies, and argues for registered reports in NLP; NAACL 2021."
+   }
+  ]
+ },
+ {
+  "task_id": "T131",
+  "section": "3. Benchmark and Strategies - 3.1 Task, entries and reference",
+  "candidates": [
+   {
+    "title": "OMIM.org: Online Mendelian Inheritance in Man (OMIM®), an online catalog of human genes and genetic disorders",
+    "authors": [
+     "Joanna S. Amberger",
+     "Carol A. Bocchini",
+     "François Schiettecatte"
+    ],
+    "year": 2014,
+    "doi": "10.1093/nar/gku1205",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T137",
+  "section": "3. Benchmark and Strategies - 3.1 Task, entries and reference",
+  "candidates": [
+   {
+    "title": "Europe PMC in 2023",
+    "authors": [
+     "S. Rosonovski",
+     "M. Levchenko",
+     "R. Bhatnagar"
+    ],
+    "year": 2024,
+    "doi": "10.1093/nar/gkad1085",
+    "arxiv_id": "",
+    "summary": "Nucleic Acids Research database-issue update describing Europe PMC's open-access full-text literature resource and services in 2023."
+   }
+  ]
+ },
+ {
+  "task_id": "T141",
+  "section": "3. Benchmark and Strategies - 3.2 Strategies and settings",
+  "candidates": [
+   {
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": [
+     "Shunyu Yao",
+     "Jeffrey Zhao",
+     "Dian Yu"
+    ],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2210.03629",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T145",
+  "section": "3. Benchmark and Strategies - 3.2 Strategies and settings",
+  "candidates": [
+   {
+    "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+    "authors": [
+     "Qizheng Zhang",
+     "Changran Hu",
+     "Shubhangi Upasani"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2510.04618",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T149",
+  "section": "3. Benchmark and Strategies - 3.3 Definitions, audit and scoring",
+  "candidates": [
+   {
+    "title": "An Information-Theoretic Definition of Similarity",
+    "authors": [
+     "Dekang Lin"
+    ],
+    "year": 1998,
+    "doi": "",
+    "arxiv_id": "",
+    "summary": "Derives a general similarity measure from information theory (shared information content over total description), applicable to any domain with a probabilistic model; ICML 1998, pp. 296-304."
+   }
+  ]
+ },
+ {
+  "task_id": "T161",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "The Probable Error of a Mean",
+    "authors": [
+     "Student"
+    ],
+    "year": 1908,
+    "doi": "10.1093/biomet/6.1.1",
+    "arxiv_id": "",
+    "summary": "Gosset's Biometrika paper deriving the t distribution for the mean of small samples, the basis of t tests and t intervals."
+   }
+  ]
+ },
+ {
+  "task_id": "T170",
+  "section": "4. Experiments - 4.1 The registered confirmatory test on fresh entries",
+  "candidates": [
+   {
+    "title": "The Probable Error of a Mean",
+    "authors": [
+     "Student"
+    ],
+    "year": 1908,
+    "doi": "10.1093/biomet/6.1.1",
+    "arxiv_id": "",
+    "summary": "Gosset's Biometrika paper deriving the t distribution for the mean of small samples, the basis of t tests and t intervals."
+   }
+  ]
+ },
+ {
+  "task_id": "T177",
+  "section": "4. Experiments - 4.5 Reading better within what access allows",
+  "candidates": [
+   {
+    "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+    "authors": [
+     "Xuezhi Wang",
+     "Jason Wei",
+     "Dale Schuurmans"
+    ],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2203.11171",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T198",
+  "section": "Appendix - H. Confirmatory study (Study C): protocol, robustness and secondary estimates",
+  "candidates": [
+   {
+    "title": "The Probable Error of a Mean",
+    "authors": [
+     "Student"
+    ],
+    "year": 1908,
+    "doi": "10.1093/biomet/6.1.1",
+    "arxiv_id": "",
+    "summary": "Gosset's Biometrika paper deriving the t distribution for the mean of small samples, the basis of t tests and t intervals."
+   }
+  ]
+ },
+ {
+  "task_id": "T200",
+  "section": "Appendix - I. Hidden-full-text experiment and second-hand evidence",
+  "candidates": [
+   {
+    "title": "Europe PMC in 2023",
+    "authors": [
+     "S. Rosonovski",
+     "M. Levchenko",
+     "R. Bhatnagar"
+    ],
+    "year": 2024,
+    "doi": "10.1093/nar/gkad1085",
+    "arxiv_id": "",
+    "summary": "Nucleic Acids Research database-issue update describing Europe PMC's open-access full-text literature resource and services in 2023."
+   }
+  ]
+ }
+]

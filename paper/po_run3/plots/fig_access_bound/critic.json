@@ -1,0 +1,17 @@
+[
+ {
+  "round": 1,
+  "critic_suggestions": "Content: every drawn value matches the log. (a) main set 36.1 / 40.9 / 79.8 (Sec. 6.2, mean over 46 entries, full text before the repair round); fresh entries 29.6 / 81.5 (Sec. 18 H1, Mean b / Mean a, unrepaired). (b) 1,639 = 1,246/253/140; 4,221 = 1,099/883/2,239; 379 = 27/62/290 (Sec. 2.10a 'The facts, by availability'). (c) stated 94.4/93.6/94.2/91.0/28.8/23.3, not stated 6.9/6.3/5.5/5.9/2.1/8.2 (Sec. 2.10a 'Summary: mean over entries'). No caption text or statistics in the image. Presentation: the five per-bar tick labels of (a) collide ('Abstract only', 'Abstract + second-hand', 'Full text' run into each other at 7 pt in about 1 in). Use only the two group names as x tick labels, explain the fills with a three-entry key in headroom above the 0-100 axis (spine bounded to 0-100), drop the bracket lines, and widen (a).",
+  "changed": true
+ },
+ {
+  "round": 2,
+  "critic_suggestions": "Values unchanged and correct. (1) The (a) key entry 'Abstract + second-hand passages' runs to within a few points of the (b) legend: shorten it to 'Abstract + second-hand'. (2) Panel (b) became too narrow, so the 15% and 16% segment labels were dropped by the fit test. Panel footprints were about 495 : 425 : 560 px against the requested 1.3 : 1 : 1.3: rebalance the gridspec ratios.",
+  "changed": true
+ },
+ {
+  "round": 3,
+  "critic_suggestions": "Values unchanged and correct. (1) In (b) the 9% not-stated segment of the full-text row is now labelled but cramped against the segment edge; run 2 left the 9 and 7 segments unlabelled. Replace the pixel fit test with a fixed rule (label segments of at least 12%) so 76/15, 26/21/53 and 16/77 are labelled and 9 and 7 are not. (2) The (c) marker legend sat about 0.1 in from the memory-only dumbbell, and the panels were still about 535 : 507 : 545 px. Rebalance the gridspec ratios to 1.62 : 1.0 : 1.1. Verified after the change: footprints about 555 : 452 : 565 px (1.23 : 1 : 1.25); the legend is about 0.15 in clear of the memory-only marker. An automated audit after a fresh draw finds no overlapping text; the smallest text is 7 pt (panel letters 8 pt bold). PNG and PDF are 5.48 x 2.45 in and print 1:1 at the 5.5 in text width. Colours: direct reading #0072B2 in (a) and (c), the other strategies per the shared palette (matches run 3 fig_overview), greys only for availability. No caption text in the image.",
+  "changed": true
+ }
+]

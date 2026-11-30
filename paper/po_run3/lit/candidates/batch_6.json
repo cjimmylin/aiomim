@@ -1,0 +1,1088 @@
+[
+ {
+  "task_id": "T005",
+  "section": "Introduction",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistering analysis plans separates confirmatory (prediction) from exploratory (postdiction) research and describes how to preregister in practice.",
+    "reason": "Canonical source for preregistration."
+   },
+   {
+    "title": "Registered Reports: A new publishing initiative at Cortex",
+    "authors": [
+     "Christopher D. Chambers"
+    ],
+    "year": 2013,
+    "doi": "10.1016/j.cortex.2012.12.016",
+    "arxiv_id": "",
+    "summary": "Introduces the Registered Report format, in which study protocols are peer reviewed and accepted before results are known.",
+    "reason": "Origin of registered reports."
+   },
+   {
+    "title": "Registered Reports: A Method to Increase the Credibility of Published Results",
+    "authors": [
+     "Brian A. Nosek",
+     "Daniël Lakens"
+    ],
+    "year": 2014,
+    "doi": "10.1027/1864-9335/a000192",
+    "arxiv_id": "",
+    "summary": "Editorial introducing a special issue of registered replication reports and arguing that in-principle acceptance before data collection increases credibility.",
+    "reason": "Registered reports as a method for credible confirmatory results."
+   },
+   {
+    "title": "Preregistering NLP research",
+    "authors": [
+     "Emiel van Miltenburg",
+     "Chris van der Lee",
+     "Emiel Krahmer"
+    ],
+    "year": 2021,
+    "doi": "10.18653/v1/2021.naacl-main.51",
+    "arxiv_id": "",
+    "summary": "Discusses how preregistration can be applied to NLP research and proposes preregistration questions tailored to NLP studies.",
+    "reason": "Uptake of preregistration in NLP."
+   },
+   {
+    "title": "Pre-registration for Predictive Modeling",
+    "authors": [
+     "Jake M. Hofman",
+     "Angelos Chatzimparmpas",
+     "Amit Sharma",
+     "Duncan J. Watts",
+     "Jessica Hullman"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.18807",
+    "summary": "Proposes a preregistration protocol for predictive modeling in ML to limit researcher degrees of freedom and overoptimistic performance claims.",
+    "reason": "Preregistration adapted to ML evaluation."
+   },
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for establishing equivalence and compares it with the power approach.",
+    "reason": "Canonical TOST paper."
+   },
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniël Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Practical primer showing how to test whether an effect is smaller than a pre-specified smallest effect size of interest using TOST.",
+    "reason": "Lakens equivalence-testing primer."
+   },
+   {
+    "title": "Equivalence Testing for Psychological Research: A Tutorial",
+    "authors": [
+     "Daniël Lakens",
+     "Anne M. Scheel",
+     "Peder M. Isager"
+    ],
+    "year": 2018,
+    "doi": "10.1177/2515245918770963",
+    "arxiv_id": "",
+    "summary": "Tutorial on equivalence testing and on justifying equivalence bounds before data collection.",
+    "reason": "How to set and justify equivalence margins in advance."
+   },
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Develops fixed-sequence and gatekeeper procedures in which a priori ordered hypotheses are tested in sequence at full alpha while controlling familywise error.",
+    "reason": "Canonical fixed-sequence testing source."
+   },
+   {
+    "title": "Gatekeeping procedures with clinical trial applications",
+    "authors": [
+     "Alex Dmitrienko",
+     "Ajit C. Tamhane"
+    ],
+    "year": 2007,
+    "doi": "10.1002/pst.291",
+    "arxiv_id": "",
+    "summary": "Reviews gatekeeping procedures for testing hierarchically ordered families of hypotheses in clinical trials.",
+    "reason": "Gatekeeping and ordered multiple hypotheses."
+   },
+   {
+    "title": "A graphical approach to sequentially rejective multiple test procedures",
+    "authors": [
+     "Frank Bretz",
+     "Willi Maurer",
+     "Werner Brannath",
+     "Martin Posch"
+    ],
+    "year": 2009,
+    "doi": "10.1002/sim.3495",
+    "arxiv_id": "",
+    "summary": "Presents a graphical framework for sequentially rejective procedures that includes fixed-sequence and gatekeeping strategies as special cases.",
+    "reason": "General framework covering fixed-sequence testing."
+   },
+   {
+    "title": "Reporting of Noninferiority and Equivalence Randomized Trials: Extension of the CONSORT 2010 Statement",
+    "authors": [
+     "Gilda Piaggio",
+     "Diana R. Elbourne",
+     "Stuart J. Pocock",
+     "Stephen J. W. Evans",
+     "Douglas G. Altman"
+    ],
+    "year": 2012,
+    "doi": "10.1001/jama.2012.87802",
+    "arxiv_id": "",
+    "summary": "CONSORT extension specifying how noninferiority and equivalence trials should prespecify and justify the margin and report confidence intervals against it.",
+    "reason": "Reporting standard for non-inferiority and equivalence margins."
+   }
+  ]
+ },
+ {
+  "task_id": "T009",
+  "section": "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents",
+  "candidates": [
+   {
+    "title": "More Documents, Same Length: Isolating the Challenge of Multiple Documents in RAG",
+    "authors": [
+     "Shahar Levy",
+     "Nir Mazor",
+     "Lihi Shalmon",
+     "Michael Hassid",
+     "Gabriel Stanovsky"
+    ],
+    "year": 2025,
+    "doi": "10.18653/v1/2025.findings-emnlp.1064",
+    "arxiv_id": "2503.04388",
+    "summary": "Holds context length and position of relevant information fixed while varying the number of documents, finding that more documents reduce performance for most LLMs.",
+    "reason": "Directly isolates number of documents from total length."
+   },
+   {
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "authors": [
+     "Nelson F. Liu",
+     "Kevin Lin",
+     "John Hewitt",
+     "Ashwin Paranjape",
+     "Michele Bevilacqua",
+     "Fabio Petroni"
+    ],
+    "year": 2024,
+    "doi": "10.1162/tacl_a_00638",
+    "arxiv_id": "2307.03172",
+    "summary": "Multi-document QA with 10, 20 and 30 documents shows performance degrades with more documents and when the relevant document is in the middle.",
+    "reason": "Varies document count and position."
+   },
+   {
+    "title": "Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models",
+    "authors": [
+     "Mosh Levy",
+     "Alon Jacoby",
+     "Yoav Goldberg"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2402.14848",
+    "summary": "Shows reasoning performance degrades as input is padded to greater length, well below models' maximum context.",
+    "reason": "Length effect as distinct from document count."
+   },
+   {
+    "title": "Leave No Document Behind: Benchmarking Long-Context LLMs with Extended Multi-Doc QA",
+    "authors": [
+     "Minzheng Wang",
+     "Longze Chen",
+     "Cheng Fu",
+     "Shengyi Liao",
+     "Xinghua Zhang"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.17419",
+    "summary": "Loong benchmark of multi-document QA in which every document is relevant to the answer, showing long-context models still struggle.",
+    "reason": "Multi-document benchmark where all documents are relevant."
+   },
+   {
+    "title": "Summary of a Haystack: A Challenge to Long-Context LLMs and RAG Systems",
+    "authors": [
+     "Philippe Laban",
+     "Alexander R. Fabbri",
+     "Caiming Xiong",
+     "Chien-Sheng Wu"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2407.01370",
+    "summary": "Synthesizes haystacks of documents and evaluates citation-bearing summaries; long-context LLMs and RAG systems fall well short of humans.",
+    "reason": "Cited multi-document summarization vs long-context reading."
+   },
+   {
+    "title": "Long-Context LLMs Meet RAG: Overcoming Challenges for Long Inputs in RAG",
+    "authors": [
+     "Bowen Jin",
+     "Jinsung Yoon",
+     "Jiawei Han",
+     "Sercan O. Arik"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2410.05983",
+    "summary": "Finds that output quality of long-context LLMs first rises then falls as the number of retrieved passages increases, due to hard negatives.",
+    "reason": "Performance as a function of number of passages."
+   },
+   {
+    "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "authors": [
+     "Cheng-Ping Hsieh",
+     "Simeng Sun",
+     "Samuel Kriman",
+     "Shantanu Acharya",
+     "Dima Rekesh"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2404.06654",
+    "summary": "Synthetic benchmark extending needle-in-a-haystack with multi-hop and aggregation tasks; most models degrade well before claimed context length.",
+    "reason": "Canonical long-context benchmark varying length with synthetic distractors."
+   },
+   {
+    "title": "HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly",
+    "authors": [
+     "Howard Yen",
+     "Tianyu Gao",
+     "Minmin Hou",
+     "Ke Ding",
+     "Daniel Fleischer"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2410.02694",
+    "summary": "Holistic long-context benchmark across application categories, including RAG and citation generation, at controllable lengths.",
+    "reason": "Canonical long-context benchmark; varies length."
+   },
+   {
+    "title": "LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding",
+    "authors": [
+     "Yushi Bai",
+     "Xin Lv",
+     "Jiajie Zhang",
+     "Hongchang Lyu",
+     "Jiankai Tang"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2308.14508",
+    "summary": "Bilingual multitask benchmark for long-context understanding including multi-document QA and summarization.",
+    "reason": "Includes multi-document tasks."
+   },
+   {
+    "title": "NoLiMa: Long-Context Evaluation Beyond Literal Matching",
+    "authors": [
+     "Ali Modarressi",
+     "Hanieh Deilamsalehy",
+     "Franck Dernoncourt",
+     "Trung Bui",
+     "Ryan A. Rossi"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.05167",
+    "summary": "Needle-in-a-haystack variant with minimal lexical overlap; performance drops sharply as context length grows.",
+    "reason": "Length-driven degradation."
+   },
+   {
+    "title": "Retrieval meets Long Context Large Language Models",
+    "authors": [
+     "Peng Xu",
+     "Wei Ping",
+     "Xianchao Wu",
+     "Lawrence McAfee",
+     "Chen Zhu"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.03025",
+    "summary": "Compares retrieval augmentation with extended context windows and finds retrieval helps even long-context models.",
+    "reason": "Retrieval vs long-context comparison."
+   },
+   {
+    "title": "Chain of Agents: Large Language Models Collaborating on Long-Context Tasks",
+    "authors": [
+     "Yusen Zhang",
+     "Ruoxi Sun",
+     "Yanfei Chen",
+     "Tomas Pfister",
+     "Rui Zhang",
+     "Sercan Ö. Arik"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.02818",
+    "summary": "",
+    "reason": "Divide-and-conquer multi-agent processing vs full-context reading."
+   },
+   {
+    "title": "LLM×MapReduce: Simplified Long-Sequence Processing using Large Language Models",
+    "authors": [
+     "Zihan Zhou",
+     "Chong Li",
+     "Xinyi Chen",
+     "Shuo Wang",
+     "Yu Chao"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2410.09342",
+    "summary": "Training-free map-reduce framework that splits long inputs into chunks and reports outperforming long-context LLMs.",
+    "reason": "Per-chunk map-reduce vs single-prompt reading."
+   },
+   {
+    "title": "When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework",
+    "authors": [
+     "Zhen Xu",
+     "Shang Zhu",
+     "Jue Wang",
+     "Junlin Wang",
+     "Ben Athiwaratkun"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2506.16411",
+    "summary": "Decomposes long-context failure into noise sources and characterizes when chunk-based divide-and-conquer beats single-pass long-context processing.",
+    "reason": "When per-chunk processing beats single-prompt reading."
+   },
+   {
+    "title": "Scaling Multi-Document Event Summarization: Evaluating Compression vs. Full-Text Approaches",
+    "authors": [
+     "Adithya Pratapa",
+     "Teruko Mitamura"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.06617",
+    "summary": "Compares compression (multi-stage) pipelines with full-text long-context approaches for summarizing large document sets.",
+    "reason": "Pipeline vs full-text as document sets scale."
+   }
+  ]
+ },
+ {
+  "task_id": "T020",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole",
+     "Alexander C. DeHaven",
+     "David T. Mellor"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues that preregistering analysis plans separates confirmatory (prediction) from exploratory (postdiction) research and describes how to preregister in practice.",
+    "reason": "Canonical source for preregistration."
+   },
+   {
+    "title": "Preregistering NLP research",
+    "authors": [
+     "Emiel van Miltenburg",
+     "Chris van der Lee",
+     "Emiel Krahmer"
+    ],
+    "year": 2021,
+    "doi": "10.18653/v1/2021.naacl-main.51",
+    "arxiv_id": "",
+    "summary": "Discusses how preregistration can be applied to NLP research and proposes preregistration questions tailored to NLP studies.",
+    "reason": "Uptake of preregistration in NLP."
+   },
+   {
+    "title": "Pre-registration for Predictive Modeling",
+    "authors": [
+     "Jake M. Hofman",
+     "Angelos Chatzimparmpas",
+     "Amit Sharma",
+     "Duncan J. Watts",
+     "Jessica Hullman"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.18807",
+    "summary": "Proposes a preregistration protocol for predictive modeling in ML to limit researcher degrees of freedom and overoptimistic performance claims.",
+    "reason": "Preregistration adapted to ML evaluation."
+   },
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for establishing equivalence and compares it with the power approach.",
+    "reason": "Canonical TOST paper."
+   },
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniël Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Practical primer showing how to test whether an effect is smaller than a pre-specified smallest effect size of interest using TOST.",
+    "reason": "Lakens equivalence-testing primer."
+   },
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Develops fixed-sequence and gatekeeper procedures in which a priori ordered hypotheses are tested in sequence at full alpha while controlling familywise error.",
+    "reason": "Canonical fixed-sequence testing source."
+   },
+   {
+    "title": "The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing",
+    "authors": [
+     "Rotem Dror",
+     "Gili Baumer",
+     "Segev Shlomov",
+     "Roi Reichart"
+    ],
+    "year": 2018,
+    "doi": "10.18653/v1/P18-1128",
+    "arxiv_id": "",
+    "summary": "Surveys significance testing in NLP, shows it is often missing or misapplied in ACL papers, and gives guidance on choosing tests.",
+    "reason": "Statistical practice in NLP evaluation."
+   },
+   {
+    "title": "With Little Power Comes Great Responsibility",
+    "authors": [
+     "Dallas Card",
+     "Peter Henderson",
+     "Urvashi Khandelwal",
+     "Robin Jia",
+     "Kyle Mahowald",
+     "Dan Jurafsky"
+    ],
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-main.745",
+    "arxiv_id": "",
+    "summary": "Shows that many NLP comparisons are underpowered to detect typical improvements and recommends power analyses.",
+    "reason": "Power in NLP comparisons."
+   },
+   {
+    "title": "Accounting for Variance in Machine Learning Benchmarks",
+    "authors": [
+     "Xavier Bouthillier",
+     "Pierre Delaunay",
+     "Mirko Bronzi",
+     "Assya Trofimov",
+     "Brennan Nichyporuk"
+    ],
+    "year": 2021,
+    "doi": "",
+    "arxiv_id": "2103.03098",
+    "summary": "Quantifies sources of variance in ML benchmarks and shows that ignoring them leads to unreliable conclusions when comparing algorithms.",
+    "reason": "Variance in ML benchmark comparisons."
+   },
+   {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": [
+     "Evan Miller"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00640",
+    "summary": "Recommends treating LLM eval questions as samples, reporting standard errors, using paired differences and clustered errors, and planning sample size by power.",
+    "reason": "Statistics for LLM evaluations; paired comparisons."
+   },
+   {
+    "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+    "authors": [
+     "Joseph P. Simmons",
+     "Leif D. Nelson",
+     "Uri Simonsohn"
+    ],
+    "year": 2011,
+    "doi": "10.1177/0956797611417632",
+    "arxiv_id": "",
+    "summary": "Shows by simulation and experiment that undisclosed flexibility in data collection and analysis inflates false-positive rates far above nominal levels.",
+    "reason": "Researcher degrees of freedom."
+   },
+   {
+    "title": "The Statistical Crisis in Science",
+    "authors": [
+     "Andrew Gelman",
+     "Eric Loken"
+    ],
+    "year": 2014,
+    "doi": "10.1511/2014.111.460",
+    "arxiv_id": "",
+    "summary": "Argues that data-dependent analysis choices (the garden of forking paths) produce spurious findings even without deliberate p-hacking.",
+    "reason": "Forking paths (Gelman and Loken)."
+   },
+   {
+    "title": "Certifying Compressed Language Models: An Audit and a Statistical Toolkit",
+    "authors": [
+     "Amogh Singh"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2608.15046",
+    "summary": "Audits equivalence claims for compressed LLMs and provides paired TOST-style equivalence tests and sample-size formulas for benchmark accuracy differences.",
+    "reason": "LLM paper applying equivalence margins to compare models."
+   },
+   {
+    "title": "Equivalence testing and run-count design for stochastic machine-learning experiments",
+    "authors": [
+     "Dmytro Knopov",
+     "Nadiya Shvai"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2610.23700",
+    "summary": "Develops an equivalence-testing protocol with power theory for certifying practical equivalence of ML training methods, rather than relying on non-significant differences.",
+    "reason": "ML paper applying equivalence margins."
+   },
+   {
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+     "Paul Röttger",
+     "Hannah Rose Kirk",
+     "Bertie Vidgen",
+     "Giuseppe Attanasio",
+     "Federico Bianchi",
+     "Dirk Hovy"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2308.01263",
+    "summary": "Test suite of safe prompts resembling unsafe ones to measure exaggerated refusal by LLMs.",
+    "reason": "Over-refusal benchmark."
+   },
+   {
+    "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+    "authors": [
+     "Justin Cui",
+     "Wei-Lin Chiang",
+     "Ion Stoica",
+     "Cho-Jui Hsieh"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.20947",
+    "summary": "Large-scale benchmark of seemingly toxic but benign prompts measuring over-refusal across many LLMs.",
+    "reason": "Over-refusal benchmark."
+   }
+  ]
+ },
+ {
+  "task_id": "T030",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "CurateGPT: A flexible language-model assisted biocuration tool",
+    "authors": [
+     "Harry Caufield",
+     "Carlo Kroll",
+     "Shawn T O'Neil",
+     "Justin T Reese",
+     "Marcin P Joachimiak",
+     "Harshad Hegde"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00046",
+    "summary": "Presents CurateGPT, an LLM- and retrieval-based assistant for biocuration of ontologies and knowledge bases.",
+    "reason": "Requested CurateGPT paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T032",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "authors": [
+     "Patrick Lewis",
+     "Ethan Perez",
+     "Aleksandra Piktus",
+     "Fabio Petroni",
+     "Vladimir Karpukhin",
+     "Naman Goyal"
+    ],
+    "year": 2020,
+    "doi": "",
+    "arxiv_id": "2005.11401",
+    "summary": "",
+    "reason": "Lewis et al. RAG paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T045",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "The state of OA: a large-scale analysis of the prevalence and impact of Open Access articles",
+    "authors": [
+     "Heather Piwowar",
+     "Jason Priem",
+     "Vincent Larivière",
+     "Juan Pablo Alperin",
+     "Lisa Matthias",
+     "Bree Norlander"
+    ],
+    "year": 2018,
+    "doi": "10.7717/peerj.4375",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Introduces the oaDOI/Unpaywall data on open-access availability."
+   }
+  ]
+ },
+ {
+  "task_id": "T056",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "CurateGPT: A flexible language-model assisted biocuration tool",
+    "authors": [
+     "Harry Caufield",
+     "Carlo Kroll",
+     "Shawn T O'Neil",
+     "Justin T Reese",
+     "Marcin P Joachimiak",
+     "Harshad Hegde"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00046",
+    "summary": "Presents CurateGPT, an LLM- and retrieval-based assistant for biocuration of ontologies and knowledge bases.",
+    "reason": "Requested CurateGPT paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T061",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "GOFlowLLM—curating miRNA literature with large language models and flowcharts",
+    "authors": [
+     "Andrew Green",
+     "Nancy Ontiveros-Palacios",
+     "Isaac Jandalala",
+     "Simona Panni",
+     "Valerie Wood",
+     "Giulia Antonazzo"
+    ],
+    "year": 2026,
+    "doi": "10.1093/bioinformatics/btaf683",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Requested GOFlowLLM paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T064",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "EAGLE-AI: A large language model workflow for automated extraction and scoring of literature evidence linking genes to autism spectrum disorder",
+    "authors": [
+     "V. Furlan",
+     "J. Moran",
+     "N. B. Salazar",
+     "O. Rennie",
+     "N. Hoang"
+    ],
+    "year": 2025,
+    "doi": "10.1101/2025.09.10.25334730",
+    "arxiv_id": "",
+    "summary": "LLM workflow that extracts and scores literature evidence linking genes to autism spectrum disorder.",
+    "reason": "Requested EAGLE-AI paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T068",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Large Language Models for Variant-Centric Functional Evidence Mining",
+    "authors": [
+     "Ali Saadat",
+     "Jacques Fellay"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2604.00075",
+    "summary": "",
+    "reason": "Requested paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T069",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "A systematic assessment of large language models’ knowledge of rare diseases: How much do large language models know about rare disease?",
+    "authors": [
+     "T. Groza",
+     "A. J. Marcello",
+     "T. Carlisle",
+     "W. K. Lim",
+     "M. Haendel"
+    ],
+    "year": 2026,
+    "doi": "10.1016/j.xhgg.2025.100558",
+    "arxiv_id": "",
+    "summary": "Systematically assesses how much LLMs know about rare diseases.",
+    "reason": "Groza et al. 2026 per hint."
+   }
+  ]
+ },
+ {
+  "task_id": "T077",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "authors": [
+     "Nelson F. Liu",
+     "Kevin Lin",
+     "John Hewitt",
+     "Ashwin Paranjape",
+     "Michele Bevilacqua",
+     "Fabio Petroni"
+    ],
+    "year": 2024,
+    "doi": "10.1162/tacl_a_00638",
+    "arxiv_id": "2307.03172",
+    "summary": "Multi-document QA with 10, 20 and 30 documents shows performance degrades with more documents and when the relevant document is in the middle.",
+    "reason": "Varies document count and position."
+   }
+  ]
+ },
+ {
+  "task_id": "T079",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "LaRA: Benchmarking Retrieval-Augmented Generation and Long-Context LLMs -- No Silver Bullet for LC or RAG Routing",
+    "authors": [
+     "Kuan Li",
+     "Liwen Zhang",
+     "Yong Jiang",
+     "Pengjun Xie",
+     "Fei Huang",
+     "Shuai Wang"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2502.09977",
+    "summary": "",
+    "reason": "Requested LaRA paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T088",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "RARR: Researching and Revising What Language Models Say, Using Language Models",
+    "authors": [
+     "Luyu Gao",
+     "Zhuyun Dai",
+     "Panupong Pasupat",
+     "Anthony Chen",
+     "Arun Tejasvi Chaganty",
+     "Yicheng Fan"
+    ],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2210.08726",
+    "summary": "",
+    "reason": "Requested RARR paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T120",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Expediting data extraction using a large language model (LLM) and scoping review protocol: a methodological study within a complex scoping review",
+    "authors": [
+     "James Stewart-Evans",
+     "Emma Wilson",
+     "Tessa Langley",
+     "Andrew Prayle",
+     "Angela Hands",
+     "Karen Exley"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2507.06623",
+    "summary": "",
+    "reason": "Requested paper."
+   }
+  ]
+ },
+ {
+  "task_id": "T127",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": [
+     "Evan Miller"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00640",
+    "summary": "Recommends treating LLM eval questions as samples, reporting standard errors, using paired differences and clustered errors, and planning sample size by power.",
+    "reason": "Statistics for LLM evaluations; paired comparisons."
+   }
+  ]
+ },
+ {
+  "task_id": "T136",
+  "section": "3. Benchmark and Strategies - 3.1 Task, entries and reference",
+  "candidates": [
+   {
+    "title": "Database resources of the National Center for Biotechnology Information in 2026",
+    "authors": [
+     "Eric W. Sayers",
+     "Evan E. Bolton",
+     "Adam M. Fine",
+     "Christopher Kelly",
+     "Sunghwan Kim"
+    ],
+    "year": 2026,
+    "doi": "10.1093/nar/gkaf1060",
+    "arxiv_id": "",
+    "summary": "Annual NAR overview of NCBI resources, including Gene, PubMed Central and associated data services.",
+    "reason": "sayers2026database per hint."
+   }
+  ]
+ },
+ {
+  "task_id": "T138",
+  "section": "3. Benchmark and Strategies - 3.1 Task, entries and reference",
+  "candidates": [
+   {
+    "title": "Database resources of the National Center for Biotechnology Information in 2026",
+    "authors": [
+     "Eric W. Sayers",
+     "Evan E. Bolton",
+     "Adam M. Fine",
+     "Christopher Kelly",
+     "Sunghwan Kim"
+    ],
+    "year": 2026,
+    "doi": "10.1093/nar/gkaf1060",
+    "arxiv_id": "",
+    "summary": "Annual NAR overview of NCBI resources, including Gene, PubMed Central and associated data services.",
+    "reason": "sayers2026database per hint."
+   }
+  ]
+ },
+ {
+  "task_id": "T160",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "Reporting of Noninferiority and Equivalence Randomized Trials: Extension of the CONSORT 2010 Statement",
+    "authors": [
+     "Gilda Piaggio",
+     "Diana R. Elbourne",
+     "Stuart J. Pocock",
+     "Stephen J. W. Evans",
+     "Douglas G. Altman"
+    ],
+    "year": 2012,
+    "doi": "10.1001/jama.2012.87802",
+    "arxiv_id": "",
+    "summary": "CONSORT extension specifying how noninferiority and equivalence trials should prespecify and justify the margin and report confidence intervals against it.",
+    "reason": "Reporting standard for non-inferiority and equivalence margins."
+   }
+  ]
+ },
+ {
+  "task_id": "T165",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+    "authors": [
+     "Joseph P. Simmons",
+     "Leif D. Nelson",
+     "Uri Simonsohn"
+    ],
+    "year": 2011,
+    "doi": "10.1177/0956797611417632",
+    "arxiv_id": "",
+    "summary": "Shows by simulation and experiment that undisclosed flexibility in data collection and analysis inflates false-positive rates far above nominal levels.",
+    "reason": "Researcher degrees of freedom."
+   }
+  ]
+ },
+ {
+  "task_id": "T180",
+  "section": "4. Experiments - 4.5 Reading better within what access allows",
+  "candidates": [
+   {
+    "title": "The state of OA: a large-scale analysis of the prevalence and impact of Open Access articles",
+    "authors": [
+     "Heather Piwowar",
+     "Jason Priem",
+     "Vincent Larivière",
+     "Juan Pablo Alperin",
+     "Lisa Matthias",
+     "Bree Norlander"
+    ],
+    "year": 2018,
+    "doi": "10.7717/peerj.4375",
+    "arxiv_id": "",
+    "summary": "",
+    "reason": "Introduces the oaDOI/Unpaywall data on open-access availability."
+   }
+  ]
+ },
+ {
+  "task_id": "T181",
+  "section": "4. Experiments - 4.5 Reading better within what access allows",
+  "candidates": [
+   {
+    "title": "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts",
+    "authors": [
+     "Jason Priem",
+     "Heather Piwowar",
+     "Richard Orr"
+    ],
+    "year": 2022,
+    "doi": "",
+    "arxiv_id": "2205.01833",
+    "summary": "Describes OpenAlex, an open index of scholarly works, authors, venues, institutions and concepts.",
+    "reason": "Paper introducing OpenAlex."
+   }
+  ]
+ },
+ {
+  "task_id": "T184",
+  "section": "4. Experiments - 4.6 Memory, add-ons, the audit and small runs",
+  "candidates": [
+   {
+    "title": "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models",
+    "authors": [
+     "Yijia Shao",
+     "Yucheng Jiang",
+     "Theodore A. Kanell",
+     "Peter Xu",
+     "Omar Khattab",
+     "Monica S. Lam"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2402.14207",
+    "summary": "Introduces STORM, which researches a topic via multi-perspective question asking and writes cited Wikipedia-like articles.",
+    "reason": "Paper introducing STORM."
+   }
+  ]
+ },
+ {
+  "task_id": "T199",
+  "section": "Appendix - H. Confirmatory study (Study C): protocol, robustness and secondary estimates",
+  "candidates": [
+   {
+    "title": "Reporting of Noninferiority and Equivalence Randomized Trials: Extension of the CONSORT 2010 Statement",
+    "authors": [
+     "Gilda Piaggio",
+     "Diana R. Elbourne",
+     "Stuart J. Pocock",
+     "Stephen J. W. Evans",
+     "Douglas G. Altman"
+    ],
+    "year": 2012,
+    "doi": "10.1001/jama.2012.87802",
+    "arxiv_id": "",
+    "summary": "CONSORT extension specifying how noninferiority and equivalence trials should prespecify and justify the margin and report confidence intervals against it.",
+    "reason": "Reporting standard for non-inferiority and equivalence margins."
+   }
+  ]
+ },
+ {
+  "task_id": "T205",
+  "section": "Appendix - L. Released systems (exploratory)",
+  "candidates": [
+   {
+    "title": "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models",
+    "authors": [
+     "Yijia Shao",
+     "Yucheng Jiang",
+     "Theodore A. Kanell",
+     "Peter Xu",
+     "Omar Khattab",
+     "Monica S. Lam"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2402.14207",
+    "summary": "Introduces STORM, which researches a topic via multi-perspective question asking and writes cited Wikipedia-like articles.",
+    "reason": "Paper introducing STORM."
+   }
+  ]
+ },
+ {
+  "task_id": "T206",
+  "section": "Appendix - L. Released systems (exploratory)",
+  "candidates": [
+   {
+    "title": "C-Pack: Packed Resources For General Chinese Embeddings",
+    "authors": [
+     "Shitao Xiao",
+     "Zheng Liu",
+     "Peitian Zhang",
+     "Niklas Muennighoff",
+     "Defu Lian",
+     "Jian-Yun Nie"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2309.07597",
+    "summary": "",
+    "reason": "Introduces the BGE embedders incl. bge-small-en-v1.5."
+   }
+  ]
+ }
+]

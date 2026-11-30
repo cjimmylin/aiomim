@@ -1,0 +1,854 @@
+[
+ {
+  "task_id": "T006",
+  "section": "Related Work: 2.1 Language models for curation in genetics and biology",
+  "candidates": [
+   {
+    "title": "FlyAOC: Evaluating Agentic Ontology Curation of Drosophila Scientific Knowledge Bases",
+    "authors": [
+     "Xingjian Zhang",
+     "Sophia Moylan"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2602.09163",
+    "summary": "Benchmark of 7,397 expert-curated FlyBase annotations over 100 genes; agents get a gene symbol and short description and must search a 16,898-paper corpus to recover GO terms, expression and synonyms; compares memorization, pipeline, single- and multi-agent harnesses. v2 (2026-09-25, NeurIPS 2026 E&D) does not state changes; setup still has agents search the corpus rather than receive the cited papers."
+   },
+   {
+    "title": "Reframing AI for Rare Disease Recognition",
+    "authors": [
+     "Wei-Qi Wei",
+     "Chao Yan"
+    ],
+    "year": 2026,
+    "doi": "10.21203/rs.3.rs-9036259/v1",
+    "arxiv_id": "",
+    "summary": ""
+   },
+   {
+    "title": "A systematic assessment of large language models' knowledge of rare diseases: How much do large language models know about rare disease?",
+    "authors": [
+     "T. Groza",
+     "A. J. Marcello"
+    ],
+    "year": 2026,
+    "doi": "10.1016/j.xhgg.2025.100558",
+    "arxiv_id": "",
+    "summary": "Systematically assesses how much LLMs know about rare diseases from memory."
+   },
+   {
+    "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+    "authors": [
+     "Michael D. Skarlinski",
+     "Sam Cox"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.13740",
+    "summary": "PaperQA2 agent; WikiCrow generates cited Wikipedia-style gene articles judged more accurate than human-written ones."
+   },
+   {
+    "title": "CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research",
+    "authors": [
+     "Owen Queen",
+     "Harrison G. Zhang"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2510.11985",
+    "summary": "Benchmark built from ClinGen curation evidence testing LLM reasoning over clinical genetics literature."
+   },
+   {
+    "title": "Frontier LLM-based agents can overcome the ontology curation bottleneck for natural phenotypes",
+    "authors": [
+     "James P. Balhoff",
+     "Hilmar Lapp"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2605.28965",
+    "summary": "Frontier LLM agents applied to ontology curation of natural phenotypes."
+   }
+  ]
+ },
+ {
+  "task_id": "T011",
+  "section": "Related Work: 2.2 Intermediate representations versus long-context reading, and the number of documents",
+  "candidates": [
+   {
+    "title": "Leave No Document Behind: Benchmarking Long-Context LLMs with Extended Multi-Doc QA",
+    "authors": [
+     "Minzheng Wang",
+     "Longze Chen"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.17419",
+    "summary": "Loong benchmark: multi-document QA where every document is relevant and evidence is spread across them; performance falls as input grows and RAG performs poorly."
+   },
+   {
+    "title": "More Documents, Same Length: Isolating the Challenge of Multiple Documents in RAG",
+    "authors": [
+     "Shahar Levy",
+     "Nir Mazor"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2503.04388",
+    "summary": "Varies the number of retrieved documents while holding total context length fixed; more documents degrade LLM performance in multi-hop QA."
+   },
+   {
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "authors": [
+     "Nelson F. Liu",
+     "Kevin Lin"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2307.03172",
+    "summary": "Multi-document QA performance depends on where the relevant document sits and degrades as the number of documents in context grows."
+   },
+   {
+    "title": "Summary of a Haystack: A Challenge to Long-Context LLMs and RAG Systems",
+    "authors": [
+     "Philippe Laban",
+     "Alexander R. Fabbri"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2407.01370",
+    "summary": "SummHay: cited summarisation of insights spread over many documents; long-context models and RAG fall well short of human performance on coverage and citation."
+   },
+   {
+    "title": "Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models",
+    "authors": [
+     "Mosh Levy",
+     "Alon Jacoby"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2402.14848",
+    "summary": "Reasoning accuracy declines as input length grows with padding, well below the advertised context limit."
+   },
+   {
+    "title": "When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework",
+    "authors": [],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2506.16411",
+    "summary": "Decomposes long-context error into task, model and aggregator noise and shows when chunked divide-and-conquer processing beats single-shot reading as input grows."
+   },
+   {
+    "title": "LLM×MapReduce: Simplified Long-Sequence Processing using Large Language Models",
+    "authors": [
+     "Zihan Zhou",
+     "Chong Li"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2410.09342",
+    "summary": "Training-free map-reduce framework that processes chunks separately and aggregates, outperforming long-context models on long-text benchmarks."
+   },
+   {
+    "title": "Long-Context LLMs Meet RAG: Overcoming Challenges for Long Inputs in RAG",
+    "authors": [
+     "Bowen Jin",
+     "Jinsung Yoon"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2410.05983",
+    "summary": "Output quality of long-context LLMs first rises then falls as more retrieved passages are added, due to hard negatives."
+   },
+   {
+    "title": "Can Long-Context Language Models Subsume Retrieval, RAG, SQL, and More?",
+    "authors": [
+     "Jinhyuk Lee",
+     "Anthony Chen"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.13121",
+    "summary": "LOFT benchmark compares long-context models given whole corpora in context against specialised retrieval and RAG pipelines at several context sizes."
+   },
+   {
+    "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "authors": [
+     "Cheng-Ping Hsieh",
+     "Simeng Sun"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2404.06654",
+    "summary": "Synthetic benchmark showing most models degrade well before their claimed context length."
+   },
+   {
+    "title": "LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding",
+    "authors": [
+     "Yushi Bai",
+     "Xin Lv"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2308.14508",
+    "summary": "Bilingual multitask long-context benchmark including multi-document QA and summarisation."
+   },
+   {
+    "title": "Chain of Agents: Large Language Models Collaborating on Long-Context Tasks",
+    "authors": [
+     "Yusen Zhang",
+     "Ruoxi Sun"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.02818",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T019",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "The preregistration revolution",
+    "authors": [
+     "Brian A. Nosek",
+     "Charles R. Ebersole"
+    ],
+    "year": 2018,
+    "doi": "10.1073/pnas.1708274114",
+    "arxiv_id": "",
+    "summary": "Argues for preregistration to separate prediction (confirmatory) from postdiction (exploratory) analyses."
+   },
+   {
+    "title": "Preregistering NLP research",
+    "authors": [
+     "Emiel van Miltenburg",
+     "Chris van der Lee"
+    ],
+    "year": 2021,
+    "doi": "10.18653/v1/2021.naacl-main.51",
+    "arxiv_id": "",
+    "summary": "Discusses preregistration for NLP and proposes preregistration questions for NLP studies."
+   },
+   {
+    "title": "Pre-registration for Predictive Modeling",
+    "authors": [
+     "Jake M. Hofman",
+     "Angelos Chatzimparmpas"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.18807",
+    "summary": "Proposes a preregistration protocol for predictive ML studies to limit researcher degrees of freedom."
+   },
+   {
+    "title": "Registered Reports: A new publishing initiative at Cortex",
+    "authors": [
+     "Christopher D. Chambers"
+    ],
+    "year": 2013,
+    "doi": "10.1016/j.cortex.2012.12.016",
+    "arxiv_id": "",
+    "summary": "Introduces Registered Reports, in which protocols are peer-reviewed and accepted before data are collected."
+   },
+   {
+    "title": "A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability",
+    "authors": [
+     "Donald J. Schuirmann"
+    ],
+    "year": 1987,
+    "doi": "10.1007/BF01068419",
+    "arxiv_id": "",
+    "summary": "Introduces the two one-sided tests (TOST) procedure for equivalence and shows its advantages over the power approach."
+   },
+   {
+    "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "authors": [
+     "Daniël Lakens"
+    ],
+    "year": 2017,
+    "doi": "10.1177/1948550617697177",
+    "arxiv_id": "",
+    "summary": "Practical primer on TOST equivalence testing with smallest effect sizes of interest."
+   },
+   {
+    "title": "Equivalence Testing for Psychological Research: A Tutorial",
+    "authors": [
+     "Daniël Lakens",
+     "Anne M. Scheel",
+     "Peder M. Isager"
+    ],
+    "year": 2018,
+    "doi": "10.1177/2515245918770963",
+    "arxiv_id": "",
+    "summary": "Tutorial on setting equivalence bounds and running TOST."
+   },
+   {
+    "title": "Importance of Tuning Hyperparameters of Machine Learning Algorithms",
+    "authors": [
+     "Hilde J. P. Weerts",
+     "Andreas C. Mueller"
+    ],
+    "year": 2020,
+    "doi": "",
+    "arxiv_id": "2007.07588",
+    "summary": "Uses a non-inferiority (one-sided TOST-style) test with a margin to decide when default hyperparameters are not worse than tuned ones."
+   },
+   {
+    "title": "Equivalence testing and run-count design for stochastic machine-learning experiments",
+    "authors": [
+     "Dmytro Knopov",
+     "Nadiya Shvai"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2610.23700",
+    "summary": "Frames ML model comparison as equivalence testing with a pre-set margin and gives run-count design guidance."
+   },
+   {
+    "title": "Optimally weighted, fixed sequence and gatekeeper multiple testing procedures",
+    "authors": [
+     "Peter H. Westfall",
+     "Alok Krishen"
+    ],
+    "year": 2001,
+    "doi": "10.1016/S0378-3758(01)00077-5",
+    "arxiv_id": "",
+    "summary": "Develops fixed-sequence (a priori ordered) and gatekeeper multiple testing procedures controlling familywise error."
+   },
+   {
+    "title": "The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing",
+    "authors": [
+     "Rotem Dror",
+     "Gili Baumer"
+    ],
+    "year": 2018,
+    "doi": "10.18653/v1/P18-1128",
+    "arxiv_id": "",
+    "summary": "Surveys significance testing practice in NLP and gives guidance on choosing tests."
+   },
+   {
+    "title": "With Little Power Comes Great Responsibility",
+    "authors": [
+     "Dallas Card",
+     "Peter Henderson"
+    ],
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-main.745",
+    "arxiv_id": "2010.06595",
+    "summary": "Shows many NLP experiments are underpowered and gives power analysis tools."
+   },
+   {
+    "title": "Accounting for Variance in Machine Learning Benchmarks",
+    "authors": [
+     "Xavier Bouthillier",
+     "Pierre Delaunay"
+    ],
+    "year": 2021,
+    "doi": "",
+    "arxiv_id": "2103.03098",
+    "summary": "Quantifies sources of variance in ML benchmarks and recommends randomising them for reliable comparisons."
+   },
+   {
+    "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+    "authors": [
+     "Evan Miller"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2411.00640",
+    "summary": "Recommends confidence intervals, paired differences and power analysis for LLM evals."
+   },
+   {
+    "title": "The Statistical Crisis in Science",
+    "authors": [
+     "Andrew Gelman",
+     "Eric Loken"
+    ],
+    "year": 2014,
+    "doi": "10.1511/2014.111.460",
+    "arxiv_id": "",
+    "summary": "Explains the garden of forking paths: data-dependent analysis choices inflate false positives without explicit fishing."
+   },
+   {
+    "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+    "authors": [
+     "Joseph P. Simmons",
+     "Leif D. Nelson",
+     "Uri Simonsohn"
+    ],
+    "year": 2011,
+    "doi": "10.1177/0956797611417632",
+    "arxiv_id": "",
+    "summary": "Shows researcher degrees of freedom can make false positives very likely and proposes disclosure requirements."
+   }
+  ]
+ },
+ {
+  "task_id": "T022",
+  "section": "Related Work: 2.4 Evaluating cited long-form text, and confirmatory evaluation",
+  "candidates": [
+   {
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+     "Paul Röttger",
+     "Hannah Rose Kirk"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.naacl-long.301",
+    "arxiv_id": "2308.01263",
+    "summary": "250 safe prompts that well-calibrated models should answer plus 200 unsafe contrasts; reveals exaggerated refusals."
+   },
+   {
+    "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+    "authors": [
+     "Justin Cui",
+     "Wei-Lin Chiang"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2405.20947",
+    "summary": "Large-scale over-refusal benchmark of seemingly toxic but benign prompts across many models."
+   },
+   {
+    "title": "Navigating the OverKill in Large Language Models",
+    "authors": [
+     "Chenyu Shi",
+     "Xiao Wang"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2401.17633",
+    "summary": "Studies why LLMs refuse benign queries (over-attention to harmful words) and proposes a training-free mitigation."
+   },
+   {
+    "title": "Automatic Pseudo-Harmful Prompt Generation for Evaluating False Refusals in Large Language Models",
+    "authors": [
+     "Bang An",
+     "Sicheng Zhu"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.00598",
+    "summary": "Generates pseudo-harmful prompts (PHTest) to evaluate false refusals."
+   },
+   {
+    "title": "FalseReject: A Resource for Improving Contextual Safety and Mitigating Over-Refusals in LLMs via Structured Reasoning",
+    "authors": [
+     "Zhehao Zhang",
+     "Weijie Xu"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2505.08054",
+    "summary": "Over-refusal benchmark and training resource across sensitive categories."
+   },
+   {
+    "title": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal",
+    "authors": [
+     "Tinghao Xie",
+     "Xiangyu Qi"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2406.14598",
+    "summary": "Fine-grained benchmark of LLM refusal behaviour with a validated automated judge."
+   },
+   {
+    "title": "The Art of Saying No: Contextual Noncompliance in Language Models",
+    "authors": [
+     "Faeze Brahman",
+     "Sachin Kumar"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2407.12043",
+    "summary": "CoCoNot taxonomy and benchmark of when models should and should not comply, including over-refusal contrast sets."
+   },
+   {
+    "title": "Safety-Tuned LLaMAs: Lessons From Improving the Safety of Large Language Models that Follow Instructions",
+    "authors": [
+     "Federico Bianchi",
+     "Mirac Suzgun"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2309.07875",
+    "summary": "Adding safety examples improves safety but too many cause exaggerated refusals of benign requests."
+   },
+   {
+    "title": "Safety Under Scaffolding: How Evaluation Conditions Shape Measured Safety",
+    "authors": [
+     "David Gringras"
+    ],
+    "year": 2026,
+    "doi": "",
+    "arxiv_id": "2603.10044",
+    "summary": "Shows measured safety/refusal depends on evaluation scaffolding and uses pre-set equivalence margins with sensitivity checks."
+   }
+  ]
+ },
+ {
+  "task_id": "T026",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "Online Mendelian Inheritance in Man (OMIM®): Victor McKusick's magnum opus",
+    "authors": [
+     "A. Hamosh",
+     "J. S. Amberger"
+    ],
+    "year": 2021,
+    "doi": "10.1002/ajmg.a.62407",
+    "arxiv_id": "",
+    "summary": "History and current state of OMIM as McKusick's catalogue of human genes and genetic phenotypes."
+   }
+  ]
+ },
+ {
+  "task_id": "T039",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+    "authors": [
+     "Lakshya A Agrawal",
+     "Shangyin Tan"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2507.19457",
+    "summary": "Reflective prompt evolution that uses natural-language reflection on traces and Pareto-based candidate selection; outperforms GRPO and MIPROv2 with far fewer rollouts."
+   }
+  ]
+ },
+ {
+  "task_id": "T042",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "A comprehensive and quantitative comparison of text-mining in 15 million full-text articles versus their corresponding abstracts",
+    "authors": [
+     "David Westergaard",
+     "Hans-Henrik Stærfeldt"
+    ],
+    "year": 2018,
+    "doi": "10.1371/journal.pcbi.1005962",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T050",
+  "section": "1. Introduction - Introduction (no numbered subsections; six paragraphs plus fig_overview)",
+  "candidates": [
+   {
+    "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+    "authors": [
+     "Paul Röttger",
+     "Hannah Rose Kirk"
+    ],
+    "year": 2024,
+    "doi": "10.18653/v1/2024.naacl-long.301",
+    "arxiv_id": "2308.01263",
+    "summary": "250 safe prompts that well-calibrated models should answer plus 200 unsafe contrasts; reveals exaggerated refusals."
+   }
+  ]
+ },
+ {
+  "task_id": "T055",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Structured Prompt Interrogation and Recursive Extraction of Semantics (SPIRES): a method for populating knowledge bases using zero-shot learning",
+    "authors": [
+     "J Harry Caufield",
+     "Harshad Hegde"
+    ],
+    "year": 2024,
+    "doi": "10.1093/bioinformatics/btae104",
+    "arxiv_id": "",
+    "summary": "Zero-shot LLM method that recursively extracts schema-conforming, ontology-grounded knowledge from text."
+   }
+  ]
+ },
+ {
+  "task_id": "T067",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "The Evidence Aggregator: AI reasoning applied to rare disease diagnostics",
+    "authors": [
+     "H. Twede",
+     "L. Pais"
+    ],
+    "year": 2026,
+    "doi": "10.1016/j.gim.2026.102612",
+    "arxiv_id": "",
+    "summary": "LLM system that aggregates literature evidence for rare disease variant diagnostics."
+   }
+  ]
+ },
+ {
+  "task_id": "T075",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Long Context vs. RAG for LLMs: An Evaluation and Revisits",
+    "authors": [
+     "Xinze Li",
+     "Yixin Cao"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2501.01880",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T076",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "In Defense of RAG in the Era of Long-Context Language Models",
+    "authors": [
+     "Tan Yu",
+     "Anbang Xu"
+    ],
+    "year": 2024,
+    "doi": "",
+    "arxiv_id": "2409.01666",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T090",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Detecting Pretraining Data from Large Language Models",
+    "authors": [
+     "Weijia Shi",
+     "Anirudh Ajith"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2310.16789",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T098",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Automatic Prompt Optimization with \"Gradient Descent\" and Beam Search",
+    "authors": [
+     "Reid Pryzant",
+     "Dan Iter"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2305.03495",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T099",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Large Language Models as Optimizers",
+    "authors": [
+     "Chengrun Yang",
+     "Xuezhi Wang"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2309.03409",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T101",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution",
+    "authors": [
+     "Chrisantha Fernando",
+     "Dylan Banarse"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2309.16797",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T102",
+  "section": "2. Related Work - Related Work (no numbered subsections; six run-in paragraphs, about 0.9 page)",
+  "candidates": [
+   {
+    "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+    "authors": [
+     "Lakshya A Agrawal",
+     "Shangyin Tan"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2507.19457",
+    "summary": "Reflective prompt evolution that uses natural-language reflection on traces and Pareto-based candidate selection; outperforms GRPO and MIPROv2 with far fewer rollouts."
+   }
+  ]
+ },
+ {
+  "task_id": "T144",
+  "section": "3. Benchmark and Strategies - 3.2 Strategies and settings",
+  "candidates": [
+   {
+    "title": "ExpeL: LLM Agents Are Experiential Learners",
+    "authors": [
+     "Andrew Zhao",
+     "Daniel Huang"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2308.10144",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T146",
+  "section": "3. Benchmark and Strategies - 3.2 Strategies and settings",
+  "candidates": [
+   {
+    "title": "Universal Self-Consistency for Large Language Model Generation",
+    "authors": [
+     "Xinyun Chen",
+     "Renat Aksitov"
+    ],
+    "year": 2023,
+    "doi": "",
+    "arxiv_id": "2311.17311",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T150",
+  "section": "3. Benchmark and Strategies - 3.3 Definitions, audit and scoring",
+  "candidates": [
+   {
+    "title": "Using Information Content to Evaluate Semantic Similarity in a Taxonomy",
+    "authors": [
+     "Philip Resnik"
+    ],
+    "year": 1995,
+    "doi": "",
+    "arxiv_id": "cmp-lg/9511007",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T151",
+  "section": "3. Benchmark and Strategies - 3.3 Definitions, audit and scoring",
+  "candidates": [
+   {
+    "title": "Clinical Diagnostics in Human Genetics with Semantic Similarity Searches in Ontologies",
+    "authors": [
+     "Sebastian Köhler",
+     "Marcel H. Schulz"
+    ],
+    "year": 2009,
+    "doi": "10.1016/j.ajhg.2009.09.003",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T152",
+  "section": "3. Benchmark and Strategies - 3.3 Definitions, audit and scoring",
+  "candidates": [
+   {
+    "title": "A categorization approach to automated ontological function annotation",
+    "authors": [
+     "Karin Verspoor",
+     "Judith Cohn"
+    ],
+    "year": 2006,
+    "doi": "10.1110/ps.062184006",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T163",
+  "section": "3. Benchmark and Strategies - 3.4 Statistics, the registered protocol and the status of each analysis",
+  "candidates": [
+   {
+    "title": "What is meant by intention to treat analysis? Survey of published randomised controlled trials",
+    "authors": [
+     "Sally Hollis",
+     "Fiona Campbell"
+    ],
+    "year": 1999,
+    "doi": "10.1136/bmj.319.7211.670",
+    "arxiv_id": "",
+    "summary": "Defines intention-to-treat analysis (all randomised participants analysed, missing outcomes handled rather than dropped) and surveys how trials report and misapply it."
+   }
+  ]
+ },
+ {
+  "task_id": "T172",
+  "section": "4. Experiments - 4.2 Access to the source bounds agreement",
+  "candidates": [
+   {
+    "title": "A comprehensive and quantitative comparison of text-mining in 15 million full-text articles versus their corresponding abstracts",
+    "authors": [
+     "David Westergaard",
+     "Hans-Henrik Stærfeldt"
+    ],
+    "year": 2018,
+    "doi": "10.1371/journal.pcbi.1005962",
+    "arxiv_id": "",
+    "summary": ""
+   }
+  ]
+ },
+ {
+  "task_id": "T202",
+  "section": "Appendix - J. Reconciled case database and learned curation guide",
+  "candidates": [
+   {
+    "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+    "authors": [
+     "Lakshya A Agrawal",
+     "Shangyin Tan"
+    ],
+    "year": 2025,
+    "doi": "",
+    "arxiv_id": "2507.19457",
+    "summary": "Reflective prompt evolution that uses natural-language reflection on traces and Pareto-based candidate selection; outperforms GRPO and MIPROv2 with far fewer rollouts."
+   }
+  ]
+ },
+ {
+  "task_id": "T210",
+  "section": "Appendix - L. Released systems (exploratory)",
+  "candidates": []
+ }
+]

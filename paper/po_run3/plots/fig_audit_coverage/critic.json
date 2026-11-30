@@ -1,0 +1,7 @@
+[
+ {
+  "round": 1,
+  "critic_suggestions": "No changes needed. Content: all 13 dots and k/n labels match the log (Sec. 11: single value 60/60, control 0/60; Sec. 14.4 'Audit on planted errors': C1 30/30, C2 26/26, C3 25/25, C4 0/30, C6 paragraph 0/30; 'C5 by deletion rule': negation 8/8, hedge 2/8, count 1/4, zygosity 0/8, single family or patient 0/2; 'Control' 0/113); the five rules sum to 11/30, the C5 total. Negation now sits with the other four rules under the sub-heading 'Qualifier deleted, by rule:', so it no longer reads as a class of its own. Same rows, values, markers and headings as run 2; no title, legend or caption text in the image. Presentation: saved 3.26 x 2.65 in (at most the 3.3 in appendix print width, so 7 pt stays at least 7 pt); every text element 7 pt Liberation Sans (headings bold); no overlapping or clipped text; k/n column aligned on the slash; greys only; PDF fonts embedded (TrueType).",
+  "changed": false
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {
+  "round": 1,
+  "critic_suggestions": "Content: every element matches idea.md (Core idea, Formal setup) and log Sec. 1.1, 1.3, 1.4, 5, 15, 16, 17 and 18; chip counts are the log's (Main 100 entries, 2-12 refs; Study M the same 93 entries, matched settings, 2 x 2; Study L 40 entries with 30-75 refs plus 11 descriptive tier-B entries, worded '+ 11 descriptive entries' so the 11 is not read as references; Study C 100 fresh entries, H1-H5); the repair exception also names memory only, which log 1.3 audits without repair; 'HPO disease annotations' and the curator-text wording are verbatim; no strategy count; no caption text. Presentation: the Study L chip's first line ('Study L: 40 entries, 30-75 refs') runs past the chip's right edge; widen the left chip column (1.52 in) and narrow the right one, whose lines are shorter.",
+  "changed": true
+ },
+ {
+  "round": 2,
+  "critic_suggestions": "No changes needed.",
+  "changed": false
+ }
+]
