@@ -1013,7 +1013,9 @@ network access), and compared with the stored judgements (`docs/rescoring-2026-1
 
 - main run (`omim100`), gap and availability analyses: 2 stopped availability replies (one paragraph of 31 facts in
   one entry, one of 19 facts in another). Both reworded retries had been stopped as well, so these facts were
-  unjudged before the fix and stay unjudged.
+  unjudged before the fix and stay unjudged. Both entries (621068 and 609296) are
+  among the 7 the main comparison leaves out (direct reading's writer was stopped on both), so the by-access tables
+  of sections 2.10a and 3, over the compared entries, have no unjudged fact.
 - facts-conveyed marks of every run (`omim100` with its judge replicates, `ablation40`, `omim100_secondhand` and the
   second-hand check, `omim100_guided`, `omim100_reconciled`, `recent`, `large12`, `replicate30` r1–r3,
   `direct_improve`, `largeft`, `padding`, Experiment B), and the conveyed-facts analysis: 0.
