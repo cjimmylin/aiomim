@@ -1,0 +1,1565 @@
+\begin{thebibliography}{196}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Agrawal et~al.(2026)Agrawal, Tan, Soylu, Ziems, Khare, Opsahl-Ong,
+  Singhvi, Shandilya, Ryan, Jiang, et~al.]{agrawal2026gepa}
+Lakshya~A Agrawal, Shangyin Tan, Dilara Soylu, Noah Ziems, Rishi Khare, Krista
+  Opsahl-Ong, Arnav Singhvi, Herumb Shandilya, Michael~J Ryan, Meng Jiang,
+  et~al.
+\newblock {GEPA}: Reflective prompt evolution can outperform reinforcement
+  learning.
+\newblock In \emph{ICLR 2026}, 2026.
+
+\bibitem[Allot et~al.(2023)Allot, Wei, Phan, Hefferon, Landrum, Rehm, and
+  Lu]{allot2023tracking}
+A.~Allot, C.~H. Wei, L.~Phan, T.~Hefferon, M.~Landrum, H.~L. Rehm, and Z.~Lu.
+\newblock Tracking genetic variants in the biomedical literature using {LitVar}
+  2.0.
+\newblock \emph{Nature Genetics}, 55\penalty0 (6):\penalty0 901--903, 2023.
+\newblock \doi{10.1038/s41588-023-01414-x}.
+\newblock PMID: 37268776.
+
+\bibitem[Amberger et~al.(2019)Amberger, Bocchini, Scott, and
+  Hamosh]{amberger2019omim}
+J.~S. Amberger, C.~A. Bocchini, A.~F. Scott, and A.~Hamosh.
+\newblock {OMIM.org}: leveraging knowledge across phenotype-gene relationships.
+\newblock \emph{Nucleic Acids Research}, 47:\penalty0 D1038--D1043, 2019.
+\newblock \doi{10.1093/nar/gky1151}.
+\newblock PMID: 30445645.
+
+\bibitem[Amberger et~al.(2014)Amberger, Bocchini, Schiettecatte, Scott, and
+  Hamosh]{Amberger2014OmimorgOnline}
+Joanna~S. Amberger, Carol~A. Bocchini, François Schiettecatte, Alan~F. Scott,
+  and Ada Hamosh.
+\newblock {OMIM.org: Online Mendelian Inheritance in Man (OMIM®), an online
+  catalog of human genes and genetic disorders}.
+\newblock \emph{Nucleic Acids Research}, 43:\penalty0 D789--D798, 2014.
+\newblock \doi{10.1093/nar/gku1205}.
+
+\bibitem[An et~al.(2024)An, Zhu, Zhang, Panaitescu-Liess, Xu, and
+  Huang]{An2024AutomaticPseudoharmful}
+Bang An, Sicheng Zhu, Ruiyi Zhang, Michael-Andrei Panaitescu-Liess, Yuancheng
+  Xu, and Furong Huang.
+\newblock {Automatic Pseudo-Harmful Prompt Generation for Evaluating False
+  Refusals in Large Language Models}.
+\newblock arXiv preprint arXiv:2409.00598, 2024.
+
+\bibitem[Asai et~al.(2023)Asai, Wu, Wang, Sil, and
+  Hajishirzi]{Asai2023SelfragLearning}
+Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, and Hannaneh Hajishirzi.
+\newblock {Self-RAG: Learning to Retrieve, Generate, and Critique through
+  Self-Reflection}.
+\newblock arXiv preprint arXiv:2310.11511, 2023.
+
+\bibitem[Asai et~al.(2024)Asai, He, Shao, Shi, Singh, Chang, Lo, Soldaini,
+  Feldman, D'arcy, et~al.]{Asai2024OpenscholarSynthesizing}
+Akari Asai, Jacqueline He, Rulin Shao, Weijia Shi, Amanpreet Singh, Joseph~Chee
+  Chang, Kyle Lo, Luca Soldaini, Sergey Feldman, Mike D'arcy, et~al.
+\newblock {OpenScholar: Synthesizing Scientific Literature with
+  Retrieval-augmented LMs}.
+\newblock arXiv preprint arXiv:2411.14199, 2024.
+
+\bibitem[Bai et~al.(2023)Bai, Lv, Zhang, Lyu, Tang, Huang, Du, Liu, Zeng, Hou,
+  et~al.]{Bai2023LongbenchBilingual}
+Yushi Bai, Xin Lv, Jiajie Zhang, Hongchang Lyu, Jiankai Tang, Zhidian Huang,
+  Zhengxiao Du, Xiao Liu, Aohan Zeng, Lei Hou, et~al.
+\newblock {LongBench: A Bilingual, Multitask Benchmark for Long Context
+  Understanding}.
+\newblock arXiv preprint arXiv:2308.14508, 2023.
+
+\bibitem[Balhoff \& Lapp(2026)Balhoff and Lapp]{balhoff2026frontier}
+James~P. Balhoff and Hilmar Lapp.
+\newblock Frontier {LLM}-based agents can overcome the ontology curation
+  bottleneck for natural phenotypes.
+\newblock arXiv, 2026.
+
+\bibitem[Bell et~al.(2022)Bell, Kampman, Dodge, and
+  Lawrence]{Bell2022ModelingMachine}
+Samuel~J. Bell, Onno~P. Kampman, Jesse Dodge, and Neil~D. Lawrence.
+\newblock {Modeling the Machine Learning Multiverse}.
+\newblock arXiv preprint arXiv:2206.05985, 2022.
+
+\bibitem[Bianchi et~al.(2023)Bianchi, Suzgun, Attanasio, Röttger, Jurafsky,
+  Hashimoto, and Zou]{Bianchi2023SafetytunedLlamas}
+Federico Bianchi, Mirac Suzgun, Giuseppe Attanasio, Paul Röttger, Dan
+  Jurafsky, Tatsunori Hashimoto, and James Zou.
+\newblock {Safety-Tuned LLaMAs: Lessons From Improving the Safety of Large
+  Language Models that Follow Instructions}.
+\newblock arXiv preprint arXiv:2309.07875, 2023.
+
+\bibitem[Biderman et~al.(2024)Biderman, Schoelkopf, Sutawika, Gao, Tow, Abbasi,
+  Aji, Ammanamanchi, Black, Clive, et~al.]{Biderman2024LessonsFrom}
+Stella Biderman, Hailey Schoelkopf, Lintang Sutawika, Leo Gao, Jonathan Tow,
+  Baber Abbasi, Alham~Fikri Aji, Pawan~Sasanka Ammanamanchi, Sidney Black,
+  Jordan Clive, et~al.
+\newblock {Lessons from the Trenches on Reproducible Evaluation of Language
+  Models}.
+\newblock arXiv preprint arXiv:2405.14782, 2024.
+
+\bibitem[Bouthillier et~al.(2021)Bouthillier, Delaunay, Bronzi, Trofimov,
+  Nichyporuk, Szeto, Sepah, Raff, Madan, Voleti,
+  et~al.]{Bouthillier2021AccountingVariance}
+Xavier Bouthillier, Pierre Delaunay, Mirko Bronzi, Assya Trofimov, Brennan
+  Nichyporuk, Justin Szeto, Naz Sepah, Edward Raff, Kanika Madan, Vikram
+  Voleti, et~al.
+\newblock {Accounting for Variance in Machine Learning Benchmarks}.
+\newblock arXiv preprint arXiv:2103.03098, 2021.
+
+\bibitem[Brahman et~al.(2024)Brahman, Kumar, Balachandran, Dasigi, Pyatkin,
+  Ravichander, Wiegreffe, Dziri, Chandu, Hessel, et~al.]{Brahman2024ArtSaying}
+Faeze Brahman, Sachin Kumar, Vidhisha Balachandran, Pradeep Dasigi, Valentina
+  Pyatkin, Abhilasha Ravichander, Sarah Wiegreffe, Nouha Dziri, Khyathi Chandu,
+  Jack Hessel, et~al.
+\newblock {The Art of Saying No: Contextual Noncompliance in Language Models}.
+\newblock arXiv preprint arXiv:2407.12043, 2024.
+
+\bibitem[Bretz et~al.(2008)Bretz, Maurer, Brannath, and
+  Posch]{Bretz2008GraphicalApproach}
+Frank Bretz, Willi Maurer, Werner Brannath, and Martin Posch.
+\newblock {A graphical approach to sequentially rejective multiple test
+  procedures}.
+\newblock \emph{Statistics in Medicine}, 28:\penalty0 586--604, 2008.
+\newblock \doi{10.1002/sim.3495}.
+
+\bibitem[Cao et~al.(2025)Cao, Arora, Cento, Manta, Farahani, Cecere, Selemon,
+  Sang, Gong, Kloosterman, et~al.]{cao2025automation}
+C.~Cao, R.~Arora, P.~Cento, K.~Manta, E.~Farahani, M.~Cecere, A.~Selemon,
+  J.~Sang, L.~X. Gong, R.~Kloosterman, et~al.
+\newblock Automation of systematic reviews with large language models.
+\newblock medRxiv, 2025.
+
+\bibitem[Card et~al.(2020)Card, Henderson, Khandelwal, Jia, Mahowald, and
+  Jurafsky]{Card2020LittlePower}
+Dallas Card, Peter Henderson, Urvashi Khandelwal, Robin Jia, Kyle Mahowald, and
+  Dan Jurafsky.
+\newblock {With Little Power Comes Great Responsibility}.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, 2020.
+\newblock \doi{10.18653/v1/2020.emnlp-main.745}.
+
+\bibitem[Caufield et~al.(2024{\natexlab{a}})Caufield, Kroll, O'Neil, Reese,
+  Joachimiak, Hegde, Harris, Krishnamurthy, McLaughlin, Smedley,
+  et~al.]{caufield2024curategpt}
+Harry Caufield, Carlo Kroll, Shawn~T O'Neil, Justin~T Reese, Marcin~P
+  Joachimiak, Harshad Hegde, Nomi~L Harris, Madan Krishnamurthy, James~A
+  McLaughlin, Damian Smedley, et~al.
+\newblock {CurateGPT}: A flexible language-model assisted biocuration tool.
+\newblock arXiv, 2024{\natexlab{a}}.
+
+\bibitem[Caufield et~al.(2024{\natexlab{b}})Caufield, Hegde, Emonet, Harris,
+  Joachimiak, Matentzoglu, Kim, Moxon, Reese, Haendel, Robinson, and
+  Mungall]{caufield2024structured}
+J~Harry Caufield, Harshad Hegde, Vincent Emonet, Nomi~L Harris, Marcin~P
+  Joachimiak, Nicolas Matentzoglu, HyeongSik Kim, Sierra Moxon, Justin~T Reese,
+  Melissa~A Haendel, Peter~N Robinson, and Christopher~J Mungall.
+\newblock Structured prompt interrogation and recursive extraction of semantics
+  ({SPIRES}): a method for populating knowledge bases using zero-shot learning.
+\newblock \emph{Bioinformatics}, 40\penalty0 (3):\penalty0 btae104,
+  2024{\natexlab{b}}.
+\newblock \doi{10.1093/bioinformatics/btae104}.
+
+\bibitem[Chambers(2013)]{Chambers2013RegisteredReports}
+Christopher~D. Chambers.
+\newblock {Registered Reports: A new publishing initiative at Cortex}.
+\newblock \emph{Cortex}, 49:\penalty0 609--610, 2013.
+\newblock \doi{10.1016/j.cortex.2012.12.016}.
+
+\bibitem[Chen et~al.(2025{\natexlab{a}})Chen, Li, Zhang, Jiang, Zeng, and
+  Yu]{Chen2025CaresComprehensive}
+Sijia Chen, Xiaomin Li, Mengxue Zhang, Eric~Hanchen Jiang, Qingcheng Zeng, and
+  Chen-Hsiang Yu.
+\newblock {CARES: Comprehensive Evaluation of Safety and Adversarial Robustness
+  in Medical LLMs}.
+\newblock arXiv preprint arXiv:2505.11413, 2025{\natexlab{a}}.
+
+\bibitem[Chen et~al.(2025{\natexlab{b}})Chen, Chen, Li, Jiang, Wan, He, Ran,
+  Gu, Li, Xie, et~al.]{Chen2025RecentAdvances}
+Simin Chen, Yiming Chen, Zexin Li, Yifan Jiang, Zhongwei Wan, Yixin He, Dezhi
+  Ran, Tianle Gu, Haizhou Li, Tao Xie, et~al.
+\newblock {Recent Advances in Large Langauge Model Benchmarks against Data
+  Contamination: From Static to Dynamic Evaluation}.
+\newblock arXiv preprint arXiv:2502.17521, 2025{\natexlab{b}}.
+
+\bibitem[Chen et~al.(2025{\natexlab{c}})Chen, Wei, Zhu, Feng, and
+  Meng]{Chen2025DoLlm}
+Wei-Lin Chen, Zhepei Wei, Xinyu Zhu, Shi Feng, and Yu~Meng.
+\newblock {Do LLM Evaluators Prefer Themselves for a Reason?}
+\newblock arXiv preprint arXiv:2504.03846, 2025{\natexlab{c}}.
+
+\bibitem[Chen \& Zhang(2025)Chen and Zhang]{Chen2025LargeLanguage}
+Xi~Chen and Xue Zhang.
+\newblock {Large language models streamline automated systematic review: A
+  preliminary study}.
+\newblock arXiv preprint arXiv:2502.15702, 2025.
+
+\bibitem[Chen et~al.(2023)Chen, Aksitov, Alon, Ren, Xiao, Yin, Prakash, Sutton,
+  Wang, and Zhou]{Chen2023UniversalSelfconsistency}
+Xinyun Chen, Renat Aksitov, Uri Alon, Jie Ren, Kefan Xiao, Pengcheng Yin,
+  Sushant Prakash, Charles Sutton, Xuezhi Wang, and Denny Zhou.
+\newblock {Universal Self-Consistency for Large Language Model Generation}.
+\newblock arXiv preprint arXiv:2311.17311, 2023.
+
+\bibitem[Cheng et~al.(2025)Cheng, Chang, and Wu]{Cheng2025SurveyData}
+Yuxing Cheng, Yi~Chang, and Yuan Wu.
+\newblock {A Survey on Data Contamination for Large Language Models}.
+\newblock arXiv preprint arXiv:2502.14425, 2025.
+
+\bibitem[Clark et~al.(2025)Clark, Barton, Albarqouni, Byambasuren, Jowsey,
+  Keogh, Liang, Moro, O’Neill, and Jones]{Clark2025GenerativeArtificial}
+Justin Clark, Belinda Barton, Loai Albarqouni, Oyungerel Byambasuren, Tanisha
+  Jowsey, Justin Keogh, Tian Liang, Christian Moro, Hayley O’Neill, and Mark
+  Jones.
+\newblock {Generative artificial intelligence use in evidence synthesis: A
+  systematic review}.
+\newblock \emph{Research Synthesis Methods}, 16:\penalty0 601--619, 2025.
+\newblock \doi{10.1017/rsm.2025.16}.
+
+\bibitem[Cohen et~al.(2010)Cohen, Johnson, Verspoor, Roeder, and
+  Hunter]{Cohen2010StructuralContent}
+K~Bretonnel Cohen, Helen~L Johnson, Karin Verspoor, Christophe Roeder, and
+  Lawrence~E Hunter.
+\newblock {The structural and content aspects of abstracts versus bodies of
+  full text journal articles are different}.
+\newblock \emph{BMC Bioinformatics}, 11, 2010.
+\newblock \doi{10.1186/1471-2105-11-492}.
+
+\bibitem[Cui et~al.(2024)Cui, Chiang, Stoica, and
+  Hsieh]{Cui2024OrbenchOverrefusal}
+Justin Cui, Wei-Lin Chiang, Ion Stoica, and Cho-Jui Hsieh.
+\newblock {OR-Bench: An Over-Refusal Benchmark for Large Language Models}.
+\newblock arXiv preprint arXiv:2405.20947, 2024.
+
+\bibitem[Danis et~al.(2025)Danis, Bamshad, Bridges, Caballero-Oteyza, Cacheiro,
+  Carmody, Chimirri, Chong, Coleman, Dalgleish, et~al.]{danis2025corpus}
+D.~Danis, M.~J. Bamshad, Y.~Bridges, A.~Caballero-Oteyza, P.~Cacheiro, L.~C.
+  Carmody, L.~Chimirri, J.~X. Chong, B.~Coleman, R.~Dalgleish, et~al.
+\newblock A corpus of {GA4GH} phenopackets: Case-level phenotyping for genomic
+  diagnostics and discovery.
+\newblock \emph{HGG Advances}, 6\penalty0 (1):\penalty0 100371, 2025.
+\newblock \doi{10.1016/j.xhgg.2024.100371}.
+\newblock PMID: 39394689.
+
+\bibitem[Deng et~al.(2024)Deng, Zhao, Heng, Li, Cao, Tang, and
+  Cohan]{Deng2024UnveilingSpectrum}
+Chunyuan Deng, Yilun Zhao, Yuzhao Heng, Yitong Li, Jiannan Cao, Xiangru Tang,
+  and Arman Cohan.
+\newblock {Unveiling the Spectrum of Data Contamination in Language Models: A
+  Survey from Detection to Remediation}.
+\newblock arXiv preprint arXiv:2406.14644, 2024.
+
+\bibitem[Dhuliawala et~al.(2024)Dhuliawala, Komeili, Xu, Raileanu, Li,
+  Celikyilmaz, and Weston]{dhuliawala2024chainofverification}
+Shehzaad Dhuliawala, Mojtaba Komeili, Jing Xu, Roberta Raileanu, Xian Li, Asli
+  Celikyilmaz, and Jason Weston.
+\newblock Chain-of-verification reduces hallucination in large language models.
+\newblock In \emph{Findings of ACL 2024}, 2024.
+
+\bibitem[Dmitrienko \& Tamhane(2007)Dmitrienko and
+  Tamhane]{Dmitrienko2007GatekeepingProcedures}
+Alex Dmitrienko and Ajit~C. Tamhane.
+\newblock {Gatekeeping procedures with clinical trial applications}.
+\newblock \emph{Pharmaceutical Statistics}, 6:\penalty0 171--180, 2007.
+\newblock \doi{10.1002/pst.291}.
+
+\bibitem[Dodge et~al.(2019)Dodge, Gururangan, Card, Schwartz, and
+  Smith]{Dodge2019ShowYour}
+Jesse Dodge, Suchin Gururangan, Dallas Card, Roy Schwartz, and Noah~A. Smith.
+\newblock {Show Your Work: Improved Reporting of Experimental Results}.
+\newblock arXiv preprint arXiv:1909.03004, 2019.
+
+\bibitem[Dror et~al.(2018)Dror, Baumer, Shlomov, and
+  Reichart]{Dror2018HitchhikersGuide}
+Rotem Dror, Gili Baumer, Segev Shlomov, and Roi Reichart.
+\newblock {The Hitchhiker’s Guide to Testing Statistical Significance in
+  Natural Language Processing}.
+\newblock In \emph{Proceedings of the 56th Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, 2018.
+\newblock \doi{10.18653/v1/p18-1128}.
+
+\bibitem[Dror et~al.(2019)Dror, Shlomov, and Reichart]{Dror2019DeepDominance}
+Rotem Dror, Segev Shlomov, and Roi Reichart.
+\newblock {Deep Dominance - How to Properly Compare Deep Neural Models}.
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}, 2019.
+\newblock \doi{10.18653/v1/p19-1266}.
+
+\bibitem[Du et~al.(2025)Du, Tian, Ronanki, Rongali, Bodapati, Galstyan, Wells,
+  Schwartz, Huerta, and Peng]{Du2025ContextLength}
+Yufeng Du, Minyang Tian, Srikanth Ronanki, Subendhu Rongali, Sravan Bodapati,
+  Aram Galstyan, Azton Wells, Roy Schwartz, Eliu~A Huerta, and Hao Peng.
+\newblock {Context Length Alone Hurts LLM Performance Despite Perfect
+  Retrieval}.
+\newblock arXiv preprint arXiv:2510.05381, 2025.
+
+\bibitem[Edge et~al.(2024)Edge, Trinh, Cheng, Bradley, Chao, Mody, Truitt,
+  Metropolitansky, Ness, and Larson]{edge2024local}
+Darren Edge, Ha~Trinh, Newman Cheng, Joshua Bradley, Alex Chao, Apurva Mody,
+  Steven Truitt, Dasha Metropolitansky, Robert~Osazuwa Ness, and Jonathan
+  Larson.
+\newblock From local to global: A {Graph RAG} approach to query-focused
+  summarization.
+\newblock arXiv, 2024.
+
+\bibitem[Fernando et~al.(2023)Fernando, Banarse, Michalewski, Osindero, and
+  Rocktäschel]{Fernando2023PromptbreederSelfreferential}
+Chrisantha Fernando, Dylan Banarse, Henryk Michalewski, Simon Osindero, and Tim
+  Rocktäschel.
+\newblock {Promptbreeder: Self-Referential Self-Improvement Via Prompt
+  Evolution}.
+\newblock arXiv preprint arXiv:2309.16797, 2023.
+
+\bibitem[Furlan et~al.(2025)Furlan, Moran, Salazar, Rennie, Hoang, wan,
+  Mendes~de Aquino, Engchuan, Vorstman, and Scherer]{furlan2025eagleai}
+V.~Furlan, J.~Moran, N.~B. Salazar, O.~Rennie, N.~Hoang, A.~wan, M.~Mendes~de
+  Aquino, W.~Engchuan, J.~A.~S. Vorstman, and S.~W. Scherer.
+\newblock {EAGLE}-{AI}: A large language model workflow for automated
+  extraction and scoring of literature evidence linking genes to autism
+  spectrum disorder.
+\newblock medRxiv, 2025.
+
+\bibitem[Gao et~al.(2022)Gao, Dai, Pasupat, Chen, Chaganty, Fan, Zhao, Lao,
+  Lee, Juan, et~al.]{Gao2022RarrResearching}
+Luyu Gao, Zhuyun Dai, Panupong Pasupat, Anthony Chen, Arun~Tejasvi Chaganty,
+  Yicheng Fan, Vincent~Y. Zhao, Ni~Lao, Hongrae Lee, Da-Cheng Juan, et~al.
+\newblock {RARR: Researching and Revising What Language Models Say, Using
+  Language Models}.
+\newblock arXiv preprint arXiv:2210.08726, 2022.
+
+\bibitem[Gao et~al.(2023)Gao, Yen, Yu, and Chen]{gao2023enabling}
+Tianyu Gao, Howard Yen, Jiatong Yu, and Danqi Chen.
+\newblock Enabling large language models to generate text with citations.
+\newblock In \emph{EMNLP 2023}, 2023.
+
+\bibitem[Garcia et~al.(2025)Garcia, Westerfield, Yelemali, Gogate,
+  Rivera-Munoz, Du, Dawood, Jolly, Lupski, and Posey]{garcia2025improving}
+B.~T. Garcia, L.~Westerfield, P.~Yelemali, N.~Gogate, E.~A. Rivera-Munoz,
+  H.~Du, M.~Dawood, A.~Jolly, J.~R. Lupski, and J.~E. Posey.
+\newblock Improving automated deep phenotyping through large language models
+  using retrieval-augmented generation.
+\newblock \emph{Genome Medicine}, 17\penalty0 (1):\penalty0 91, 2025.
+\newblock \doi{10.1186/s13073-025-01521-w}.
+\newblock PMID: 40826123.
+
+\bibitem[Gargano et~al.(2024)Gargano, Matentzoglu, Coleman, Addo-Lartey,
+  Anagnostopoulos, Anderton, Avillach, Bagley, Bak{\v{s}}tein, Balhoff,
+  et~al.]{gargano2024human}
+M.~A. Gargano, N.~Matentzoglu, B.~Coleman, E.~B. Addo-Lartey, A.~V.
+  Anagnostopoulos, J.~Anderton, P.~Avillach, A.~M. Bagley, E.~Bak{\v{s}}tein,
+  J.~P. Balhoff, et~al.
+\newblock The {Human Phenotype Ontology} in 2024: phenotypes around the world.
+\newblock \emph{Nucleic Acids Research}, 52:\penalty0 D1333--D1346, 2024.
+\newblock \doi{10.1093/nar/gkad1005}.
+\newblock PMID: 37953324.
+
+\bibitem[Gelman \& Loken(2014)Gelman and Loken]{Gelman2014StatisticalCrisis}
+Andrew Gelman and Eric Loken.
+\newblock {The Statistical Crisis in Science}.
+\newblock \emph{American Scientist}, 102:\penalty0 460, 2014.
+\newblock \doi{10.1511/2014.111.460}.
+
+\bibitem[Golchin \& Surdeanu(2024)Golchin and Surdeanu]{golchin2024time}
+Shahriar Golchin and Mihai Surdeanu.
+\newblock {Time Travel} in {LLMs}: Tracing data contamination in large language
+  models.
+\newblock In \emph{ICLR 2024}, 2024.
+
+\bibitem[Golchin \& Surdeanu(2025)Golchin and
+  Surdeanu]{Golchin2025DataContamination}
+Shahriar Golchin and Mihai Surdeanu.
+\newblock {Data Contamination Quiz: A Tool to Detect and Estimate Contamination
+  in Large Language Models}.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  13:\penalty0 809--830, 2025.
+\newblock \doi{10.1162/tacl.a.20}.
+
+\bibitem[Green et~al.(2023)Green, Ribas, Ontiveros-Palacios, Griffiths-Jones,
+  Petrov, Bateman, and Sweeney]{Green2023LitsummLarge}
+Andrew Green, Carlos Ribas, Nancy Ontiveros-Palacios, Sam Griffiths-Jones,
+  Anton~I. Petrov, Alex Bateman, and Blake Sweeney.
+\newblock {LitSumm: Large language models for literature summarisation of
+  non-coding RNAs}.
+\newblock arXiv preprint arXiv:2311.03056, 2023.
+
+\bibitem[Green et~al.(2026)Green, Ontiveros-Palacios, Jandalala, Panni, Wood,
+  Antonazzo, Attrill, Bateman, and Sweeney]{Green2026GoflowllmcuratingMirna}
+Andrew Green, Nancy Ontiveros-Palacios, Isaac Jandalala, Simona Panni, Valerie
+  Wood, Giulia Antonazzo, Helen Attrill, Alex Bateman, and Blake Sweeney.
+\newblock {GOFlowLLM—curating miRNA literature with large language models and
+  flowcharts}.
+\newblock \emph{Bioinformatics}, 42, 2026.
+\newblock \doi{10.1093/bioinformatics/btaf683}.
+
+\bibitem[Gringras(2026)]{Gringras2026SafetyUnder}
+David Gringras.
+\newblock {Safety Under Scaffolding: How Evaluation Conditions Shape Measured
+  Safety}.
+\newblock arXiv preprint arXiv:2603.10044, 2026.
+
+\bibitem[Groza et~al.(2024{\natexlab{a}})Groza, Caufield, Gration, Baynam,
+  Haendel, Robinson, Mungall, and Reese]{groza2024evaluation}
+T.~Groza, H.~Caufield, D.~Gration, G.~Baynam, M.~A. Haendel, P.~N. Robinson,
+  C.~J. Mungall, and J.~T. Reese.
+\newblock An evaluation of {GPT} models for phenotype concept recognition.
+\newblock \emph{BMC Medical Informatics and Decision Making}, 24\penalty0
+  (1):\penalty0 30, 2024{\natexlab{a}}.
+\newblock \doi{10.1186/s12911-024-02439-w}.
+\newblock PMID: 38297371.
+
+\bibitem[Groza et~al.(2024{\natexlab{b}})Groza, Gration, Baynam, and
+  Robinson]{groza2024fasthpocr}
+T.~Groza, D.~Gration, G.~Baynam, and P.~N. Robinson.
+\newblock {FastHPOCR}: pragmatic, fast, and accurate concept recognition using
+  the human phenotype ontology.
+\newblock \emph{Bioinformatics}, 40\penalty0 (7):\penalty0 btae406,
+  2024{\natexlab{b}}.
+\newblock \doi{10.1093/bioinformatics/btae406}.
+\newblock PMID: 38913850.
+
+\bibitem[Groza et~al.(2026)Groza, Marcello, Carlisle, Lim, Haendel, Karnani,
+  Robinson, Graessner, Chong, Baynam, and Jamuar]{groza2026systematic}
+T.~Groza, A.~J. Marcello, T.~Carlisle, W.~K. Lim, M.~Haendel, N.~Karnani, P.~N.
+  Robinson, H.~Graessner, J.~X. Chong, G.~Baynam, and S.~S. Jamuar.
+\newblock A systematic assessment of large language models' knowledge of rare
+  diseases: How much do large language models know about rare disease?
+\newblock \emph{HGG Advances}, 7\penalty0 (1):\penalty0 100558, 2026.
+\newblock \doi{10.1016/j.xhgg.2025.100558}.
+\newblock PMID: 41383021.
+
+\bibitem[Gundersen \& Kjensmo(2018)Gundersen and
+  Kjensmo]{Gundersen2018StateArt}
+Odd~Erik Gundersen and Sigbjørn Kjensmo.
+\newblock {State of the Art: Reproducibility in Artificial Intelligence}.
+\newblock \emph{Proceedings of the AAAI Conference on Artificial Intelligence},
+  32, 2018.
+\newblock \doi{10.1609/aaai.v32i1.11503}.
+
+\bibitem[Guo et~al.(2023)Guo, Wang, Guo, Li, Song, Tan, Liu, Bian, and
+  Yang]{Guo2023EvopromptConnecting}
+Qingyan Guo, Rui Wang, Junliang Guo, Bei Li, Kaitao Song, Xu~Tan, Guoqing Liu,
+  Jiang Bian, and Yujiu Yang.
+\newblock {EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields
+  Powerful Prompt Optimizers}.
+\newblock arXiv preprint arXiv:2309.08532, 2023.
+
+\bibitem[Gutiérrez et~al.(2024)Gutiérrez, Shu, Gu, Yasunaga, and
+  Su]{Gutirrez2024HipporagNeurobiologically}
+Bernal~Jiménez Gutiérrez, Yiheng Shu, Yu~Gu, Michihiro Yasunaga, and Yu~Su.
+\newblock {HippoRAG: Neurobiologically Inspired Long-Term Memory for Large
+  Language Models}.
+\newblock arXiv preprint arXiv:2405.14831, 2024.
+
+\bibitem[Hamosh et~al.(2021)Hamosh, Amberger, Bocchini, Scott, and
+  Rasmussen]{Hamosh2021OnlineMendelian}
+Ada Hamosh, Joanna~S. Amberger, Carol Bocchini, Alan~F. Scott, and Sonja~A.
+  Rasmussen.
+\newblock {Online Mendelian Inheritance in Man ( <scp>OMIM</scp> ®): Victor
+  <scp>McKusick</scp> 's magnum opus}.
+\newblock \emph{American Journal of Medical Genetics Part A}, 185:\penalty0
+  3259--3265, 2021.
+\newblock \doi{10.1002/ajmg.a.62407}.
+
+\bibitem[Han et~al.(2025)Han, Ma, Wang, Shomer, Lei, Qi, Guo, Hua, Long, Liu,
+  Aggarwal, and Tang]{han2025rag}
+Haoyu Han, Li~Ma, Yu~Wang, Harry Shomer, Yongjia Lei, Zhisheng Qi, Kai Guo,
+  Zhigang Hua, Bo~Long, Hui Liu, Charu~C. Aggarwal, and Jiliang Tang.
+\newblock {RAG} vs. {GraphRAG}: A systematic evaluation and key insights.
+\newblock arXiv, 2025.
+
+\bibitem[He et~al.(2025)He, Leng, McKay, Spina, and Trippas]{He2025CanWe}
+Jiaman He, Zikang Leng, Dana McKay, Damiano Spina, and Johanne~R Trippas.
+\newblock {Can We Hide Machines in the Crowd? Quantifying Equivalence in
+  LLM-in-the-loop Annotation Tasks}.
+\newblock In \emph{Proceedings of the 2025 Annual International ACM SIGIR
+  Conference on Research and Development in Information Retrieval in the Asia
+  Pacific Region}, 2025.
+\newblock \doi{10.1145/3767695.3769508}.
+
+\bibitem[Hier et~al.(2024)Hier, Munzir, Stahlfeld, Obafemi-Ajayi, and
+  Carrithers]{Hier2024HighthroughputPhenotyping}
+Daniel~B. Hier, S.~Ilyas Munzir, Anne Stahlfeld, Tayo Obafemi-Ajayi, and
+  Michael~D. Carrithers.
+\newblock {High-Throughput Phenotyping of Clinical Text Using Large Language
+  Models}.
+\newblock arXiv preprint arXiv:2408.01214, 2024.
+
+\bibitem[Hofman et~al.(2023)Hofman, Chatzimparmpas, Sharma, Watts, and
+  Hullman]{Hofman2023PreregistrationPredictive}
+Jake~M. Hofman, Angelos Chatzimparmpas, Amit Sharma, Duncan~J. Watts, and
+  Jessica Hullman.
+\newblock {Pre-registration for Predictive Modeling}.
+\newblock arXiv preprint arXiv:2311.18807, 2023.
+
+\bibitem[Hollis \& Campbell(1999)Hollis and Campbell]{Hollis1999WhatMeant}
+S.~Hollis and F.~Campbell.
+\newblock {What is meant by intention to treat analysis? Survey of published
+  randomised controlled trials}.
+\newblock \emph{BMJ}, 319:\penalty0 670--674, 1999.
+\newblock \doi{10.1136/bmj.319.7211.670}.
+
+\bibitem[Hsieh et~al.(2024)Hsieh, Sun, Kriman, Acharya, Rekesh, Jia, Zhang, and
+  Ginsburg]{Hsieh2024RulerWhats}
+Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei
+  Jia, Yang Zhang, and Boris Ginsburg.
+\newblock {RULER: What's the Real Context Size of Your Long-Context Language
+  Models?}
+\newblock arXiv preprint arXiv:2404.06654, 2024.
+
+\bibitem[Hu et~al.(2025)Hu, Alkhairy, Lee, Pillich, Fong, Smith, Bachelder,
+  Ideker, and Pratt]{hu2025evaluation}
+M.~Hu, S.~Alkhairy, I.~Lee, R.~T. Pillich, D.~Fong, K.~Smith, R.~Bachelder,
+  T.~Ideker, and D.~Pratt.
+\newblock Evaluation of large language models for discovery of gene set
+  function.
+\newblock \emph{Nature Methods}, 22\penalty0 (1):\penalty0 82--91, 2025.
+\newblock \doi{10.1038/s41592-024-02525-x}.
+\newblock PMID: 39609565.
+
+\bibitem[Huang et~al.(2023)Huang, Chen, Mishra, Zheng, Yu, Song, and
+  Zhou]{Huang2023LargeLanguage}
+Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu~Steven Zheng, Adams~Wei Yu,
+  Xinying Song, and Denny Zhou.
+\newblock {Large Language Models Cannot Self-Correct Reasoning Yet}.
+\newblock arXiv preprint arXiv:2310.01798, 2023.
+
+\bibitem[Ioannidis(2005)]{Ioannidis2005WhyMost}
+John P.~A. Ioannidis.
+\newblock {Why Most Published Research Findings Are False}.
+\newblock \emph{PLoS Medicine}, 2:\penalty0 e124, 2005.
+\newblock \doi{10.1371/journal.pmed.0020124}.
+
+\bibitem[Jacobsen et~al.(2022)Jacobsen, Baudis, Baynam, Beckmann, Beltran,
+  Buske, Callahan, Chute, Courtot, Danis, et~al.]{jacobsen2022ga4gh}
+J.~O.~B. Jacobsen, M.~Baudis, G.~S. Baynam, J.~S. Beckmann, S.~Beltran, O.~J.
+  Buske, T.~J. Callahan, C.~G. Chute, M.~Courtot, D.~Danis, et~al.
+\newblock The {GA4GH} phenopacket schema defines a computable representation of
+  clinical data.
+\newblock \emph{Nature Biotechnology}, 40\penalty0 (6):\penalty0 817--820,
+  2022.
+\newblock \doi{10.1038/s41587-022-01357-4}.
+\newblock PMID: 35705716.
+
+\bibitem[Jain et~al.(2024)Jain, Han, Gu, Li, Yan, Zhang, Wang, Solar-Lezama,
+  Sen, and Stoica]{Jain2024LivecodebenchHolistic}
+Naman Jain, King Han, Alex Gu, Wen-Ding Li, Fanjia Yan, Tianjun Zhang, Sida
+  Wang, Armando Solar-Lezama, Koushik Sen, and Ion Stoica.
+\newblock {LiveCodeBench: Holistic and Contamination Free Evaluation of Large
+  Language Models for Code}.
+\newblock arXiv preprint arXiv:2403.07974, 2024.
+
+\bibitem[Jergas \& Baethge(2015)Jergas and Baethge]{jergas2015quotation}
+H.~Jergas and C.~Baethge.
+\newblock Quotation accuracy in medical journal articles-a systematic review
+  and meta-analysis.
+\newblock \emph{PeerJ}, 3:\penalty0 e1364, 2015.
+\newblock \doi{10.7717/peerj.1364}.
+\newblock PMID: 26528420.
+
+\bibitem[Jin et~al.(2024)Jin, Yoon, Han, and Arik]{Jin2024LongcontextLlms}
+Bowen Jin, Jinsung Yoon, Jiawei Han, and Sercan~O. Arik.
+\newblock {Long-Context LLMs Meet RAG: Overcoming Challenges for Long Inputs in
+  RAG}.
+\newblock arXiv preprint arXiv:2410.05983, 2024.
+
+\bibitem[Jin et~al.(2023)Jin, Yang, Chen, and Lu]{Jin2023GenegptAugmenting}
+Qiao Jin, Yifan Yang, Qingyu Chen, and Zhiyong Lu.
+\newblock {GeneGPT: Augmenting Large Language Models with Domain Tools for
+  Improved Access to Biomedical Information}.
+\newblock arXiv preprint arXiv:2304.09667, 2023.
+
+\bibitem[Joshi et~al.(2026)Joshi, Shethia, Dao, and Lam]{joshi2026sliders}
+Harshit Joshi, Priyank Shethia, Jadelynn Dao, and Monica~S. Lam.
+\newblock {SLIDERS}: Evidence synthesis with autonomous database reconciliation
+  for systematic reviews.
+\newblock arXiv, 2026.
+
+\bibitem[Khattab et~al.(2023)Khattab, Singhvi, Maheshwari, Zhang, Santhanam,
+  Vardhamanan, Haq, Sharma, Joshi, Moazam, et~al.]{Khattab2023DspyCompiling}
+Omar Khattab, Arnav Singhvi, Paridhi Maheshwari, Zhiyuan Zhang, Keshav
+  Santhanam, Sri Vardhamanan, Saiful Haq, Ashutosh Sharma, Thomas~T. Joshi,
+  Hanna Moazam, et~al.
+\newblock {DSPy: Compiling Declarative Language Model Calls into Self-Improving
+  Pipelines}.
+\newblock arXiv preprint arXiv:2310.03714, 2023.
+
+\bibitem[Kim et~al.(2024{\natexlab{a}})Kim, Shrestha, Foty, DeLay, and
+  Seyfert-Margolis]{Kim2024StructuredExtraction}
+Edward Kim, Manil Shrestha, Richard Foty, Tom DeLay, and Vicki
+  Seyfert-Margolis.
+\newblock {Structured Extraction of Real World Medical Knowledge using LLMs for
+  Summarization and Search}.
+\newblock arXiv preprint arXiv:2412.15256, 2024{\natexlab{a}}.
+
+\bibitem[Kim et~al.(2024{\natexlab{b}})Kim, Wang, Weng, and
+  Liu]{Kim2024AssessingUtility}
+Junyoung Kim, Kai Wang, Chunhua Weng, and Cong Liu.
+\newblock {Assessing the utility of large language models for phenotype-driven
+  gene prioritization in the diagnosis of rare genetic disease}.
+\newblock \emph{The American Journal of Human Genetics}, 111:\penalty0
+  2190--2202, 2024{\natexlab{b}}.
+\newblock \doi{10.1016/j.ajhg.2024.08.010}.
+
+\bibitem[Knopov \& Shvai(2026)Knopov and Shvai]{Knopov2026EquivalenceTesting}
+Dmytro Knopov and Nadiya Shvai.
+\newblock {Equivalence testing and run-count design for stochastic
+  machine-learning experiments}.
+\newblock arXiv preprint arXiv:2610.23700, 2026.
+
+\bibitem[Konet et~al.(2024)Konet, Thomas, Gartlehner, Kahwati, Hilscher,
+  Kugley, Crotty, Viswanathan, and Chew]{Konet2024PerformanceTwo}
+Amanda Konet, Ian Thomas, Gerald Gartlehner, Leila Kahwati, Rainer Hilscher,
+  Shannon Kugley, Karen Crotty, Meera Viswanathan, and Robert Chew.
+\newblock {Performance of two large language models for data extraction in
+  evidence synthesis}.
+\newblock \emph{Research Synthesis Methods}, 15:\penalty0 818--824, 2024.
+\newblock \doi{10.1002/jrsm.1732}.
+
+\bibitem[Laban et~al.(2024)Laban, Fabbri, Xiong, and
+  Wu]{Laban2024SummaryHaystack}
+Philippe Laban, Alexander Fabbri, Caiming Xiong, and Chien-Sheng Wu.
+\newblock {Summary of a Haystack: A Challenge to Long-Context LLMs and RAG
+  Systems}.
+\newblock In \emph{Proceedings of the 2024 Conference on Empirical Methods in
+  Natural Language Processing}, 2024.
+\newblock \doi{10.18653/v1/2024.emnlp-main.552}.
+
+\bibitem[Lakens(2016)]{Lakens2016EquivalenceTests}
+Daniel Lakens.
+\newblock {Equivalence Tests: A Practical Primer for t-Tests, Correlations, and
+  Meta-Analyses}.
+\newblock In \emph{Center for Open Science}, 2016.
+\newblock \doi{10.31234/osf.io/97gpc_v1}.
+
+\bibitem[Lakens et~al.(2018)Lakens, Scheel, and
+  Isager]{Lakens2018EquivalenceTesting}
+Daniël Lakens, Anne~M. Scheel, and Peder~M. Isager.
+\newblock {Equivalence Testing for Psychological Research: A Tutorial}.
+\newblock \emph{Advances in Methods and Practices in Psychological Science},
+  1:\penalty0 259--269, 2018.
+\newblock \doi{10.1177/2515245918770963}.
+
+\bibitem[Landrum et~al.(2025)Landrum, Chitipiralla, Kaur, Brown, Chen, Hart,
+  Hoffman, Jang, Liu, Maddipatla, et~al.]{landrum2025clinvar}
+M.~J. Landrum, S.~Chitipiralla, K.~Kaur, G.~Brown, C.~Chen, J.~Hart,
+  D.~Hoffman, W.~Jang, C.~Liu, Z.~Maddipatla, et~al.
+\newblock {ClinVar}: updates to support classifications of both germline and
+  somatic variants.
+\newblock \emph{Nucleic Acids Research}, 53:\penalty0 D1313--D1321, 2025.
+\newblock \doi{10.1093/nar/gkae1090}.
+\newblock PMID: 39578691.
+
+\bibitem[Landrum et~al.(2017)Landrum, Lee, Benson, Brown, Chao, Chitipiralla,
+  Gu, Hart, Hoffman, Jang, et~al.]{Landrum2017ClinvarImproving}
+Melissa~J Landrum, Jennifer~M Lee, Mark Benson, Garth~R Brown, Chen Chao,
+  Shanmuga Chitipiralla, Baoshan Gu, Jennifer Hart, Douglas Hoffman, Wonhee
+  Jang, et~al.
+\newblock {ClinVar: improving access to variant interpretations and supporting
+  evidence}.
+\newblock \emph{Nucleic Acids Research}, 46:\penalty0 D1062--D1067, 2017.
+\newblock \doi{10.1093/nar/gkx1153}.
+
+\bibitem[Lee et~al.(2024)Lee, Chen, Dai, Dua, Sachan, Boratko, Luan, Arnold,
+  Perot, Dalmia, et~al.]{Lee2024CanLongcontext}
+Jinhyuk Lee, Anthony Chen, Zhuyun Dai, Dheeru Dua, Devendra~Singh Sachan,
+  Michael Boratko, Yi~Luan, Sébastien M.~R. Arnold, Vincent Perot, Siddharth
+  Dalmia, et~al.
+\newblock {Can Long-Context Language Models Subsume Retrieval, RAG, SQL, and
+  More?}
+\newblock arXiv preprint arXiv:2406.13121, 2024.
+
+\bibitem[Levy et~al.(2024)Levy, Jacoby, and Goldberg]{Levy2024SameTask}
+Mosh Levy, Alon Jacoby, and Yoav Goldberg.
+\newblock {Same Task, More Tokens: the Impact of Input Length on the Reasoning
+  Performance of Large Language Models}.
+\newblock arXiv preprint arXiv:2402.14848, 2024.
+
+\bibitem[Levy et~al.(2025)Levy, Mazor, Shalmon, Hassid, and
+  Stanovsky]{Levy2025MoreDocuments}
+Shahar Levy, Nir Mazor, Lihi Shalmon, Michael Hassid, and Gabriel Stanovsky.
+\newblock {More Documents, Same Length: Isolating the Challenge of Multiple
+  Documents in RAG}.
+\newblock arXiv preprint arXiv:2503.04388, 2025.
+
+\bibitem[Lewis et~al.(2020)Lewis, Perez, Piktus, Petroni, Karpukhin, Goyal,
+  Küttler, Lewis, tau Yih, Rocktäschel,
+  et~al.]{Lewis2020RetrievalaugmentedGeneration}
+Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir
+  Karpukhin, Naman Goyal, Heinrich Küttler, Mike Lewis, Wen tau Yih, Tim
+  Rocktäschel, et~al.
+\newblock {Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks}.
+\newblock arXiv preprint arXiv:2005.11401, 2020.
+
+\bibitem[Li et~al.(2025{\natexlab{a}})Li, Zhang, Jiang, Xie, Huang, Wang, and
+  Cheng]{Li2025LaraBenchmarking}
+Kuan Li, Liwen Zhang, Yong Jiang, Pengjun Xie, Fei Huang, Shuai Wang, and
+  Minhao Cheng.
+\newblock {LaRA: Benchmarking Retrieval-Augmented Generation and Long-Context
+  LLMs -- No Silver Bullet for LC or RAG Routing}.
+\newblock arXiv preprint arXiv:2502.09977, 2025{\natexlab{a}}.
+
+\bibitem[Li et~al.(2025{\natexlab{b}})Li, Mathrani, and
+  Susnjak]{Li2025WhatLevel}
+Lingbo Li, Anuradha Mathrani, and Teo Susnjak.
+\newblock {What Level of Automation is ``Good Enough''? A Benchmark of Large
+  Language Models for Meta-Analysis Data Extraction}.
+\newblock arXiv preprint arXiv:2507.15152, 2025{\natexlab{b}}.
+
+\bibitem[Li et~al.(2025{\natexlab{c}})Li, Wang, Liu, Huang, Lam, and
+  Luo]{li2025autopm3}
+S.~Li, Y.~Wang, C.~M. Liu, Y.~Huang, T.~W. Lam, and R.~Luo.
+\newblock {AutoPM3}: enhancing variant interpretation via {LLM}-driven {PM3}
+  evidence extraction from scientific literature.
+\newblock \emph{Bioinformatics}, 41\penalty0 (7):\penalty0 btaf382,
+  2025{\natexlab{c}}.
+\newblock \doi{10.1093/bioinformatics/btaf382}.
+\newblock PMID: 40586923.
+
+\bibitem[Li et~al.(2025{\natexlab{d}})Li, Whan, McNeil, Andrew, Dai, Fechner,
+  Paris, and Suchecki]{Li2025GenewhispererEnhancing}
+Xiaomei Li, Alex Whan, Meredith McNeil, Samuel~C. Andrew, Xiang Dai, Madeline
+  Fechner, Cécile Paris, and Rad Suchecki.
+\newblock {GeneWhisperer: Enhancing manual genome annotation with large
+  language models}.
+\newblock In \emph{openRxiv}, 2025{\natexlab{d}}.
+\newblock \doi{10.1101/2025.03.30.646211}.
+
+\bibitem[Li et~al.(2024{\natexlab{a}})Li, Cao, Ma, and Sun]{Li2024LongContext}
+Xinze Li, Yixin Cao, Yubo Ma, and Aixin Sun.
+\newblock {Long Context vs. RAG for LLMs: An Evaluation and Revisits}.
+\newblock arXiv preprint arXiv:2501.01880, 2024{\natexlab{a}}.
+
+\bibitem[Li et~al.(2024{\natexlab{b}})Li, Li, Zhang, Mei, and
+  Bendersky]{li2024retrieval}
+Zhuowan Li, Cheng Li, Mingyang Zhang, Qiaozhu Mei, and Michael Bendersky.
+\newblock Retrieval augmented generation or long-context {LLMs}? a
+  comprehensive study and hybrid approach.
+\newblock In \emph{EMNLP 2024 Industry Track}, 2024{\natexlab{b}}.
+
+\bibitem[Liu et~al.(2023)Liu, Zhang, and Liang]{Liu2023EvaluatingVerifiability}
+Nelson~F. Liu, Tianyi Zhang, and Percy Liang.
+\newblock {Evaluating Verifiability in Generative Search Engines}.
+\newblock arXiv preprint arXiv:2304.09848, 2023.
+
+\bibitem[Liu et~al.(2024)Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, and
+  Liang]{liu2024lost}
+Nelson~F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua,
+  Fabio Petroni, and Percy Liang.
+\newblock {Lost in the Middle}: How language models use long contexts.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  2024.
+
+\bibitem[Liu et~al.(2026)Liu, Jiang, Farook, Sanchez, Pena, and
+  Lam]{liu2026datastorm}
+Shicheng Liu, Yucheng Jiang, Sajid Farook, Camila~Nicollier Sanchez, David
+  Fernando~Castro Pena, and Monica~S. Lam.
+\newblock {DataSTORM}: Deep research on large-scale databases using exploratory
+  data analysis and data storytelling.
+\newblock In \emph{COLM 2026}, 2026.
+
+\bibitem[Louden(2020)]{Louden2020MedgenNcbis}
+Diana~Nelson Louden.
+\newblock {MedGen: NCBI’s Portal to Information on Medical Conditions with a
+  Genetic Component}.
+\newblock \emph{Medical Reference Services Quarterly}, 39:\penalty0 183--191,
+  2020.
+\newblock \doi{10.1080/02763869.2020.1726152}.
+
+\bibitem[Luo et~al.(2021)Luo, Yan, Lai, Veltri, Oler, Xirasagar, Ghosh,
+  Similuk, Robinson, and Lu]{luo2021phenotagger}
+L.~Luo, S.~Yan, P.~T. Lai, D.~Veltri, A.~Oler, S.~Xirasagar, R.~Ghosh,
+  M.~Similuk, P.~N. Robinson, and Z.~Lu.
+\newblock {PhenoTagger}: a hybrid method for phenotype concept recognition
+  using human phenotype ontology.
+\newblock \emph{Bioinformatics}, 37\penalty0 (13):\penalty0 1884--1890, 2021.
+\newblock \doi{10.1093/bioinformatics/btab019}.
+\newblock PMID: 33471061.
+
+\bibitem[Lála et~al.(2023)Lála, O'Donoghue, Shtedritski, Cox, Rodriques, and
+  White]{Lla2023PaperqaRetrievalaugmented}
+Jakub Lála, Odhran O'Donoghue, Aleksandar Shtedritski, Sam Cox, Samuel~G.
+  Rodriques, and Andrew~D. White.
+\newblock {PaperQA: Retrieval-Augmented Generative Agent for Scientific
+  Research}.
+\newblock arXiv preprint arXiv:2312.07559, 2023.
+
+\bibitem[Madaan et~al.(2023)Madaan, Tandon, Gupta, Hallinan, Gao, Wiegreffe,
+  Alon, Dziri, Prabhumoye, Yang, et~al.]{Madaan2023SelfrefineIterative}
+Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah
+  Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, et~al.
+\newblock {Self-Refine: Iterative Refinement with Self-Feedback}.
+\newblock arXiv preprint arXiv:2303.17651, 2023.
+
+\bibitem[Maekawa et~al.(2024)Maekawa, Iso, and
+  Bhutani]{Maekawa2024HolisticReasoning}
+Seiji Maekawa, Hayate Iso, and Nikita Bhutani.
+\newblock {Holistic Reasoning with Long-Context LMs: A Benchmark for Database
+  Operations on Massive Textual Data}.
+\newblock arXiv preprint arXiv:2410.11996, 2024.
+
+\bibitem[Manakul et~al.(2023)Manakul, Liusie, and
+  Gales]{Manakul2023SelfcheckgptZeroresource}
+Potsawee Manakul, Adian Liusie, and Mark J.~F. Gales.
+\newblock {SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for
+  Generative Large Language Models}.
+\newblock arXiv preprint arXiv:2303.08896, 2023.
+
+\bibitem[Marshall et~al.(2026)Marshall, Medeiros, Peneder, Mak, Kaffey,
+  Rovenolt, Walker, Donoughe, and Götting]{Marshall2026BiotierRefusal}
+Eleanor~M. Marshall, Pedro Medeiros, Peter Peneder, Nelly Mak, Jacob Kaffey,
+  Faith Rovenolt, Mac Walker, Seth Donoughe, and Jasper Götting.
+\newblock {BioTIER: A Refusal Benchmark for Targeted Biological Risk
+  Mitigation}.
+\newblock arXiv preprint arXiv:2607.14479, 2026.
+
+\bibitem[Miller(2024)]{Miller2024AddingError}
+Evan Miller.
+\newblock {Adding Error Bars to Evals: A Statistical Approach to Language Model
+  Evaluations}.
+\newblock arXiv preprint arXiv:2411.00640, 2024.
+
+\bibitem[Min et~al.(2023)Min, Krishna, Lyu, Lewis, Yih, Koh, Iyyer,
+  Zettlemoyer, and Hajishirzi]{min2023factscore}
+Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang~Wei Koh,
+  Mohit Iyyer, Luke Zettlemoyer, and Hannaneh Hajishirzi.
+\newblock {FActScore}: Fine-grained atomic evaluation of factual precision in
+  long form text generation.
+\newblock In \emph{EMNLP 2023}, 2023.
+
+\bibitem[Modarressi et~al.(2025)Modarressi, Deilamsalehy, Dernoncourt, Bui,
+  Rossi, Yoon, and Schütze]{Modarressi2025NolimaLongcontext}
+Ali Modarressi, Hanieh Deilamsalehy, Franck Dernoncourt, Trung Bui, Ryan~A.
+  Rossi, Seunghyun Yoon, and Hinrich Schütze.
+\newblock {NoLiMa: Long-Context Evaluation Beyond Literal Matching}.
+\newblock arXiv preprint arXiv:2502.05167, 2025.
+
+\bibitem[Munafò et~al.(2017)Munafò, Nosek, Bishop, Button, Chambers, du~Sert,
+  Simonsohn, Wagenmakers, Ware, and Ioannidis]{Munaf2017ManifestoReproducible}
+Marcus~R. Munafò, Brian~A. Nosek, Dorothy V.~M. Bishop, Katherine~S. Button,
+  Christopher~D. Chambers, Nathalie~Percie du~Sert, Uri Simonsohn, Eric-Jan
+  Wagenmakers, Jennifer~J. Ware, and John P.~A. Ioannidis.
+\newblock {A manifesto for reproducible science}.
+\newblock \emph{Nature Human Behaviour}, 1, 2017.
+\newblock \doi{10.1038/s41562-016-0021}.
+
+\bibitem[Murphy et~al.(2024)Murphy, Schilder, and
+  Skene]{Murphy2024HarnessingGenerative}
+Kitty~B Murphy, Brian~M Schilder, and Nathan~G Skene.
+\newblock {Harnessing generative AI to annotate the severity of all phenotypic
+  abnormalities within the Human Phenotype Ontology}.
+\newblock In \emph{openRxiv}, 2024.
+\newblock \doi{10.1101/2024.06.10.24308475}.
+
+\bibitem[Nakano et~al.(2021)Nakano, Hilton, Balaji, Wu, Ouyang, Kim, Hesse,
+  Jain, Kosaraju, Saunders, et~al.]{Nakano2021WebgptBrowserassisted}
+Reiichiro Nakano, Jacob Hilton, Suchir Balaji, Jeff Wu, Long Ouyang, Christina
+  Kim, Christopher Hesse, Shantanu Jain, Vineet Kosaraju, William Saunders,
+  et~al.
+\newblock {WebGPT: Browser-assisted question-answering with human feedback}.
+\newblock arXiv preprint arXiv:2112.09332, 2021.
+
+\bibitem[Niyonkuru et~al.(2025)Niyonkuru, Caufield, Carmody, Gargano, Toro,
+  Whetzel, Blau, Soto~Gomez, Casiraghi, Chimirri,
+  et~al.]{niyonkuru2025leveraging}
+E.~Niyonkuru, J.~H. Caufield, L.~C. Carmody, M.~A. Gargano, S.~Toro, P.~L.
+  Whetzel, H.~Blau, M.~Soto~Gomez, E.~Casiraghi, L.~Chimirri, et~al.
+\newblock Leveraging generative {AI} to assist biocuration of medical actions
+  for rare disease.
+\newblock \emph{Bioinformatics Advances}, 5\penalty0 (1):\penalty0 vbaf141,
+  2025.
+\newblock \doi{10.1093/bioadv/vbaf141}.
+\newblock PMID: 40621601.
+
+\bibitem[Nosek \& Lakens(2016)Nosek and Lakens]{Nosek2016RegisteredReports}
+Brian~A. Nosek and Daniel Lakens.
+\newblock {Registered Reports: A Method to Increase the Credibility of
+  Published Reports}.
+\newblock In \emph{Center for Open Science}, 2016.
+\newblock \doi{10.31234/osf.io/mgxyg}.
+
+\bibitem[Nosek et~al.(2018)Nosek, Ebersole, DeHaven, and
+  Mellor]{Nosek2018PreregistrationRevolution}
+Brian~A. Nosek, Charles~R. Ebersole, Alexander~C. DeHaven, and David~T. Mellor.
+\newblock {The preregistration revolution}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115:\penalty0
+  2600--2606, 2018.
+\newblock \doi{10.1073/pnas.1708274114}.
+
+\bibitem[Opsahl-Ong et~al.(2024)Opsahl-Ong, Ryan, Purtell, Broman, Potts,
+  Zaharia, and Khattab]{Opsahlong2024OptimizingInstructions}
+Krista Opsahl-Ong, Michael~J Ryan, Josh Purtell, David Broman, Christopher
+  Potts, Matei Zaharia, and Omar Khattab.
+\newblock {Optimizing Instructions and Demonstrations for Multi-Stage Language
+  Model Programs}.
+\newblock arXiv preprint arXiv:2406.11695, 2024.
+
+\bibitem[Oren et~al.(2024)Oren, Meister, Chatterji, Ladhak, and
+  Hashimoto]{oren2024proving}
+Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, and
+  Tatsunori~B. Hashimoto.
+\newblock Proving test set contamination in black box language models.
+\newblock In \emph{ICLR 2024}, 2024.
+
+\bibitem[Panickssery et~al.(2024)Panickssery, Bowman, and
+  Feng]{panickssery2024llm}
+Arjun Panickssery, Samuel~R. Bowman, and Shi Feng.
+\newblock {LLM} evaluators recognize and favor their own generations.
+\newblock In \emph{NeurIPS 2024}, 2024.
+
+\bibitem[Peng et~al.(2024)Peng, Zhu, Liu, Bo, Shi, Hong, Zhang, and
+  Tang]{Peng2024GraphRetrievalaugmented}
+Boci Peng, Yun Zhu, Yongchao Liu, Xiaohe Bo, Haizhou Shi, Chuntao Hong, Yan
+  Zhang, and Siliang Tang.
+\newblock {Graph Retrieval-Augmented Generation: A Survey}.
+\newblock arXiv preprint arXiv:2408.08921, 2024.
+
+\bibitem[Piaggio et~al.(2012)Piaggio, Elbourne, Pocock, Evans, Altman, and
+  for~the CONSORT~Group]{Piaggio2012ReportingNoninferiority}
+Gilda Piaggio, Diana~R. Elbourne, Stuart~J. Pocock, Stephen J.~W. Evans,
+  Douglas~G. Altman, and for~the CONSORT~Group.
+\newblock {Reporting of Noninferiority and Equivalence Randomized Trials}.
+\newblock \emph{JAMA}, 308:\penalty0 2594, 2012.
+\newblock \doi{10.1001/jama.2012.87802}.
+
+\bibitem[Piwowar et~al.(2018)Piwowar, Priem, Larivière, Alperin, Matthias,
+  Norlander, Farley, West, and Haustein]{Piwowar2018StateOa}
+Heather Piwowar, Jason Priem, Vincent Larivière, Juan~Pablo Alperin, Lisa
+  Matthias, Bree Norlander, Ashley Farley, Jevin West, and Stefanie Haustein.
+\newblock {The state of OA: a large-scale analysis of the prevalence and impact
+  of Open Access articles}.
+\newblock \emph{PeerJ}, 6:\penalty0 e4375, 2018.
+\newblock \doi{10.7717/peerj.4375}.
+
+\bibitem[Pratapa \& Mitamura(2025)Pratapa and
+  Mitamura]{Pratapa2025ScalingMultidocument}
+Adithya Pratapa and Teruko Mitamura.
+\newblock {Scaling Multi-Document Event Summarization: Evaluating Compression
+  vs. Full-Text Approaches}.
+\newblock arXiv preprint arXiv:2502.06617, 2025.
+
+\bibitem[Pryzant et~al.(2023)Pryzant, Iter, Li, Lee, Zhu, and
+  Zeng]{Pryzant2023AutomaticPrompt}
+Reid Pryzant, Dan Iter, Jerry Li, Yin~Tat Lee, Chenguang Zhu, and Michael Zeng.
+\newblock {Automatic Prompt Optimization with ``Gradient Descent'' and Beam
+  Search}.
+\newblock arXiv preprint arXiv:2305.03495, 2023.
+
+\bibitem[Queen et~al.(2025)Queen, Zhang, and Zou]{queen2025cgbench}
+Owen Queen, Harrison~G. Zhang, and James Zou.
+\newblock {CGBench}: Benchmarking language model scientific reasoning for
+  clinical genetics research.
+\newblock In \emph{NeurIPS 2025}, 2025.
+
+\bibitem[Rashkin et~al.(2021)Rashkin, Nikolaev, Lamm, Aroyo, Collins, Das,
+  Petrov, Tomar, Turc, and Reitter]{Rashkin2021MeasuringAttribution}
+Hannah Rashkin, Vitaly Nikolaev, Matthew Lamm, Lora Aroyo, Michael Collins,
+  Dipanjan Das, Slav Petrov, Gaurav~Singh Tomar, Iulia Turc, and David Reitter.
+\newblock {Measuring Attribution in Natural Language Generation Models}.
+\newblock arXiv preprint arXiv:2112.12870, 2021.
+
+\bibitem[Ravaut et~al.(2024)Ravaut, Ding, Jiao, Chen, Li, Zhao, Qin, Xiong, and
+  Joty]{Ravaut2024ComprehensiveSurvey}
+Mathieu Ravaut, Bosheng Ding, Fangkai Jiao, Hailin Chen, Xingxuan Li, Ruochen
+  Zhao, Chengwei Qin, Caiming Xiong, and Shafiq Joty.
+\newblock {A Comprehensive Survey of Contamination Detection Methods in Large
+  Language Models}.
+\newblock arXiv preprint arXiv:2404.00699, 2024.
+
+\bibitem[Roberts et~al.(2023)Roberts, Thakur, Herlihy, White, and
+  Dooley]{Roberts2023DataContamination}
+Manley Roberts, Himanshu Thakur, Christine Herlihy, Colin White, and Samuel
+  Dooley.
+\newblock {Data Contamination Through the Lens of Time}.
+\newblock arXiv preprint arXiv:2310.10628, 2023.
+
+\bibitem[Robinson et~al.(2008)Robinson, K{\"{o}}hler, Bauer, Seelow, Horn, and
+  Mundlos]{robinson2008human}
+P.~N. Robinson, S.~K{\"{o}}hler, S.~Bauer, D.~Seelow, D.~Horn, and S.~Mundlos.
+\newblock The {Human Phenotype Ontology}: a tool for annotating and analyzing
+  human hereditary disease.
+\newblock \emph{American Journal of Human Genetics}, 83\penalty0 (5):\penalty0
+  610--615, 2008.
+\newblock \doi{10.1016/j.ajhg.2008.09.017}.
+\newblock PMID: 18950739.
+
+\bibitem[Rosonovski et~al.(2024)Rosonovski, Levchenko, Bhatnagar,
+  Chandrasekaran, Faulk, Hassan, Jeffryes, Mubashar, Nassar,
+  Jayaprabha~Palanisamy, et~al.]{rosonovski2024europe}
+S.~Rosonovski, M.~Levchenko, R.~Bhatnagar, U.~Chandrasekaran, L.~Faulk,
+  I.~Hassan, M.~Jeffryes, S.~I. Mubashar, M.~Nassar, M.~Jayaprabha~Palanisamy,
+  et~al.
+\newblock {Europe PMC} in 2023.
+\newblock \emph{Nucleic Acids Research}, 52:\penalty0 D1668--D1676, 2024.
+\newblock \doi{10.1093/nar/gkad1085}.
+\newblock PMID: 37994696.
+
+\bibitem[Röttger et~al.(2023)Röttger, Kirk, Vidgen, Attanasio, Bianchi, and
+  Hovy]{Rttger2023XstestTest}
+Paul Röttger, Hannah~Rose Kirk, Bertie Vidgen, Giuseppe Attanasio, Federico
+  Bianchi, and Dirk Hovy.
+\newblock {XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours
+  in Large Language Models}.
+\newblock arXiv preprint arXiv:2308.01263, 2023.
+
+\bibitem[Saadat \& Fellay(2026)Saadat and Fellay]{Saadat2026LargeLanguage}
+Ali Saadat and Jacques Fellay.
+\newblock {Large Language Models for Variant-Centric Functional Evidence
+  Mining}.
+\newblock arXiv preprint arXiv:2604.00075, 2026.
+
+\bibitem[Sainz et~al.(2024)Sainz, Campos, Garc{\'{\i}}a-Ferrero, Etxaniz,
+  de~Lacalle, and Agirre]{sainz2024nlp}
+Oscar Sainz, Jon~Ander Campos, Iker Garc{\'{\i}}a-Ferrero, Julen Etxaniz,
+  Oier~Lopez de~Lacalle, and Eneko Agirre.
+\newblock {NLP} evaluation in trouble: On the need to measure {LLM} data
+  contamination for each benchmark.
+\newblock In \emph{EMNLP 2024 Findings}, 2024.
+
+\bibitem[Sayers et~al.(2026)Sayers, Bolton, Fine, Kelly, Kim, Landrum, Lathrop,
+  Malheiro, Murphy, Phan, et~al.]{sayers2026database}
+E.~W. Sayers, E.~E. Bolton, A.~M. Fine, C.~Kelly, S.~Kim, M.~Landrum,
+  S.~Lathrop, A.~Malheiro, T.~D. Murphy, L.~Phan, et~al.
+\newblock Database resources of the {National Center for Biotechnology
+  Information} in 2026.
+\newblock \emph{Nucleic Acids Research}, 54:\penalty0 D20--D27, 2026.
+\newblock \doi{10.1093/nar/gkaf1060}.
+\newblock PMID: 41385079.
+
+\bibitem[Scherbakov et~al.(2025)Scherbakov, Hubig, Jansari, Bakumenko, and
+  Lenert]{scherbakov2025emergence}
+D.~Scherbakov, N.~Hubig, V.~Jansari, A.~Bakumenko, and L.~A. Lenert.
+\newblock The emergence of large language models as tools in literature
+  reviews: a large language model-assisted systematic review.
+\newblock \emph{Journal of the American Medical Informatics Association},
+  32\penalty0 (6):\penalty0 1071--1086, 2025.
+\newblock \doi{10.1093/jamia/ocaf063}.
+\newblock PMID: 40332983.
+
+\bibitem[Schuirmann(1987)]{Schuirmann1987ComparisonTwo}
+Donald~J. Schuirmann.
+\newblock {A comparison of the Two One-Sided Tests Procedure and the Power
+  Approach for assessing the equivalence of average bioavailability}.
+\newblock \emph{Journal of Pharmacokinetics and Biopharmaceutics}, 15:\penalty0
+  657--680, 1987.
+\newblock \doi{10.1007/bf01068419}.
+
+\bibitem[Seal et~al.(2023)Seal, Braschi, Gray, Jones, Tweedie, Haim-Vilmovsky,
+  and Bruford]{seal2023genenames}
+R.~L. Seal, B.~Braschi, K.~Gray, T.~E.~M. Jones, S.~Tweedie, L.~Haim-Vilmovsky,
+  and E.~A. Bruford.
+\newblock Genenames.org: the {HGNC} resources in 2023.
+\newblock \emph{Nucleic Acids Research}, 51:\penalty0 D1003--D1009, 2023.
+\newblock \doi{10.1093/nar/gkac888}.
+\newblock PMID: 36243972.
+
+\bibitem[Shankar et~al.(2024)Shankar, Zamfirescu-Pereira, Hartmann,
+  Parameswaran, and Arawjo]{shankar2024who}
+Shreya Shankar, J.~D. Zamfirescu-Pereira, Bj{\"{o}}rn Hartmann, Aditya~G.
+  Parameswaran, and Ian Arawjo.
+\newblock Who validates the validators? aligning {LLM}-assisted evaluation of
+  {LLM} outputs with human preferences.
+\newblock arXiv, 2024.
+
+\bibitem[Shankar et~al.(2025)Shankar, Chambers, Shah, Parameswaran, and
+  Wu]{shankar2025docetl}
+Shreya Shankar, Tristan Chambers, Tarak Shah, Aditya~G. Parameswaran, and
+  Eugene Wu.
+\newblock {DocETL}: Agentic query rewriting and evaluation for complex document
+  processing.
+\newblock \emph{Proceedings of the VLDB Endowment}, 18\penalty0 (9), 2025.
+
+\bibitem[Shao et~al.(2024)Shao, Jiang, Kanell, Xu, Khattab, and
+  Lam]{shao2024assisting}
+Yijia Shao, Yucheng Jiang, Theodore~A. Kanell, Peter Xu, Omar Khattab, and
+  Monica~S. Lam.
+\newblock Assisting in writing {Wikipedia}-like articles from scratch with
+  large language models.
+\newblock In \emph{NAACL 2024}, 2024.
+
+\bibitem[Shi et~al.(2024)Shi, Wang, Ge, Gao, Yang, Gui, Zhang, Huang, Zhao, and
+  Lin]{Shi2024NavigatingOverkill}
+Chenyu Shi, Xiao Wang, Qiming Ge, Songyang Gao, Xianjun Yang, Tao Gui,
+  Qi~Zhang, Xuanjing Huang, Xun Zhao, and Dahua Lin.
+\newblock {Navigating the OverKill in Large Language Models}.
+\newblock arXiv preprint arXiv:2401.17633, 2024.
+
+\bibitem[Shi et~al.(2023)Shi, Ajith, Xia, Huang, Liu, Blevins, Chen, and
+  Zettlemoyer]{Shi2023DetectingPretraining}
+Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra
+  Blevins, Danqi Chen, and Luke Zettlemoyer.
+\newblock {Detecting Pretraining Data from Large Language Models}.
+\newblock arXiv preprint arXiv:2310.16789, 2023.
+
+\bibitem[Shinn et~al.(2023)Shinn, Cassano, Berman, Gopinath, Narasimhan, and
+  Yao]{Shinn2023ReflexionLanguage}
+Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik
+  Narasimhan, and Shunyu Yao.
+\newblock {Reflexion: Language Agents with Verbal Reinforcement Learning}.
+\newblock arXiv preprint arXiv:2303.11366, 2023.
+
+\bibitem[Shyr et~al.(2024)Shyr, Hu, Bastarache, Cheng, Hamid, Harris, and
+  Xu]{Shyr2024IdentifyingExtracting}
+Cathy Shyr, Yan Hu, Lisa Bastarache, Alex Cheng, Rizwan Hamid, Paul Harris, and
+  Hua Xu.
+\newblock {Identifying and Extracting Rare Diseases and Their Phenotypes with
+  Large Language Models}.
+\newblock \emph{Journal of Healthcare Informatics Research}, 8:\penalty0
+  438--461, 2024.
+\newblock \doi{10.1007/s41666-023-00155-0}.
+
+\bibitem[Silberzahn et~al.(2018)Silberzahn, Uhlmann, Martin, Anselmi, Aust,
+  Awtrey, Bahník, Bai, Bannard, Bonnier, et~al.]{Silberzahn2018ManyAnalysts}
+R.~Silberzahn, E.~L. Uhlmann, D.~P. Martin, P.~Anselmi, F.~Aust, E.~Awtrey,
+  S.~Bahník, F.~Bai, C.~Bannard, E.~Bonnier, et~al.
+\newblock {Many Analysts, One Data Set: Making Transparent How Variations in
+  Analytic Choices Affect Results}.
+\newblock \emph{Advances in Methods and Practices in Psychological Science},
+  1:\penalty0 337--356, 2018.
+\newblock \doi{10.1177/2515245917747646}.
+
+\bibitem[Simmons et~al.(2011)Simmons, Nelson, and
+  Simonsohn]{Simmons2011FalsepositivePsychology}
+Joseph Simmons, Leif Nelson, and Uri Simonsohn.
+\newblock {False-Positive Psychology: Undisclosed Flexibility in Data
+  Collection and Analysis Allows Presenting Anything as Significant}.
+\newblock In \emph{PsycEXTRA Dataset}, 2011.
+\newblock \doi{10.1037/e519702015-014}.
+
+\bibitem[Singh et~al.(2024)Singh, Kocyigit, Poulton, Esiobu, Lomeli, Szilvasy,
+  and Hupkes]{Singh2024EvaluationData}
+Aaditya~K. Singh, Muhammed~Yusuf Kocyigit, Andrew Poulton, David Esiobu, Maria
+  Lomeli, Gergely Szilvasy, and Dieuwke Hupkes.
+\newblock {Evaluation data contamination in LLMs: how do we measure it and
+  (when) does it matter?}
+\newblock arXiv preprint arXiv:2411.03923, 2024.
+
+\bibitem[Singh et~al.(2025)Singh, Chang, Anastasiades, Haddad, Naik, Tanaka,
+  Zamarron, Nguyen, Hwang, Dunkleberger, et~al.]{singh2025ai2}
+Amanpreet Singh, Joseph~Chee Chang, Chloe Anastasiades, Dany Haddad, Aakanksha
+  Naik, Amber Tanaka, Angele Zamarron, Cecile Nguyen, Jena~D. Hwang, Jason
+  Dunkleberger, et~al.
+\newblock {Ai2} scholar {QA}: Organized literature synthesis with attribution.
+\newblock In \emph{ACL 2025 System Demonstrations}, pp.\  513--523, 2025.
+
+\bibitem[Singh(2026)]{Singh2026CertifyingCompressed}
+Amogh Singh.
+\newblock {Certifying Compressed Language Models: An Audit and a Statistical
+  Toolkit}.
+\newblock arXiv preprint arXiv:2608.15046, 2026.
+
+\bibitem[Skarlinski et~al.(2024)Skarlinski, Cox, Laurent, Braza, Hinks,
+  Hammerling, Ponnapati, Rodriques, and White]{skarlinski2024language}
+Michael~D. Skarlinski, Sam Cox, Jon~M. Laurent, James~D. Braza, Michaela Hinks,
+  Michael~J. Hammerling, Manvitha Ponnapati, Samuel~G. Rodriques, and Andrew~D.
+  White.
+\newblock Language agents achieve superhuman synthesis of scientific knowledge.
+\newblock arXiv, 2024.
+
+\bibitem[Song et~al.(2024)Song, Kim, and Iyyer]{Song2024VeriscoreEvaluating}
+Yixiao Song, Yekyung Kim, and Mohit Iyyer.
+\newblock {VERISCORE: Evaluating the factuality of verifiable claims in
+  long-form text generation}.
+\newblock arXiv preprint arXiv:2406.19276, 2024.
+
+\bibitem[Steegen et~al.(2016)Steegen, Tuerlinckx, Gelman, and
+  Vanpaemel]{Steegen2016IncreasingTransparency}
+Sara Steegen, Francis Tuerlinckx, Andrew Gelman, and Wolf Vanpaemel.
+\newblock {Increasing Transparency Through a Multiverse Analysis}.
+\newblock \emph{Perspectives on Psychological Science}, 11:\penalty0 702--712,
+  2016.
+\newblock \doi{10.1177/1745691616658637}.
+
+\bibitem[Stewart-Evans et~al.(2025)Stewart-Evans, Wilson, Langley, Prayle,
+  Hands, Exley, and Leonardi-Bee]{Stewartevans2025ExpeditingData}
+James Stewart-Evans, Emma Wilson, Tessa Langley, Andrew Prayle, Angela Hands,
+  Karen Exley, and Jo~Leonardi-Bee.
+\newblock {Expediting data extraction using a large language model (LLM) and
+  scoping review protocol: a methodological study within a complex scoping
+  review}.
+\newblock arXiv preprint arXiv:2507.06623, 2025.
+
+\bibitem[Strande et~al.(2017)Strande, Riggs, Buchanan, Ceyhan-Birsoy,
+  DiStefano, Dwight, Goldstein, Ghosh, Seifert, Sneddon,
+  et~al.]{strande2017evaluating}
+N.~T. Strande, E.~R. Riggs, A.~H. Buchanan, O.~Ceyhan-Birsoy, M.~DiStefano,
+  S.~S. Dwight, J.~Goldstein, R.~Ghosh, B.~A. Seifert, T.~P. Sneddon, et~al.
+\newblock Evaluating the clinical validity of gene-disease associations: An
+  evidence-based framework developed by the {Clinical Genome Resource}.
+\newblock \emph{American Journal of Human Genetics}, 100\penalty0 (6):\penalty0
+  895--906, 2017.
+\newblock \doi{10.1016/j.ajhg.2017.04.015}.
+\newblock PMID: 28552198.
+
+\bibitem[Sun et~al.(2024)Sun, Luo, Zhang, Li, Li, Niu, Kong, and
+  Liu]{Sun2024Docs2kgUnified}
+Qiang Sun, Yuanyi Luo, Wenxiao Zhang, Sirui Li, Jichunyang Li, Kai Niu,
+  Xiangrui Kong, and Wei Liu.
+\newblock {Docs2KG: Unified Knowledge Graph Construction from Heterogeneous
+  Documents Assisted by Large Language Models}.
+\newblock arXiv preprint arXiv:2406.02962, 2024.
+
+\bibitem[Søgaard et~al.(2023)Søgaard, Hershcovich, and
+  de~Lhoneux]{Sgaard2023TwosidedDiscussion}
+Anders Søgaard, Daniel Hershcovich, and Miryam de~Lhoneux.
+\newblock {A Two-Sided Discussion of Preregistration of NLP Research}.
+\newblock arXiv preprint arXiv:2302.10086, 2023.
+
+\bibitem[Toro et~al.(2024)Toro, Anagnostopoulos, Bello, Blumberg, Cameron,
+  Carmody, Diehl, Dooley, Duncan, Fey, et~al.]{toro2024dynamic}
+S.~Toro, A.~V. Anagnostopoulos, S.~M. Bello, K.~Blumberg, R.~Cameron,
+  L.~Carmody, A.~D. Diehl, D.~M. Dooley, W.~D. Duncan, P.~Fey, et~al.
+\newblock Dynamic retrieval augmented generation of ontologies using artificial
+  intelligence ({DRAGON}-{AI}).
+\newblock \emph{Journal of Biomedical Semantics}, 15\penalty0 (1):\penalty0 19,
+  2024.
+\newblock \doi{10.1186/s13326-024-00320-3}.
+\newblock PMID: 39415214.
+
+\bibitem[Twede et~al.(2026)Twede, Pais, Bryen, O'Heir, Smith, Paulsen,
+  Austin-Tse, Bloemendal, Simons, Hall, et~al.]{twede2026evidence}
+H.~Twede, L.~Pais, S.~Bryen, E.~O'Heir, G.~Smith, R.~Paulsen, C.~A. Austin-Tse,
+  A.~Bloemendal, C.~Simons, A.~K. Hall, et~al.
+\newblock The evidence aggregator: {AI} reasoning applied to rare disease
+  diagnostics.
+\newblock \emph{Genetics in Medicine}, 28\penalty0 (8):\penalty0 102612, 2026.
+\newblock \doi{10.1016/j.gim.2026.102612}.
+\newblock PMID: 42206490.
+
+\bibitem[Ulmer et~al.(2022)Ulmer, Bassignana, Müller-Eberstein, Varab, Zhang,
+  van~der Goot, Hardmeier, and Plank]{Ulmer2022ExperimentalStandards}
+Dennis Ulmer, Elisa Bassignana, Max Müller-Eberstein, Daniel Varab, Mike
+  Zhang, Rob van~der Goot, Christian Hardmeier, and Barbara Plank.
+\newblock {Experimental Standards for Deep Learning in Natural Language
+  Processing Research}.
+\newblock arXiv preprint arXiv:2204.06251, 2022.
+
+\bibitem[van Miltenburg et~al.(2021)van Miltenburg, van~der Lee, and
+  Krahmer]{Miltenburg2021PreregisteringNlp}
+Emiel van Miltenburg, Chris van~der Lee, and Emiel Krahmer.
+\newblock {Preregistering NLP research}.
+\newblock In \emph{Proceedings of the 2021 Conference of the North American
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies}, 2021.
+\newblock \doi{10.18653/v1/2021.naacl-main.51}.
+
+\bibitem[Vasilevsky et~al.(2026)Vasilevsky, Toro, Matentzoglu, Flack, Mullen,
+  Hegde, Gehrke, Whetzel, Shwetar, Harris, et~al.]{vasilevsky2026mondo}
+N.~A. Vasilevsky, S.~Toro, N.~Matentzoglu, J.~E. Flack, K.~R. Mullen, H.~Hegde,
+  S.~Gehrke, P.~L. Whetzel, Y.~Shwetar, N.~L. Harris, et~al.
+\newblock {Mondo}: integrating disease terminology across communities.
+\newblock \emph{Genetics}, 232\penalty0 (4):\penalty0 iyaf215, 2026.
+\newblock \doi{10.1093/genetics/iyaf215}.
+\newblock PMID: 41052288.
+
+\bibitem[Wang et~al.(2024{\natexlab{a}})Wang, Chen, Fu, Liao, Zhang, Wu, Yu,
+  Xu, Zhang, Luo, et~al.]{Wang2024LeaveNo}
+Minzheng Wang, Longze Chen, Cheng Fu, Shengyi Liao, Xinghua Zhang, Bingli Wu,
+  Haiyang Yu, Nan Xu, Lei Zhang, Run Luo, et~al.
+\newblock {Leave No Document Behind: Benchmarking Long-Context LLMs with
+  Extended Multi-Doc QA}.
+\newblock arXiv preprint arXiv:2406.17419, 2024{\natexlab{a}}.
+
+\bibitem[Wang \& Wang(2026)Wang and Wang]{wang2026pubmind}
+P.~Wang and K.~Wang.
+\newblock {PubMind}: literature-based genetic variant extraction and functional
+  annotation using large language models.
+\newblock \emph{Nature Communications}, 17\penalty0 (1), 2026.
+\newblock \doi{10.1038/s41467-026-76834-4}.
+\newblock PMID: 42754603.
+
+\bibitem[Wang et~al.(2022)Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery,
+  and Zhou]{Wang2022SelfconsistencyImproves}
+Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed~Chi, Sharan Narang,
+  Aakanksha Chowdhery, and Denny Zhou.
+\newblock {Self-Consistency Improves Chain of Thought Reasoning in Language
+  Models}.
+\newblock arXiv preprint arXiv:2203.11171, 2022.
+
+\bibitem[Wang et~al.(2025)Wang, Cao, Danek, Jin, Lu, and
+  Sun]{wang2025accelerating}
+Z.~Wang, L.~Cao, B.~Danek, Q.~Jin, Z.~Lu, and J.~Sun.
+\newblock Accelerating clinical evidence synthesis with large language models.
+\newblock \emph{NPJ Digital Medicine}, 8\penalty0 (1):\penalty0 509, 2025.
+\newblock \doi{10.1038/s41746-025-01840-7}.
+\newblock PMID: 40775042.
+
+\bibitem[Wang et~al.(2024{\natexlab{b}})Wang, Jin, Wei, Tian, Lai, Zhu, Day,
+  Ross, and Lu]{Wang2024GeneagentSelfverification}
+Zhizheng Wang, Qiao Jin, Chih-Hsuan Wei, Shubo Tian, Po-Ting Lai, Qingqing Zhu,
+  Chi-Ping Day, Christina Ross, and Zhiyong Lu.
+\newblock {GeneAgent: Self-verification Language Agent for Gene Set Knowledge
+  Discovery using Domain Databases}.
+\newblock arXiv preprint arXiv:2405.16205, 2024{\natexlab{b}}.
+
+\bibitem[Weerts et~al.(2020)Weerts, Mueller, and
+  Vanschoren]{Weerts2020ImportanceTuning}
+Hilde J.~P. Weerts, Andreas~C. Mueller, and Joaquin Vanschoren.
+\newblock {Importance of Tuning Hyperparameters of Machine Learning
+  Algorithms}.
+\newblock arXiv preprint arXiv:2007.07588, 2020.
+
+\bibitem[Wei et~al.(2024{\natexlab{a}})Wei, Allot, Lai, Leaman, Tian, Luo, Jin,
+  Wang, Chen, and Lu]{wei2024pubtator}
+C.~H. Wei, A.~Allot, P.~T. Lai, R.~Leaman, S.~Tian, L.~Luo, Q.~Jin, Z.~Wang,
+  Q.~Chen, and Z.~Lu.
+\newblock {PubTator} 3.0: an {AI}-powered literature resource for unlocking
+  biomedical knowledge.
+\newblock \emph{Nucleic Acids Research}, 52:\penalty0 W540--W546,
+  2024{\natexlab{a}}.
+\newblock \doi{10.1093/nar/gkae235}.
+\newblock PMID: 38572754.
+
+\bibitem[Wei et~al.(2019)Wei, Allot, Leaman, and Lu]{Wei2019PubtatorCentral}
+Chih-Hsuan Wei, Alexis Allot, Robert Leaman, and Zhiyong Lu.
+\newblock {PubTator central: automated concept annotation for biomedical full
+  text articles}.
+\newblock \emph{Nucleic Acids Research}, 47:\penalty0 W587--W593, 2019.
+\newblock \doi{10.1093/nar/gkz389}.
+
+\bibitem[Wei et~al.(2024{\natexlab{b}})Wei, Yang, Song, Lu, Hu, Huang, Tran,
+  Peng, Liu, Huang, Du, and Le]{wei2024longform}
+Jerry Wei, Chengrun Yang, Xinying Song, Yifeng Lu, Nathan Hu, Jie Huang, Dustin
+  Tran, Daiyi Peng, Ruibo Liu, Da~Huang, Cosmo Du, and Quoc~V. Le.
+\newblock Long-form factuality in large language models.
+\newblock In \emph{NeurIPS 2024}, 2024{\natexlab{b}}.
+
+\bibitem[Wei et~al.(2026)Wei, Yan, Su, Xin, Grabowska, Kerchberger, Borza,
+  Wang, Wang, Li, et~al.]{Wei2026ReframingAi}
+Wei-Qi Wei, Chao Yan, Wu-Chen Su, Yi~Xin, Monika Grabowska, Vern Kerchberger,
+  Victor Borza, Jinlian Wang, Liwei Wang, Rui Li, et~al.
+\newblock \emph{{Reframing AI for Rare Disease Recognition}}.
+\newblock Springer Science and Business Media LLC, 2026.
+\newblock \doi{10.21203/rs.3.rs-9036259/v1}.
+
+\bibitem[Weidener et~al.(2026)Weidener, Brkic, Jovanovic, Ulgac, and
+  Meduri]{Weidener2026RefusalbenchWhy}
+Lukas Weidener, Marko Brkic, Mihailo Jovanovic, Emre Ulgac, and Aakaash Meduri.
+\newblock {RefusalBench: Why Refusal Rate Misranks Frontier LLMs on Biological
+  Research Prompts}.
+\newblock arXiv preprint arXiv:2605.21545, 2026.
+
+\bibitem[Weng et~al.(2022)Weng, Zhu, Xia, Li, He, Liu, Sun, Liu, and
+  Zhao]{Weng2022LargeLanguage}
+Yixuan Weng, Minjun Zhu, Fei Xia, Bin Li, Shizhu He, Shengping Liu, Bin Sun,
+  Kang Liu, and Jun Zhao.
+\newblock {Large Language Models are Better Reasoners with Self-Verification}.
+\newblock arXiv preprint arXiv:2212.09561, 2022.
+
+\bibitem[Westergaard et~al.(2018)Westergaard, Stærfeldt, Tønsberg, Jensen,
+  and Brunak]{Westergaard2018ComprehensiveQuantitative}
+David Westergaard, Hans-Henrik Stærfeldt, Christian Tønsberg, Lars~Juhl
+  Jensen, and Søren Brunak.
+\newblock {A comprehensive and quantitative comparison of text-mining in 15
+  million full-text articles versus their corresponding abstracts}.
+\newblock \emph{PLOS Computational Biology}, 14:\penalty0 e1005962, 2018.
+\newblock \doi{10.1371/journal.pcbi.1005962}.
+
+\bibitem[Westfall \& Krishen(2001)Westfall and
+  Krishen]{Westfall2001OptimallyWeighted}
+Peter~H. Westfall and Alok Krishen.
+\newblock {Optimally weighted, fixed sequence and gatekeeper multiple testing
+  procedures}.
+\newblock \emph{Journal of Statistical Planning and Inference}, 99:\penalty0
+  25--40, 2001.
+\newblock \doi{10.1016/s0378-3758(01)00077-5}.
+
+\bibitem[White et~al.(2024)White, Dooley, Roberts, Pal, Feuer, Jain,
+  Shwartz-Ziv, Jain, Saifullah, Dey, et~al.]{White2024LivebenchChallenging}
+Colin White, Samuel Dooley, Manley Roberts, Arka Pal, Ben Feuer, Siddhartha
+  Jain, Ravid Shwartz-Ziv, Neel Jain, Khalid Saifullah, Sreemanti Dey, et~al.
+\newblock {LiveBench: A Challenging, Contamination-Limited LLM Benchmark}.
+\newblock arXiv preprint arXiv:2406.19314, 2024.
+
+\bibitem[Wicherts et~al.(2016)Wicherts, Veldkamp, Augusteijn, Bakker, van Aert,
+  and van Assen]{Wicherts2016DegreesFreedom}
+Jelte~M. Wicherts, Coosje L.~S. Veldkamp, Hilde E.~M. Augusteijn, Marjan
+  Bakker, Robbie C.~M. van Aert, and Marcel A. L.~M. van Assen.
+\newblock {Degrees of Freedom in Planning, Running, Analyzing, and Reporting
+  Psychological Studies: A Checklist to Avoid p-Hacking}.
+\newblock \emph{Frontiers in Psychology}, 7, 2016.
+\newblock \doi{10.3389/fpsyg.2016.01832}.
+
+\bibitem[Wiens(2003)]{Wiens2003FixedSequence}
+Brian~L. Wiens.
+\newblock {A fixed sequence Bonferroni procedure for testing multiple
+  endpoints}.
+\newblock \emph{Pharmaceutical Statistics}, 2:\penalty0 211--215, 2003.
+\newblock \doi{10.1002/pst.64}.
+
+\bibitem[Wu et~al.(2025)Wu, Wu, Wei, Zhang, Casasola, Nguyen, Riantawan, Shi,
+  Ho, and Zou]{wu2025automated}
+K.~Wu, E.~Wu, K.~Wei, A.~Zhang, A.~Casasola, T.~Nguyen, S.~Riantawan, P.~Shi,
+  D.~Ho, and J.~Zou.
+\newblock An automated framework for assessing how well {LLMs} cite relevant
+  medical references.
+\newblock \emph{Nature Communications}, 16\penalty0 (1):\penalty0 3615, 2025.
+\newblock \doi{10.1038/s41467-025-58551-6}.
+\newblock PMID: 40240349.
+
+\bibitem[Xiang et~al.(2025)Xiang, Wu, Zhang, Chen, Hong, Huang, and
+  Su]{xiang2025use}
+Zhishang Xiang, Chuanjie Wu, Qinggang Zhang, Shengyuan Chen, Zijin Hong, Xiao
+  Huang, and Jinsong Su.
+\newblock When to use graphs in {RAG}: A comprehensive analysis for graph
+  retrieval-augmented generation.
+\newblock arXiv, 2025.
+
+\bibitem[Xie et~al.(2024)Xie, Qi, Zeng, Huang, Sehwag, Huang, He, Wei, Li,
+  Sheng, et~al.]{Xie2024SorrybenchSystematically}
+Tinghao Xie, Xiangyu Qi, Yi~Zeng, Yangsibo Huang, Udari~Madhushani Sehwag,
+  Kaixuan Huang, Luxi He, Boyi Wei, Dacheng Li, Ying Sheng, et~al.
+\newblock {SORRY-Bench: Systematically Evaluating Large Language Model Safety
+  Refusal}.
+\newblock arXiv preprint arXiv:2406.14598, 2024.
+
+\bibitem[Xu et~al.(2024)Xu, Guan, Greene, and Kechadi]{Xu2024BenchmarkData}
+Cheng Xu, Shuhao Guan, Derek Greene, and M-Tahar Kechadi.
+\newblock {Benchmark Data Contamination of Large Language Models: A Survey}.
+\newblock arXiv preprint arXiv:2406.04244, 2024.
+
+\bibitem[Xu et~al.(2023)Xu, Ping, Wu, McAfee, Zhu, Liu, Subramanian,
+  Bakhturina, Shoeybi, and Catanzaro]{Xu2023RetrievalMeets}
+Peng Xu, Wei Ping, Xianchao Wu, Lawrence McAfee, Chen Zhu, Zihan Liu, Sandeep
+  Subramanian, Evelina Bakhturina, Mohammad Shoeybi, and Bryan Catanzaro.
+\newblock {Retrieval meets Long Context Large Language Models}.
+\newblock arXiv preprint arXiv:2310.03025, 2023.
+
+\bibitem[Xu et~al.(2025)Xu, Zhu, Wang, Wang, Athiwaratkun, Wang, Zou, and
+  Zhang]{Xu2025WhenDoes}
+Zhen Xu, Shang Zhu, Jue Wang, Junlin Wang, Ben Athiwaratkun, Chi Wang, James
+  Zou, and Ce~Zhang.
+\newblock {When Does Divide and Conquer Work for Long Context LLM? A Noise
+  Decomposition Framework}.
+\newblock arXiv preprint arXiv:2506.16411, 2025.
+
+\bibitem[Yang et~al.(2023)Yang, Wang, Lu, Liu, Le, Zhou, and
+  Chen]{Yang2023LargeLanguage}
+Chengrun Yang, Xuezhi Wang, Yifeng Lu, Hanxiao Liu, Quoc~V. Le, Denny Zhou, and
+  Xinyun Chen.
+\newblock {Large Language Models as Optimizers}.
+\newblock arXiv preprint arXiv:2309.03409, 2023.
+
+\bibitem[Yang et~al.(2024)Yang, Liu, Deng, Wu, Weng, Zhou, and
+  Wang]{yang2024enhancing}
+J.~Yang, C.~Liu, W.~Deng, D.~Wu, C.~Weng, Y.~Zhou, and K.~Wang.
+\newblock Enhancing phenotype recognition in clinical notes using large
+  language models: {PhenoBCBERT} and {PhenoGPT}.
+\newblock \emph{Patterns}, 5\penalty0 (1):\penalty0 100887, 2024.
+\newblock \doi{10.1016/j.patter.2023.100887}.
+\newblock PMID: 38264716.
+
+\bibitem[Yao et~al.(2022)Yao, Zhao, Yu, Du, Shafran, Narasimhan, and
+  Cao]{Yao2022ReactSynergizing}
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan,
+  and Yuan Cao.
+\newblock {ReAct: Synergizing Reasoning and Acting in Language Models}.
+\newblock arXiv preprint arXiv:2210.03629, 2022.
+
+\bibitem[Yen et~al.(2024)Yen, Gao, Hou, Ding, Fleischer, Izsak, Wasserblat, and
+  Chen]{Yen2024HelmetHow}
+Howard Yen, Tianyu Gao, Minmin Hou, Ke~Ding, Daniel Fleischer, Peter Izsak,
+  Moshe Wasserblat, and Danqi Chen.
+\newblock {HELMET: How to Evaluate Long-Context Language Models Effectively and
+  Thoroughly}.
+\newblock arXiv preprint arXiv:2410.02694, 2024.
+
+\bibitem[Yin et~al.(2026)Yin, Leung, Pun, Chen, Kwon, Lin, and
+  Ho]{yin2026benchmarking}
+D.~Yin, M.~K.~S. Leung, D.~W.~H. Pun, F.~H. Chen, J.~Y. Kwon, X.~Lin, and
+  J.~W.~K. Ho.
+\newblock Benchmarking commercial large language models for
+  gene-disease-phenotype extraction from full-text human genetics literature.
+\newblock \emph{Quantitative Biology}, 14\penalty0 (4):\penalty0 e70050, 2026.
+\newblock \doi{10.1002/qub2.70050}.
+\newblock PMID: 42845883.
+
+\bibitem[Yu et~al.(2024)Yu, Xu, and Akkiraju]{Yu2024DefenseRag}
+Tan Yu, Anbang Xu, and Rama Akkiraju.
+\newblock {In Defense of RAG in the Era of Long-Context Language Models}.
+\newblock arXiv preprint arXiv:2409.01666, 2024.
+
+\bibitem[Yuksekgonul et~al.(2024)Yuksekgonul, Bianchi, Boen, Liu, Huang,
+  Guestrin, and Zou]{Yuksekgonul2024TextgradAutomatic}
+Mert Yuksekgonul, Federico Bianchi, Joseph Boen, Sheng Liu, Zhi Huang, Carlos
+  Guestrin, and James Zou.
+\newblock {TextGrad: Automatic ``Differentiation'' via Text}.
+\newblock arXiv preprint arXiv:2406.07496, 2024.
+
+\bibitem[Zhang et~al.(2025{\natexlab{a}})Zhang, Hu, Upasani, Ma, Hong,
+  Kamanuru, Rainton, Wu, Ji, Li, et~al.]{Zhang2025AgenticContext}
+Qizheng Zhang, Changran Hu, Shubhangi Upasani, Boyuan Ma, Fenglu Hong,
+  Vamsidhar Kamanuru, Jay Rainton, Chen Wu, Mengmeng Ji, Hanchen Li, et~al.
+\newblock {Agentic Context Engineering: Evolving Contexts for Self-Improving
+  Language Models}.
+\newblock arXiv preprint arXiv:2510.04618, 2025{\natexlab{a}}.
+
+\bibitem[Zhang et~al.(2026{\natexlab{a}})Zhang, Moylan, Xiong, Mei, Luo, and
+  Ma]{zhang2026flyaoc}
+Xingjian Zhang, Sophia Moylan, Ziyang Xiong, Qiaozhu Mei, Yichen Luo, and
+  Jiaqi~W. Ma.
+\newblock {FlyAOC}: Evaluating agentic ontology curation of {Drosophila}
+  scientific knowledge bases.
+\newblock In \emph{NeurIPS 2026 Evaluations \& Datasets}, 2026{\natexlab{a}}.
+
+\bibitem[Zhang et~al.(2024)Zhang, Sun, Chen, Pfister, Zhang, and
+  Arik]{Zhang2024ChainAgents}
+Yusen Zhang, Ruoxi Sun, Yanfei Chen, Tomas Pfister, Rui Zhang, and Sercan~Ö.
+  Arik.
+\newblock {Chain of Agents: Large Language Models Collaborating on Long-Context
+  Tasks}.
+\newblock arXiv preprint arXiv:2406.02818, 2024.
+
+\bibitem[Zhang et~al.(2025{\natexlab{b}})Zhang, Xu, Wu, and
+  Reddy]{Zhang2025FalserejectResource}
+Zhehao Zhang, Weijie Xu, Fanyou Wu, and Chandan~K. Reddy.
+\newblock {FalseReject: A Resource for Improving Contextual Safety and
+  Mitigating Over-Refusals in LLMs via Structured Reasoning}.
+\newblock arXiv preprint arXiv:2505.08054, 2025{\natexlab{b}}.
+
+\bibitem[Zhang et~al.(2026{\natexlab{b}})Zhang, Huang, Wu, Nakov, Ji, and
+  Naseem]{Zhang2026HealthorscbenchBenchmark}
+Zhihao Zhang, Liting Huang, Guanghao Wu, Preslav Nakov, Heng Ji, and Usman
+  Naseem.
+\newblock {Health-ORSC-Bench: A Benchmark for Measuring Over-Refusal and Safety
+  Completion in Health Context}.
+\newblock arXiv preprint arXiv:2601.17642, 2026{\natexlab{b}}.
+
+\bibitem[Zhao et~al.(2023)Zhao, Huang, Xu, Lin, Liu, and
+  Huang]{Zhao2023ExpelLlm}
+Andrew Zhao, Daniel Huang, Quentin Xu, Matthieu Lin, Yong-Jin Liu, and Gao
+  Huang.
+\newblock {ExpeL: LLM Agents Are Experiential Learners}.
+\newblock arXiv preprint arXiv:2308.10144, 2023.
+
+\bibitem[Zheng et~al.(2023)Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li,
+  Li, Xing, et~al.]{zheng2023judging}
+Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao
+  Zhuang, Zi~Lin, Zhuohan Li, Dacheng Li, Eric~P. Xing, et~al.
+\newblock Judging {LLM}-as-a-judge with {MT}-bench and {Chatbot Arena}.
+\newblock In \emph{NeurIPS 2023 Datasets and Benchmarks}, 2023.
+
+\bibitem[Zhou et~al.(2023)Zhou, Zhu, Chen, Chen, Zhao, Chen, Lin, Wen, and
+  Han]{Zhou2023DontMake}
+Kun Zhou, Yutao Zhu, Zhipeng Chen, Wentong Chen, Wayne~Xin Zhao, Xu~Chen,
+  Yankai Lin, Ji-Rong Wen, and Jiawei Han.
+\newblock {Don't Make Your LLM an Evaluation Benchmark Cheater}.
+\newblock arXiv preprint arXiv:2311.01964, 2023.
+
+\bibitem[Zhou et~al.(2022)Zhou, Muresanu, Han, Paster, Pitis, Chan, and
+  Ba]{Zhou2022LargeLanguage}
+Yongchao Zhou, Andrei~Ioan Muresanu, Ziwen Han, Keiran Paster, Silviu Pitis,
+  Harris Chan, and Jimmy Ba.
+\newblock {Large Language Models Are Human-Level Prompt Engineers}.
+\newblock arXiv preprint arXiv:2211.01910, 2022.
+
+\bibitem[Zhou et~al.(2024)Zhou, Li, Chen, Wang, Chao, Li, Wang, An, Shi, Tan,
+  et~al.]{Zhou2024LlmtimesmapreduceSimplified}
+Zihan Zhou, Chong Li, Xinyi Chen, Shuo Wang, Yu~Chao, Zhili Li, Haoyu Wang,
+  Rongqiao An, Qi~Shi, Zhixing Tan, et~al.
+\newblock {LLM$\times$MapReduce: Simplified Long-Sequence Processing using
+  Large Language Models}.
+\newblock arXiv preprint arXiv:2410.09342, 2024.
+
+\end{thebibliography}
