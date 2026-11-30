@@ -135,7 +135,7 @@ class ScriptedLLM:
             finding("clinical_features", "Jun et al. (1994) studied a large Hispanic family with dystonia.",
                     "Eight affected members had childhood-onset generalized dystonia with bilateral striatal lesions on imaging.",
                     phenotypes=[dystonia], inheritance="MT"),
-            finding("molecular_genetics", "Jun et al. (1994) identified a heteroplasmic 14459G-A transition in ND6.",
+            finding("molecular_genetics", "Jun et al. (1994) found the ND6 change 14459G-A in a heteroplasmic state.",
                     "identified a heteroplasmic G-to-A transition at nucleotide 14459 in the ND6 gene",
                     variants=[variant], inheritance="MT"),
             # Invented: the quote is nowhere in the abstract, so this finding must be dropped.
@@ -163,7 +163,7 @@ class ScriptedLLM:
             allelic_variants=[
                 synthesize.XAllelicVariant(variant_id="variant:MT-ND6:m.14459G>A", name="MTND6, ALA72VAL",
                                            phenotype="Leber optic atrophy and dystonia", paragraphs=[
-                    P(text="In a Hispanic family, Jun et al. (1994) identified a heteroplasmic 14459G-A transition.",
+                    P(text="In a Hispanic family, Jun et al. (1994) reported 14459G-A in ND6, present in heteroplasmic form.",
                       finding_ids=["111:2"])]),
                 synthesize.XAllelicVariant(variant_id="variant:MADE:UP", name="X", phenotype="Y", paragraphs=[
                     P(text="An invented variant.", finding_ids=["111:2"])]),
@@ -176,7 +176,7 @@ class ScriptedLLM:
             "intro": [A(text="LDYT is caused by mutation in MT-ND6", pmids=["111"])],
             "clinical_features.1": [A(text="8 members of the family had childhood-onset dystonia", pmids=["111"]),
                                     A(text="Twelve members of the family were blind", pmids=["111"])],
-            "av0001.1": [A(text="Jun et al. (1994) identified a heteroplasmic 14459G-A transition",
+            "av0001.1": [A(text="Jun et al. (1994) reported 14459G-A in ND6 in heteroplasmic form",
                            pmids=["not-a-cited-pmid"])],   # bad attribution falls back to the cited paper
         }
         if "Twelve" not in prompt:   # the repaired paragraph no longer makes that claim

@@ -148,7 +148,7 @@ def test_clinvar_vcv_to_allelic_variant():
     assert "SCV000030611" in av.scv and "SCV000030612" in av.scv
     para = next(p for p in av.paragraphs if "17562939" in p.pmids)
     assert "500001" in para.mims
-    assert para.text.startswith("Spruijt et al. (2007) reported a sister and brother")
+    assert para.text.startswith("Spruijt et al. (2007) is cited by this synthetic fixture paragraph about two siblings")
     # paragraphs de-duplicated by text across the two SCVs
     assert len({p.text for p in av.paragraphs}) == len(av.paragraphs)
 
