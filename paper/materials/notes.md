@@ -391,9 +391,10 @@ These supersede earlier notes where they conflict.
   - Every difference between designs is small against the effect of access.
 - **Safety-filter stops are now a result, not only a nuisance.** They decide completion in every study, and they
   decided H4. Report completion beside every comparison.
-- **Re-scoring (log, rescoring subsection; `docs/rescoring-2026-11.md`).** The fact judge used to re-ask a reply the
-  safety filter had stopped, with a note added; this was fixed and every earlier score was re-scored without new model
-  calls. Say this in the appendix with the size of the changes. Use only the re-scored numbers.
+- **Re-scoring (log 4.5; `docs/rescoring-2026-11.md`).** The fact judge used to re-ask a reply the safety filter had
+  stopped, with a note added. This happened twice in all earlier experiments; both retries were stopped too. Every
+  earlier score was replayed under the fixed judge without new model calls, and no number changed. One sentence in the
+  appendix is enough.
 - **Limitations, updated.**
   - Still first: one model family, and no person validated any judgement.
   - The many-reference regime is now partly covered: estimated, not confirmed; the much-text tier is descriptive.

@@ -311,7 +311,7 @@ def map_covering(llm, system: str, prompts: list[str], output: type[BaseModel], 
     A reply the model's safety filter stopped is not asked again: the retry adds a note
     to the prompt, and a stopped reply is never retried with a changed prompt. Its
     facts stay unjudged. (Until 27 November 2026 such a reply was retried with the
-    note; 46 of the 12,244 cached judge calls had been stopped.)
+    note; 2 judge replies had been stopped, and their retries were stopped too: docs/rescoring-2026-11.md.)
     """
     from .llm import LLMRefusal
 

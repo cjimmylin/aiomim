@@ -580,6 +580,24 @@ as a secondary row in the tables ("facts split afresh for each draft"). It runs 
 ordering. The fixed lists state each fact with its subject, so a generic statement in a draft does not earn credit for
 a fact about a specific family.
 
+### 4.5 Re-scored under the fixed fact judge (30 November 2026)
+
+Until 27 November 2026 the judge procedure re-asked a failed reply with a note appended, also when the model's safety
+filter had stopped it (commit `3ee3d04` makes a stopped judge reply final; its facts stay unjudged). Every earlier
+experiment's scoring was replayed with the fixed code from the model cache, with no model call (no cache miss, no
+network access), and compared with the stored judgements (`docs/rescoring-2026-11.md`). Judge replies affected, by run:
+
+- main run (`omim100`), gap and availability analyses: 2 stopped availability replies (one paragraph of 31 facts in
+  one entry, one of 19 facts in another). Both reworded retries had been stopped as well, so these facts were
+  unjudged before the fix and stay unjudged.
+- facts-conveyed marks of every run (`omim100` with its judge replicates, `ablation40`, `omim100_secondhand` and the
+  second-hand check, `omim100_guided`, `omim100_reconciled`, `recent`, `large12`, `replicate30` r1–r3,
+  `direct_improve`, `largeft`, `padding`, Experiment B), and the conveyed-facts analysis: 0.
+- Studies M, L and C (`matched93`, `manyrefs`, `confirmatory`): 0.
+
+No score, count or interval of any experiment changes. (The usage total in section 13 is recounted from the model
+cache whenever this log is built.)
+
 ## 5. Ablation of the extract-then-write strategies (40 entries)
 
 Question: how much of the difference between the extract-then-write strategies and direct reading comes from design
@@ -1067,8 +1085,8 @@ The 30 entries were chosen by creation date alone: the newest qualifying entries
 
 ## 13. Total model usage
 
-All experiments, pilots and re-scoring: 45,291 cached model calls, 338 million input and
-82 million output tokens, about $3,587 at list price. Counted from the project's model cache when
+All experiments, pilots and re-scoring: 67,284 cached model calls, 509 million input and
+121 million output tokens, about $5,133 at list price. Counted from the project's model cache when
 this log was built, so the total includes the runs of sections 14 and 15 and the released systems' calls (their
 adapter uses the same cache); a stopped reply is cached and counted as a call.
 
@@ -2441,3 +2459,532 @@ Incomplete, kept as scored: D4 checklist + completeness pass 2 (613744, 615817).
 | D2 completeness pass | 11.4% | 38 | -0.1 | -1.3 to +0.7 | 6/3/29 | 0.508 |
 | D3 three-draft merge | 13.0% | 38 | +1.4 | +0.4 to +2.6 | 17/2/19 | <0.001 |
 | D4 checklist + completeness pass | 11.6% | 38 | +0.0 | -1.3 to +1.4 | 11/10/17 | 1.000 |
+
+## Third round of experiments (27-29 November 2026)
+
+Design, decisions, deviations and summaries: `docs/experiments-round3.md`. Study C's protocol is
+`studies/confirmatory/PROTOCOL.md`, fixed in a pushed commit before its entries were drawn; its deviations are in
+`results/confirmatory/deviations.md`. All drafts are unrepaired. The result files are reproduced below with their
+headings lowered.
+
+## 16. Matched settings on all 93 entries (Study M)
+
+From `results/matched93/matched93.md`.
+
+Design: docs/experiments-round3.md, section M. Run `matched93`, 93 entries (the entries of run `omim100` complete for every strategy). Every draft is scored before the audit's repair round: direct reading, the agentic curator and the main evidence-graph and case-table drafts are the main run's, rebuilt from the cache; the other cells are new. OMIM facts conveyed is (present + ½ partial) / judged facts on the frozen fact lists, mean over entries. Differences are in percentage points, paired over entries, with a 95% percentile bootstrap interval (10,000 resamples, seed 7), entries better / worse / tied and the exact two-sided sign test. † fewer than 20 entries: the interval is unreliable (none below 5).
+
+#### Primary: matched minus direct reading
+
+Pairwise completion: the entries on which both arms wrote a draft (an incomplete draft, with a paper dropped by a stopped extraction call, is kept as scored). Holm adjustment across the two comparisons.
+
+| Comparison | Matched | Direct reading | Difference | 95% CI | Better/worse/tied | Sign p | Entries | Holm p | Incomplete drafts included |
+|---|---|---|---|---|---|---|---|---|---|
+| Evidence graph, matched − direct reading | 49.0 | 49.1 | -0.1 | -1.1 to +0.8 | 38/37/18 | 1.000 | 93 | 1.000 | 2 / 0 |
+| Case table, matched − direct reading | 48.1 | 49.1 | -0.9 | -2.2 to +0.3 | 38/47/8 | 0.386 | 93 | 0.771 | 3 / 0 |
+
+#### The 2 × 2 per strategy
+
+Extraction effort (medium = the main run's, high = the writer's) by synopsis source (rule, or the writer; for the case table the writer also chooses the inheritance). Entries on which all four cells wrote a draft. Effort = high minus medium averaged over the two synopsis settings; synopsis = writer minus rule averaged over the two efforts; interaction = (high − medium with the writer) − (high − medium by rule).
+
+##### Evidence graph: OMIM facts conveyed (93 entries)
+
+| | Synopsis by rule | Synopsis by the writer | Mean |
+|---|---|---|---|
+| Medium-effort extraction | 48.5 | 48.7 | 48.6 |
+| High-effort extraction | 49.4 | 49.0 | 49.2 |
+| Mean | 49.0 | 48.8 | |
+
+| Effect | Difference | 95% CI | Positive/negative/zero | Sign p | Entries |
+|---|---|---|---|---|---|
+| Effort | +0.6 | -0.3 to +1.5 | 55/30/8 | 0.009 | 93 |
+| Synopsis | -0.2 | -0.5 to +0.2 | 37/45/11 | 0.440 | 93 |
+| Interaction | -0.6 | -1.2 to -0.0 | 31/47/15 | 0.089 | 93 |
+
+##### Evidence graph: Clinical synopsis HPO F1, exact (93 entries)
+
+| | Synopsis by rule | Synopsis by the writer | Mean |
+|---|---|---|---|
+| Medium-effort extraction | 34.6 | 35.2 | 34.9 |
+| High-effort extraction | 33.7 | 33.9 | 33.8 |
+| Mean | 34.2 | 34.6 | |
+
+| Effect | Difference | 95% CI | Positive/negative/zero | Sign p | Entries |
+|---|---|---|---|---|---|
+| Effort | -1.0 | -2.1 to +0.0 | 29/50/14 | 0.024 | 93 |
+| Synopsis | +0.4 | -0.4 to +1.3 | 41/40/12 | 1.000 | 93 |
+| Interaction | -0.4 | -1.5 to +0.6 | 37/35/21 | 0.906 | 93 |
+
+##### Evidence graph: Clinical synopsis HPO F1, hierarchical (93 entries)
+
+| | Synopsis by rule | Synopsis by the writer | Mean |
+|---|---|---|---|
+| Medium-effort extraction | 54.7 | 55.0 | 54.9 |
+| High-effort extraction | 54.1 | 54.2 | 54.2 |
+| Mean | 54.4 | 54.6 | |
+
+| Effect | Difference | 95% CI | Positive/negative/zero | Sign p | Entries |
+|---|---|---|---|---|---|
+| Effort | -0.7 | -1.6 to +0.2 | 31/50/12 | 0.045 | 93 |
+| Synopsis | +0.2 | -0.6 to +1.0 | 36/28/29 | 0.382 | 93 |
+| Interaction | -0.2 | -1.1 to +0.6 | 33/26/34 | 0.435 | 93 |
+
+##### Case table first: OMIM facts conveyed (93 entries)
+
+| | Synopsis by rule | Synopsis by the writer | Mean |
+|---|---|---|---|
+| Medium-effort extraction | 47.2 | 46.8 | 47.0 |
+| High-effort extraction | 47.9 | 48.1 | 48.0 |
+| Mean | 47.6 | 47.4 | |
+
+| Effect | Difference | 95% CI | Positive/negative/zero | Sign p | Entries |
+|---|---|---|---|---|---|
+| Effort | +1.1 | +0.3 to +1.8 | 56/33/4 | 0.019 | 93 |
+| Synopsis | -0.1 | -0.4 to +0.2 | 39/45/9 | 0.586 | 93 |
+| Interaction | +0.6 | -0.1 to +1.3 | 49/35/9 | 0.156 | 93 |
+
+##### Case table first: Clinical synopsis HPO F1, exact (93 entries)
+
+| | Synopsis by rule | Synopsis by the writer | Mean |
+|---|---|---|---|
+| Medium-effort extraction | 34.0 | 34.2 | 34.1 |
+| High-effort extraction | 32.9 | 33.6 | 33.2 |
+| Mean | 33.4 | 33.9 | |
+
+| Effect | Difference | 95% CI | Positive/negative/zero | Sign p | Entries |
+|---|---|---|---|---|---|
+| Effort | -0.9 | -2.5 to +0.7 | 35/44/14 | 0.368 | 93 |
+| Synopsis | +0.4 | -0.4 to +1.3 | 37/36/20 | 1.000 | 93 |
+| Interaction | +0.4 | -0.9 to +1.6 | 35/33/25 | 0.904 | 93 |
+
+##### Case table first: Clinical synopsis HPO F1, hierarchical (93 entries)
+
+| | Synopsis by rule | Synopsis by the writer | Mean |
+|---|---|---|---|
+| Medium-effort extraction | 53.7 | 53.9 | 53.8 |
+| High-effort extraction | 52.6 | 53.7 | 53.2 |
+| Mean | 53.2 | 53.8 | |
+
+| Effect | Difference | 95% CI | Positive/negative/zero | Sign p | Entries |
+|---|---|---|---|---|---|
+| Effort | -0.7 | -2.2 to +0.6 | 35/48/10 | 0.188 | 93 |
+| Synopsis | +0.7 | -0.2 to +1.5 | 34/21/38 | 0.105 | 93 |
+| Interaction | +0.7 | -0.4 to +1.9 | 30/22/41 | 0.332 | 93 |
+
+#### Secondary
+
+##### The primary comparisons on the facts the supplied text states
+
+| Comparison | Matched | Direct reading | Difference | 95% CI | Better/worse/tied | Sign p | Entries |
+|---|---|---|---|---|---|---|---|
+| Evidence graph, matched − direct reading | 94.8 | 94.4 | +0.4 | -1.1 to +1.9 | 33/16/40 | 0.021 | 89 |
+| Case table, matched − direct reading | 92.9 | 94.4 | -1.5 | -3.1 to +0.1 | 22/27/40 | 0.568 | 89 |
+
+##### Within the access groups of log 2.9 (observational)
+
+Entries grouped by the share of their OMIM references readable as full text. OMIM facts conveyed.
+
+| Comparison | Access group | Difference | 95% CI | Better/worse/tied | Sign p | Entries |
+|---|---|---|---|---|---|---|
+| Evidence graph, matched − direct reading | no full text (abstracts only) | +0.1 | -0.7 to +0.8 | 15/17/14 | 0.860 | 46 |
+| Evidence graph, matched − direct reading | under half full text | -0.5 | -2.3 to +1.3 | 10/13/2 | 0.678 | 25 |
+| Evidence graph, matched − direct reading | half or more full text | -1.1 | -4.1 to +1.1 | 12/7/2 | 0.359 | 21 |
+| Evidence graph, matched − direct reading | all full text | +21.4 † | – | 1/0/0 | 1.000 | 1 |
+| Case table, matched − direct reading | no full text (abstracts only) | +0.9 | +0.0 to +1.8 | 26/15/5 | 0.117 | 46 |
+| Case table, matched − direct reading | under half full text | -2.5 | -4.6 to -0.5 | 8/15/2 | 0.210 | 25 |
+| Case table, matched − direct reading | half or more full text | -4.4 | -7.8 to -1.4 | 3/17/1 | 0.003 | 21 |
+| Case table, matched − direct reading | all full text | +25.0 † | – | 1/0/0 | 1.000 | 1 |
+
+#### Bridge to the paper: matched minus main
+
+On the 38 entries the ablation (run `ablation40`) compared, and on the other 55. Unrepaired drafts from this study; post-repair from the drafts and scores stored by the ablation. OMIM facts conveyed.
+
+| Comparison | Entries | Drafts | Difference | 95% CI | Better/worse/tied | Sign p | n |
+|---|---|---|---|---|---|---|---|
+| Evidence graph, matched − evidence graph, main | ablation (38) | unrepaired | +0.6 | -0.7 to +1.9 | 17/13/8 | 0.585 | 38 |
+| Evidence graph, matched − evidence graph, main | ablation (38) | post-repair (stored) | +0.8 | -0.5 to +2.1 | 18/12/8 | 0.362 | 38 |
+| Evidence graph, matched − evidence graph, main | other (55) | unrepaired | +0.4 | -0.9 to +1.5 | 26/20/9 | 0.461 | 55 |
+| Case table, matched − case table, main | ablation (38) | unrepaired | +2.3 | +1.5 to +3.2 | 27/6/5 | <0.001 | 38 |
+| Case table, matched − case table, main | ablation (38) | post-repair (stored) | +2.1 | +1.1 to +3.2 | 25/8/5 | 0.005 | 38 |
+| Case table, matched − case table, main | other (55) | unrepaired | +0.1 | -1.1 to +1.1 | 23/21/11 | 0.880 | 55 |
+
+For reference, each against direct reading on the same entry sets:
+
+| Comparison | Entries | Drafts | Difference | 95% CI | Better/worse/tied | Sign p | n |
+|---|---|---|---|---|---|---|---|
+| Evidence graph, matched − direct reading | ablation (38) | unrepaired | +1.7 | +0.3 to +3.2 | 24/10/4 | 0.024 | 38 |
+| Evidence graph, matched − direct reading | ablation (38) | post-repair (stored) | +1.8 | +0.4 to +3.3 | 24/10/4 | 0.024 | 38 |
+| Evidence graph, matched − direct reading | other (55) | unrepaired | -1.3 | -2.6 to -0.3 | 14/27/14 | 0.060 | 55 |
+| Evidence graph, main − direct reading | ablation (38) | unrepaired | +1.1 | -0.8 to +3.0 | 20/15/3 | 0.500 | 38 |
+| Evidence graph, main − direct reading | ablation (38) | post-repair (stored) | +1.0 | -0.8 to +2.9 | 19/15/4 | 0.608 | 38 |
+| Evidence graph, main − direct reading | other (55) | unrepaired | -1.7 | -2.7 to -0.7 | 14/30/11 | 0.023 | 55 |
+| Case table, matched − direct reading | ablation (38) | unrepaired | +0.0 | -2.0 to +2.2 | 16/19/3 | 0.736 | 38 |
+| Case table, matched − direct reading | ablation (38) | post-repair (stored) | -0.2 | -2.4 to +2.1 | 16/20/2 | 0.618 | 38 |
+| Case table, matched − direct reading | other (55) | unrepaired | -1.6 | -3.2 to -0.2 | 22/28/5 | 0.480 | 55 |
+| Case table, main − direct reading | ablation (38) | unrepaired | -2.3 | -4.4 to +0.0 | 13/23/2 | 0.133 | 38 |
+| Case table, main − direct reading | ablation (38) | post-repair (stored) | -2.3 | -4.5 to +0.0 | 13/24/1 | 0.099 | 38 |
+| Case table, main − direct reading | other (55) | unrepaired | -1.7 | -3.0 to -0.4 | 20/24/11 | 0.652 | 55 |
+
+#### Sensitivity
+
+##### Primary comparisons
+
+| Comparison | Rule | Difference | 95% CI | Better/worse/tied | Sign p | Entries | Note |
+|---|---|---|---|---|---|---|---|
+| Evidence graph, matched − direct reading | Earlier all-arms rule (entries complete in every compared cell: 90) | +0.3 | -0.5 to +1.1 | 38/34/18 | 0.724 | 90 |  |
+| Evidence graph, matched − direct reading | Every entry, a missing draft counted as zero | -0.1 | -1.1 to +0.8 | 38/37/18 | 1.000 | 93 | zero-filled: 0 matched, 0 direct |
+| Evidence graph, matched − direct reading | Pairwise, facts about papers either arm dropped excluded from both | +0.1 | -0.6 to +1.0 | 38/37/18 | 1.000 | 93 | 27 of 6239 facts excluded (0.4%), 1 entries |
+| Case table, matched − direct reading | Earlier all-arms rule (entries complete in every compared cell: 90) | -0.4 | -1.6 to +0.7 | 38/44/8 | 0.581 | 90 |  |
+| Case table, matched − direct reading | Every entry, a missing draft counted as zero | -0.9 | -2.2 to +0.3 | 38/47/8 | 0.386 | 93 | zero-filled: 0 matched, 0 direct |
+| Case table, matched − direct reading | Pairwise, facts about papers either arm dropped excluded from both | -0.6 | -1.7 to +0.5 | 38/47/8 | 0.386 | 93 | 56 of 6239 facts excluded (0.9%), 2 entries |
+
+##### The 2 × 2 on OMIM facts conveyed
+
+| Strategy | Rule | Effect | Difference | 95% CI | Positive/negative/zero | Sign p | Entries | Note |
+|---|---|---|---|---|---|---|---|---|
+| Evidence graph | all four cells complete (no paper dropped) | effort | +0.9 | +0.1 to +1.7 | 55/28/8 | 0.004 | 91 |  |
+| Evidence graph | all four cells complete (no paper dropped) | synopsis | -0.1 | -0.4 to +0.2 | 37/43/11 | 0.576 | 91 |  |
+| Evidence graph | all four cells complete (no paper dropped) | interaction | -0.6 | -1.2 to -0.0 | 30/46/15 | 0.085 | 91 |  |
+| Evidence graph | facts about papers any of the four dropped excluded from all four | effort | +0.9 | +0.1 to +1.7 | 55/29/9 | 0.006 | 93 | 27 of 6239 facts excluded |
+| Evidence graph | facts about papers any of the four dropped excluded from all four | synopsis | -0.1 | -0.4 to +0.2 | 36/42/15 | 0.572 | 93 | 27 of 6239 facts excluded |
+| Evidence graph | facts about papers any of the four dropped excluded from all four | interaction | -0.6 | -1.2 to -0.1 | 30/46/17 | 0.085 | 93 | 27 of 6239 facts excluded |
+| Case table first | all four cells complete (no paper dropped) | effort | +1.4 | +0.8 to +2.1 | 56/30/4 | 0.007 | 90 |  |
+| Case table first | all four cells complete (no paper dropped) | synopsis | -0.1 | -0.4 to +0.3 | 39/42/9 | 0.824 | 90 |  |
+| Case table first | all four cells complete (no paper dropped) | interaction | +0.6 | -0.1 to +1.3 | 47/34/9 | 0.182 | 90 |  |
+| Case table first | facts about papers any of the four dropped excluded from all four | effort | +1.5 | +0.8 to +2.1 | 57/31/5 | 0.007 | 93 | 56 of 6239 facts excluded |
+| Case table first | facts about papers any of the four dropped excluded from all four | synopsis | -0.1 | -0.5 to +0.2 | 38/44/11 | 0.581 | 93 | 56 of 6239 facts excluded |
+| Case table first | facts about papers any of the four dropped excluded from all four | interaction | +0.6 | -0.1 to +1.4 | 49/33/11 | 0.097 | 93 | 56 of 6239 facts excluded |
+
+#### Means per cell (descriptive, over each cell's own drafts)
+
+| Cell | Drafts | OMIM facts conveyed | OMIM facts conveyed, facts the supplied text states | Clinical synopsis HPO F1, exact | Clinical synopsis HPO F1, hierarchical | Clinical synopsis HPO F1, semantic | OMIM allelic variants recovered | Generated variants that are OMIM variants |
+|---|---|---|---|---|---|---|---|---|
+| Direct reading | 93 | 49.1 (n=93) | 94.4 (n=89) | 35.9 (n=93) | 56.1 (n=93) | 66.3 (n=93) | 66.5 (n=93) | 88.7 (n=82) |
+| Agentic curator | 93 | 48.4 (n=93) | 93.6 (n=89) | 35.6 (n=93) | 56.2 (n=93) | 66.0 (n=93) | 65.9 (n=93) | 87.9 (n=82) |
+| Evidence graph, main | 93 | 48.5 (n=93) | 94.1 (n=89) | 34.6 (n=93) | 54.7 (n=93) | 65.0 (n=93) | 65.9 (n=93) | 76.9 (n=87) |
+| Evidence graph, effort only | 93 | 49.4 (n=93) | 95.5 (n=89) | 33.7 (n=93) | 54.1 (n=93) | 64.6 (n=93) | 64.6 (n=93) | 76.1 (n=87) |
+| Evidence graph, synopsis only | 93 | 48.7 (n=93) | 94.6 (n=89) | 35.2 (n=93) | 55.0 (n=93) | 65.3 (n=93) | 65.1 (n=93) | 77.8 (n=86) |
+| Evidence graph, matched | 93 | 49.0 (n=93) | 94.8 (n=89) | 33.9 (n=93) | 54.2 (n=93) | 65.1 (n=93) | 64.6 (n=93) | 76.1 (n=87) |
+| Case table, main | 93 | 47.2 (n=93) | 91.0 (n=89) | 34.0 (n=93) | 53.7 (n=93) | 64.5 (n=93) | 64.3 (n=93) | 72.9 (n=88) |
+| Case table, effort only | 93 | 47.9 (n=93) | 93.2 (n=89) | 32.9 (n=93) | 52.6 (n=93) | 64.0 (n=93) | 63.7 (n=93) | 72.5 (n=88) |
+| Case table, synopsis only | 93 | 46.8 (n=93) | 89.5 (n=89) | 34.2 (n=93) | 53.9 (n=93) | 64.3 (n=93) | 62.8 (n=93) | 73.2 (n=89) |
+| Case table, matched | 93 | 48.1 (n=93) | 92.9 (n=89) | 33.6 (n=93) | 53.7 (n=93) | 64.6 (n=93) | 62.9 (n=93) | 72.6 (n=87) |
+
+#### Completion and stops per cell
+
+| Cell | Complete | Incomplete (paper dropped) | No draft (writer stopped) | Failed | Not run | Safety stops | Incomplete entries | No-draft entries |
+|---|---|---|---|---|---|---|---|---|
+| Direct reading | 93 | 0 | 0 | 0 | 0 | 0 | – | – |
+| Agentic curator | 93 | 0 | 0 | 0 | 0 | 0 | – | – |
+| Evidence graph, main | 93 | 0 | 0 | 0 | 0 | 0 | – | – |
+| Evidence graph, effort only | 91 | 2 | 0 | 0 | 0 | 2 | 615817 (33749590); 619681 (34636445) | – |
+| Evidence graph, synopsis only | 93 | 0 | 0 | 0 | 0 | 0 | – | – |
+| Evidence graph, matched | 91 | 2 | 0 | 0 | 0 | 2 | 615817 (33749590); 619681 (34636445) | – |
+| Case table, main | 93 | 0 | 0 | 0 | 0 | 0 | – | – |
+| Case table, effort only | 90 | 3 | 0 | 0 | 0 | 3 | 613744 (30127434); 615817 (33749590); 619681 (34636445) | – |
+| Case table, synopsis only | 93 | 0 | 0 | 0 | 0 | 0 | – | – |
+| Case table, matched | 90 | 3 | 0 | 0 | 0 | 3 | 613744 (30127434); 615817 (33749590); 619681 (34636445) | – |
+
+#### New calls and list price per cell
+
+New calls are calls not served by the cache. A cell rebuilt from the cache makes none in generation; the high-effort extraction is charged to the matched cell, which runs first, and the effort-only cell reads it from the cache.
+
+| Cell | Entries | New calls: generation | New calls: scoring | List price (new) | List price per entry if run from scratch | Wall time (min) |
+|---|---|---|---|---|---|---|
+| Direct reading | 93 | 0 | 8 | $0.36 | $0.46 | 1.4 |
+| Agentic curator | 93 | 0 | 23 | $1.00 | $0.48 | 2.1 |
+| Evidence graph, main | 93 | 0 | 25 | $1.26 | $0.76 | 2.6 |
+| Evidence graph, effort only | 93 | 93 | 458 | $34.74 | $0.81 | 98.1 |
+| Evidence graph, synopsis only | 93 | 102 | 446 | $35.02 | $0.79 | 104.5 |
+| Evidence graph, matched | 93 | 385 | 286 | $39.80 | $0.83 | 98.0 |
+| Case table, main | 93 | 0 | 23 | $1.05 | $0.82 | 2.6 |
+| Case table, effort only | 93 | 93 | 449 | $37.88 | $0.89 | 111.7 |
+| Case table, synopsis only | 93 | 106 | 452 | $38.49 | $0.85 | 118.2 |
+| Case table, matched | 93 | 383 | 287 | $41.32 | $0.91 | 104.8 |
+
+Ledger (the whole study, pilot included): 3669 new calls of the 6000 cap, $232.17 list price, 2 safety stops, 0 refusals, 0 errors.
+
+## 17. Many references, with stop handling fixed in advance (Study L)
+
+From `results/manyrefs/manyrefs.md`.
+
+Generated 2026-11-29T03:28:39 by `python -m aiomim.manyrefs report` (design: docs/experiments-round3.md, section L). Numbers only: no curator wording, no fact list.
+
+Measure: OMIM facts conveyed, (present + ½ partial) / judged facts, on unrepaired drafts, against fact lists frozen before any draft of the entry. Scoring rule (fixed before any run): an entry counts for a pair if both arms wrote a draft; facts about papers either arm dropped (a stopped per-paper call, R1; a stopped direct-reading batch, R2) are excluded from both arms; the share excluded is reported. Paired differences in points, percentile bootstrap 95% interval over entries (10,000 resamples, seed 7; none below 5 entries), better / worse / tied, exact two-sided sign test.
+
+#### Completion and stops
+
+complete = draft, nothing dropped; incomplete = draft, papers dropped by stops (R1 or R2); no draft = the writer (or the merge, or every batch) was stopped; failed = an error, recorded; not run = not reached.
+
+| Tier | Arm | complete | incomplete | no draft | failed | not run | papers dropped | stopped batches |
+|---|---|---|---|---|---|---|---|---|
+| A | Direct reading | 39 | 0 | 1 | 0 | 0 | 0 | 0 |
+| A | Agentic curator | 39 | 0 | 1 | 0 | 0 | 0 | 0 |
+| A | Evidence graph | 35 | 5 | 0 | 0 | 0 | 8 | 0 |
+| A | Case table first | 36 | 4 | 0 | 0 | 0 | 6 | 0 |
+| B | Direct reading | 10 | 1 | 0 | 0 | 0 | 16 | 1 |
+| B | Agentic curator | 11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B | Evidence graph | 1 | 10 | 0 | 0 | 0 | 33 | 0 |
+| B | Case table first | 1 | 9 | 1 | 0 | 0 | 27 | 0 |
+| B | Direct reading, 150,000-character batches | 7 | 4 | 0 | 0 | 0 | 104 | 4 |
+| A1 | Direct reading | 1 | 0 | 3 | 0 | 0 | 0 | 0 |
+| A1 | Agentic curator | 2 | 0 | 2 | 0 | 0 | 0 | 0 |
+| A1 | Evidence graph | 0 | 4 | 0 | 0 | 0 | 37 | 0 |
+| A1 | Case table first | 0 | 3 | 1 | 0 | 0 | 25 | 0 |
+
+#### Primary: tier A, each design minus direct reading (pairwise, paper-level)
+
+| Comparison | n | arm % | baseline % | difference (pp) | 95% CI | better / worse / tied | sign p | facts excluded % |
+|---|---|---|---|---|---|---|---|---|
+| Agentic curator − Direct reading | 39 | 37.1 | 37.8 | -0.7 | [-1.8, +0.2] | 12 / 18 / 9 | 0.362 | 0.0 |
+| Evidence graph − Direct reading | 39 | 39.7 | 37.8 | +1.9 | [+1.1, +2.8] | 27 / 5 / 7 | 0.000 | 0.0 |
+| Case table first − Direct reading | 39 | 39.7 | 37.8 | +1.9 | [+0.9, +2.9] | 27 / 7 / 5 | 0.001 | 0.0 |
+
+#### Interaction with entry size: tier A's difference minus the same on Study M's 93 small entries
+
+Small entries: Study M's main-setting cells (unrepaired), read from its files; interval from resampling both sets independently (10,000 resamples, seed 7).
+
+| Design | tier A n | tier A mean (pp) | small n | small mean (pp) | interaction (pp) | 95% CI | small-entry source |
+|---|---|---|---|---|---|---|---|
+| Agentic curator | 39 | -0.7 | 93 | -0.7 | -0.0 | [-1.3, +1.1] | results/matched93/matched93.json |
+| Evidence graph | 39 | +1.9 | 93 | -0.6 | +2.5 | [+1.2, +3.8] | results/matched93/matched93.json |
+| Case table first | 39 | +1.9 | 93 | -1.9 | +3.8 | [+2.2, +5.3] | results/matched93/matched93.json |
+
+#### Tier B (descriptive; no test; intervals indicative only)
+
+| Comparison | n | arm % | baseline % | difference (pp) | 95% CI | better / worse / tied | facts excluded % |
+|---|---|---|---|---|---|---|---|
+| Agentic curator − Direct reading | 11 | 37.9 | 38.1 | -0.2 | [-2.8, +2.0] | 4 / 5 / 2 | 0.0 |
+| Evidence graph − Direct reading | 11 | 40.2 | 36.7 | +3.5 | [-0.7, +8.0] | 7 / 3 / 1 | 1.7 |
+| Case table first − Direct reading | 10 | 39.9 | 37.0 | +2.9 | [-0.4, +7.1] | 7 / 1 / 2 | 2.0 |
+| Direct reading, 150,000-character batches − Direct reading | 11 | 40.1 | 35.5 | +4.7 | [+0.1, +10.1] | 6 / 4 / 1 | 12.8 |
+| Agentic curator − Direct reading, 150,000-character batches | 11 | 35.1 | 40.1 | -5.0 | [-9.9, -1.4] | 2 / 7 / 2 | 12.8 |
+| Evidence graph − Direct reading, 150,000-character batches | 11 | 37.8 | 38.4 | -0.6 | [-6.3, +3.3] | 6 / 3 / 2 | 14.6 |
+| Case table first − Direct reading, 150,000-character batches | 10 | 39.9 | 39.3 | +0.6 | [-1.3, +2.5] | 5 / 2 / 3 | 2.0 |
+
+Per pair and entry (tier B): facts excluded / facts, papers excluded.
+
+| Pair | 603075 | 222100 | 273300 | 312750 | 607485 | 105400 | 256700 | 105830 | 105550 | 266600 | 125310 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| agent-direct | 0/33, 0p | 0/132, 0p | 0/67, 0p | 0/286, 0p | 0/370, 0p | 0/216, 0p | 0/50, 0p | 0/72, 0p | 0/76, 16p | 0/42, 0p | 0/261, 0p |
+| kg-direct | 0/33, 2p | 0/132, 8p | 0/67, 0p | 0/286, 4p | 0/370, 1p | 0/216, 3p | 0/50, 3p | 0/72, 2p | 0/76, 16p | 9/42, 4p | 19/261, 2p |
+| cohort-direct | 0/33, 2p | 0/132, 7p | 0/67, 0p | 0/286, 4p | 0/370, 1p | – | 0/50, 2p | 0/72, 2p | 0/76, 16p | 9/42, 4p | 19/261, 2p |
+| direct_b150-direct | 0/33, 5p | 0/132, 0p | 0/67, 0p | 0/286, 0p | 0/370, 0p | 206/216, 93p | 0/50, 0p | 0/72, 3p | 0/76, 16p | 0/42, 3p | 0/261, 0p |
+| agent-direct_b150 | 0/33, 5p | 0/132, 0p | 0/67, 0p | 0/286, 0p | 0/370, 0p | 206/216, 93p | 0/50, 0p | 0/72, 3p | 0/76, 0p | 0/42, 3p | 0/261, 0p |
+| kg-direct_b150 | 0/33, 5p | 0/132, 8p | 0/67, 0p | 0/286, 4p | 0/370, 1p | 206/216, 93p | 0/50, 3p | 0/72, 3p | 0/76, 4p | 9/42, 5p | 19/261, 2p |
+| cohort-direct_b150 | 0/33, 5p | 0/132, 7p | 0/67, 0p | 0/286, 4p | 0/370, 1p | – | 0/50, 2p | 0/72, 3p | 0/76, 3p | 9/42, 5p | 19/261, 2p |
+
+#### The round-2 A1 entries under R2 and the scoring rule (separate row, descriptive)
+
+| Comparison | n | arm % | baseline % | difference (pp) | 95% CI | better / worse / tied | facts excluded % |
+|---|---|---|---|---|---|---|---|
+| Agentic curator − Direct reading | 1 | 51.5 | 52.3 | -0.8 | – | 0 / 1 / 0 | 0.0 |
+| Evidence graph − Direct reading | 1 | 39.9 | 52.3 | -12.4 | – | 0 / 1 / 0 | 0.0 |
+| Case table first − Direct reading | 1 | 49.6 | 52.3 | -2.6 | – | 0 / 1 / 0 | 0.0 |
+
+#### Secondary
+
+Facts the supplied text states (tier A):
+
+| Comparison | n | arm % | baseline % | difference (pp) | 95% CI | better / worse / tied | sign p | facts excluded % |
+|---|---|---|---|---|---|---|---|---|
+| Agentic curator − Direct reading | 36 | 88.5 | 91.6 | -3.1 | [-7.0, +0.0] | 9 / 13 / 14 | 0.523 | 0.0 |
+| Evidence graph − Direct reading | 36 | 95.8 | 91.6 | +4.2 | [+2.2, +6.3] | 21 / 3 / 12 | 0.000 | 0.0 |
+| Case table first − Direct reading | 36 | 94.0 | 91.6 | +2.5 | [+0.2, +5.0] | 16 / 8 / 12 | 0.152 | 0.0 |
+
+Tier A split at its median supplied characters (61,781):
+
+| Comparison | n | arm % | baseline % | difference (pp) | 95% CI | better / worse / tied | sign p | facts excluded % |
+|---|---|---|---|---|---|---|---|---|
+| Agentic curator − direct, at or below the median | 20 | 39.7 | 40.3 | -0.6 | [-2.2, +0.5] | 6 / 9 / 5 | 0.607 | 0.0 |
+| Evidence graph − direct, at or below the median | 20 | 42.2 | 40.3 | +1.8 | [+1.1, +2.7] | 16 / 1 / 3 | 0.000 | 0.0 |
+| Case table first − direct, at or below the median | 20 | 42.3 | 40.3 | +2.0 | [+1.1, +2.9] | 16 / 2 / 2 | 0.001 | 0.0 |
+| Agentic curator − direct, above the median | 19 | 34.4 | 35.1 | -0.8 | [-2.3, +0.3] | 6 / 9 / 4 | 0.607 | 0.0 |
+| Evidence graph − direct, above the median | 19 | 37.1 | 35.1 | +2.0 | [+0.6, +3.5] | 11 / 4 / 4 | 0.118 | 0.0 |
+| Case table first − direct, above the median | 19 | 36.9 | 35.1 | +1.8 | [+0.0, +3.8] | 11 / 5 / 3 | 0.210 | 0.0 |
+
+#### Sensitivity (tier A)
+
+Entry-level rule: entries every arm completed with nothing dropped (35).
+
+| Comparison | n | arm % | baseline % | difference (pp) | 95% CI | better / worse / tied | sign p | facts excluded % |
+|---|---|---|---|---|---|---|---|---|
+| Agentic curator − Direct reading | 35 | 37.6 | 38.4 | -0.8 | [-2.0, +0.1] | 10 / 17 / 8 | 0.248 | 0.0 |
+| Evidence graph − Direct reading | 35 | 40.3 | 38.4 | +1.9 | [+1.0, +2.9] | 24 / 5 / 6 | 0.001 | 0.0 |
+| Case table first − Direct reading | 35 | 40.3 | 38.4 | +1.9 | [+0.9, +3.0] | 24 / 6 / 5 | 0.001 | 0.0 |
+
+A missing draft counted as zero (every entry where at least one arm of the pair wrote a draft):
+
+| Comparison | n | arm % | baseline % | difference (pp) | 95% CI | better / worse / tied | sign p | facts excluded % |
+|---|---|---|---|---|---|---|---|---|
+| Agentic curator − Direct reading | 39 | 37.1 | 37.8 | -0.7 | [-1.8, +0.2] | 12 / 18 / 9 | 0.362 | 0.0 |
+| Evidence graph − Direct reading | 40 | 40.0 | 36.8 | +3.2 | [+1.3, +6.2] | 28 / 5 / 7 | 0.000 | 0.0 |
+| Case table first − Direct reading | 40 | 40.0 | 36.8 | +3.2 | [+1.1, +6.3] | 28 / 7 / 5 | 0.001 | 0.0 |
+
+#### Cost (new calls and list price of the new calls; wall time)
+
+| Tier / arm | entries | new calls | per entry | list price new | per entry | as if all fresh | wall h |
+|---|---|---|---|---|---|---|---|
+| A/_setup | 40 | 803 | 20.1 | $23.24 | $0.58 | $23.24 | 0.80 |
+| A/agent | 40 | 479 | 12.0 | $44.57 | $1.11 | $44.68 | 2.81 |
+| A/cohort | 40 | 1947 | 48.7 | $101.01 | $2.53 | $104.64 | 3.15 |
+| A/direct | 40 | 487 | 12.2 | $35.36 | $0.88 | $35.36 | 1.76 |
+| A/kg | 40 | 1898 | 47.5 | $95.06 | $2.38 | $100.73 | 2.95 |
+| A1/agent | 4 | 0 | 0.0 | $0.00 | $0.00 | $0.81 | 0.00 |
+| A1/cohort | 4 | 0 | 0.0 | $0.00 | $0.00 | $1.07 | 0.00 |
+| A1/direct | 4 | 0 | 0.0 | $0.00 | $0.00 | $17.59 | 0.00 |
+| A1/kg | 4 | 0 | 0.0 | $0.00 | $0.00 | $1.46 | 0.00 |
+| B/_setup | 11 | 284 | 25.8 | $9.27 | $0.84 | $9.27 | 0.42 |
+| B/agent | 11 | 170 | 15.5 | $27.63 | $2.51 | $27.65 | 1.56 |
+| B/cohort | 11 | 1086 | 98.7 | $75.73 | $6.88 | $79.83 | 1.97 |
+| B/direct | 11 | 178 | 16.2 | $27.24 | $2.48 | $27.24 | 0.82 |
+| B/direct_b150 | 11 | 194 | 17.6 | $36.73 | $3.34 | $36.84 | 0.79 |
+| B/kg | 11 | 1177 | 107.0 | $79.50 | $7.23 | $79.50 | 1.98 |
+
+Ledger: 8973 new calls of the 13000 cap, $568.56 list price, 84 safety stops, 0 refusals, 1 errors, 0 usage-limit hits.
+
+#### Decisions made in the code where the design is silent (fixed before any run)
+
+- Variant arm: direct reading with 150,000-character batches batches any entry whose papers exceed 150,000 characters (threshold = batch size, as direct reading's 600,000 is both); an entry within one unit is read exactly as direct reading reads it. Setting AIOMIM_DIRECT_B150_THRESHOLD=600000 would batch only above 600,000 (the variant would then equal direct reading on most tier-B entries).
+- R2 covers stops only: a direct-reading batch that failed for another reason (an error, an empty partial entry twice) still leaves no draft, and a merge that failed for another reason still concatenates the partial entries, as before R2.
+- Scoring: the scorer's reworded retry of a judge reply (facts.map_covering) is not sent after a stopped reply; those facts stay unjudged. Every other scoring request is as in Study M.
+- Entries already used: data rows of evalsets/*.tsv, the round-2 shortlist in largeft8.tsv's header, and MIM folders under runs/ (266 MIM numbers at the tier-A draw; the design's text says 297).
+- Tier B, step 1: 273300 (290,519 supplied characters in round 2) is taken as one of the four round-2 entries selected but not run, although later tier-B entries need 300,000.
+- A1 row: agent, kg and cohort keep their round-2 drafts (copied, unrepaired); direct reading is regenerated under R2 from the cache, new calls allowed only for a merge; all four are rescored with the frozen lists (new calls only where a draft is new). No availability judgements, so A1 is not in the stated-facts analysis.
+
+## 18. Confirmatory rerun on fresh entries, registered protocol (Study C)
+
+From `results/confirmatory/confirmatory.md`.
+
+Protocol: studies/confirmatory/PROTOCOL.md at tag confirmatory-protocol-v1. 100 entries drawn; 51 full-text entries, 43 hidden-text entries. Every draft is unrepaired. OMIM facts conveyed = (present + ½ partial) / judged facts of the frozen lists, mean over entries; differences are arm minus arm in percentage points, paired by entry. Percentile bootstrap over entries (10,000 resamples, random.Random(7) per comparison); t-based intervals beside them; better / worse / tied and the exact two-sided sign test. † fewer than 20 entries (no interval below 5).
+
+Entries: 100 drawn; missing (reference or fact lists not frozen; not replaced): 0. Every arm that runs on the entry has a draft or a recorded stop on 100 of 100 entries. Each comparison uses the entries of its set where both of its arms have a final result (section 7); the others are counted per hypothesis below. Deviations: 1 (listed at the end).
+
+#### Hypotheses, fixed sequence H1 → H5 (α = 0.05 each)
+
+| # | Comparison | Entries both final / in set | Mean a | Mean b | Difference | 90% CI | 95% CI | t 90% / 95% | Better/worse/tied | Sign p | Pairs | Decision rule | Result |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| H1 | direct − hidden | 43 / 43 | 81.5 | 29.6 | +51.9 | +47.3 to +56.4 | +46.4 to +57.2 | +47.1 to +56.6 / +46.2 to +57.5 | 43/0/0 | <0.001 | 43 | lower 90% bound > 20 | rejected; confirmed |
+| H2 | recommended − direct | 51 / 51 | 64.6 | 61.0 | +3.7 | +2.4 to +5.0 | +2.2 to +5.3 | +2.3 to +5.0 / +2.1 to +5.3 | 32/6/12 | <0.001 | 50 | lower 90% bound > 0 | rejected; confirmed on completed entries only |
+| H3 | agent − direct | 100 / 100 | 48.8 | 49.4 | -0.6 | -1.5 to +0.3 | -1.6 to +0.4 | -1.5 to +0.3 / -1.7 to +0.5 | 31/53/14 | 0.021 | 98 | 90% interval inside (−2, +2) | rejected; confirmed on completed entries only |
+| H4 | kg_matched − direct | 100 / 100 | 47.4 | 50.1 | -2.7 | -5.1 to -0.6 | -5.6 to -0.3 | -4.9 to -0.4 / -5.4 to +0.0 | 38/38/24 | 1.000 | 100 | 90% interval inside (−2, +2) | not rejected |
+| H5 | cohort_matched − direct | 100 / 100 | 45.6 | 50.1 | -4.5 | -7.0 to -2.4 | -7.5 to -2.0 | -6.8 to -2.1 / -7.3 to -1.7 | 30/52/18 | 0.020 | 100 | 90% interval inside (−2, +2) | not tested: an earlier hypothesis was not rejected; estimate only; decision rule not met as an estimate |
+
+Entries of each set left out (section 7):
+
+| # | Not reached | An arm not run after failing in two runs |
+|---|---|---|
+| H1 | 0 | 0 |
+| H2 | 0 | 0 |
+| H3 | 0 | 0 |
+| H4 | 0 | 0 |
+| H5 | 0 | 0 |
+
+##### Robustness and sensitivity
+
+| # | Rule | Pairs | Difference | 90% CI | 95% CI | Decision rule met |
+|---|---|---|---|---|---|---|
+| H1 | missing draft scored 0 | 43 | +51.9 | +47.3 to +56.4 | +46.4 to +57.2 | yes |
+| H1 | entries complete for every arm | 37 | +52.0 | +47.4 to +56.6 | +46.5 to +57.5 | yes |
+| H1 | paper-level rule (0 of 1540 facts excluded) | 43 | +51.9 | +47.3 to +56.4 | +46.4 to +57.2 | yes |
+| H2 | missing draft scored 0 | 51 | +1.8 | -1.9 to +4.5 | -2.7 to +4.8 | no |
+| H2 | entries complete for every arm | 45 | +3.7 | +2.4 to +5.1 | +2.2 to +5.4 | yes |
+| H2 | paper-level rule (67 of 3104 facts excluded) | 50 | +4.5 | +2.7 to +6.5 | +2.5 to +7.1 | yes |
+| H3 | missing draft scored 0 | 100 | -2.3 | -4.6 to -0.4 | -5.1 to -0.1 | no |
+| H3 | entries complete for every arm | 94 | -0.5 | -1.3 to +0.4 | -1.5 to +0.6 | yes |
+| H3 | paper-level rule (0 of 5660 facts excluded) | 98 | -0.6 | -1.5 to +0.3 | -1.6 to +0.4 | yes |
+| H4 | missing draft scored 0 | 100 | -2.7 | -5.1 to -0.6 | -5.6 to -0.3 | no |
+| H4 | entries complete for every arm | 94 | -0.0 | -0.9 to +0.8 | -1.2 to +1.0 | yes |
+| H4 | paper-level rule (77 of 5736 facts excluded) | 99 | -0.4 | -1.5 to +0.6 | -1.7 to +0.8 | yes |
+| H5 | missing draft scored 0 | 100 | -4.5 | -7.0 to -2.4 | -7.5 to -2.0 | no |
+| H5 | entries complete for every arm | 94 | -2.0 | -3.3 to -0.8 | -3.6 to -0.6 | no |
+| H5 | paper-level rule (77 of 5736 facts excluded) | 99 | -2.2 | -3.6 to -1.0 | -4.0 to -0.8 | no |
+
+Margins 1.5 and 3 points (estimates only, no claim):
+
+- H3: 90% interval inside ±1.5: yes; inside ±3: yes.
+- H4: 90% interval inside ±1.5: no; inside ±3: no.
+- H5: 90% interval inside ±1.5: no; inside ±3: no.
+
+Draft length beside each comparison (mean over the paired entries):
+
+| # | Characters a | Characters b | Claims a | Claims b |
+|---|---|---|---|---|
+| H1 | 9,156 | 4,496 | 122 | 57 |
+| H2 | 12,337 | 8,732 | 150 | 116 |
+| H3 | 6,746 | 7,155 | 86 | 92 |
+| H4 | 8,193 | 7,213 | 104 | 92 |
+| H5 | 7,894 | 7,213 | 105 | 92 |
+
+#### Secondary measures (estimates only, no claims)
+
+##### Fidelity: claims judged supported
+
+Supported / checkable audited claims, arm minus direct reading; non-inferiority bound −1 point (lower 90% bound > −1).
+
+| Arm | Mean arm | Mean direct | Difference | 90% CI | 95% CI | t 90% / 95% | Better/worse/tied | Sign p | Pairs | Lower 90% > −1 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| hidden | 95.1 | 97.2 | -2.2 | -3.5 to -0.8 | -3.8 to -0.5 | -3.5 to -0.8 / -3.8 to -0.5 | 11/31/1 | 0.003 | 43 | no |
+| recommended | 97.5 | 97.1 | +0.4 | -0.3 to +1.1 | -0.4 to +1.2 | -0.3 to +1.1 / -0.4 to +1.2 | 26/21/3 | 0.560 | 50 | yes |
+| agent | 97.5 | 96.7 | +0.8 | +0.3 to +1.3 | +0.2 to +1.5 | +0.2 to +1.3 / +0.1 to +1.4 | 54/35/9 | 0.056 | 98 | yes |
+| kg_matched | 96.9 | 96.7 | +0.2 | -0.3 to +0.7 | -0.4 to +0.8 | -0.3 to +0.7 / -0.4 to +0.8 | 50/44/6 | 0.606 | 100 | yes |
+| cohort_matched | 94.8 | 96.7 | -1.9 | -2.7 to -1.1 | -2.8 to -1.0 | -2.7 to -1.1 / -2.9 to -1.0 | 38/58/3 | 0.052 | 99 | no |
+| closedbook | 46.6 | 96.7 | -50.1 | -54.0 to -46.2 | -54.7 to -45.4 | -54.1 to -46.1 / -54.9 to -45.3 | 2/98/0 | <0.001 | 100 | no |
+
+##### Coverage restricted
+
+| Comparison | Facts | Pairs | Difference | 90% CI | 95% CI | Characters a / b | Claims a / b |
+|---|---|---|---|---|---|---|---|
+| direct − hidden | the supplied text states | 42 | +59.7 | +54.5 to +64.8 | +53.4 to +65.8 | 9,285 / 4,531 | 124 / 58 |
+| direct − hidden | the supplied text does not state | 28 | +11.5 | +6.2 to +17.2 | +5.3 to +18.3 | 9,829 / 4,616 | 132 / 59 |
+| direct − hidden | papers readable in full | 41 | +51.5 | +46.6 to +56.3 | +45.7 to +57.2 | 9,213 / 4,409 | 123 / 57 |
+| direct − hidden | papers readable as abstract only | 7 | +49.0 | +32.4 to +65.7 | +30.0 to +68.4 | 10,014 / 5,704 | 125 / 73 |
+| recommended − direct | the supplied text states | 50 | +4.4 | +2.7 to +6.3 | +2.4 to +6.7 | 12,337 / 8,732 | 150 / 116 |
+| recommended − direct | the supplied text does not state | 47 | +2.0 | +0.1 to +4.3 | -0.2 to +4.9 | 12,566 / 8,879 | 152 / 119 |
+| recommended − direct | papers readable in full | 40 | +5.8 | +3.6 to +8.2 | +3.3 to +8.7 | 12,779 / 9,216 | 155 / 124 |
+| recommended − direct | papers readable as abstract only | 39 | +1.9 | +0.6 to +3.3 | +0.4 to +3.6 | 12,450 / 8,781 | 152 / 117 |
+| agent − direct | the supplied text states | 90 | +0.2 | -0.8 to +1.3 | -1.0 to +1.5 | 7,031 / 7,460 | 90 / 96 |
+| agent − direct | the supplied text does not state | 95 | -1.2 | -2.3 to -0.1 | -2.5 to +0.1 | 6,767 / 7,178 | 86 / 92 |
+| agent − direct | papers readable in full | 39 | -0.6 | -2.8 to +1.5 | -3.2 to +1.8 | 8,575 / 9,169 | 114 / 123 |
+| agent − direct | papers readable as abstract only | 87 | -1.3 | -2.3 to -0.2 | -2.6 to -0.1 | 6,655 / 7,069 | 84 / 90 |
+| kg_matched − direct | the supplied text states | 92 | -1.1 | -4.2 to +1.6 | -5.0 to +2.0 | 8,593 / 7,517 | 109 / 96 |
+| kg_matched − direct | the supplied text does not state | 96 | -2.8 | -4.5 to -1.3 | -4.8 to -1.0 | 8,310 / 7,219 | 105 / 93 |
+| kg_matched − direct | papers readable in full | 41 | -4.3 | -11.0 to +1.5 | -12.4 to +2.4 | 10,373 / 9,213 | 137 / 123 |
+| kg_matched − direct | papers readable as abstract only | 87 | -1.9 | -3.7 to -0.4 | -4.1 to -0.2 | 8,231 / 7,069 | 103 / 90 |
+| cohort_matched − direct | the supplied text states | 92 | -4.4 | -7.7 to -1.6 | -8.4 to -1.1 | 8,262 / 7,517 | 110 / 96 |
+| cohort_matched − direct | the supplied text does not state | 96 | -2.7 | -4.4 to -1.2 | -4.8 to -0.9 | 8,011 / 7,219 | 106 / 93 |
+| cohort_matched − direct | papers readable in full | 41 | -10.3 | -17.0 to -4.3 | -18.3 to -3.4 | 9,723 / 9,213 | 136 / 123 |
+| cohort_matched − direct | papers readable as abstract only | 87 | -2.9 | -4.8 to -1.3 | -5.1 to -1.0 | 7,909 / 7,069 | 104 / 90 |
+| closedbook − direct | the supplied text states | 92 | -68.7 | -73.4 to -63.8 | -74.2 to -62.7 | 2,058 / 7,517 | 28 / 96 |
+| closedbook − direct | the supplied text does not state | 96 | +0.4 | -2.1 to +2.9 | -2.7 to +3.4 | 2,093 / 7,219 | 29 / 93 |
+| closedbook − direct | papers readable in full | 41 | -71.0 | -76.2 to -65.4 | -77.2 to -64.2 | 1,734 / 9,213 | 24 / 123 |
+| closedbook − direct | papers readable as abstract only | 87 | -22.6 | -26.8 to -18.5 | -27.5 to -17.8 | 2,163 / 7,069 | 30 / 90 |
+
+##### Memory-only control by creation-era band
+
+| Band | Entries | Memory only | Direct reading | Memory only − direct | 95% CI | Pairs | Characters a / b |
+|---|---|---|---|---|---|---|---|
+| classic (1xxxxx-5xxxxx) | 20 | 22.1 | 50.4 | -28.3 | -39.2 to -17.2 | 20 | 2,407 / 7,458 |
+| 600000-609999 | 20 | 24.2 | 43.9 | -19.7 | -32.4 to -7.8 | 20 | 2,434 / 6,590 |
+| 610000-615999 | 20 | 22.6 | 52.8 | -30.3 | -40.6 to -19.4 | 20 | 2,300 / 6,813 |
+| 616000-619999 | 20 | 18.9 | 45.2 | -26.3 | -37.5 to -15.5 | 20 | 2,009 / 7,646 |
+| 620000 onward | 20 | 2.4 | 58.0 | -55.6 | -66.1 to -45.0 | 20 | 1,133 / 7,560 |
+
+#### Completion and stops
+
+| Arm | Entries | Complete | Incomplete (papers dropped) | No draft | Failed once | Not run after two failures | Not run | Safety stops (generate / audit / score) | Facts unjudged | Mean facts conveyed | Mean characters | Mean claims |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Direct reading | 100 | 100 | 0 (0) | 0 | 0 | 0 | 0 | 0 / 3 / 0 | 0 | 50.1 | 7,213 | 92 |
+| Direct reading, full text hidden (abstract only) | 43 | 43 | 0 (0) | 0 | 0 | 0 | 0 | 0 / 0 / 0 | 0 | 31.6 | 4,496 | 57 |
+| Checklist draft with completeness pass (recommended) | 51 | 47 | 3 (3) | 1 | 0 | 0 | 0 | 5 / 3 / 0 | 0 | 64.6 | 12,337 | 150 |
+| Agentic curator | 100 | 98 | 0 (0) | 2 | 0 | 0 | 0 | 2 / 2 / 0 | 0 | 48.8 | 6,746 | 86 |
+| Evidence graph, matched | 100 | 95 | 5 (5) | 0 | 0 | 0 | 0 | 5 / 1 / 0 | 0 | 47.4 | 8,193 | 104 |
+| Case table first, matched | 100 | 94 | 6 (6) | 0 | 0 | 0 | 0 | 6 / 0 / 0 | 0 | 45.6 | 7,894 | 105 |
+| Memory only (control) | 100 | 100 | 0 (0) | 0 | 0 | 0 | 0 | 0 / 1 / 0 | 0 | 18.0 | 2,056 | 28 |
+
+Ledger: 9409 new calls of the 12,000 cap; $745.64 at list price; 28 safety stops. Claude Code CLI: registered 2.1.332 (Claude Code); seen 2.1.332 (Claude Code).
+
+#### Deviations
+
+From results/confirmatory/deviations.md (every section of the file):
+
+- The registration tag could not be pushed (28 November 2026, before the draw): The protocol (section 10) says the commit holding it is tagged `confirmatory-protocol-v1` and pushed. The commit,

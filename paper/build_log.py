@@ -131,6 +131,30 @@ then verify.
     return "\n".join(out)
 
 
+ROUND3 = (("16. Matched settings on all 93 entries (Study M)", "results/matched93/matched93.md"),
+          ("17. Many references, with stop handling fixed in advance (Study L)", "results/manyrefs/manyrefs.md"),
+          ("18. Confirmatory rerun on fresh entries, registered protocol (Study C)", "results/confirmatory/confirmatory.md"))
+
+
+def third_round() -> str:
+    """Sections 16-18: the third round of experiments, taken verbatim from their result files."""
+    out = ["""## Third round of experiments (27-29 November 2026)
+
+Design, decisions, deviations and summaries: `docs/experiments-round3.md`. Study C's protocol is
+`studies/confirmatory/PROTOCOL.md`, fixed in a pushed commit before its entries were drawn; its deviations are in
+`results/confirmatory/deviations.md`. All drafts are unrepaired. The result files are reproduced below with their
+headings lowered.
+"""]
+    for title, rel in ROUND3:
+        path = ROOT / rel
+        if not path.exists():
+            out.append(f"## {title}\n\n(not run: `{rel}` is missing)\n")
+            continue
+        body = ["##" + ln if ln.startswith("#") else ln for ln in read(path).splitlines()[1:]]
+        out.append(f"## {title}\n\nFrom `{rel}`.\n\n" + "\n".join(body).strip() + "\n")
+    return "\n".join(out)
+
+
 def itt_coincidence() -> str:
     """The evidence graph's better/worse/tied counts in the missing-as-zero table are the same on two measures; say
     that this is a coincidence of the totals, recomputed from the per-entry scores."""
@@ -881,6 +905,24 @@ as a secondary row in the tables ("facts split afresh for each draft"). It runs 
 ordering. The fixed lists state each fact with its subject, so a generic statement in a draft does not earn credit for
 a fact about a specific family.
 
+### 4.5 Re-scored under the fixed fact judge (30 November 2026)
+
+Until 27 November 2026 the judge procedure re-asked a failed reply with a note appended, also when the model's safety
+filter had stopped it (commit `3ee3d04` makes a stopped judge reply final; its facts stay unjudged). Every earlier
+experiment's scoring was replayed with the fixed code from the model cache, with no model call (no cache miss, no
+network access), and compared with the stored judgements (`docs/rescoring-2026-11.md`). Judge replies affected, by run:
+
+- main run (`omim100`), gap and availability analyses: 2 stopped availability replies (one paragraph of 31 facts in
+  one entry, one of 19 facts in another). Both reworded retries had been stopped as well, so these facts were
+  unjudged before the fix and stay unjudged.
+- facts-conveyed marks of every run (`omim100` with its judge replicates, `ablation40`, `omim100_secondhand` and the
+  second-hand check, `omim100_guided`, `omim100_reconciled`, `recent`, `large12`, `replicate30` r1–r3,
+  `direct_improve`, `largeft`, `padding`, Experiment B), and the conveyed-facts analysis: 0.
+- Studies M, L and C (`matched93`, `manyrefs`, `confirmatory`): 0.
+
+No score, count or interval of any experiment changes. (The usage total in section 13 is recounted from the model
+cache whenever this log is built.)
+
 ## 5. Ablation of the extract-then-write strategies (40 entries)
 
 Question: how much of the difference between the extract-then-write strategies and direct reading comes from design
@@ -1100,6 +1142,7 @@ adapter uses the same cache); a stopped reply is cached and counted as a call.
 """)
     parts.append(second_round())
     parts.append(direct_improvements())
+    parts.append(third_round())
     return "\n".join(parts)
 
 

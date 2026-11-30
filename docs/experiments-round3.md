@@ -389,8 +389,11 @@ For scale: every run so far used 45,291 calls (about $3,587 at list price; log 1
   - What happened: `facts.map_covering` re-asked a judge reply that had failed, with a note appended about covering
     every fact number. It did this for replies the safety filter had stopped too, which breaks the rule that a stopped
     reply is never retried with a changed prompt.
-  - How often: 46 of the 12,244 cached judge calls of all earlier experiments had been stopped (0.4%). Each affected
-    at most one paragraph's verdicts.
+  - How often (corrected after the rescoring of 30 November, `docs/rescoring-2026-11.md`): 2 judge replies in
+    all earlier experiments had been stopped, both availability judgements in the omim100 gap analyses. The
+    reworded retry was sent for both, and both retries were stopped too, so no score ever came from one. The figure
+    "46 of 12,244" given first was a miscount: it included stopped claim-audit replies and empty replies that no
+    scoring step requests.
   - Since 27 November 2026 a stopped judge reply is not re-asked, and its facts stay unjudged.
   - Study M had no stopped judge reply before the fix. Study L's runner already blocked the retry.
   - The earlier experiments' scores are unchanged until they are rescored. Rescoring needs no new model call: the
