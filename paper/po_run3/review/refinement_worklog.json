@@ -88,5 +88,84 @@
         "Larger entries run to completion and released systems run as intended (W4, W11): not available; stated in limitations (iv) and (xii)."
       ]
     }
+  },
+  "v2": {
+    "round": 2,
+    "scores_before": {
+      "Originality": 2.0,
+      "Quality": 3.0,
+      "Clarity": 2.0,
+      "Significance": 2.0,
+      "Soundness": 3.0,
+      "Presentation": 2.0,
+      "Contribution": 2.0,
+      "Overall": 5.0,
+      "Confidence": 4.0
+    },
+    "scores_after": {
+      "Originality": 3.0,
+      "Quality": 3.0,
+      "Clarity": 2.0,
+      "Significance": 2.0,
+      "Soundness": 3.0,
+      "Presentation": 2.0,
+      "Contribution": 2.0,
+      "Overall": 5.0,
+      "Confidence": 4.0
+    },
+    "deltas": {
+      "Originality": 1.0,
+      "Quality": 0.0,
+      "Clarity": 0.0,
+      "Significance": 0.0,
+      "Soundness": 0.0,
+      "Presentation": 0.0,
+      "Contribution": 0.0
+    },
+    "total_gain": 1.0,
+    "total_drop": 0,
+    "outcome": "ACCEPTED_NEUTRAL_IMPROVEMENT",
+    "accept": true,
+    "continue": true,
+    "agent_plan": {
+      "addressed_weaknesses": [
+        "Confirmed error 1 (+3.7 label): abstract and conclusion now attribute +3.7 to 'a checklist with a completeness pass' (the H2 arm); Section 4.5 names every arm exactly (the completeness pass alone +2.6; the checklist alone +1.6; the checklist with completeness pass +3.3 held-out, +3.7 fresh); 'combined arm' removed from the main text of Sections 4.5-4.6.",
+        "Confirmed error 2 (2026 result): Section 4.1 no longer groups the 2026 entries under 'without significance'; it states -1.1 (95% CI -1.8 to -0.3; 2/12/6), that the interval excludes zero, and that it rests on few entries (20 compared). Only the main comparison (p = 0.242) and the 30-75-reference entries (12/18/9, p = 0.362) are described as without significance.",
+        "W11 (uncharacterised observations): (a) agentic curator's per-entry losses characterised from logged estimates only (Section 4.1, 'Where the losses lie'): on fresh entries +0.2 on stated facts, -1.2 on unstated facts, -1.3 on abstract-only papers, shorter drafts (6,746 vs 7,155 characters; 86 vs 92 claims), +0.8 judged supported; main comparison's largest deficit on the 21 entries with half or more full text (-2.0); states that no property of the losing entries was analysed. (b) the checklist with completeness pass on unstated facts: +2.0 (95% -0.2 to +4.9; 90% +0.1 to +4.3; 47 entries) on fresh entries against +0.2 (-1.2 to +1.8; 33 entries) held-out, both 95% intervals including zero, runs differing in entries and completion rule; 'a difference we do not explain' removed, no explanation offered. (c) abstract-only coverage by era given with numbers (49.8, 42.0, 40.2, 37.9% from 600000-609999 on, control 22.9 to 6.0%; oldest band 33.0%, control 12.8%), stated as consistent with recall contributing and not separating recall from reading.",
+        "W12 (presentation): title rewritten to state the task and endpoint in two lines; Figure 3 regenerated at 8 pt and printed at full text width (two-line panel titles, legend removed because the caption carries it); Sections 4.3-4.6 use fewer study codes and labels (no 'Study M', 'Study L', 'tier A/B', 'paper-level rule' or 'combined arm' in the running text of 4.3-4.6; plain descriptions instead); broader ML lessons now drawn in the Discussion.",
+        "W6 (completion conditioning): new Discussion paragraph 'Lessons for evaluating ML systems' states that stops decide completion and completion decides results, and that the completion rule changes conclusions (H2 +3.7 vs +1.8 with a lost draft as zero; H4 -2.7 pairwise vs -0.0 on the 94 entries complete for every arm); the conclusion adds that stops and the completion rule changed registered conclusions.",
+        "W3 (registered design evidence weak): equivalence-on-the-mean-versus-per-entry lesson stated in the Discussion; registered outcome wording unchanged ('confirmed', 'confirmed on completed entries only', 'not shown', 'not tested').",
+        "W1, W2, W4, W5, W7, W8, W9, W10: no new data; limitations (i)-(xii) kept with what each missing check would establish; (v) now says H3's losses are described only by logged estimates; (x) absorbs the former (xiii) one-implementation item."
+      ],
+      "integrated_answers": [
+        "Q4 (what characterises the agentic curator's losing entries): Section 4.1 reports the logged restricted estimates (stated/unstated, abstract-only), draft length and claims, judged-supported share, and the main-comparison access-group estimate; no per-entry property analysis exists, which is stated.",
+        "Q7 (what the 2-point margin means): unchanged; Section 3.4 gives the protocol rationale and says it is not a curator's threshold.",
+        "Contamination question (W11): Section 4.6 gives direct reading's and the memory-only control's abstract-only coverage by creation band side by side and says reading is not shown free of memorisation."
+      ],
+      "actions_taken": [
+        "Title: 'Knowledge-Base Entries from Cited Papers: Recall of Curators' Per-Paper Variant Facts' (two lines; candidates beginning with 'Writing' that kept 'per-paper variant' ran to three lines and were tested and rejected).",
+        "Abstract: arm named exactly ('A checklist with a completeness pass added 3.7 points'); 201 words.",
+        "Section 4.1: 2026 sentence rewritten (interval excludes zero; few entries); new 'Where the losses lie' paragraph from logged numbers.",
+        "Sections 4.3-4.6: relabelled paragraphs ('At main settings', 'At matched settings', 'When a revision is stopped'), study codes and tier labels replaced by plain descriptions, arm names made exact, stopped-reply paragraph condensed, audit paragraph condensed.",
+        "Section 4.5: unstated-facts comparison between fresh and held-out runs described with intervals and entry counts.",
+        "Section 4.6: abstract-only coverage by era given with log numbers.",
+        "Section 5: new 'Lessons for evaluating ML systems' paragraph (access dominates; stops decide completion; completion rule changes conclusions; equivalence on the mean is not per entry); limitations (iv), (v), (x), (xii) tightened; (xiii) merged into (x).",
+        "Conclusion: +3.7 attributed to the checklist with a completeness pass, +1.8 under zero-fill added, final sentence on stops and completion rule.",
+        "Figure 3: new figures/fig_designs_by_regime_v2.png/.pdf from plots/fig_designs_by_regime/plot_v2.py (same data points as before; 8 pt text; included at \\linewidth); caption without study codes. Old file kept for v1.",
+        "Space: trimmed intro paragraph 1 (OMIM growth figures), Finding (1) (76%/26% kept in Section 4.2), Related Work (prompt-optimisation sentence, refusal sentence merged), margin paragraph, Figure 2 caption and width (0.72), Table 1-2 captions, 4.2 opening sentence.",
+        "Compiled with po.py compile: no errors, no undefined citations or references, no overfull boxes; 61 pages; main text ends on page 10. po.py check: no unknown cite keys, no missing figures, no unbalanced environments (one unused figure: the v1 Figure 3 file)."
+      ],
+      "ignored_requests": [
+        "Human or curator validation of judgements (Q1, W1): not in the log; not promised; limitation (i).",
+        "Second judge family or second writer (Q2, W8): not run; limitation (ii).",
+        "Length-matched baseline, coverage per 1,000 characters, precision-like measures (Q3, Q8, W4, W5): not in the log; limitation (iii), (vi).",
+        "Retry of stopped extraction calls and content analysis of entries stopped by several arms (Q5): not in the log; no cause claimed.",
+        "Equalised per-paper caps, truncation fractions or within-set reference subsampling for the many-reference estimate (Q6): not in the log; limitation (iv).",
+        "Curator consultation on the margin (Q7): none took place; Section 3.4 says the margin is not a curator's threshold.",
+        "Re-registering H1 with an uncertain outcome (Q9): cannot be changed after the fact; the post hoc threshold is stated.",
+        "Release of fact lists in paraphrased or identifier-only form (Q10): not decided in the materials; the reuse paragraph and reproducibility statement are unchanged.",
+        "Per-entry property analysis of the agentic curator's 53 losses (Q4) and sign-test p for the 2026 entries: not in the log; only logged estimates are reported."
+      ]
+    }
   }
 }
