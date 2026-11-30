@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "candidate_title": "Claude Opus 5.5 System Card",
+    "task_id": "T139",
+    "section": "3. Benchmark and Strategies - 3.2 Strategies and settings",
+    "reason": "s2_disabled;crossref_no_match_35;arxiv_no_match_0"
+  }
+]
