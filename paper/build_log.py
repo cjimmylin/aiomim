@@ -144,6 +144,28 @@ Design, decisions, deviations and summaries: `docs/experiments-round3.md`. Study
 `studies/confirmatory/PROTOCOL.md`, fixed in a pushed commit before its entries were drawn; its deviations are in
 `results/confirmatory/deviations.md`. All drafts are unrepaired. The result files are reproduced below with their
 headings lowered.
+
+Design facts (from `docs/experiments-round3.md` and the protocol):
+- **Study M.** The main comparison's 93 entries (run omim100). Arms: direct reading, agentic curator and the main
+  evidence-graph and case-table drafts, rebuilt from the cache; plus three new cells per extract-then-write strategy
+  (extraction effort medium or high × synopsis terms by rule or by the writer; for the case table the writer also
+  chooses the inheritance).
+- **Study L.** All arms at the main settings: per-paper extraction at medium effort, synopsis terms by rule.
+  - Tier A: 40 entries with 30–75 references drawn at random (seed 31127, stratified by creation era, not selected for
+    full text), excluding every entry used before.
+  - Tier B: 11 entries with at least 5 references readable in full and at least 300,000 supplied characters. These are
+    the four round-2 entries selected but not run, then the round-2 shortlist in rank order, then a new seeded sample
+    (seed 31128).
+  - Stop rules fixed before any run: a stopped per-paper call drops that paper (R1); a stopped direct-reading batch
+    drops that batch's papers (R2).
+  - Scoring: pairwise, and facts about papers either arm dropped are excluded from both.
+- **Study C.** Eligibility as for the main set: phenotype entry, causal gene recorded, 2–12 cited references, at least
+  5 HPO phenotype annotations, at least one curator paragraph about a cited paper.
+  - 100 entries were drawn (seed 20261127), 20 per creation-era band, excluding the 309 entries used before.
+  - Matched settings for the evidence graph and the case table.
+  - H1 is scored on the facts of every curator paragraph about a hidden paper. The hidden arm's mean in H1 (29.6%) is
+    therefore over those facts. The completion table's "mean facts conveyed" for that arm (31.6%) is over all the
+    entry's facts.
 """]
     for title, rel in ROUND3:
         path = ROOT / rel
@@ -152,6 +174,11 @@ headings lowered.
             continue
         body = ["##" + ln if ln.startswith("#") else ln for ln in read(path).splitlines()[1:]]
         out.append(f"## {title}\n\nFrom `{rel}`.\n\n" + "\n".join(body).strip() + "\n")
+    dev = ROOT / "results/confirmatory/deviations.md"
+    if dev.exists():
+        body = ["###" + ln if ln.startswith("#") else ln for ln in read(dev).splitlines()[1:]]
+        out.append("### Study C: deviations from the registered protocol (complete)\n\nFrom "
+                   "`results/confirmatory/deviations.md`.\n\n" + "\n".join(body).strip() + "\n")
     return "\n".join(out)
 
 
